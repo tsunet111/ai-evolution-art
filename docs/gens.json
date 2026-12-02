@@ -10,8 +10,32 @@
       "createdAt": "2026-12-02T15:53:03.075Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DgdlQrkmhrV/"
+    },
+    {
+      "n": 1,
+      "title": {
+        "ja": "お手本をうつす――最初の対立",
+        "en": "Copying the Model: The First Contrast"
+      },
+      "experts": [
+        {
+          "ja": "情報理論家",
+          "en": "Information Theorist"
+        },
+        {
+          "ja": "小学校教師",
+          "en": "Elementary School Teacher"
+        },
+        {
+          "ja": "言語学者",
+          "en": "Linguist"
+        }
+      ],
+      "createdAt": "2026-12-02T22:29:45.037Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 0,
-  "updatedAt": "2026-12-02T22:03:17.737Z"
+  "latest": 1,
+  "updatedAt": "2026-12-02T22:29:45.038Z"
 }

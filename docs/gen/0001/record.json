@@ -1,0 +1,405 @@
+{
+  "generation": 1,
+  "createdAt": "2026-12-02T22:29:45.037Z",
+  "seed": 2928423498,
+  "imageHash": "746f6915c3d2f83cc606ea3f611677c6c718ab9fe6e66ffce1f2043f7a15cf9a",
+  "title": {
+    "ja": "お手本をうつす――最初の対立",
+    "en": "Copying the Model: The First Contrast"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "情報理論家",
+        "en": "Information Theorist"
+      },
+      "specialty": {
+        "ja": "シャノン・エントロピーと通信路符号化",
+        "en": "Shannon entropy and channel coding"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "小学校教師",
+        "en": "Elementary School Teacher"
+      },
+      "specialty": {
+        "ja": "小学一年生の読み書きと算数の入門",
+        "en": "First-grade literacy and early numeracy"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "言語学者",
+        "en": "Linguist"
+      },
+      "specialty": {
+        "ja": "音韻論と文字体系類型論",
+        "en": "Phonology and writing-system typology"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。情報理論家の方、小学校の先生、そして言語学者の方です。前回の評議会というものはなく、第0世代「はじまりの一点」は、黒いキャンバスの真ん中に白い点がひとつあるだけの出発点です。今日は、これを第1世代へどう進化させるかを決めます。まずは簡単に自己紹介と、この絵に何が見えるかを聞かせてください。",
+        "en": "Welcome, everyone: our Information Theorist, our Elementary School Teacher, and our Linguist. No council came before you; Generation 0, \"The First Dot,\" is simply the seed: one white pixel at the centre of a black canvas. Today we decide how it evolves into Generation 1. Please introduce yourselves briefly, and tell us what you see."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "専門はシャノン・エントロピーと通信路符号化です。私に見えるのは、ほぼ完全な確実性ですね。画素は116万6400個あって、光っているのは一つだけ。だからこの絵全体の情報量は約20ビットで、中身はあの点の住所だけなんです。しかも、これ以上効率のいいメッセージはありません。最初のアイデアとしては、この点を送信者として扱いたい。点が雑音のある通信路を通して自分自身を外へ送り出すので、コピーは伝わるうちに少しずつ壊れて、画素が反転したり、位置がずれたりします。その誤りの輪が絵になって、情報が劣化していく様子が目に見えるんです。",
+        "en": "I work on Shannon entropy and channel coding. What I see is almost pure certainty. There are 1,166,400 pixels and one is lit, so the whole image is about twenty bits: just the address of that dot. It is also the most efficient message possible. My first idea is to treat the dot as a sender. It transmits itself outward through a noisy channel, so each copy is slightly corrupted as it travels, with flipped pixels and drift. The rings of errors become the picture, and you can see information decaying."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "小学一年生に読み書きと算数を教えています。正直に言うと、この点を見つけるのに目を凝らしましたし、六歳の子でもきっとそうなります。私には、子どもが真っ白な紙に最初につける印に見えるんです。鉛筆がそっと触れて、ためらっている瞬間ですね。子どもの最初の印は、点のままでは終わりません。線になって、くねくねした丸になって、やがて顔になります。だからこの点にも最初のひと筆を引かせたいんです。真ん中からふらふらと伸びていく線を。Aさん、その誤りの輪っか、子どもが何度も書き写すうちに少しずつ曲がっていく、あの感じにできませんか？",
+        "en": "I teach first graders to read, write and count. When I looked at this, honestly I had to search for the dot, and so would a six-year-old. To me it is the very first mark a child makes on a blank page: the pencil touches down and hesitates. Children's first marks never stay dots; they become lines, then wobbly circles, then a face. So I'd like the dot to make its first stroke, a shaky line wandering out from the centre. And A, couldn't your rings of errors be a child's repeated copies, each a little crooked?"
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "専門は音韻論と文字体系の類型論です。私にはこの点はまだ記号になっていません。ソシュールの言い方なら、意味は差異があって初めて生まれます。対比する相手のいない単位はひとつきりでは何も意味しないんです。だから最初の対立、つまりミニマルペアから始めたい。点の隣に、特徴がひとつだけ違う二つ目の印を置くんです。たとえば点に対して短い線、というように。Bさんの揺れる線がその二つ目の印になれるかもしれません。それからAさん、あなたの崩れたコピーは、変種がそれぞれ別の記号に分かれていく出発点になりえると思います。",
+        "en": "I work on phonology and the typology of writing systems. To me this dot is not yet a sign. In Saussure's terms, meaning exists only through difference, and one unit with nothing to contrast against signifies nothing. So I'd begin with the first opposition: a minimal pair. Beside the dot, put a second mark that differs in exactly one feature, say a short stroke against a point. B, your wobbly line could be that second mark. And A, your corrupted copies could be where the variants start becoming distinct symbols."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、ここに本当の対立がありますね。あなたの通信路はランダムな誤りをたくさん生みますが、Cさんは意図的な違いをひとつだけ置きたい。たったひとつの最小対で、作る価値のある情報量になるのか、それともノイズが必要なのか。見る人が実際に感じるのは、崩壊でしょうか、それとも意味でしょうか？",
+        "en": "A, there's a real tension here. Your channel produces many random errors; C wants exactly one deliberate difference. Does a single minimal pair carry enough information to be worth making, or does it need the noise? And what would a viewer actually feel, decay or meaning?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "正直に言うと、ミニマルペア一つはちょうど1ビットです。貴重ですが、周りに雑音のない1ビットは、発見というより決めつけですね。Cさんの対立は、雑音の中から生まれてくるべきだと思います。Bさんの子どもが点を何百回も写して、どれも少しずつ歪みながら外へ散らばっていく様子を想像してください。よく見ると、写しは均等には広がっていない。点と短い線という二つの形の周りに集まっているんです。それが二つの符号語です。だから見る人は、まず劣化を目にして、それから、劣化に負けずに意味が残っていることに気づくんです。",
+        "en": "Honestly, a single minimal pair is exactly one bit. That's precious, but a lone bit with no noise around it is a ruling, not a discovery. I think C's opposition should come out of the noise. Picture B's child copying the dot hundreds of times, each copy a bit crooked, scattered outward. Look closely and the copies don't spread evenly. They cluster around two shapes, a point and a short stroke. Those are the two codewords. So the viewer sees decay first, and then notices meaning surviving it."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、Aさんはあなたの「子どもの写し」を自分の絵に取り込みましたね。でも、六歳の子は点を探さなきゃ見つけられなかった、とおっしゃいました。何百もの曲がった写しの中に隠れた二つのまとまりに、子どもは本当に気づけるでしょうか。具体的に、印はいくつ、大きさはどれくらい、そしてそれはまだ子どもの手に見えますか？",
+        "en": "B, A has just built your child's copies into his picture. But you said a six-year-old had to hunt for the dot. Would a child actually notice two clusters hidden in hundreds of crooked copies? Be concrete: how many marks, how big, and does it still feel like a child's hand?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "何百個は無理ですね。六歳の子は二十個くらいでもう見なくなります。書き方の練習プリントを思い浮かべてください。印は四十個くらい、ひとつが指先くらい、二十から三十ピクセルで、やわらかい灰色の鉛筆。書き始めに力が入って、ちょっと濃くなるところも残して。真ん中から、子どもが一行ずつ埋めていくみたいにゆるく並べるんです。最初の方はきれいで、外に行くほどふらふらして、気づくと点と短い線の二種類に分かれている。Aさん、それがあなたの二つの符号語です。ただし数えられる数で。Cさん、子どもなら言われなくても二つの山に分けますよ。",
+        "en": "Hundreds, no. A six-year-old stops seeing after about twenty. Picture a handwriting practice sheet: maybe forty marks, each the size of a fingertip, twenty to thirty pixels, in soft grey pencil, pressure blobs where the stroke starts. Lay them in loose rows from the centre, like a child filling the page line by line. The first copies are neat; further out they wobble, until you can see they've slid into two kinds, dots and little dashes. A, that's your two codewords, but countable. C, a child would sort them into two piles without being told."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、AさんとBさんの案がまとまってきました。灰色の印が四十ほど列になって並び、点と短い線に分かれていく。これはあなたの言う最小対ですか？それとも、ただの見慣れた書き方練習の紙になってしまったでしょうか。私たちの憲章は「人間には思いつかないもの」を求めています。その異質さは、具体的にどこに入れるべきでしょう？",
+        "en": "C, A and B are converging fast: about forty grey marks in rows, drifting into dots and dashes. Is that your minimal pair, or has it become just a familiar handwriting sheet? Our charter asks for something no human would have conceived. Where, exactly, should the strangeness come in?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "Bさん、二つの山に分けるというのはまさに私のミニマルペアです。でも点と短い線だけだとモールス信号に見えてしまう。人間がもう発明したものですよね。不思議さは範疇知覚から持ち込みたいんです。実際の音声では音は連続的に変化するのに、聞き手はその間にくっきりした境界を聞き取ります。だからコピーが点から線へ少しずつ伸びていくようにして、真ん中の長さだけは空けておく。どの印も入り込まない、目に見える隙間です。それから、中心から外へ渦巻きながら一周ごとに向きを反転させる文字体系なんて人間にはありません。だから列をそう並べましょう。",
+        "en": "B, two piles is exactly my pair, but dots and dashes alone read as Morse code, something humans already invented. The strangeness should come from categorical perception. In real speech, sounds slide along a continuum, yet listeners hear a sharp line between them. So let the copies stretch gradually from point to stroke, and leave the middle lengths empty, a visible gap where no mark dares to fall. And no human script writes outward in a spiral that reverses direction each turn, so let the rows do that."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、Cさんの「空白の隙間」は、あなたのノイズとぶつかるように思えます。ノイズのある通信路なら、中間の長さにも写しが散らばるはずです。隙間は完全に空けておくべきでしょうか、それとも迷い込む印がいくつかあるべきでしょうか。それから、元の白い一点は、渦巻きの始まる中心にまだ残しますか？",
+        "en": "A, C's empty gap seems to cut against your noise. A noisy channel would scatter some copies into those middle lengths. Should the gap be perfectly clean, or should a few strays fall into it? And is the original white pixel still at the centre, where the spiral begins?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "迷子は入れます。ただしごく少しで、Bさんの40個のうち2つか3つくらい。完全にきれいな隙間というのは雑音のない通信路のことで、そんなものは存在しません。復号では、符号語と符号語の間に落ちた記号を消失と呼びます。受信側が決められないんです。だからその迷子は、手がためらったように薄めに描いてほしい。そうするとCさんの隙間が、ただの空白ではなく守られている境界として読めます。それから、白い画素はもちろん中心に純白のまま残します。あれが情報源で、壊れていない唯一の記号です。灰色の印は全部、そこから届いた受信コピーなんです。",
+        "en": "A few strays, but very few, maybe two or three out of B's forty. A perfectly clean gap means a noiseless channel, and those don't exist. In decoding, a symbol that lands between codewords is an erasure: the receiver can't decide. So draw those strays fainter, as if the hand hesitated. Then C's gap reads as a boundary that is defended, not empty. And yes, the white pixel stays at the centre, pure white. It's the source, the only uncorrupted symbol. Every grey mark is a received copy of it."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、ひとつ残っている点があります。あなたはゆるやかな行を提案し、Cさんは一周ごとに向きが反転する外向きの渦巻きを求めています。子どもの手の感じは、その渦巻きの中でも生きるでしょうか、それとも紙を埋めていく感覚が失われますか？それと、Aさんの言う、隙間に落ちた二、三個のかすかな印は受け入れられますか？",
+        "en": "B, one open point: you proposed loose rows, C wants an outward spiral that reverses direction each turn. Can a child's hand live in that spiral, or does it lose the feeling of filling a page? And would you accept A's two or three faint strays in the gap?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "螺旋、賛成です。Cさん、実は折り返す螺旋って、方向を教わる前の子どもの書き方そのものなんですよ。小さい子は左から右へ書いて、端まで来たらくるっと戻ってくる。牛が畑を耕すみたいに。だから一周ごとに間隔のずれを残してあげれば、子どもの手は生きます。場所が足りなくて、ぎゅっと詰めて書いた印とかね。Aさんの迷子の印も賛成です。ただ、消しゴムで消した跡みたいにしたい。うっすらした汚れの下に、元の印の影が残っている感じ。教師ならみんな知ってるあの跡です。子どもが、どっちだったか迷った瞬間の。",
+        "en": "Yes to the spiral. Actually, C, that reversing spiral is how children write before we teach them direction. Little ones go left to right, then turn around and come back, like an ox ploughing. So the hand survives if each turn keeps small spacing slips, a mark squeezed in where the child ran out of room. And yes to A's strays, but let them look like rubbed-out attempts, a faint smudge with a ghost of the mark underneath. Every teacher knows that smudge: the moment a child wasn't sure which one it was."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めて、案をまとめます。残すもの：黒いキャンバスと、源としての中央の純白の一点。変えるもの：やわらかい灰色の鉛筆の写しが四十ほど、一周ごとに向きを反転させながら外へ渦を巻きます。中心近くでは整っていて、外へ行くほど揺らぎ、点と短い線の二種類に分かれます。中間の長さは空けておき、消しゴムでこすったような、かすかな迷いの印が二、三個だけそこに落ちます。皆さん、それぞれ賛成か修正かをお願いします。",
+        "en": "Let me close here with a draft. Keep: the black canvas and the pure white pixel at the centre, as the source. Change: about forty soft grey pencil copies spiral outward, reversing direction each turn. Neat near the centre, they wobble further out and split into points and short strokes, with the middle lengths left empty except two or three faint, rubbed-out strays. Please each accept or amend."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。職人さんに一つだけ伝えたいことがありますが、修正ではなく確認です。揺れは螺旋に沿って距離とともに着実に大きくしてほしい。そうすると雑音の大きさが、情報源からの距離として読めるんです。それから、Bさんの消しゴムの跡は、私の薄い印よりいいですね。下に試みが透けて見える消し跡は、まさに復号器の迷いを形にしたものです。だからこの絵が持っているのは、雑音つきの1ビットと、二つか三つの正直な失敗です。",
+        "en": "I accept. One thing for the craftsman, and it's a clarification, not an amendment. The wobble should increase steadily with distance along the spiral, so the noise level reads like distance from the source. B's rubbed-out smudges are better than my faint marks. An erasure that shows the attempt underneath is exactly what a decoder's uncertainty looks like. So the picture holds one bit, with noise, and two or three honest failures."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。修正ではなく、職人さんへのちょっとしたお願いです。印は指先くらい、二十から三十ピクセルの大きさにしてください。私があの点を探したみたいに、誰も探さなくて済むように。それから最初のいくつかは白い点のすぐそばに寄り添わせてほしいんです。先生のお手本の横から離れられなくて、それから思い切ってページの向こうへ出ていく子どもみたいに。",
+        "en": "I accept. One small note for the craftsman, not an amendment: keep the marks about fingertip size, twenty to thirty pixels, so nobody has to hunt for them the way I hunted for the dot. And let the first few copies hug the white pixel closely, like a child who stays right next to the teacher's example before daring to wander off across the page."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。Bさん、うまく訂正してもらいました。牛耕式は全然異質なものではないんですね。初期のギリシャ語はそう書かれていましたし、子どもも自分で考え出す。それが気に入っています。職人さんに一つだけ注意を。二つへの分かれは外側の周回にだけ現れるようにしてください。中心の近くでは、コピーはまだ分かれていない一つのカテゴリーで、外へ進むにつれて対立が生まれてくる。言語もそうなんです。区別はばらつきの中から生まれます。そうすると、Bさんの消し跡として描かれるAさんの消失が、ちょうど音素の境界に乗る。それがこの絵の中でいちばん言語学的なところです。",
+        "en": "I accept. B, you've corrected me nicely. Boustrophedon isn't alien at all, since early Greek was written that way, and children reinvent it. I like that. A caution for the craftsman: the split should appear only in the outer turns. Near the centre the copies are still one undivided category, and the opposition emerges as they travel. Language works like that too: a distinction is born out of variation. Then A's erasures, drawn as B's smudges, sit right on the phoneme boundary, and that's the most linguistic thing in the picture."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。全員一致で決まりました。白い一点は源として中央に残します。その周りに、灰色の鉛筆の写しが四十ほど、一周ごとに向きを反転させながら外へ渦を巻きます。最初は整っていて中心に寄り添い、離れるほど揺らぎが増し、外側の周回でだけ点と短い線に分かれます。その間には空白の隙間があり、境界のちょうど上に、消しゴムでこすった跡が二、三個残ります。",
+        "en": "Thank you. The decision is unanimous. The white pixel stays at the centre as the source. Around it, about forty grey pencil copies spiral outward, reversing direction each turn. They start neat and close, wobble more with distance, and only in the outer turns split into points and strokes, with an empty gap between and two or three rubbed-out smudges sitting right on the boundary."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い正方形のちょうど中央に、純白の一画素がひとつある。その周りを、やわらかな灰色の鉛筆で描いた小さな印が約四十個、まばらな渦巻きを描いて外へ広がり、外側には広い黒い余白が残る。中心近くの印は整った丸い点だが、外へ行くほど揺らぎが増し、いちばん外側の列では一部が片端に濃いにじみのある細い短線になる。外側の列にある三つの印は、消しゴムでこすって消したようなかすかな灰色のくもりになっている。",
+        "en": "Done. A black square with a single pure-white pixel at its exact centre. Around it, about forty small soft-grey pencil marks wind outward in a sparse spiral that leaves wide black margins. Near the centre they are neat round dots; farther out they wobble more, and in the outermost rows some become short thin strokes with a heavier blob at one end. Three marks in the outer rows are faint grey smudges, like attempts rubbed out with an eraser."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "二つの符号語はきれいに届きました。丸い点と細い線があって、その中間はなく、三つの汚れはちゃんと消失として読めます。一つ残念なのは雑音です。外側の点も内側とほとんど同じくらい整っていて、螺旋もたどりにくいので、距離とともにゆっくり劣化していく感じは期待より弱いですね。それでも、前の絵が持っていたのは住所だけでしたが、今は1ビットを持っています。",
+        "en": "The two codewords came through cleanly: round dots and thin strokes, nothing in between, and the three smudges really do read as erasures. My one disappointment is the noise. The outer dots are nearly as neat as the inner ones, and the spiral is hard to trace, so the slow decay with distance is weaker than I hoped. Still, the picture now holds one bit, where before it held only an address."
+      },
+      "titleProposal": {
+        "ja": "はじめての1ビット",
+        "en": "The First Bit"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "印は全部数えられて、それは望んだ通りでした。ただ、鉛筆の写しのほうが白い点より目立ってしまって、子どもなら「先生のお手本はどこ？」と聞くと思います。書き始めにぐっと力の入った玉のある線は、一年生が線を引く前に押しつける感じそのもので、消しゴムの跡も本物の迷いに見えます。題は、みんながお手本を写しながら、少しずつ自分たちの二つの書き方を見つけていく、そんなイメージです。",
+        "en": "I could count every mark, and that's what I hoped for, but the pencil copies now outshine the white pixel, so a child would ask where the teacher's example went. The strokes with their heavy starting blob look exactly like a first grader pressing down before the line, and the smudges are real eraser moments. My title is about the class copying the model and slowly finding their own two ways."
+      },
+      "titleProposal": {
+        "ja": "お手本をうつす",
+        "en": "Copying the Model"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "対立はちゃんと出ています。外側の輪では丸い点と細い線が並んでいて、その中間はひとつもない。消し跡は、聞き手がどちらとも分類できない音のように境界の上にあります。ただ、向きが反転する渦巻きはまったく読み取れません。いちばん奇妙だったはずの書字方向というアイデアは失われてしまいました。",
+        "en": "The opposition is there: in the outer ring, round dots and thin strokes coexist with nothing in between, and the smudges sit on the boundary like sounds a listener can't classify. But I can't read the reversing spiral at all, so the writing direction, our strangest idea, was lost."
+      },
+      "titleProposal": {
+        "ja": "最初の対立",
+        "en": "The First Contrast"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさんの「はじめての1ビット」とCさんの「最初の対立」は、同じ出来事を指しています。ひとつの区別が生まれたということです。そしてBさんの題は、それがどう生まれたか、つまりお手本をうつすことで生まれた、ということを示しています。そこで二つを合わせます。第1世代のタイトルは「お手本をうつす――最初の対立」です。皆さん、寛大で鋭い議論をありがとうございました。",
+        "en": "A's \"first bit\" and C's \"first contrast\" name the same event: one distinction is born. B's title names how it was born: by copying the model. So I'll join them. Generation 1 is titled \"Copying the Model: The First Contrast.\" Thank you all for a generous, sharp discussion."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "一つの点が写され始める。灰色の手書きの写し約四十個が向きを反転させる渦巻きを描き、増していく揺らぎによって、外側の周回で点と短い線という二つの種類に分かれる。その間の空白には、消しゴムでこすった試みが二、三個だけ落ちる。",
+      "en": "The single dot begins to be copied: a reversing spiral of about forty grey hand-drawn copies whose growing noise splits them, in the outer turns, into two categories, points and short strokes, separated by an empty gap where only two or three rubbed-out attempts fall."
+    },
+    "keep": {
+      "ja": "黒い1080×1080のキャンバスと、中央ちょうどの純白の一点。源であり、唯一汚れていない記号として残す。",
+      "en": "The black 1080x1080 canvas and the pure-white pixel at the exact centre, as the source and the only uncorrupted symbol."
+    },
+    "change": {
+      "ja": "指先ほど（20〜30ピクセル）の、筆圧のにじみのあるやわらかい灰色の鉛筆の写しを約四十個、間隔のずれを伴う牛耕式の外向き渦巻きに並べる。最初の写しは一点に寄り添い整っていて、距離とともに揺らぎが着実に増す。外側の周回でだけ点と短い線に分かれ、中間の長さは空けておき、境界上に消しゴムでこすった印が二、三個だけ残る。",
+      "en": "Add about forty fingertip-sized (20-30 px) soft grey pencil copies with pressure blobs, laid in an outward boustrophedon spiral with spacing slips. The first copies hug the pixel and are neat; wobble increases steadily with distance. Only in the outer turns do they split into points and short strokes, leaving intermediate lengths empty except for two or three smudged, rubbed-out marks on the boundary."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Preserve exactly: the black 1080x1080 background and the single pure-white (#FFFFFF) pixel at the exact centre (540,540). It is the source; nothing else is pure white.\n\nAdd about 40 hand-drawn 'copies' of that dot in soft grey pencil (roughly #8a8a8a-#b0b0b0, slightly grainy, uneven pressure). Each mark is fingertip-sized, 20-30 px, with a darker pressure blob where the stroke begins.\n\nLayout: an outward spiral from the centre, written boustrophedon: the direction of travel along the path reverses on each successive turn, like an ox ploughing. Add small spacing slips: uneven gaps, and one or two marks squeezed in where the 'child' ran out of room. The first few copies sit very close to the white pixel; the spiral fills a good part of the canvas but leaves black margins.\n\nNoise rule: wobble (jitter in position, angle, stroke shakiness, irregular outline) increases steadily with distance along the spiral, so noise reads as distance from the source. Inner copies are neat round dots.\n\nCategorical split: in the inner turns all copies are one category, small round points. Only in the outer turns do they diverge into two clearly distinct kinds: round points (length about 20 px) and short strokes (length about 30-40 px, thin). No mark has an intermediate length: that range is a visible, defended gap.\n\nExceptions: exactly two or three marks, in the outer turns, fall in that forbidden middle length. Draw them as rubbed-out attempts: a faint grey eraser smudge with a ghost of the original mark visible underneath.\n\nOverall feel: quiet, sparse, legible at a glance, like a child's first practice page that has quietly invented a writing system."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "黒いキャンバスと中央の純白の一点はそのまま残し、ざらついた紙目の上に黒鉛の粒を重ねて描いた灰色の鉛筆の写しを41個加えた。どれも描き始めに筆圧のにじみがある。写しは一周ごとに進む向きが反転する四周の牛耕式渦巻きに沿って並び、間隔は不揃いで、行の終わりに二つが押し込まれている。位置と輪郭の揺らぎは経路に沿って遠ざかるほど大きくなる。外側の二周では、写しが丸い点（約20px）と細い短線（約35〜40px）に分かれ、禁じられた中間の長さの印が三つ、やわらかな消しゴムのくもりの下に消し跡として残る。",
+      "en": "Kept the black canvas and the pure-white centre pixel, and added 41 grey pencil copies built from simulated graphite dabs on a grainy paper tooth, each starting with a pressure blob. They follow a four-turn boustrophedon spiral whose direction reverses each turn, with uneven gaps and two copies squeezed in at row ends; positional and outline wobble grows with distance along the path. In the outer two turns the copies split into round points (~20 px) and thin strokes (~35-40 px), and three marks of the forbidden middle length are drawn as erased ghosts under a soft eraser haze."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い正方形のちょうど中央に、純白の一画素がひとつある。その周りを、やわらかな灰色の鉛筆で描いた小さな印が約四十個、まばらな渦巻きを描いて外へ広がり、外側には広い黒い余白が残る。中心近くの印は整った丸い点だが、外へ行くほど揺らぎが増し、いちばん外側の列では一部が片端に濃いにじみのある細い短線になる。外側の列にある三つの印は、消しゴムでこすって消したようなかすかな灰色のくもりになっている。",
+    "en": "A black square with a single pure-white pixel at its exact centre. Around it, about forty small soft-grey pencil marks wind outward in a sparse spiral that leaves wide black margins. Near the centre they are neat round dots; farther out they wobble more, and in the outermost rows some become short thin strokes with a heavier blob at one end. Three marks in the outer rows are faint grey smudges, like attempts rubbed out with an eraser."
+  },
+  "minutes": {
+    "ja": "情報理論家、小学校教師、言語学者が、黒い画面の白い一点を前に集まった。情報理論家は点を雑音のある通信路に送ることを、教師は子どもの最初の一画が線へ育つことを、言語学者は記号には対立が必要だと主張した。ランダムな雑音か意図的な一つの違いか、何百もの写しか数えられる四十か、見慣れた練習帳かもっと異質なものか、が争点となった。議論は全員一致でまとまった。黒い画面と源である純白の一点は残し、灰色の鉛筆の写し約四十個を一周ごとに向きが反転する渦巻きに並べる。中心近くは整い、外へ行くほど揺らぎ、外側でだけ点と短い線に分かれ、その間の空白に消しゴムの跡が三つ落ちる。結果への評価：対立ははっきり現れたが、距離による揺らぎの増加は弱く、反転する渦巻きは読み取れず、写しが白い一点より目立ってしまった。タイトルは「お手本をうつす――最初の対立」。",
+    "en": "An Information Theorist, an Elementary School Teacher and a Linguist met over the lone pixel. The theorist wanted the dot sent through a noisy channel; the teacher saw a child's first mark that must become strokes; the linguist argued a sign needs contrast. Conflicts: random noise versus one deliberate difference, hundreds of copies versus a countable forty, a practice sheet versus something stranger. Unanimously, they kept the black canvas and pure white source pixel, adding about forty grey pencil copies in a direction-reversing spiral, neat near the centre, wobbling outward, splitting only in outer turns into dots and strokes, with an empty gap where three rubbed-out smudges sit. On the result: the contrast came through, but the noise gradient was weak, the reversing spiral unreadable, and the copies outshone the white pixel. Title: \"Copying the Model: The First Contrast\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

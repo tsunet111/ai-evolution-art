@@ -22,7 +22,7 @@
   },
   "discord": {
     "enabled": true,
-    "forum": true
+    "forum": false
   },
   "implementer": {
     "maxTokens": 32000,

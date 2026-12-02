@@ -21,12 +21,14 @@
 - スケジュール実行版は、書記（スケジュール実行のClaude）が `node src/council.mjs next` の指示どおり中継するだけ。発言順・自由討議3〜9ターン・JSON形式の検査・保存はスクリプト側。各役への本文は `work/outbox/<役>.md`、返答は `work/inbox/<役>.json` でやり取り（書き写しの誤りを防ぐため）。
 - push をきっかけに `publish.yml`：Pages公開 → Instagram（画像＋議事録コメント）→ Discord（画像＋議事録＋全文.md添付）→ 記録を `[skip ci]` でコミット。
 - **検証済み**：この会話の中で、手順どおりにサブエージェント5体（進行役・軍事戦略家・セキュリティ研究者・人事部長・制作係）で第1世代を実際に回した。25発言、自由討議6ターンで進行役が締め、全員賛成、制作1回目で描画成功、タイトル「継承の秘密 / The Secret of Succession」。投稿文とDiscord投稿（偽Webhook）も確認。この試験世代は納品物には含めていない（第0世代のみ）。
-- **未検証**：本物のInstagram API、本物のDiscord、GitHub上でのワークフロー実行、スケジュール実行からの git push。
+- **2026-12-03 本番で確認済み**：Publicリポジトリ tsunet111/ai-evolution-art、Pages（https://tsunet111.github.io/ai-evolution-art）、publish ワークフローで第0世代を Instagram（@ai.evolution.art, https://www.instagram.com/p/DgdlQrkmhrV/）と Discord に投稿。
+- Instagramは**統合ログインのシステムユーザートークン（`EAA…`、無期限）**で `graph.facebook.com` 経由。Metaの画面で「Instagramログイン」の60日トークン方式が選べなくなっていたため切り替えた。`token-refresh` は手動のみ、`GH_PAT` は不要。
+- **未検証**：スケジュール実行からの会議と git push（第1世代以降）。
 
 ## 次にやること
-1. GitHubにPublicリポジトリを作成してpush、Pagesを「GitHub Actions」に、Secrets/Variablesを設定（README参照）。
-2. Discordのフォーラムチャンネル＋Webhook。Instagramプロアカウント＋Metaアプリ＋トークン。
-3. publish を手動実行して第0世代を投稿。
+1. ~~GitHub・Pages・Secrets/Variables~~（済）
+2. ~~Discord Webhook・Instagram・トークン~~（済）
+3. ~~publish を手動実行して第0世代を投稿~~（済）
 4. Claudeのスケジュール実行を作成（6時間ごと、リポジトリを push 権限付きで取り込み、COUNCIL.md に従う）。自動承認にする。
 5. 最初の数世代を見て、プロンプト（`src/prompts.mjs`）とターン数（`config.json`）を調整。
 

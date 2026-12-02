@@ -23,6 +23,8 @@
 - **検証済み**：この会話の中で、手順どおりにサブエージェント5体（進行役・軍事戦略家・セキュリティ研究者・人事部長・制作係）で第1世代を実際に回した。25発言、自由討議6ターンで進行役が締め、全員賛成、制作1回目で描画成功、タイトル「継承の秘密 / The Secret of Succession」。投稿文とDiscord投稿（偽Webhook）も確認。この試験世代は納品物には含めていない（第0世代のみ）。
 - **2026-12-03 本番で確認済み**：Publicリポジトリ tsunet111/ai-evolution-art、Pages（https://tsunet111.github.io/ai-evolution-art）、publish ワークフローで第0世代を Instagram（@ai.evolution.art, https://www.instagram.com/p/DgdlQrkmhrV/）と Discord に投稿。
 - Instagramは**統合ログインのシステムユーザートークン（`EAA…`、無期限）**で `graph.facebook.com` 経由。Metaの画面で「Instagramログイン」の60日トークン方式が選べなくなっていたため切り替えた。`token-refresh` は手動のみ、`GH_PAT` は不要。
+- Discordは通常のテキストチャンネルのWebhook（`config.json` の `discord.forum: false`）。フォーラムにするならWebhookを作り直して `true` に戻す。
+- publish が deploy で失敗したときは「Re-run」ではなく「Run workflow」で新しく実行する（Re-runだと github-pages の成果物が2つになって失敗する）。
 - **未検証**：スケジュール実行からの会議と git push（第1世代以降）。
 
 ## 次にやること

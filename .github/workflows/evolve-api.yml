@@ -1,0 +1,63 @@
+# API版：GitHub Actions の中で Claude API を使って会議を行う（ANTHROPIC_API_KEY が必要）。
+# 会議は Discord にライブで流れる。
+# 既定は手動実行のみ。API版で定期運転するときは、下の schedule のコメントを外す。
+# ※ スケジュール実行版（COUNCIL.md）と同時に定期運転しないこと（世代が二重に進む）。
+#
+# API mode: the meeting runs inside GitHub Actions using the Claude API and streams live to Discord.
+# Manual only by default. Uncomment the schedule to run it automatically — never together with the scheduled-task mode.
+name: evolve-api
+
+on:
+  # schedule:
+  #   - cron: '17 */6 * * *'   # UTC 00:17 / 06:17 / 12:17 / 18:17
+  workflow_dispatch:
+    inputs:
+      mock:
+        description: '試運転（Claude APIを呼ばず、保存も投稿もしない。Discordには流れる）/ dry run: no API, no commit, no post'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: evolve
+  cancel-in-progress: false
+
+jobs:
+  evolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Council meeting, craft, naming
+        run: node src/evolve.mjs ${{ inputs.mock && '--mock' || '' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+      - name: Commit the new generation
+        if: ${{ !inputs.mock }}
+        run: |
+          git config user.name "evolution-council[bot]"
+          git config user.email "evolution-council[bot]@users.noreply.github.com"
+          git add docs
+          git commit -m "Generation $(node -p "require('./docs/gens.json').latest")"
+          git pull --rebase
+          git push
+
+  publish:
+    needs: evolve
+    if: ${{ !inputs.mock }}
+    uses: ./.github/workflows/publish.yml
+    secrets: inherit

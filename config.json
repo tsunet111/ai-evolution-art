@@ -1,0 +1,46 @@
+{
+  "project": {
+    "name": { "ja": "一点進化", "en": "ONE DOT EVOLUTION" },
+    "tagline": {
+      "ja": "1ドットから始まり、6時間ごとに3人の専門家AIの会議によって進化し続けるアート",
+      "en": "An artwork that began as a single dot and evolves every six hours by the decision of three AI specialists"
+    }
+  },
+  "siteUrl": "https://tsunet111.github.io/ai-evolution-art",
+  "canvas": { "width": 1080, "height": 1080 },
+  "models": {
+    "council": "claude-sonnet-5-5",
+    "implementer": "claude-opus-5-5"
+  },
+  "council": {
+    "size": 3,
+    "maxTokens": 3000
+  },
+  "meeting": {
+    "minDiscussionTurns": 3,
+    "maxDiscussionTurns": 9
+  },
+  "discord": {
+    "enabled": true,
+    "forum": true
+  },
+  "implementer": {
+    "maxTokens": 32000,
+    "attempts": 3,
+    "maxCodeBytes": 60000
+  },
+  "render": {
+    "timeoutMs": 60000,
+    "jpegQuality": 95
+  },
+  "instagram": {
+    "host": "https://graph.instagram.com",
+    "apiVersion": "v25.0",
+    "isAiGenerated": true,
+    "commentMaxChars": 2000,
+    "maxComments": 6,
+    "commentIntervalMs": 4000,
+    "maxPostsPerRun": 2,
+    "hashtags": "#generativeart #aiart #creativecoding #algorithmicart #evolution #ジェネラティブアート #AIアート"
+  }
+}

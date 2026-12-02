@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONE DOT EVOLUTION — 一点進化</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="./">ONE DOT EVOLUTION <span>一点進化</span></a>
+  <button class="lang" id="lang" type="button">EN</button>
+</header>
+
+<main class="wrap">
+  <nav class="nav" id="nav"></nav>
+  <section class="hero" id="hero"></section>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <section class="panel" id="panel"></section>
+</main>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const pad = (n) => String(n).padStart(4, '0');
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const para = (s) => esc(s).split(/\n+/).map((p) => `<p>${p}</p>`).join('');
+let lang = localStorage.getItem('lang') || 'ja';
+const other = () => (lang === 'ja' ? 'en' : 'ja');
+const T = (ja, en) => (lang === 'ja' ? ja : en);
+const g = Number(new URLSearchParams(location.search).get('g') || 0);
+let rec = null, gens = null, code = '', tab = 'minutes';
+
+$('#lang').onclick = () => { lang = other(); try { localStorage.setItem('lang', lang); } catch {} render(); };
+
+function who(id) {
+  if (id === 'F') return { emoji: '🎙️', name: T('進行役', 'Facilitator'), sub: '' };
+  const e = rec.experts.find((x) => x.id === id);
+  return { emoji: e.emoji, name: e.profession[lang], sub: e.specialty ? e.specialty[lang] : '' };
+}
+
+function render() {
+  document.documentElement.lang = lang;
+  $('#lang').textContent = lang === 'ja' ? 'EN' : '日本語';
+  const n = rec.generation;
+  document.title = `${rec.title[lang]} — Gen ${n} — ONE DOT EVOLUTION`;
+  const has = (k) => gens.some((x) => x.n === k);
+  $('#nav').innerHTML = `
+    <span>${has(n - 1) ? `<a href="?g=${n - 1}">← ${T('前の世代', 'Previous')}</a>` : ''}</span>
+    <a href="./">${T('一覧', 'All generations')}</a>
+    <span>${has(n + 1) ? `<a href="?g=${n + 1}">${T('次の世代', 'Next')} →</a>` : ''}</span>`;
+
+  $('#hero').innerHTML = `
+    <div class="hero-img"><img src="gen/${pad(n)}/image.png" alt="${esc(rec.title.en)}"></div>
+    <div class="hero-meta">
+      <div class="gen">${T(`第${n}世代`, `Generation ${n}`)} · ${new Date(rec.createdAt).toLocaleString(lang === 'ja' ? 'ja-JP' : 'en-GB', { dateStyle: 'medium', timeStyle: 'short' })}</div>
+      <h1>${esc(rec.title[lang])}</h1>
+      <div class="sub">${esc(rec.title[other()])}</div>
+      <p class="members">${esc(rec.description[lang])}</p>
+      ${rec.instagram?.permalink ? `<a class="btn" href="${esc(rec.instagram.permalink)}" target="_blank" rel="noopener">Instagram →</a>` : ''}
+    </div>`;
+
+  const tabs = n === 0
+    ? [['minutes', T('実験のルール', 'The rules')], ['code', T('コード', 'Code')]]
+    : [['minutes', T('公式議事録', 'Official minutes')], ['transcript', T('会議の全文', 'Full transcript')], ['decision', T('決定', 'Decision')], ['code', T('コード', 'Code')]];
+  if (!tabs.some(([k]) => k === tab)) tab = 'minutes';
+  $('#tabs').innerHTML = tabs.map(([k, l]) => `<button class="tab" role="tab" aria-selected="${k === tab}" data-k="${k}">${l}</button>`).join('');
+  $('#tabs').querySelectorAll('.tab').forEach((b) => { b.onclick = () => { tab = b.dataset.k; render(); }; });
+  $('#panel').innerHTML = panel();
+}
+
+function panel() {
+  if (tab === 'code') return `<pre class="code">${esc(code)}</pre>`;
+  if (rec.generation === 0) {
+    return `<div class="minutes">${rec.charter[lang].map((l) => `<p>${esc(l)}</p>`).join('')}</div>`;
+  }
+  if (tab === 'minutes') {
+    const members = rec.experts.map((e) => `${e.emoji} ${esc(e.profession[lang])}${e.specialty ? ` <small>(${esc(e.specialty[lang])})</small>` : ''}`).join('<br>');
+    return `<dl class="kv"><dt>${T('出席', 'Members')}</dt><dd>${members}</dd><dt>${T('タイトル', 'Title')}</dt><dd>${esc(rec.title[lang])}</dd></dl>
+      <hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
+      <div class="minutes">${para(rec.minutes[lang])}</div>
+      <div class="minutes" style="color:var(--mute);font-size:14px">${para(rec.minutes[other()])}</div>`;
+  }
+  if (tab === 'decision') {
+    const d = rec.decision;
+    const stance = { accept: T('賛成', 'Accept'), amend: T('修正つき賛成', 'Amend'), reject: T('反対', 'Reject') };
+    const votes = (d.votes || []).map((v) => { const w = who(v.id); return `${w.emoji} ${esc(w.name)}: ${stance[v.stance] || v.stance}`; }).join('<br>');
+    return `<dl class="kv">
+      <dt>${T('決定', 'Decision')}</dt><dd>${esc(d.summary[lang])}</dd>
+      <dt>${T('残すもの', 'Keep')}</dt><dd>${esc(d.keep[lang])}</dd>
+      <dt>${T('変えるもの', 'Change')}</dt><dd>${esc(d.change[lang])}</dd>
+      ${d.dissent ? `<dt>${T('反対意見', 'Dissent')}</dt><dd>${esc(d.dissent[lang])}</dd>` : ''}
+      <dt>${T('採決', 'Votes')}</dt><dd>${votes}</dd>
+      <dt>${T('制作指示', 'Brief')}</dt><dd style="color:var(--mute)">${esc(d.brief)}</dd>
+      <dt>${T('制作係', 'Craftsman')}</dt><dd>${esc(rec.craftsman.notes[lang])}<br><small style="color:var(--mute)">${T('試作回数', 'Attempts')}: ${rec.craftsman.attempts.length}</small></dd>
+    </dl>`;
+  }
+  // transcript
+  return rec.transcript.map((t) => {
+    if (t.speaker === 'SYS') {
+      if (t.phase === 'craft') return `<div class="line craft"><div class="avatar">🛠️</div><div><div class="who">${T('制作係', 'Craftsman')}</div><p class="said">${esc(t.text[lang])}</p></div></div>`;
+      return `<div class="marker">― ${esc(t.text[lang])} ―</div>`;
+    }
+    const w = who(t.speaker);
+    const extra = t.stance ? ` · ${t.stance}` : t.titleProposal ? ` · ${T('タイトル案', 'proposes')}「${esc(t.titleProposal[lang])}」` : '';
+    return `<div class="line"><div class="avatar">${w.emoji}</div><div>
+      <div class="who">${esc(w.name)}${w.sub ? `<small>${esc(w.sub)}</small>` : ''}<small>${extra}</small></div>
+      <p class="said">${esc(t.text[lang])}</p><p class="said">${esc(t.text[other()])}</p></div></div>`;
+  }).join('');
+}
+
+Promise.all([
+  fetch(`gen/${pad(g)}/record.json`, { cache: 'no-store' }).then((r) => r.json()),
+  fetch('gens.json', { cache: 'no-store' }).then((r) => r.json()),
+  fetch(`gen/${pad(g)}/artwork.js`, { cache: 'no-store' }).then((r) => r.text()),
+]).then(([r, s, c]) => { rec = r; gens = s.gens; code = c; render(); })
+  .catch(() => { $('#hero').innerHTML = `<p>${T('この世代は見つかりませんでした。', 'Generation not found.')}</p>`; });
+</script>
+</body>
+</html>

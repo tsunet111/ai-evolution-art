@@ -1,0 +1,80 @@
+# 新しい世代が push されたら：GitHub Pages に公開 → Instagram に投稿 → Discord に全文と議事録を投稿。
+# When a new generation is pushed: deploy to GitHub Pages → post to Instagram → post the transcript and minutes to Discord.
+#
+# スケジュール実行版では、Claude のスケジュール実行が docs/gens.json を push すると、ここが動く。
+# API版（evolve-api.yml）からは workflow_call で呼ばれる。
+name: publish
+
+on:
+  push:
+    branches: [main]
+    paths: ['docs/gens.json']
+  workflow_dispatch:
+  workflow_call:
+    secrets:
+      IG_ACCESS_TOKEN:
+        required: false
+      IG_USER_ID:
+        required: false
+      DISCORD_WEBHOOK_URL:
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  post:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Instagram (image + minutes in the comments)
+        run: node src/publish.mjs
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          SITE_URL: ${{ vars.SITE_URL }}
+      - name: Discord (image + minutes + full transcript)
+        if: ${{ always() }}
+        run: node src/discord-post.mjs
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+      - name: Record what was posted
+        if: ${{ always() }}
+        run: |
+          git config user.name "evolution-council[bot]"
+          git config user.email "evolution-council[bot]@users.noreply.github.com"
+          git add docs
+          # [skip ci] で、この記録用のコミットがワークフローを再起動しないようにする
+          git diff --cached --quiet || (git commit -m "Posted [skip ci]" && git pull --rebase && git push)

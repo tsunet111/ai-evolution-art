@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONE DOT EVOLUTION — 一点進化</title>
+<meta name="description" content="1ドットから始まり、6時間ごとに3人の専門家AIの会議によって進化し続けるアート">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="./">ONE DOT EVOLUTION <span>一点進化</span></a>
+  <button class="lang" id="lang" type="button">EN</button>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="hero"></section>
+
+  <section class="about">
+    <p data-ja="この作品は、黒いキャンバスの上の1つの点から始まりました。6時間ごとに、あらゆる分野から無作為に選ばれた3人の専門家AIが、進行役のもとで議論し、次の姿を決めます。彼らが知るのは、今の作品と前回の議事録だけです。"
+       data-en="This artwork began as a single dot on a black canvas. Every six hours, three AI specialists drawn at random from every field debate under a facilitator and decide what it becomes next. They know only the current work and the minutes of the previous meeting."></p>
+    <p class="next" id="next"></p>
+  </section>
+
+  <h2 class="section-title" data-ja="すべての世代" data-en="All generations"></h2>
+  <section class="grid" id="grid"></section>
+</main>
+
+<footer class="site-foot">
+  <span data-ja="作品のコード・議事録はすべて公開しています。" data-en="All code and minutes are public."></span>
+</footer>
+
+<script>
+const $ = (s) => document.querySelector(s);
+let lang = localStorage.getItem('lang') || 'ja';
+let data = null;
+const pad = (n) => String(n).padStart(4, '0');
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  $('#lang').textContent = lang === 'ja' ? 'EN' : '日本語';
+  document.querySelectorAll('[data-ja]').forEach((el) => { el.textContent = el.dataset[lang]; });
+  if (data) render();
+  nextRun();
+}
+$('#lang').onclick = () => { lang = lang === 'ja' ? 'en' : 'ja'; try { localStorage.setItem('lang', lang); } catch {} applyLang(); };
+
+function render() {
+  const gens = [...data.gens].reverse();
+  const latest = gens[0];
+  $('#hero').innerHTML = `
+    <a href="viewer.html?g=${latest.n}" class="hero-img"><img src="gen/${pad(latest.n)}/image.jpg" alt="${esc(latest.title.en)}"></a>
+    <div class="hero-meta">
+      <div class="gen">${lang === 'ja' ? `第${latest.n}世代` : `Generation ${latest.n}`}</div>
+      <h1>${esc(latest.title[lang])}</h1>
+      <div class="sub">${esc(latest.title[lang === 'ja' ? 'en' : 'ja'])}</div>
+      <div class="members">${latest.experts.map((e) => esc(e[lang])).join(' × ') || (lang === 'ja' ? 'はじまり' : 'The beginning')}</div>
+      <a class="btn" href="viewer.html?g=${latest.n}">${lang === 'ja' ? '議事録を読む' : 'Read the minutes'} →</a>
+    </div>`;
+  $('#grid').innerHTML = gens.map((g) => `
+    <a class="card" href="viewer.html?g=${g.n}">
+      <img loading="lazy" src="gen/${pad(g.n)}/image.jpg" alt="${esc(g.title.en)}">
+      <div class="card-meta"><span class="n">${g.n}</span><span class="t">${esc(g.title[lang])}</span></div>
+    </a>`).join('');
+}
+
+// 次の進化（UTC 00:17 / 06:17 / 12:17 / 18:17 に開始）
+function nextRun() {
+  const now = new Date();
+  const d = new Date(now);
+  d.setUTCMinutes(17, 0, 0);
+  d.setUTCHours(Math.floor(now.getUTCHours() / 6) * 6);
+  while (d <= now) d.setUTCHours(d.getUTCHours() + 6);
+  const mins = Math.round((d - now) / 60000);
+  const h = Math.floor(mins / 60), m = mins % 60;
+  $('#next').textContent = lang === 'ja'
+    ? `次の評議会まで あと約${h}時間${m}分`
+    : `Next council in about ${h}h ${m}m`;
+}
+setInterval(nextRun, 60000);
+
+fetch('gens.json', { cache: 'no-store' }).then((r) => r.json()).then((j) => { data = j; render(); });
+applyLang();
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "ai-evolution-art",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "1ドットから始まり、6時間ごとに3人の専門家AIの会議で進化するアート / An artwork that evolves from a single dot, decided by a council of three AI specialists every six hours.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "init": "node src/init.mjs",
+    "evolve": "node src/evolve.mjs",
+    "evolve:mock": "node src/evolve.mjs --mock",
+    "publish": "node src/publish.mjs",
+    "publish:dry": "node src/publish.mjs --dry",
+    "render": "node src/render-cli.mjs",
+    "refresh-token": "node src/refresh-token.mjs",
+    "serve": "node src/serve.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "playwright": "^1.65.2"
+  }
+}

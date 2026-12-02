@@ -3,9 +3,11 @@
 # 必要なSecret: GH_PAT（このリポジトリの Secrets を Read and write できる fine-grained token）
 name: token-refresh
 
+# ※ いまは統合ログインのシステムユーザートークン（無期限）を使っているため、定期実行は止めてある。
+#    Instagramログインの60日トークンに切り替えたときだけ、schedule のコメントを外し、GH_PAT を設定する。
 on:
-  schedule:
-    - cron: '43 3 * * 1'
+  # schedule:
+  #   - cron: '43 3 * * 1'
   workflow_dispatch:
 
 jobs:

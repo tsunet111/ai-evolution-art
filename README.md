@@ -55,9 +55,8 @@ An artwork that began as a single dot. Every six hours a facilitator and three r
 | 名前 | 中身 |
 |---|---|
 | `DISCORD_WEBHOOK_URL` | Discordのwebhook URL（下記） |
-| `IG_ACCESS_TOKEN` | Instagramの長期アクセストークン（下記） |
-| `IG_USER_ID` | InstagramのユーザーID（下記） |
-| `GH_PAT` | トークン自動延長用。fine-grained token で、このリポジトリの **Secrets: Read and write** だけを許可 |
+| `IG_ACCESS_TOKEN` | Instagramのシステムユーザーアクセストークン（無期限、`EAA…`。下記） |
+| `IG_USER_ID` | InstagramアカウントのID（`1784…` で始まる数字。下記） |
 | `ANTHROPIC_API_KEY` | API版を使うときだけ |
 
 ### 2. Discord
@@ -66,13 +65,13 @@ An artwork that began as a single dot. Every six hours a facilitator and three r
 3. 通常のテキストチャンネルを使う場合は `config.json` の `discord.forum` を `false` にする。
 
 ### 3. Instagram
-1. Instagramアカウントを作り、**プロアカウント（クリエイターまたはビジネス）**に切り替える。
-2. [Meta for Developers](https://developers.facebook.com/) でアプリを作成し、Instagram の「Instagramログインによる API 設定」を追加する。
-3. 権限 `instagram_business_basic` / `instagram_business_content_publish` / `instagram_business_manage_comments` を付けて、自分のアカウントのアクセストークンを生成する。
-4. ユーザーIDを調べる：ブラウザで
-   `https://graph.instagram.com/v25.0/me?fields=user_id,username&access_token=<トークン>`
-   を開き、`user_id` を `IG_USER_ID` に入れる。
-5. トークンは60日で切れるが、`token-refresh` ワークフローが毎週自動で延長して Secret を上書きする。
+1. Instagramアカウントを作り、**プロアカウント（クリエイターまたはビジネス）**に切り替える（スマホのアプリで：プロフィール → ≡ → アカウントの種類とツール）。
+2. [Meta for Developers](https://developers.facebook.com/) でアプリを作成し、ユースケース「**Instagramでメッセージとコンテンツを管理**」を選ぶ。
+3. アプリを**ビジネスポートフォリオ**にリンクする（ユースケース → カスタマイズ → API setup with Unified login で求められる）。
+4. **アプリの役割 → 役割 → Instagramテスター** に投稿用アカウントを追加し、instagram.com の 設定 → アプリとウェブサイト → テスターへの招待 で承認する。
+5. **API setup with Unified login** の「1. アプリを設定する」で **新しい設定を作成**（テンプレートのまま。システムユーザーアクセストークン、期限なし）。
+6. 「2. アクセストークンを生成する」でアカウントの **トークンを生成** → `EAA…` のトークンを `IG_ACCESS_TOKEN`、アカウント名の下の数字（`1784…`）を `IG_USER_ID` に入れる。
+7. トークンは期限切れにならないので延長は不要（`token-refresh` は手動実行のみにしてある）。
 
 ### 4. 動かす順番
 1. **Actions → publish → Run workflow** → **第0世代（1ドット）**がInstagramとDiscordに投稿される。
@@ -126,5 +125,5 @@ src/publish.mjs           Instagram投稿と議事録コメント
 src/post-text.mjs         キャプション／コメントの文面
 src/refresh-token.mjs     Instagramトークンの延長
 docs/                     GitHub Pages（アーカイブページ＋全世代のデータ）
-.github/workflows/        publish（push時）、evolve-api（API版・手動）、token-refresh（週1）
+.github/workflows/        publish（push時）、evolve-api（API版・手動）、token-refresh（手動・60日トークン用）
 ```

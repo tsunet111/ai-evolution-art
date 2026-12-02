@@ -4,7 +4,8 @@
 //   node src/publish.mjs         本番（IG_ACCESS_TOKEN, IG_USER_ID, SITE_URL が必要）
 //   node src/publish.mjs --dry   キャプションとコメントを表示するだけ
 //
-// Instagram API with Instagram Login（graph.instagram.com）を使う。
+// Instagram API（統合ログイン／システムユーザートークン、graph.facebook.com）を使う。
+// 接続先は config.json の instagram.host。Instagramログインの60日トークンを使う場合は https://graph.instagram.com に戻す。
 import { loadConfig, loadGens, saveGens, loadRecord, saveRecord, upsertGen, pad } from './store.mjs';
 import { buildCaption, buildComments, buildAltText } from './post-text.mjs';
 

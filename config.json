@@ -34,7 +34,7 @@
     "jpegQuality": 95
   },
   "instagram": {
-    "host": "https://graph.instagram.com",
+    "host": "https://graph.facebook.com",
     "apiVersion": "v25.0",
     "isAiGenerated": true,
     "commentMaxChars": 2000,

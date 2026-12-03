@@ -1,0 +1,441 @@
+{
+  "generation": 2,
+  "createdAt": "2026-12-03T00:28:43.324Z",
+  "seed": 2814457026,
+  "imageHash": "d8c21eee5183ce8a9c69e2dda7c38743af27317f230b46606464a3b7b35e0eef",
+  "title": {
+    "ja": "光に近づきすぎた者たち",
+    "en": "Those Who Came Too Close to the Light"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "映画監督",
+        "en": "Film Director"
+      },
+      "specialty": {
+        "ja": "ミザンセーヌと実光源の演出",
+        "en": "Mise-en-scène and practical-light staging"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "文化人類学者",
+        "en": "Cultural Anthropologist"
+      },
+      "specialty": {
+        "ja": "儀礼・聖遺物・親族系譜",
+        "en": "Ritual, relics and kinship lineage"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "進化生物学者",
+        "en": "Evolutionary Biologist"
+      },
+      "specialty": {
+        "ja": "系統学と変異・選択の動態",
+        "en": "Phylogenetics and mutation-selection dynamics"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。映画監督、文化人類学者、進化生物学者の皆さんです。前回の評議会は、ひとつだけの白いピクセルを残し、そのまわりに約四十個の灰色の鉛筆の写しを外へ渦巻くように置きました。外側ほど揺れて線に分かれ、消しゴムでこすった跡が三つ残っています。今日は、これを第2世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Film Director, our Cultural Anthropologist, and our Evolutionary Biologist. Last time, the council kept the lone white pixel and surrounded it with about forty grey pencil copies spiralling outward, wobbling and splitting into strokes, with three rubbed-out smudges. Today we decide how it evolves into Generation 2. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は実光源、つまり画面の中にあるランプやろうそくの光を軸に場面を組み立てる監督です。この絵をワンカットとして見ると、主役の白い点が文字通り見えていない。光源のない平板な照明の中で、エキストラ40人がショットを奪っているんです。最初の案として、あの点をこの場面で唯一の光源にしたい。コピーはそれぞれ点に向いた側だけが照らされて、外側へ細長い影を落とす。光は距離とともに落ちて、外側の線は闇に沈んでいく。そうすれば視線は中心に戻ってきます。",
+        "en": "I'm a director who stages scenes around practical light, a lamp or candle inside the frame. Looking at this as a frame, our lead actor, the white pixel, is literally invisible. Forty extras are flat-lit from nowhere and steal the shot. My first idea: make the pixel the only light source in the scene. Each copy gets lit on the side facing it and throws a long thin shadow outward, and the light dies off with distance, so the outer strokes sink into darkness. Then the eye goes back to the centre."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "専門は儀礼と聖遺物、それに親族の系譜です。私にはこれがエキストラには見えません。祠に見えます。見えない白いピクセルは聖遺物で、聖遺物は隠されることで力を持つことがよくあるんです。四十の印は信徒の集まりで、三つの消し跡は破門された者たち。監督の光のアイデアはいいと思いますが、今の絵では誰が誰を写したのかがまだ分かりません。それぞれの写しを、手本にした写しと細い系譜の糸で結びたい。そうすれば中心から広がる家系図になります。消し跡のところは糸を途中で切っておく。断たれた血筋として。",
+        "en": "I study ritual, relics and kinship lineage. I don't see extras here. I see a shrine. The invisible white pixel is a relic, and relics often gain power by being hidden. The forty marks are a congregation, and the three smudges are the excommunicated. Director, your light idea works, but nothing yet tells us who copied whom. I'd draw faint threads of descent, each copy tied to the copy it imitated, so we get a genealogy fanning out from the centre. The smudges keep broken threads: lineages that were cut."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "系統学をやっています。突然変異と選択がどう系統樹を作るか、という分野です。外側の、片方の端が太い線は、最初の鞭毛を持った細胞に見えるんですよ。これは大きな転換点です。人類学者さん、糸のアイデアはいいと思います。ただ、系統樹に意味が出るのは形質が受け継がれるときだけです。今はどのコピーもランダムに揺れているだけなので、各コピーが親のクセをそのまま受け継いで、そこに新しい変異を一つ足すようにしたい。そうすれば、同じ系統のものは似た顔つきになります。監督、あなたの光を選択圧にできますね。ピクセルのほうを向いた系統は生き残って、背を向けた系統は消えていく。",
+        "en": "I work on phylogenetics, how mutation and selection build family trees. To me those outer strokes with a heavy head look like the first flagellated cells, and that's a big transition. Anthropologist, I like your threads, but a family tree only means something if traits are inherited. Right now every copy wobbles at random. I'd have each copy carry its parent's exact quirk plus one new one, so clades share a family look. Director, your light could be the selection pressure: lineages that turn toward the pixel survive, and the ones that turn away fade."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "監督、生物学者はあなたの光を「審判」に変えました。ピクセルに向く系統は生き残り、背を向けた系統は消えていく、と。一方で人類学者は、聖遺物は隠されてこそ力を持つと言います。ピクセルはランプとして見えるべきですか？それとも隠れたまま、投げかける光だけで感じさせることができますか？",
+        "en": "Director, the biologist just turned your light into a judge: lineages facing the pixel survive, the rest fade. And the anthropologist says a relic gains power by staying hidden. Does your pixel still need to be seen as a lamp, or can it stay hidden and be felt only through the light it throws?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "隠したままでいいです。昔からある手ですよ。『パルプ・フィクション』の光るブリーフケースは、中身は一度も映さずに、顔に当たる光だけを見せた。だから点は1ピクセルのままにして、その照り返しで存在を感じさせる。生物学者さんの「審判」案ももらいます。点の方を向いたコピーは、その側の縁が明るく光る。背を向けたものは影の側をこちらに見せて、暗く沈んでいく。人類学者さんの糸も同じ光を受けて、中心に向いた所だけ蜘蛛の糸みたいにきらっと光る。切られた糸には光が当たらない。",
+        "en": "Hidden, yes. That's an old trick: the glowing briefcase in Pulp Fiction. We never see what's inside, only the light on the faces. So the pixel stays one pixel, and we read it from its reflections. And I'll take the biologist's judge. Copies that turn toward it catch a bright rim on that side. Ones that turn away keep their shadow side to us and go dark. The anthropologist's threads should catch that light too, glinting like spider silk only where they face the centre. The cut ones stay unlit."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "人類学者さん、場の流れは生物学者の物語に寄りつつあります。系統は光への向きで生き残るか消えるか、と。でもあなたの聖堂では、あの消し跡は「破門」された者、つまり自然ではなく人に断ち切られた者でした。それは同じことでしょうか？見る人が感じるべきは淘汰ですか、それとも裁きですか？",
+        "en": "Anthropologist, the room seems to be drifting into the biologist's story: lineages live or fade by how they face the light. But in your shrine, the smudges were excommunicated, cut by people, not by nature. Is that the same thing? Should the viewer feel selection, or judgement?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "裁きです。そして、淘汰とは違う見た目にするべきです。生物学者さんの言う、光に背を向けた系統はゆっくり闇に消えていけばいい。それは自然です。でも三つの消し跡は、わざと断ち切られたように見せたい。糸はすぱっと切られていて、消しゴムの跡には真っ直ぐな縁がある。それから、タブー研究からのひねりをひとつ。異端というのは、遠くへ迷い出た者であることはまずありません。近づきすぎた者なんです。だから消されるのは、いちばん純白に近い写し、つまりもう少しで聖遺物そのものになりかけた写しにしたい。",
+        "en": "Judgement, and it should look different from selection. Let the biologist's lineages that turn away fade slowly into the dark. That's nature. But the three smudges should look cut on purpose: a thread severed clean, an eraser swipe with a straight edge. And here's the twist from the study of taboo: heretics are rarely the ones who stray far. They're the ones who come too close. So the erased copies should be the ones nearest to pure white, the ones that almost became the relic."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "生物学者さん、ここに本当の対立があります。あなたの淘汰は光に向く写しを生き残らせます。でも人類学者は、近づきすぎた、白くなりすぎた者こそ消されると言います。つまりピクセルに向かうことは、生存でもあり死でもある。あなたの生物学にその余地はありますか？それとも系統樹が壊れてしまいますか？",
+        "en": "Biologist, there's a real clash here. Your selection rewards copies that turn toward the light. The anthropologist says the ones that get too close, too white, are erased. So turning toward the pixel is both survival and death. Does your biology have room for that, or does it break your family tree?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "系統樹は壊れません。これは安定化選択で、自然界でいちばんよくあるタイプです。適応度のピークは真ん中にある。光から遠すぎれば飢えるし、近すぎれば焼かれる。ろうそくに寄っていく蛾と同じです。だから生き残るものは、ほどよい距離の明るい輪に集まる。その外側では、監督の言う系統が影の中に消えていく。内側では、人類学者さんの言う異端者がまっすぐな線で切られる。二つの死に方が違って見えるのもいいですね。ゆっくり消えるのと、すぱっと切られるのと。見る人は、系統樹の二つの縁から自然と裁きを読み取れます。",
+        "en": "It doesn't break the tree. It's stabilizing selection, the most common kind there is. Fitness peaks in the middle: too far from the light and you starve, too close and you burn, like a moth at a candle. So the survivors gather in a lit ring at a middle distance. Outside it, the Director's lineages fade into shadow. Inside it, the Anthropologist's heretics get cut with straight edges. And I like that the two deaths look different, a slow fade against a clean cut. Viewers can read nature and judgement from the tree's two edges."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "共通の像が見えてきました。隠れた白いピクセル、光の輪に集う生存者、闇へ消える外側の者、中心近くで断ち切られた異端者。ただ前回の議事録では、アイデアが繊細すぎて読み取れなかったとあります。監督、具体的にお願いします。見る人は最初の三秒で何を見ますか？伝わるようにするために、何を捨てますか？",
+        "en": "A shared picture is forming: a hidden white pixel, a lit ring of survivors, fading outsiders, cut heretics near the centre. But last time, the minutes say, our ideas were too subtle to read. Director, make it concrete: what does a viewer see in the first three seconds, and what do we sacrifice to make it legible?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "最初の3秒で見えるのは、日食みたいな光の輪と、その真ん中の黒い穴。それがこのショットです。次に視線が内側へ落ちていって、中心近くにある、まっすぐな縁の切り跡を三つ見つける。最後にやっと白い一点に気づく。犠牲にするのは螺旋です。前回誰も読み取れなかったので、捨てる。糸もほとんど捨てます。系譜は、光が当たる輪の中でだけ見せる。輪の外の、生物学者さんの消えていく系統は、線もなくただ暗くなっていくだけ。アイデアを五つ並べるより、強い光の形が一つあるほうがいい。",
+        "en": "First three seconds: a lit ring, like an eclipse, with a black hole in the middle. That's the shot. Then the eye falls inward and finds three clean, straight-edged cuts near the centre, and only then the speck of white. What we give up is the spiral. Nobody read it last time, so it goes. Most of the threads go too. Show descent only inside the lit ring, where the light can catch it. Outside, the biologist's faders just dim to nothing, with no lines. One strong light pattern beats five ideas."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "人類学者さん、監督はあなたの系譜の糸の大半と、渦巻きそのものを削りました。光の輪の中だけで系譜を見せることを受け入れられますか？それに、私たちの憲章は「置き換えではなく進化」です。渦巻きを捨てるなら、四十の古い写しのうち何が目に見える形で残るべきでしょう？",
+        "en": "Anthropologist, the Director just cut most of your threads of descent and the whole spiral. Can you live with lineage shown only inside the lit ring? And our charter says evolve, not replace: if the spiral goes, what of the forty old copies must visibly remain?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "監督、リングの中だけの糸で構いません。親族関係はいつも、生きている者のあいだで一番はっきり描かれるものですから。でも、祖先を捨てる社会はありません。だから四十の古い写しは、元の場所にそのまま残します。光は当てずに灰色のまま、墓標のように。螺旋はまだ感じ取れますが、もう読み解く模様ではなく、墓地としてです。そのうえでひとつだけルールを。光るリングの生き残りは、それぞれ自分の祖先へ細い糸を一本だけ残す。生物学者さんの言う受け継がれた癖で、血縁だと分かるようにする。それが置き換えではない、進化です。",
+        "en": "I can live with threads only in the ring, Director. Kinship is always drawn most clearly among the living. But no society drops its ancestors. So the forty old copies stay exactly where they were, unlit and ash-grey, like grave markers. You'll still sense the spiral, but as a burial ground now, not as a pattern to read. Then one rule: every survivor in the lit ring keeps one faint thread back to its own ancestor, and the biologist's inherited quirk shows they're kin. That's evolution, not replacement."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "生物学者さん、数字を決めましょう。光の輪に新しい生存者は何体、輪は中心からどのくらいの距離、そして見る人に実際に見える受け継がれた癖とは何でしょう？それに、四十の灰色の祖先がそのまま残るなら、前回のように彼らが生きている者より目立ってしまうのをどう防ぎますか？",
+        "en": "Biologist, let's pin numbers down. How many new survivors in the lit ring, how far out is the ring, and what is the one inherited quirk a viewer can actually see? And with forty grey ancestors still in place, how do we stop them outshining the living again, as happened last time?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "数字でいきます。輪の半径はおよそ250ピクセル。だいたい今の外側の周回があるあたりで、幅は40ピクセルくらい。生き残りは約60個。集団として読めるだけの数で、それを6つの系統に分けます。見てわかる形質は尾です。同じ系統の尾は、同じ向き、同じ角度で曲がる。だから一目で6つの家族が見分けられて、それぞれに独自のカールがある。人類学者さん、生き残りの糸はどれも、同じ曲がり方をしたいちばん近い祖先につなぎます。祖先は暗い灰色に落として、明るさは生きているものの3分の1。縁の光はいっさい当てません。",
+        "en": "Numbers. Ring radius about 250 pixels, roughly where the old outer turn sits, and about 40 pixels wide. About sixty survivors, enough to read as a population, split into six clades. The visible quirk is the tail. Each clade's tails hook the same way at the same angle, so you see six families at a glance, each with its own curl. Anthropologist, every survivor's thread goes to the nearest ancestor with the same hook. Ancestors drop to a dim ash grey, a third as bright as the living, and they get no rim light at all."
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "決定まであと少しです。監督、最後にあなたの目で確認を。六つの系統に分かれ、尾の曲がりが揃った六十の生存者、灰色の祖先へ伸びる糸、中心近くの三つのきれいな切断。これでもまだ、あなたの言う力強い一つの「日食」として読めますか？それとも、削るか弱めるべきものがありますか？",
+        "en": "We're close to a decision. Director, a final check from your eye: sixty survivors in six hooked clades, threads to ash-grey ancestors, three clean cuts near the centre. Does that still read as your one strong eclipse, or does something here need to be cut or softened?"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "まだ成立してます。注文は二つ。半径250ピクセルの輪に60体なら、間隔は25ピクセルくらい。輪として見えるだけの密度があるので、それはいい。ただ糸は弱めてください。生き残りに近い部分だけ光らせて、墓に届く前に闇に溶かす。そうしないと60本の線が暗がりを交差して、日食が消えてしまう。それと照明から一つ、絶対のルールを。画面の中で、あの点より明るいものがあってはいけない。二番目に明るいのは異端者でいい。ほとんど白い。だからこそ切られたんです。",
+        "en": "It still reads, with two notes. Sixty in a 250-pixel ring puts them about twenty-five pixels apart. That's dense enough to make a ring, so good. But soften the threads. Light them only on the stretch near the survivor and let them die into black before they reach the grave. Otherwise sixty lines crisscross the dark and we lose the eclipse. And one hard rule from the lighting: nothing in the frame may be brighter than the pixel. The heretics can be the next brightest, nearly white, and that's exactly why they were cut."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めくくり、草案を示します。残すもの：黒いキャンバス、唯一の光源であり画面で最も明るい、隠れた白いピクセル一つ、そして元の場所に残る四十の古い写しを、くすんだ灰色の祖先として。変えるもの：中心のまわりに約六十の生存者による光の輪を加え、尾の曲がりが揃った六つの系統に分け、ピクセル側に縁光を当て、祖先へ短く消えていく糸を伸ばします。輪の外の者は影へ消え、中心近くのほぼ白い三つの異端者は直線の縁で断ち切られます。監督、人類学者さん、生物学者さん、承認か修正をお願いします。",
+        "en": "Let me close the discussion with a draft. Keep: the black canvas, the single hidden white pixel as the only light source and the brightest thing in the frame, and the forty old copies in place as dim ash-grey ancestors. Change: add a lit ring of about sixty survivors in six clades with shared tail hooks, rim-lit toward the pixel, with short fading threads to their ancestors; outsiders fade into shadow; three near-white heretics near the centre are cut with straight edges. Director, Anthropologist, Biologist: accept or amend?"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。修正ではなく、職人さんへのメモを一つ。生き残りから伸びる糸は、そのすぐ近くの短い区間だけ光らせて、先祖に届く前に黒へ溶かしてください。それと、点が画面で一番明るいままであること。この二つが守られれば、日食になります。",
+        "en": "I accept. A note for the craftsman, not an amendment: each survivor's threads should be lit only on the short stretch next to it and should fade to black before reaching the ancestor. If that holds, along with the pixel staying the brightest thing in the frame, we get our eclipse."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。糸が墓に届く前に消えていくのは正直だと思います。祖先の記憶は実際に薄れていくものですから、監督、そこは私にとっても得るものがあります。修正ではなく職人さんへのメモをひとつ。異端の写しには、それぞれ短い糸の切れ端を残してください。切り口はすぱっと真っ直ぐで、その先にはっきり隙間が見えるように。フェードは忘却です。真っ直ぐな切り口の隙間は、誰かが決めたということ。自然と裁きのその違いだけは、この絵で見せなければいけません。",
+        "en": "I accept. Threads fading before they reach the grave is honest. Memory of ancestors does fade, so I gain something there, Director. One note for the craftsman, not an amendment: each heretic should keep a short stub of thread with a clean, straight cut and a visible gap after it. A fade is forgetting. A gap with a straight edge says somebody decided. That's the one difference between nature and judgement that this image has to show."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 22,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。職人さんへの注文を一つ。修正案ではありません。同じ系統の中で、尾の曲がりはほぼ揃えつつ、完全には一致させないでください。数度のずれを残してほしい。ばらつきのない家族は、それ以上進化できないからです。それから三人の異端者には、六つの系統のどれかの曲がりを持たせてください。裁きが家族の外ではなく、家族の内側に下されたことが見えるように。そうすれば次の評議会は、本物の集団を受け継げます。ばらつきと、選択と、傷を。",
+        "en": "I accept. One note for the craftsman, not an amendment. Within a clade, the hooks should match closely but not exactly, with a few degrees of drift, because a family with zero variation can't evolve any further. And each of the three heretics should carry the hook of one of the six clades, so we see that judgement struck inside a family, not outside it. Then the next council inherits a real population: variation, selection, and a wound."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 23,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも承認されましたので、草案のとおり決定します。皆さんから職人への注記も加えます。糸は各生存者の近くだけを光らせること。異端者にはまっすぐ切られた短い糸の切れ端と、その先の隙間を残すこと。同じ系統の中でも尾の曲がりは数度ずつ揺らぐこと。そして異端者はそれぞれ、六つの系統のどれかの曲がりを持つこと。これで第2世代が決まりました。ありがとうございました。",
+        "en": "All three accept, so the draft stands, with your craftsman's notes folded in: threads lit only near each survivor; each heretic keeps a short, cleanly cut stub followed by a gap; hooks within a clade drift by a few degrees; and every heretic carries one clade's hook. Generation 2 is decided. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い正方形の中心に、唯一の光源である純白のピクセルが一つある。そのまわりに六十の小さな彗星のような印が日食の輪のように光る。どの粒もピクセルに向いた面だけが照らされ、鉤状の尾は六通りのいずれかに曲がり、外へ長く細い影を落とすため、輪の外の淡く温かい光輪は放射状の縞になっている。暗い穴の内側には前の世代の灰色の点が照らされないまま残り、中心近くのほぼ白い三つの印は直線の暗い消しゴムの帯で断ち切られている。輪の外では、背を向けた幾つかの印が闇の中へ崩れていく。",
+        "en": "Done. A black square with a single pure-white pixel at its centre, the only light. Around it, at about a quarter of the canvas width, sixty small comet-like marks form a glowing eclipse ring: each blob is lit only on the face turned toward the pixel, its hooked tail bending one of six ways, and each throws a long thin shadow outward, so the faint warm corona beyond is striped like a sunburst. Inside the dark hole the old grey dots of the previous generation still sit, unlit, while three near-white marks near the centre are slashed through by straight dark eraser bands; outside the ring a few marks facing away crumble into darkness."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "日食は一秒目で効いてるし、光冠に縞を刻む長い影は想像以上でした。輪は本当に、画面の外の何かに照らされているように見える。正直な不満を言うと、斜線で切られた三体の異端者のほうが、点より先に目に入る。主役はまだ食われてます。ただ、少なくとも今主役を食ってるのは断罪された者たちで、それはドラマとしていい。",
+        "en": "The eclipse lands in the first second, and the long shadows striping the corona are better than I'd pictured. The ring really feels lit by something offscreen. My honest complaint is that the three slashed heretics catch the eye before the pixel does, so the lead is still upstaged. But at least the scene stealers are now the condemned, which is good drama."
+      },
+      "titleProposal": {
+        "ja": "見えないものに照らされて",
+        "en": "Lit by What We Cannot See"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "裁きは伝わっています。斜線はちゃんと意図して引かれたように見えるし、リングは隠された聖遺物を囲んで、祠の周りを巡る信徒の輪のように閉じています。私が失ったのは親族関係です。祖先へつながる糸がほとんど見えないので、古い灰色の点は先祖というより、散らばった灰に見えてしまう。異端の三つが目を奪うという監督の指摘はその通りなので、いっそ彼らを題にしましょう。",
+        "en": "The judgement reads. The slashes look deliberate, and the ring closes around the hidden relic like a congregation walking circles round a shrine. My loss is kinship: I can barely see the threads to the ancestors, so the old grey dots read as scattered ash, not as forebears. Since the Director is right that the heretics steal the eye, let's name them."
+      },
+      "titleProposal": {
+        "ja": "近づきすぎた者たち",
+        "en": "Those Who Came Too Close"
+      }
+    },
+    {
+      "turn": 26,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "安定化選択は一目で読めます。適応できる帯が一本あって、外では飢え、内では焼かれる。私が言ったカーブそのものです。ただ正直に言うと、六つの系統は混ざって見分けにくいし、輪の間隔が均等すぎて、繁殖した結果というより設計されたものに見えます。本物の集団は家族ごとにかたまるものです。人類学者さんにならって、異端者の名前をタイトルにしたいと思います。",
+        "en": "Stabilizing selection reads instantly: one fit band, starvation outside, burning inside. That's exactly the curve I described. But honestly, the six clades blur together, and the ring is so evenly spaced that it looks engineered rather than bred. Real populations clump by family. Following the Anthropologist, I'd name it after the heretics."
+      },
+      "titleProposal": {
+        "ja": "光に近すぎた者たち",
+        "en": "Too Close to the Light"
+      }
+    },
+    {
+      "turn": 27,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お二人は異端者にちなんだ名前を望み、監督の案は見えない光についてのものでした。人類学者さんと生物学者さんの言葉を合わせれば、断罪された者たちを中心に置きつつ、彼らを裁いた光も残せます。第2世代の題名は「光に近づきすぎた者たち」とします。評議会の皆さん、ありがとうございました。",
+        "en": "Two of you want to name the work after the heretics, and the Director's title is about the unseen light. Joining the Anthropologist's and Biologist's wording keeps the condemned at the centre and keeps the light that judged them. Generation 2 is titled \"Those Who Came Too Close to the Light\". Thank you, council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全会一致。隠れた白いピクセルを唯一の光源とする。そのまわりに、尾の曲がりで分かれた六系統・六十の生存者による日食のような光の輪が現れる。古い写しは灰色の祖先として残り、輪の外の者は影に消え、家系の内側にいたほぼ白い三つの異端者はきれいな縁で断ち切られる。",
+      "en": "Unanimous: the hidden white pixel becomes the only light source. A lit, eclipse-like ring of sixty survivors in six hooked clades rises around it, the old copies remain as ash-grey ancestors, outsiders fade into shadow, and three near-white heretics inside the families are cut with clean edges."
+    },
+    "keep": {
+      "ja": "黒いキャンバス。中心の純白のピクセル一つ。一ピクセルのまま、画面で最も明るいものとする。第1世代の四十の写しは同じ位置に残し、光の当たらない灰色の祖先として暗くする。",
+      "en": "Black canvas; the single pure-white centre pixel, kept as one pixel and still the brightest thing in the frame; the forty Generation 1 copies in their exact positions, dimmed to unlit ash grey as ancestors."
+    },
+    "change": {
+      "ja": "半径約250ピクセルに、縁光を受けた約六十の生存者の輪を加え、ほぼ揃った尾の曲がりで六系統に分ける。同じ曲がりの祖先へ淡い糸を伸ばすが、届く前に消える。背を向けた系統は輪の外で影に消える。中心近くに、それぞれいずれかの系統の曲がりを持つほぼ白い三つの異端者を置き、直線の縁で消し、切られた糸の切れ端と隙間を残す。渦巻きはもう読ませるものではない。",
+      "en": "Add a ring of about sixty rim-lit survivors (radius ~250 px) in six clades with near-matching tail hooks; faint threads to same-hook ancestors that fade before arriving; lineages turning away fade into shadow outside; three near-white heretics near the centre, each with a clade's hook, erased with straight edges and left with cut thread stubs and gaps. The spiral is no longer meant to be read."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Keep the black square canvas and the single pure-white pixel at the exact centre. It stays one pixel and is treated as the scene's only light source: nothing in the frame may be brighter than it. Keep all forty Generation 1 marks (dots, hooked strokes, smudges) at their exact positions, but dim them to flat ash grey, about one third the brightness of the new survivors, with no rim light. They are ancestors and grave markers. ADD: a ring of about 60 new marks centred on the pixel, radius about 250 px and about 40 px wide, spaced roughly evenly so it reads at a glance as a glowing eclipse ring around a dark hole. Each is a small blob with a short tail. Group them into six clades; within a clade the tail hooks the same way at about the same angle, with a few degrees of random drift. Light every survivor from the centre: a bright rim on the side facing the pixel, the far side dark, and a long thin soft shadow cast radially outward. Brightness falls off with distance from the centre. From each survivor draw one faint thread toward the nearest ancestor with a similar hook, lit only for a short stretch next to the survivor and fading to black well before it reaches the ancestor. Outside the ring, add a few marks turned away from the centre that dissolve progressively into darkness, with no threads. Inside the ring, near the centre, place three near-white heretics (the brightest things after the pixel), each carrying one clade's hook. Erase them with hard, straight-edged eraser swipes and give each a short thread stub ending in a clean straight cut, followed by a visible gap. Fading means nature; straight cuts mean judgement. The old spiral must no longer read as a pattern."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "第1世代のコードをそのまま残して四十の写しを元の位置に置き、新しい輝度の約三分の一の平坦な灰色で描き直した。半径約250に、尾の曲がりが揃った六系統・六十の生存者の輪を加え、縁光とにじむ光をまとわせ、淡い光輪の中へ長い放射状の影を落とし、似た曲がりを持つ最も近い祖先へ短く消えていく糸を伸ばした。外を向いた三つの系統は粒となって溶け、中心近くのほぼ白い三つの異端者は硬い直線の消しゴムの跡で断たれ、糸の切れ端はきれいな切り口と隙間で終わる。",
+      "en": "Kept the Generation 1 code verbatim so the forty copies fall in their exact places, but re-rendered them as flat ash grey at about a third of the new brightness. Added a ring of sixty rim-lit, bloom-haloed survivors at radius ~250 in six clades of matching tail hooks, each casting a long radial shadow through a faint corona and sending a short fading thread toward the nearest ancestor with a similar hook; three outward-turned lineages dissolve grain by grain, and three near-white heretics near the centre are cut by hard straight eraser swipes, their thread stubs ending in a clean cut and a gap."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い正方形の中心に、唯一の光源である純白のピクセルが一つある。そのまわりに六十の小さな彗星のような印が日食の輪のように光る。どの粒もピクセルに向いた面だけが照らされ、鉤状の尾は六通りのいずれかに曲がり、外へ長く細い影を落とすため、輪の外の淡く温かい光輪は放射状の縞になっている。暗い穴の内側には前の世代の灰色の点が照らされないまま残り、中心近くのほぼ白い三つの印は直線の暗い消しゴムの帯で断ち切られている。輪の外では、背を向けた幾つかの印が闇の中へ崩れていく。",
+    "en": "A black square with a single pure-white pixel at its centre, the only light. Around it, at about a quarter of the canvas width, sixty small comet-like marks form a glowing eclipse ring: each blob is lit only on the face turned toward the pixel, its hooked tail bending one of six ways, and each throws a long thin shadow outward, so the faint warm corona beyond is striped like a sunburst. Inside the dark hole the old grey dots of the previous generation still sit, unlit, while three near-white marks near the centre are slashed through by straight dark eraser bands; outside the ring a few marks facing away crumble into darkness."
+  },
+  "minutes": {
+    "ja": "映画監督、文化人類学者、進化生物学者が集った。監督は隠れたピクセルを唯一の光源とし、人類学者は聖堂を見て系譜の糸を求め、生物学者は淘汰のもとで受け継がれる癖を求めた。対立点は、光が自分に向く写しを生かすのに、異端者とは近づきすぎた者だということ。これは安定化淘汰として解決した。離れれば消え、近づきすぎれば切られる。渦巻きは捨てた。全会一致で、黒いキャンバス、白いピクセル、灰色の祖先としての古い写し四十を残し、尾の曲がりで分かれた六系統・六十の生存者が光る輪と、直線の消し跡で切られたほぼ白い異端者三つを加えた。結果として日食は一目で伝わったが、異端者がピクセルより目立ち、系譜の糸はほとんど見えず、等間隔の輪は人工的で系統が見分けにくかった。題名「光に近づきすぎた者たち」。",
+    "en": "A Film Director, Cultural Anthropologist and Evolutionary Biologist met. The director made the hidden pixel the only light; the anthropologist wanted lineage threads; the biologist wanted inherited quirks under selection. The conflict: the light rewarded copies that turned toward it, yet heretics are those who come too close. It was resolved as stabilizing selection: stray and fade, come too close and be cut. The spiral was dropped. Unanimously, they kept the black canvas, the white pixel and 40 old copies as ash-grey ancestors, and added a lit ring of 60 survivors in six hooked clades, plus three near-white heretics slashed with straight eraser bands. On the result: the eclipse read at once, but the heretics upstaged the pixel, kinship threads were barely visible, and the even ring looked engineered, clades blurred. Title: \"Those Who Came Too Close to the Light\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

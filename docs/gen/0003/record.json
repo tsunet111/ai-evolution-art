@@ -1,0 +1,441 @@
+{
+  "generation": 3,
+  "createdAt": "2026-12-03T06:29:07.238Z",
+  "seed": 2530974356,
+  "imageHash": "1cc7cfc81f6b9ab9732bdefdf28a8d92657d40b7e74aa63aeb6e8dd0be4c2c71",
+  "title": {
+    "ja": "防火線は持たなかった",
+    "en": "The Line Did Not Hold"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "流体力学者",
+        "en": "Fluid Dynamicist"
+      },
+      "specialty": {
+        "ja": "渦力学と後流の不安定性",
+        "en": "Vortex dynamics and wake instabilities"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "計算機科学者",
+        "en": "Computer Scientist"
+      },
+      "specialty": {
+        "ja": "分散合意と耐障害性",
+        "en": "Distributed consensus and fault tolerance"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "消防士",
+        "en": "Firefighter"
+      },
+      "specialty": {
+        "ja": "林野火災の延焼挙動と封じ込め",
+        "en": "Wildland fire behavior and containment"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。流体力学者さん、計算機科学者さん、そして消防士さん。前回の評議会は、一つの白い画素のまわりに六十の生き残りの輪を灯し、近づきすぎた三つの異端を断ち切りました。今日は、この作品が第三世代へどう進化するかを決めます。まずは自己紹介と、この絵に何が見えるかを聞かせてください。",
+        "en": "Welcome, everyone: our Fluid Dynamicist, our Computer Scientist, and our Firefighter. Last time the council lit a ring of sixty survivors around a single white pixel and cut down three heretics who came too close. Today we decide how this work grows into Generation 3. First, please introduce yourselves, and tell us what you see."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "専門は渦と、物体が後ろに残す後流です。この絵は、間違った瞬間で凍りついた流れに見えます。完全な放射状の流れの中に六十個の鈍い物体が並び、それぞれが層流の影の筋を引いている。まるでレイノルズ数がほぼゼロのようです。この均一さこそが「作り物っぽい」と言われた原因でしょう。本物の、吸い込み口を囲む輪は不安定になります。周方向に波が育ち、隣同士が対になり、尾はカルマン渦列に巻き上がる。第3世代では、輪をいくつかの房状にたわませ、影の筋をカールさせて外へ交互に渦を放出させたい。そうすれば系統は配置されるのではなく、不安定性そのものから生まれてきます。",
+        "en": "I study vortices and the wakes bodies shed. What I see is a flow frozen at the wrong moment: sixty bluff bodies sitting in a perfectly radial stream, each trailing a laminar shadow-streak, as if Reynolds number were near zero. That evenness is what read as engineered. Real rings around a sink go unstable: azimuthal waves grow, neighbours pair up, tails roll into Kármán streets. For Generation 3, let the ring buckle into lobes, let the shadow-streaks curl and shed alternating vortices outward, so the clades emerge from the instability itself rather than being placed."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "専門は分散システム、障害下での合意形成です。私にはスター型トポロジーに見えます。60個のノードがすべて中央の一台のサーバー、つまり白いピクセルにつながっている。典型的な単一障害点ですね。斬られた三人の異端者は、中央権力に追放されるビザンチンノードです。流体の先生は不安定さを求めていますが、私はそれをネットワーク分断として描きたい。生き残りをピクセルから切り離し、各自が隣人しか見えないようにして、隣同士のかすかなゴシップの線を描く。局所的に合意できた集団がクレードになり、集団の間の隙間が合意に失敗した場所を示すんです。",
+        "en": "Distributed systems, consensus under failure. I see a star topology: sixty nodes, every one wired to a single central server, the white pixel. That is a textbook single point of failure, and the three slashed heretics are Byzantine nodes being evicted by a central authority. Our friend wants instability; I'd make it a network partition. Cut the survivors off from the pixel, let each see only its neighbours, and draw the faint gossip links between them. Clades become the clusters that reach consensus locally, and the gaps between clusters show where agreement failed."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "林野火災が専門で、主に延焼の前線がどう動くかを読んでいます。私にはこれが上空から見た焼け跡に見えます。黒く焼けた内側、燃え尽きた灰色の跡、そして外へ広がる光る火線。でも、こんなに均等な火線は現実にはありません。風があれば、走る火頭とじわじわ這う火尾ができる。リングに風を与えたいですね。片側は長く明るく伸び、反対側は低くくすぶる。そして前方に火の粉が飛んで飛び火が起こる。これってBさんの言うネットワーク分断そのものですよ。系統群は、火元から切り離された飛び火なんです。",
+        "en": "I fight wildland fires, mostly reading how a perimeter moves. To me this is a burn scar seen from the air: blackened interior, grey ash where fuel is spent, and a glowing front pushing outward. But no fire front is ever this even. Wind gives it a head that runs and a heel that creeps. I'd give the ring a wind: one side surging long and bright, the other smouldering low, and embers thrown ahead lighting spot fires. That's B's partition, really: clades as spot fires cut off from their source."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "均一な輪を崩す案が三つ出ましたが、方向が分かれています。流体力学者さんの不安定性は中心の吸い込みが前提ですが、計算機科学者さんは画素を完全に切り離したい、消防士さんは片側から風を吹かせたい。流体力学者さん、吸い込みがなくなっても、あなたの流れは成り立ちますか？そして風は不安定性の味方ですか、それとも敵ですか？",
+        "en": "Three ways to break the even ring, but they pull apart. Your instability still needs the central sink; B wants to cut the pixel off entirely, and C wants a wind from one side. Fluid Dynamicist: without the sink, does your flow survive? And is the wind an ally or a rival to your instability?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "吸い込み口を消しても、輪は死にません。惰性で進みます。渦輪は循環を保ったまま、自分の運動量で漂っていくんです。これはBさんの分断とむしろ合う。房がちぎれた瞬間、それぞれが隣とだけやりとりする自走する渦対になる。そしてCさんの風は、ライバルではなく味方です。横風こそ対称性を壊すものだから。風上側は圧縮されて明るくなり、風下側は引き伸ばされて渦を放出する後流になる。だから、ピクセルは残すけれど暗めにして流れの中でずらし、片側から風を当てて、風下の系統が渦対としてちぎれていく、そういう絵にしたいです。",
+        "en": "Cut the sink and the ring doesn't die, it coasts: a vortex ring keeps its circulation and drifts on its own momentum. That actually fits B's partition: each lobe, once pinched off, becomes a self-propelled vortex pair talking only to its neighbour. And C's wind is my ally, not a rival. A crossflow is exactly what breaks symmetry: the upwind side compresses and brightens, the downwind side stretches into a wake that sheds. So: keep the pixel, but dimmer and off-centre in the flow, wind from one side, and downwind clades tearing away as vortex pairs."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "計算機科学者さん、流体力学者さんはあなたの画素を生かしました。暗く、中心からずらして、でも残すと。それは本当の分断ですか？それとも中央サーバーがまだ支配していますか？そして具体的に、ちぎれたクレードが隣とだけ合意していることを、画面の上で何が示すのでしょう？",
+        "en": "Computer Scientist, the Fluid Dynamicist just kept your pixel alive: dimmer, off-centre, but still there. Is that a real partition, or is the central server still in charge? And concretely, what would the torn-away clades show on the canvas to prove they now agree only with their neighbours?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "暗くて中心からずれたサーバーは、むしろ正直なケースです。現実の分断は部分的なものですから。風上のノードはまだピクセルに届いて、その光に照らされている。でも風下、後流の先ではリンクが切れている。キャンバス上の証拠はこうです。ちぎれたクレードはもうピクセルには一切照らされず、お互いの光だけで照らされる。だから影はピクセルからではなく、自分のクラスターの中心から外へ伸びる。各クレードの中では鉤がみな同じ向きに曲がり、同じ色味を共有する。収束した値ですね。ただしクレードごとにその値は違う。クラスター内には細いリンク、隙間をまたぐリンクはなし。スプリットブレインを目に見える形にするんです。",
+        "en": "A dimmer, off-centre server is actually the honest case: real partitions are partial. Upwind nodes still reach the pixel and stay lit by it; downwind, past the wake, the link is gone. Proof on the canvas: torn-away clades are no longer lit by the pixel at all, only by each other, so their shadows point away from their own cluster's centre, not from the pixel. Inside each clade every hook bends the same way and shares one tint, a converged value, but each clade's value differs. Thin links within clusters, none across the gaps. Split-brain, made visible."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "消防士さん、あなたの風が今や計画全体を動かしています。計算機科学者さんは、ちぎれたクレードは互いだけで光ると言います。飛び火は本当に、火元から切り離されてそう燃えるものですか？それから風上側、ヒールの話を。風が来たら、焼け跡の内側にいる灰色の祖先たちと、斬られた三つの異端はどうなりますか？",
+        "en": "Firefighter, your wind now drives the whole plan. B says torn-away clades light only each other. Does a spot fire really burn like that, cut off from its source? And tell us about the heel: what happens upwind and inside the scar, to the grey ancestors and those three slashed heretics, once the wind arrives?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "Bさんの言う通りで、それこそ私たちが一番恐れることです。飛び火は一度燃え付くと自分で火柱を立てて、四方から空気を引き込む。だから自分自身の光で照らされ、影は自分の中心から外へ押し出される。風上では火尾が風に逆らって後退燃焼する。低く、遅く、くすんだ橙色の細い線がかろうじて這う程度。焼け跡の内側では風が灰を巻き上げて、灰色の祖先たちは風下へ筋のように流れる。で、斬られた異端者たち？防火線は風が吹けば持ちません。あれは残り火です。再燃させて、かすかな火の粉の筋を風下の系統群へ漏らしてやりましょう。",
+        "en": "B's right, and it's what scares us most. A spot fire that catches builds its own column and pulls air in from all sides, so it's lit by itself, shadows pushed outward from its own heart. Upwind, the heel backs into the wind: low, slow, a thin dull-orange line barely creeping. Inside the scar, wind lifts the ash, so the grey ancestors smear downwind into streaks. And those slashed heretics? Cut lines don't hold in wind. They're holdovers: let them rekindle, one faint ember trail leaking downwind toward the clades."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "方向が見えてきたので、具体的にしましょう。前回は異端が画素より目立ってしまいました。今回、消防士さんは異端を再燃させたい、一方で画素は暗くなる。流体力学者さん、それは危険では？そして配置を教えてください。風はどちらから吹き、輪のどれだけが残り、いくつのクレードがちぎれていくのか。",
+        "en": "We're converging, so let's get concrete. Last time the heretics upstaged the pixel; now C wants them rekindled while the pixel goes dimmer. Fluid Dynamicist, is that a risk? And give us the layout: which way does the wind blow, how much of the ring stays intact, and how many clades tear away?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "ええ、リスクです。なので自分の言葉を訂正します。ピクセルは暗くせず、動かすだけにしましょう。いちばん明るい点のまま、少し風上へずらす。異端者たちは、明るい核ではなく、かすかな残り火の筋としてだけ再燃させる。配置は、風は左から右へ。風上側の弧、輪のおよそ三分の二はつながったまま、圧縮されて明るくなる。風下の三分の一は後流として引き伸ばされ、三つの系統がちぎれて別々の渦の塊として右へ流れていく。BさんとCさんが言ったように、それぞれ自分で光り、遠くへ行くほど小さく、間隔も広がっていきます。",
+        "en": "Yes, it's a risk, so I'd correct my own word: don't dim the pixel, just move it. Keep it the brightest point, shifted slightly upwind, and let the heretics rekindle only as faint ember streaks, never a bright core. Layout: wind from the left, blowing right. The upwind arc, about two-thirds of the ring, stays attached, compressed and brighter. The downwind third stretches into a wake, and three clades tear off as separate vortex clusters drifting right, each lit by itself as B and C described, getting smaller and further apart with distance."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "計画がまとまってきました。風は左から、画素は明るいまま風上へずらし、輪の三分の二は残り、三つのクレードが右へちぎれ、異端はかすかな残り火の筋に。計算機科学者さん、画素は全力の明るさのままになりますが、受け入れられますか？確定する前に、変えたい点はありますか？",
+        "en": "A plan is forming: wind from the left, the pixel bright but shifted upwind, two-thirds of the ring attached, three clades torn off to the right, heretics as faint ember streaks. Computer Scientist, the pixel stays at full strength now. Can you accept that? And anything you'd change before we lock it in?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "受け入れます。サーバーが健全でも分断は起きる。壊れるのはネットワークの方ですから。だから証拠はピクセルの明るさではなく、リンクに置くべきです。変更を二つ。一つ目、切れたリンクを描くこと。つながったままの弧の風下の端と、ちぎれた各クレードから、短く途切れた糸の端がぶら下がって、隙間越しに互いを指している。二つ目はクォーラムです。三つのクレードを不揃いにする。一番大きいものは自分の光と独自の色味を保ち、一番小さいものは数が足りず何も合意できないまま、暗く瞬いて散り始める。燃え移らなかった飛び火のように。離反には代償があるべきです。",
+        "en": "I accept it. A healthy server doesn't prevent a partition; the network failing does. So the proof must be in the links, not the pixel's brightness. Two changes. First, draw the severed links: short broken thread-ends dangling from the attached arc's downwind tip and from each torn clade, pointing at each other across the gap. Second, quorum: make the three clades unequal. The largest keeps its own glow and a distinct tint; the smallest, too few to agree on anything, flickers dimmer and starts to scatter, like a spot fire that didn't catch. Divergence should cost something."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "消防士さん、確定の前に最後の確認を。計算機科学者さんは、クレードの大きさを不揃いにしたいと。最大のものは自分の火を保ち、最小のものは燃え移れずに散り、隙間には切れた糸が垂れる。実際の火線で見る光景と合っていますか？そして見る人は危険を感じるでしょうか、それとも模様に見とれるだけでしょうか？",
+        "en": "Firefighter, a last check from you before we lock this in. B wants unequal clades: the largest holding its own fire, the smallest failing to catch, plus broken threads dangling across the gap. Does that match what you see on a real fireline? And will a viewer feel the danger, or just admire the pattern?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "現場の感覚と合っています。飛び火のほとんどは腐植層で消える。でも一つだけ燃え付く、それが最悪の一日の始まりです。ただ、Aさんの順番は逆にしたい。実際の火事では、燃え付いた飛び火は走りながら大きくなる。だから一番大きく明るい系統群は一番遠く、右端に押し付けられて、画面から出ていきそうな位置に置くべきです。消えかけの小さいのは裂け目のすぐ近くに。危険を感じさせるのは模様じゃなく、防火線の向こうへ逃げていくという感覚です。そして異端者たちの火の粉の筋は、その大きな飛び火をまっすぐ指すように。あれが着火源なんです。",
+        "en": "It matches. Most spots die in the duff; one catches, and that's the one that ruins your day. But I'd flip A's order: on a real fire the spot that catches grows as it runs, so the largest, brightest clade should be the farthest, pressed against the right edge, almost leaving the frame. The dying little one sits nearest the gap. That's where danger comes from: not the pattern, but the sense it's escaping beyond the line. And the heretics' ember streak should point straight at that big one. That's the ignition source."
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "残る本当の対立は一つです。流体力学者さん、あなたはクレードが遠ざかるほど小さくなると言いました。消防士さんは逆に、最大で最も明るいものを一番遠い右端に置き、異端の残り火の筋がそれに火をつけると。あなたの渦は進みながら成長できますか？どちらの順で確定しましょう？",
+        "en": "One real disagreement left. Fluid Dynamicist, you had the clades shrinking as they drift away; the Firefighter flips it, with the biggest, brightest one farthest out at the right edge, fed by the heretics' ember streak. Can your vortices grow as they travel? Which order do we lock in?"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "消防士さんに譲ります。物理も彼女の味方です。平面的な二次元の流れでは、渦は下流でただ衰えるのではなく、合体するんです。隣同士が対になって互いを飲み込み、エネルギーはどんどん大きな渦へと上っていく。いちばん遠くの渦が最大なのは、兄弟たちを食べてきたからです。だから彼女の順番で決めましょう。消えかけの小さな系統は裂け目のすぐそば、最大で最も明るい系統は右端に押しつけられ、異端者の残り火の筋がそれに火を注ぐ。私から一つだけ足すなら、その大きな系統にかすかな渦巻きの腕を一本。まだ巻き込まれている途中の、半分消化された隣人です。",
+        "en": "I'll yield to the Firefighter, and the physics agrees with her. In a flat, two-dimensional flow, vortices don't just decay downstream; they merge. Neighbours pair up and swallow each other, so energy climbs to ever larger eddies. The farthest one is biggest because it has eaten its siblings. So lock in her order: the small dying clade nearest the gap, the largest and brightest pressed against the right edge, the heretics' ember streak feeding it. One touch from me: give that big clade a faint spiral arm, a half-digested neighbour still being wound in."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "議論を締めくくり、草案を示します。残すもの：黒いキャンバス、最も明るい点としての白い画素、生き残りの輪、灰色の祖先たち、そして三つの異端。変えるもの：左からの風が輪を崩します。画素は少し風上へずれ、輪の風上側三分の二はつながったまま圧縮されて明るくなり、低く鈍いヒールを持つ。灰色の祖先は風下へ引き伸ばされ、異端はかすかな一本の残り火の筋として再燃する。風下側三分の一は、大きさの不揃いな三つの自ら光るクレードとしてちぎれ、隙間には切れた糸が垂れる。最小のものは隙間の近くで消えかけ、最大のものは最も遠い右端に押しつけられ、半ば飲み込んだ渦の腕を持つ。皆さん、それぞれ承認か修正をお願いします。",
+        "en": "Let me close the discussion with a draft. Keep: the black canvas, the white pixel as the brightest point, the ring of survivors, the grey ancestors and the three heretics. Change: a wind from the left breaks the ring. The pixel shifts slightly upwind; the upwind two-thirds of the ring stays attached, compressed and brighter, with a low dull heel; the grey ancestors smear downwind; the heretics rekindle as one faint ember streak. The downwind third tears off as three unequal self-lit clades with broken threads across the gaps: the smallest dying nearest the gap, the largest farthest, against the right edge, with a half-swallowed spiral arm. Please each accept or amend."
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただ、欠かせない修正を一つ。長い放射状の影の筋、あの縞模様のサンバーストも、風に合わせて曲げるべきです。輪は崩れたのに筋がどれもピクセルからまっすぐ外を向いたままだと、絵が自己矛盾します。物体は動かすのに後流は動かさない風、ということになってしまう。風上側では筋を短く押し戻し、風下側では右へカーブさせて長く伸ばす。そうすれば場全体が、逃げていく系統へ向かって流れているのが見えます。それ以外は、これで決めましょう。",
+        "en": "I accept, with one amendment I think is essential. The long radial shadow-streaks, that striped sunburst, must bend with the wind too. If the ring breaks but every streak still points straight out from the pixel, the image contradicts itself: a wind that moves the bodies but not their wakes. On the upwind side, keep them short and pressed back; downwind, let them curve right and lengthen, so the whole field visibly flows toward the escaping clade. Otherwise, lock it in."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "受け入れます。流体の先生の曲がる影の筋にも賛成です。ただ、欠かせない境界線を一つだけ。曲げるのはつながったままのリングだけにしてください。ちぎれた三つのクレードは、影をピクセルから一切受け取ってはいけない。消防士さんが言ったように、影の筋はそれぞれのクレード自身の中心から放射状に伸びる。もし離れたクレードが一つでもピクセルから遠ざかる方向に影を落としていたら、サーバーは実はまだ裏で支配していて、分断は嘘になる。このルール一つで、脱出が読み取れるようになるんです。",
+        "en": "I accept, and I support the Fluid Dynamicist's bent streaks, with one boundary I consider essential. The bending applies to the attached ring only. The three torn clades must not take their shadows from the pixel at all: their streaks radiate from each clade's own heart, as the Firefighter described. If even one detached clade still casts a shadow away from the pixel, the server is secretly still in charge and the partition is a lie. That one rule is what makes the escape readable."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 22,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。お二人の修正も含めて。あれは現場で見る光景そのものです。本隊の火線の煙は風に傾くけど、燃え付いた飛び火は自分の火柱を立てて空気を引き込む。リングの影は曲げて、飛び火の系統群は自分の中心から影を放つ。それが延焼拡大の姿です。職人さんへのお願いは一つだけ。リングと系統群の間の裂け目は、垂れ下がった糸と、横切る一本の火の粉の筋以外、本当に暗く空っぽにしてほしい。守りきれなかった防火線が、線として読めなければいけませんから。",
+        "en": "I accept, including both amendments. They're the same thing I see on a fireline: the main front's smoke leans with the wind, while a spot that's caught stands up its own column and pulls air in. Bent streaks on the ring, self-radiating shadows on the clades, that's what an escape looks like. My only plea for the craftsman: keep the gap between ring and clades truly dark and empty, apart from the dangling threads and that one ember streak crossing it. The line that didn't hold has to read as a line."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 23,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。決定は全会一致で、三つの修正もすべて採用します。左からの風が日食を崩します。つながった輪とその影の筋は風に傾き、ちぎれた三つのクレードは自らの光だけで右へ漂い、最大のものが右端から逃れようとする。その間の隙間は暗いまま、切れた糸と一本の残り火の筋だけが横切ります。これを職人に渡します。",
+        "en": "Thank you all. The decision is unanimous, with all three amendments adopted. A wind from the left breaks the eclipse: the attached ring and its shadow-streaks lean with the wind, while three torn-away clades drift right, lit only by themselves, the largest escaping at the right edge. The gap between them stays dark, crossed only by broken threads and one ember streak. I'll hand this to the craftsman now."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い地の上で、照らされた鉤尾の小さな印の輪が右側で破れて開いている。輪は左側でかすかなオレンジの光の上に密に詰まり、細く暗い影の筋は風になびく髪のように回り込んで右へ曲がる。内側には一つの白い画素と、斬られた三つの白い印と、右へ引き伸ばされて短い灰の筋になった灰色の祖先の点がある。暗い隙間を越えた右側には、三つの離れた光る群れが漂う。かすかで消えかけの青緑のもの、ばら色のもの、そして最大で最も明るい琥珀色のものが画面の右端で切れている。群れの間には切れた糸が垂れ、かすかな残り火の線が琥珀の群れへ向かって伸びる。",
+        "en": "Done. On a black field, a ring of small lit, hook-tailed marks is broken open on its right side. The ring crowds tightly on the left over a faint orange glow, and its thin dark shadow-streaks sweep around and curve off to the right like hair in a wind. Inside it are a single white pixel, three slashed white marks and grey ancestor dots smeared rightward into short ash streaks. Across a dark gap to the right drift three separate glowing clusters: a faint, dying teal one; a rose one; and the largest and brightest, an amber one cut off by the right edge of the frame. Broken threads hang between them, and a faint ember line runs toward the amber cluster."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "輪はいま、本当に横風の中の物体に見えます。風上の面は圧縮されて明るく、筋は後流のように巻きながら剥がれていき、琥珀色の系統は自分自身の渦を立ち上げている。正直な不満は灰のほうです。あの灰色の筋はまっすぐで均一すぎて、乱れのない層流の風になっている。それと、私が頼んだ渦巻きの腕はほとんど見えませんね。",
+        "en": "The ring now truly reads as a body in crossflow: compressed and bright on the windward face, its streaks curling off like a wake, and the amber clade has stood up its own vortex. My honest complaint is the ash: those grey smears are too straight and uniform, a laminar wind with no turbulence, and the spiral arm I asked for barely shows."
+      },
+      "titleProposal": {
+        "ja": "風下へ剥がれて",
+        "en": "Shed Downwind"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "分断はちゃんと成立しています。ちぎれた各クレードがそれぞれ自分の色味に収束して、自分の中心から影を落としているので、スプリットブレインが一目で分かる。正直な不満は、切れた糸がほとんど見えないこと。それに白いピクセルがまた埋もれて、焼け跡の中では斬られた異端者たちが一番明るいままです。私たちが議論したサーバーが、絵からほとんど消えてしまっている。",
+        "en": "The partition works: each torn clade has converged on its own tint and casts its shadows from its own centre, so you can see the split-brain at a glance. My honest complaint is that the severed threads are almost invisible, and the white pixel is lost again while the slashed heretics stay the brightest marks in the scar, so the server we argued about is nearly gone from the picture."
+      },
+      "titleProposal": {
+        "ja": "互いとだけ合意する者たち",
+        "en": "Those Who Agree Only With Each Other"
+      }
+    },
+    {
+      "turn": 26,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "延焼拡大は伝わります。画面から半分はみ出して自分の火柱を立てているあの琥珀色の飛び火は、まさに眠れなくなるやつです。ただ、暗く空けてほしいと頼んだ裂け目に灰の筋が散らばっていて、破られた防火線がはっきりした断絶ではなくぼやけて見える。それに左側の火尾は、風に逆らって後退する火にしては誇らしげに光りすぎですね。",
+        "en": "The escape reads: that amber spot half out of frame, standing up its own column, is exactly the one that keeps you up at night. But the gap I asked to keep dark is littered with ash smears, so the failed line blurs instead of reading as a clean break, and the heel on the left glows too proudly for a fire backing into the wind."
+      },
+      "titleProposal": {
+        "ja": "防火線は持たなかった",
+        "en": "The Line Did Not Hold"
+      }
+    },
+    {
+      "turn": 27,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "率直な評価をありがとうございました。三人とも一つの点では一致しました。逃走が読み取れること、そして画面から半分はみ出した琥珀色のクレードこそがその核心だということです。消防士さんの題はまさにその瞬間を名指しし、分断で切れたつながりも、輪から剥がれる後流も、ともに「持たなかった線」として含んでいます。第三世代の題は「防火線は持たなかった」とします。",
+        "en": "Thank you for honest verdicts. All three of you agreed on one thing: the escape reads, and the amber clade half out of frame is the heart of it. The Firefighter's title names that moment, and it also holds the broken links of the partition and the wake shedding off the ring: a line that failed. Generation 3 is titled \"The Line Did Not Hold\"."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全会一致：左から右への風が輪を崩す。画素は最も明るいまま風上へずれ、輪の三分の二はつながったまま影の筋が風に曲がる。不揃いな三つの自ら光るクレードが暗い隙間を越えて右へ逃れ、最大のものは右端にある。",
+      "en": "Unanimous: a left-to-right wind breaks the ring. The pixel stays brightest, shifted upwind; two-thirds of the ring stays attached with wind-bent streaks; three unequal, self-lit clades escape rightward across a dark gap, the largest at the right edge."
+    },
+    "keep": {
+      "ja": "黒いキャンバス。最も明るい点としての一つの白い画素。鉤状の尾と影の筋を持つ照らされた生き残り。40の灰色の祖先。斬られた三つの異端。",
+      "en": "Black canvas; the single white pixel as the brightest point; the lit survivors with hooked tails and shadow-streaks; the 40 grey ancestors; the three slashed heretics."
+    },
+    "change": {
+      "ja": "左から風。画素は少し風上へ、明るさは最大のまま。輪の風上側三分の二はつながり、圧縮されて明るく、鈍いオレンジのヒールを持つ。その影の筋は風に曲がる（風上は短く、風下は長く右へ曲がる）。祖先は風下へ引き伸ばされる。異端は最大のクレードを指す一本のかすかな残り火の筋として再燃。風下三分の一は不揃いな三つのクレードにちぎれ、自ら光り、影は各自の中心から放射し、クレードごとに鉤の向きと色味が揃い、隙間には切れた糸。最小で消えかけのものは隙間の近く、最大で最も明るいものは右端で半ば飲み込んだ渦の腕を持つ。隙間は暗く空のまま。",
+      "en": "Wind from the left. Pixel shifted slightly upwind, full brightness. Upwind two-thirds of the ring attached, compressed, brighter, with a dull-orange heel; its streaks bend with the wind (short upwind, long and curving right downwind). Ancestors smear downwind. Heretics rekindle as one faint ember streak pointing at the largest clade. Downwind third tears into three unequal clades, self-lit, shadows radiating from their own centres, uniform hooks and tint per clade, broken threads across the gaps; smallest and dying nearest the gap, largest and brightest at the right edge with a half-swallowed spiral arm. The gap stays dark and empty."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 2; do not redraw from scratch. Keep the black canvas, the 40 grey ancestor dots, the three slashed heretics, the survivor marks' style (blob lit on one face, hooked tail, thin dark shadow-streak, warm corona).\n\nWIND: blows left to right. Move the white pixel slightly left of centre (about 3-5% of width); it stays a single pure-white pixel, the brightest thing in the image.\n\nATTACHED RING (~40 survivors, the left/upper/lower two-thirds): still lit only on the face toward the pixel. Compress the upwind (left) arc closer and brighter; its far-left edge becomes a low, dull-orange 'heel' glow, thin and dim. Shadow-streaks bend with the wind: short and pressed back on the left, progressively longer and curving rightward toward the downwind side, so the sunburst flows right. Break the ring open on the right; its two tips trail into a stretched wake.\n\nTHREE TORN CLADES (~20 marks total) drifting right, unequal: smallest (3-4 marks) nearest the gap, dim, scattering, faint; medium (~6) further; largest (~10), brightest, pressed against the right edge, partly cut by the frame, with a faint spiral arm of a few marks winding into it. Each clade is lit from its own centre, NOT from the pixel: blobs bright on the inward face, shadows radiating outward from that clade's centre. Within a clade all hooks bend the same way and share one tint (e.g. amber, rose, pale teal-white); tints differ between clades.\n\nGAP between ring and clades: truly dark and empty except short broken thread-ends dangling from the ring tips and each clade, pointing at each other, and ONE faint ember streak (no bright core) leaking from the heretics rightward, aimed at the largest clade.\n\nAncestors: smear each grey dot into a short downwind (rightward) ash streak."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "第2世代の上に左から右への風を加えた。画素は46px風上へ移り、輪は右側の開いた40個の弧として作り直した。弧は鈍いオレンジのヒールの上で左側が詰まり、両端は航跡へ引き伸ばされ、影の筋は風下へ曲がるよう積分した（左は短く、右は長い）。風下の三分の一は自らの中心から照らされる三つのクレードになった。消えかけの青白（4）、ばら色（6）、琥珀（10と渦の腕、右端で切れる）。隙間には切れた糸の端と、異端から漏れる一本のかすかな残り火の筋だけを置き、第1世代の祖先は減衰する行ごとの掃引で右向きの灰の筋になった。",
+      "en": "Added a left-to-right wind on top of Generation 2: the pixel moves 46px upwind, and the ring is rebuilt as a 40-mark arc open on the right. The arc is pressed close on the left over a dull-orange heel, its tips are dragged into a wake, and its shadow-streaks are integrated so they bend downwind, short on the left and long on the right. The downwind third became three clades lit from their own centres: dying teal-white (4), rose (6) and amber (10 plus a spiral arm, cut by the right edge). The gap gets only broken thread-ends and one faint ember streak from the heretics, and a decaying row-sweep smears the Generation 1 ancestors into rightward ash."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い地の上で、照らされた鉤尾の小さな印の輪が右側で破れて開いている。輪は左側でかすかなオレンジの光の上に密に詰まり、細く暗い影の筋は風になびく髪のように回り込んで右へ曲がる。内側には一つの白い画素と、斬られた三つの白い印と、右へ引き伸ばされて短い灰の筋になった灰色の祖先の点がある。暗い隙間を越えた右側には、三つの離れた光る群れが漂う。かすかで消えかけの青緑のもの、ばら色のもの、そして最大で最も明るい琥珀色のものが画面の右端で切れている。群れの間には切れた糸が垂れ、かすかな残り火の線が琥珀の群れへ向かって伸びる。",
+    "en": "On a black field, a ring of small lit, hook-tailed marks is broken open on its right side. The ring crowds tightly on the left over a faint orange glow, and its thin dark shadow-streaks sweep around and curve off to the right like hair in a wind. Inside it are a single white pixel, three slashed white marks and grey ancestor dots smeared rightward into short ash streaks. Across a dark gap to the right drift three separate glowing clusters: a faint, dying teal one; a rose one; and the largest and brightest, an amber one cut off by the right edge of the frame. Broken threads hang between them, and a faint ember line runs toward the amber cluster."
+  },
+  "minutes": {
+    "ja": "流体力学者、計算機科学者、消防士が集まった。均一な輪は人工的だと全員が見た。流体力学者は輪が崩れ渦を放つこと、計算機科学者はネットワーク分断、消防士は風に押される火線と飛び火を求めた。対立：計算機科学者は画素の切断を望んだが、画素は最も明るいまま風上へずれ、分断は糸と光で示すことに。流体力学者はクレードが下流で縮むとしたが、消防士が逆転させ、渦は合体するとして彼も同意、最大のものが端から逃れる形に。全会一致で、左から風、輪は傾き影の筋は曲がり、不揃いな自ら光る三つのクレード（琥珀・薔薇・青緑）が暗い隙間を越えて右へ漂い、灰は引き伸ばされ、異端は一本の残り火の筋を漏らした。結果：逃走は読めたが、灰が隙間を汚し、糸と渦の腕はほぼ見えず、ヒールは明るすぎ、異端がまた画素より目立った。題「防火線は持たなかった」。",
+    "en": "A Fluid Dynamicist, Computer Scientist and Firefighter met. All found the even ring engineered: the dynamicist wanted it to buckle and shed vortices, the scientist a network partition, the firefighter a wind-driven front with spot fires. Conflict: the scientist wanted the pixel cut off; it stayed brightest but shifted upwind, partition shown in links and light. The dynamicist had clades shrink downstream; the firefighter flipped it, he agreed vortices merge, so the largest escapes at the edge. Unanimously: wind from the left; the attached ring leaned, streaks bent; three unequal self-lit clades in amber, rose and teal drifted right across a dark gap; ash smeared; heretics leaked one ember streak. Result: the escape read, but ash littered the gap, threads and spiral barely showed, the heel glowed too proudly, and the heretics again outshone the pixel. Title: \"The Line Did Not Hold\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

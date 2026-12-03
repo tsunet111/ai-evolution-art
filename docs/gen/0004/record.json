@@ -1,0 +1,423 @@
+{
+  "generation": 4,
+  "createdAt": "2026-12-03T12:30:55.285Z",
+  "seed": 1328511238,
+  "imageHash": "6a0c59b7acd1e91d873dbb20bfbf05a8805d82f67e5d3bbd657ec93edc16eb79",
+  "title": {
+    "ja": "すべての亀裂は起点を指す",
+    "en": "Every Crack Points Home"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "計算機科学者",
+        "en": "Computer Scientist"
+      },
+      "specialty": {
+        "ja": "アルゴリズム情報理論と圧縮",
+        "en": "Algorithmic information and compression"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "植物学者",
+        "en": "Botanist"
+      },
+      "specialty": {
+        "ja": "種子散布と定着の生態学",
+        "en": "Seed dispersal and establishment ecology"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "材料科学者",
+        "en": "Materials Scientist"
+      },
+      "specialty": {
+        "ja": "脆性材料の破壊力学",
+        "en": "Fracture mechanics of brittle solids"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。計算機科学者、植物学者、材料科学者の皆さんです。前回の評議会は、左からの風で輪を引き裂き、三つの光る群れを暗い隙間の向こう右へ漂わせて、「防火線は持たなかった」と名付けました。今日は、これを第4世代へどう進化させるかを決めます。まずはお一人ずつ自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Computer Scientist, our Botanist and our Materials Scientist. The last council broke the ring open with a wind from the left, sending three glowing clusters drifting right across a dark gap, and titled it \"The Line Did Not Hold.\" Today we decide how it evolves into Generation 4. Please introduce yourselves first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私の専門はアルゴリズム情報理論、つまり、あるものを記述する最短のプログラムはどれくらい短くできるか、という分野です。この輪はいまだに「鉤状の印を円周に並べる」という一行に圧縮できてしまう。壊れた部分も、その上に足されたノイズにすぎません。ここで唯一圧縮できないのは白い一画素ですが、正直、探すのに苦労しました。第4世代では、漂っていく各クラスターを輪の非可逆コピーにして、距離が離れるほど複製エラーが増えるようにしたい。そうすれば、崩壊が情報の喪失として目に映るはずです。画素だけは、壊れていない完璧な一ビットとして残します。",
+        "en": "I work on algorithmic information: how short a program can describe something. The ring still compresses to one line, 'repeat a hooked mark around a circle', and the breakage is just noise added on top. The only incompressible thing here is the white pixel, and I could barely find it. For Generation 4, make each drifting cluster a lossy copy of the ring, with copy errors growing with distance, so the eye reads decay as lost information. The pixel stays the one perfect, uncorrupted bit."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私の専門は種子散布です。私にはこれが風を受けた種子の頭に見えます。あの鉤状の印はひっつき虫の鉤で、クラスターは逃げ延びた散布体です。でも描かれているのは飛ぶところだけなんですよ。実際の散布では、ほとんどの種子が途中の隙間で死にます。灰の筋をやめて「種子の影」に置き換えたい。距離とともにまばらになる何百もの小さな種子で、ほぼすべてが灰色で死んでいて、ほんの数個だけが根毛を一本下ろしている。Aさん、コピーエラーの案には乗ります。ただ、どのコピーが生き残るかは隙間に決めさせましょう。あの白いピクセルは休眠中の埋土種子です。",
+        "en": "I study seed dispersal. To me this is a seed head in wind: those hooked marks are burr hooks, and the clusters are propagules that got away. But you've drawn only the flight. In real dispersal almost everything dies in the gap. I'd replace the ash streaks with a seed shadow: hundreds of tiny seeds that thin out with distance, nearly all grey and dead, a few sending down one root hair. A, I'll take your copy errors, but let the gap decide which copies survive. The pixel is the dormant seed bank."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "材料科学者で、脆い固体がどう割れるかを研究しています。私にはこれは引張で壊れたリングに見えます。左の詰まった部分が圧縮側のヒンジで、開いた右側が亀裂の走った所です。でも本物の破壊には必ず痕跡が残るのに、ここには何もない。割れたガラスには必ず、一つの起点の欠陥からミラー、ミスト、ハックルが放射状に広がります。あの白いピクセルをその起点、グリフィスの臨界欠陥にして、そこから破断面へかすかなリバーラインを扇状に広げたい。Bさん、あなたの種子散布は破片の統計そのものです。距離とともに数が減るのではなく、破片がどんどん細かくなるようにしましょう。",
+        "en": "Materials scientist, I study how brittle solids crack. I see a ring that failed in tension: the crowded left is the compressed hinge, the open right is where the crack ran. But a real fracture leaves a signature, and here there's none. Every broken glass shows mirror, mist, then hackle, radiating from one origin flaw. I'd make the white pixel that origin, Griffith's critical flaw, with faint river lines fanning from it to the break. B, your seed shadow is fragment statistics; let the fragments get finer, not fewer, with distance."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、真っ向からぶつかっています。あなたは白いピクセルを唯一の完全で壊れていないビットにしたい。Cさんはそれを欠陥、つまり亀裂全体の起点にしたい。両方は無理です。どちらですか？そして観る人には実際に何が見えれば、それが伝わりますか？",
+        "en": "A, a direct clash for you. You want the white pixel to be the one perfect, uncorrupted bit. C wants it to be the flaw, the defect the whole fracture ran from. It can't be both. Which is it, and what would a viewer actually see that tells them?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "Cさんに説得されました。それに、実は対立ではないんです。私の分野では、完璧な輪はほとんど情報を持ちません。欠陥こそが、圧縮で消せない唯一の一ビットなんです。だから画素は破壊の起点の欠陥でいい。見る人に見えるのはこうです。Cさんの言うリバーラインがその画素から破断面へ扇状に広がり、Bさんの種子散布の中の破片や種子の一つひとつが、その一ビットのコピーである小さな白い点を抱えている。輪の近くでは点はくっきりしていて、遠くへ行くほどにじむか、消えてしまう。根を下ろした数少ない種子だけが、それを鮮明なまま保っているんです。",
+        "en": "C has persuaded me, and it isn't actually a clash. In my field a perfect ring carries almost no information; the flaw is the one bit you can't compress away. So the pixel is the origin flaw. What the viewer sees: C's river lines fan out from it to the break, and every fragment or seed in B's shadow carries a tiny white fleck, its copy of that bit. Near the ring the fleck is sharp; far out it's smeared or gone. The few seeds that root keep it clean."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、二つお聞きします。Cさんは、種子の影は遠くへ行くほど「少なく」ではなく「細かく」なるべきだと言いました。あなたは、ほとんどが死に絶えるまで薄れていくと言いました。どちらですか？それと、前回は灰が隙間を散らかしてしまいました。何百もの種子で、さらに散らかりませんか？",
+        "en": "B, two things to you. C said your seed shadow should get finer, not fewer, with distance; you said it should thin out until nearly all die. Which holds? And last time the ash littered the gap. Why won't hundreds of seeds just clutter it worse?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "どちらも正しいんです。妥協ではなく植物学としてそうなる。いちばん軽い種子がいちばん遠くまで飛ぶので、種子の影は遠くほど細かく、同時にまばらになります。大半は親株のすぐ足元に落ちる。前回散らかったのは、灰が同じような灰色の筋で均等にばらまかれていたからです。灰は全部消しましょう。種子は針の先ほどの点で、リングより暗く、割れ目のところに密に積もって、ほとんど空っぽの長い裾へと消えていく。だから隙間は暗いままです。それとCさん、あなたの川筋模様は私にとって発芽に適した微小な場所になります。根を下ろす三つか四つはその割れ目に収まって、Aさんの言うきれいな白い点を保っている。",
+        "en": "Both hold, and that's botany, not compromise: the lightest seeds fly farthest, so the shadow gets finer and sparser at once. Most fall right at the parent. Clutter came from the ash being uniform grey smears scattered evenly. Delete the ash entirely. Seeds are pinpoint dots, dimmer than the ring, piled densely at the break and fading into a long, nearly empty tail, so the gap stays dark. And C, your river lines give me microsites: the three or four that root sit in those cracks, keeping A's clean white fleck."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、今やすべてがあなたの「起点の欠陥」にかかっています。でもAさんはピクセルをほとんど見つけられず、すぐ横の三つの斜線の入った白い印のほうがまだ目立っています。実際の破壊では、起点はどうやって自分の存在を示しますか？その白い印と、漂う三つの群れはどうなりますか？",
+        "en": "C, everything now hangs on your origin flaw, yet A could barely find the pixel, and those three slashed white marks beside it still outshine it. In a real fracture, how does the origin announce itself? What happens to those marks, and to the three drifting clusters?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "破壊の起点は明るさで名乗り出たりしません。収束で名乗り出るんです。起点のまわりには破壊ミラーがあります。滑らかで真っ暗な何もない円盤、その外にミスト、さらに粗いハックル。だからピクセルのまわりに静かな黒い輪を空けて、リバーラインを全部そこへ向けてください。目は線をたどって起点に帰ってきます。あの三つの斜線の印は、壊れなかった欠陥です。ミストの中のくすんだ灰色の引っかき傷まで暗くしましょう。そして三つの群れは破片です。それぞれにギザギザの縁をつけて、リングの破断面にぴったりはまり合う形にしてください。",
+        "en": "An origin never announces itself by brightness. It announces itself by convergence. Around it sits the fracture mirror: a smooth, perfectly dark, empty disc, then mist, then rough hackle. So clear a quiet black halo around the pixel and let every river line point back into it; the eye follows them home. The three slashed marks are flaws that did not fail: dim them to dull grey scratches inside the mist. And the clusters are fragments: give each a jagged edge that would fit back into the ring's break, like mating fracture surfaces."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、群れが二つの方向に引っ張られています。あなたは輪全体の劣化したコピーを望み、Cさんは裂け目にぴたりと戻る、ぎざぎざの破片を望んでいます。コピーと破片は別物です。三つの群れはどちらになりますか？そして観る人は何かを感じられますか、それともただパズルを解くだけになりますか？",
+        "en": "A, the clusters are now pulled two ways. You wanted lossy copies of the whole ring; C wants jagged pieces that fit back into the break. A copy and a piece are different things. Which do the three clusters become, and does the eye still feel something, or just solve a puzzle?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "破片です。Cさんが正しい。輪全体のコピーという案は取り下げます。ただ、パズルで終わらせない工夫があります。はまりそうで、はまらないようにするんです。各破片のギザギザの縁は輪郭としては破断面と合うのに、中の鉤は回転したり、色が変わったり、いくつか欠けたりしてずれている。一番近いローズはまだほぼ噛み合う。ティールは半分崩れている。フレームに切られたアンバーは、もう全く合わない。目は破片を元に戻そうとして、戻せない。形は残っても中身は残らない。それが、感じ取れる情報の喪失です。",
+        "en": "Pieces. C is right, and I drop the whole-ring copies. But here's what keeps it from being a puzzle: the fit should almost work and fail. Each fragment's jagged edge matches the break in outline, yet its hooks have drifted: rotated, recoloured, a few missing. The nearest, rose, still nearly mates; the teal is half-scrambled; the amber, cut by the frame, no longer fits at all. The eye tries to slot them home and can't. That's information loss you feel: the shape survives, the content doesn't."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、あなたはあの群れを逃げ延びた散布体と見ていました。今やそれは、二度と元に戻れない破片です。あなたの種子の物語はそれでも成り立ちますか？それと、川筋模様、暗いミラー、種子の影、合わない三つの破片。何か一つ多すぎるものはありませんか？",
+        "en": "B, you saw those clusters as propagules that got away. Now they're broken pieces that can never fit home. Does your seed story survive that? And with river lines, a dark mirror, a seed shadow and three failing fragments, is anything one too many?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "むしろ強くなります。親にぴったり戻ってしまう散布体は失敗なんです。散布とは、二度と家に帰らないこと。ヤナギやチョーヤサボテンはまさにこうやって広がります。もろい断片がぽきっと折れて、落ちた場所で根を出す。だからAさんの「ほぼ合うけど合わない」は正しい。ただ、いちばん合いそうなローズの断片には、一本だけ根を下ろさせたい。それと、ええ、一つ多すぎます。独立した場としての種子の影です。Cさんの川筋模様と一体にしましょう。種子は割れ目より先のその筋に沿ってだけ落ち、暗いミラーの中には一つも落ちない。二つの絵ではなく、一つの絵にする。",
+        "en": "It survives better. A propagule that fits back into its parent has failed; dispersal means never going home. Willow and cholla spread exactly this way, by brittle fragments that snap off and root where they land. So A's almost-fit is right, but give the rose one, the one that nearly mates, a single root going down. Yes, one thing is too many: the seed shadow as its own field. Merge it with C's river lines. Seeds fall only along those lines past the break, none inside the dark mirror. One drawing, not two."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、Bさんは種子をあなたの川筋模様に沿って、裂け目の先にだけ落とし、ローズの破片から根を一本出したいそうです。脆い破片が根を下ろすのは、あなたの物理に反しますか、それとも受け入れられますか？それと、まだ誰も触れていないもの、輪そのものと光る左のかかと部分。あれはどうなりますか？",
+        "en": "C, B wants seeds only along your river lines, past the break, and a root from the rose fragment. Does a brittle fragment putting down a root break your physics, or can you accept it? And one thing nobody has touched: the ring itself and its glowing left heel. What happens to them?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "喜んで受け入れます。根は岩の亀裂を押し広げる最も優れた要因の一つで、応力が始めたことを根が仕上げるんです。だからバラ色の破片の根は一本のリバーラインに入り込ませて、亀裂を横切らず、亀裂に沿って伸ばしてください。種はその線の上だけ、ミラーの中にはなし。賛成です。さてリングですが、曲げで最後に切れる部分は圧縮側で、そこにはリップ、つまりコンプレッションカールが残ります。左のかかとの暖かい光は消して、細く鋭いカールを一本だけ残しましょう。破断面の近くでは、蓄えられたひずみが解放されて、フックの間隔がゆるんで跳ね戻るようにしたいです。",
+        "en": "I accept it gladly. Roots are among the best crack-wedging agents we know; they finish what stress began. So let the rose's root grow into one river line, following the crack, not crossing it. Seeds along those lines, none in the mirror: agreed. Now the ring. In bending, the last ligament to break is the compressed side, and it leaves a lip, a compression curl. Kill the heel's warm glow and replace it with one thin, sharp curl. Near the break, let the hooks spring back, spacing relaxed, as stored strain releases."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方、ありがとうございました。たたき台をお示しします。残すもの：黒い地、鉤の輪が裂けた形、白いピクセル、三つの群れ。変えるもの：作品を一つの破壊として描きます。ピクセルは暗く空っぽのミラーの中の破壊起点になり、そこから川筋模様が広がり、種子はその筋に沿って落ちます。群れは、裂け目にほぼ戻りそうで戻らない破片になります。光っていたかかとは鋭いカールに変えます。A、B、Cさん、これで承認されますか、それとも修正がありますか？",
+        "en": "Thank you, all three of you. Here's my draft. Keep: the black field, the broken ring of hooks, the white pixel, and the three clusters. Change: the work is read as a fracture. The pixel becomes its origin flaw inside a dark, empty mirror. River lines fan out from it. Seeds fall along those lines. The clusters become pieces that almost fit back into the break, but not quite. The glowing heel becomes a sharp curl. A, B, C: do you accept, or what would you amend?"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成ですが、どうしても必要な修正を一つ加えたい。草案からは「勾配」が抜けてしまっています。「ほぼはまる」は距離に応じた段階にしないといけない。ローズはほぼ噛み合っていて、一本の根をリバーラインに沿って下ろす。ティールは半分崩れていて、アンバーは全く合わない。それから、種子の一つひとつに起点の一ビットである小さな白い点を持たせる。破断面の近くではくっきり、遠くではにじむか消えていて、根を下ろした数粒だけが鮮明なまま。この勾配がなければ、崩壊はただの飾りになってしまいます。あと、Cさんが言ったように、三つの斜線の印は灰色に落としてください。",
+        "en": "Accept, with one essential amendment, because the draft lost the gradient. 'Almost fit' has to be graded by distance: rose nearly mates and sends its one root down a river line, teal is half-scrambled, amber doesn't fit at all. And each seed carries a tiny white fleck of the origin bit, sharp near the break and smeared or missing far out, clean only in the few that root. Without that gradient the decay is just decoration. Also dim the three slashed marks to grey, as C said."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "修正付きで賛成です。Aさんの勾配の話も支持します。草案から抜けていることが二つあります。まず、灰の筋は完全に消してください。そうしないと種子は前回の散らかりに加わるだけです。次に、種子の影には散布カーネルが必要です。リングより暗い針の先ほどの点で、割れ目のすぐそばに密集し、川筋に沿って遠くへ行くほど細かく、まばらになって、裾はほとんど空になる。根を下ろすのは三つか四つだけで、それぞれ割れ目の中に髪の毛ほどの根を一本出し、Aさんのきれいな白い点を保つ。この減衰がなければ、それは散布ではなくただのばらまきです。",
+        "en": "Amend, and I back A's gradient. Two things the draft drops. First, delete the ash streaks completely; otherwise the seeds just join last time's litter. Second, the seed shadow needs its kernel: pinpoint dots, dimmer than the ring, dense right at the break and becoming finer and sparser along the river lines until the tail is almost empty. Only three or four root, each sitting in a crack with a single hair-thin root, and those keep A's clean fleck. Without that falloff, it's scatter, not dispersal."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "修正案です。AさんとBさんの勾配はどちらも受け入れます。私の修正は、これを星の爆発ではなく破壊として読ませるためのものです。リバーラインは距離とともに荒れていかないといけません。暗いミラーのすぐ外では滑らかな一本線、その先にかすかなミスト、破断面に近づくにつれて枝分かれして粗いハックルになる。技術者はみんなそうやって起点をたどるんです。それからミラーは本当に空っぽに保って、斜線の印は灰色に落としてミストの中へ押し出してください。破断面の近くでは、ひずみが抜けてフックがゆるんで広がるようにしましょう。",
+        "en": "Amend, and I take both A's and B's gradients. Mine is the one that makes it read as fracture rather than a starburst: the river lines must roughen with distance. Smooth and single just outside the dark mirror, then a faint mist, then branching into coarse hackle as they reach the break. That is how any engineer traces an origin. And the mirror stays truly empty, the slashed marks dimmed to grey and pushed out into the mist. Near the break, the hooks relax and spread as the strain lets go."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。三人とも修正付きで承認され、修正同士に矛盾はないので、全員一致の決定です。第4世代は一つの脆性破壊として描きます。ピクセルは空っぽの暗いミラーの中の破壊起点です。川筋模様は滑らかに始まり、裂け目でハックルへと荒れていきます。種子はその筋に沿ってだけ落ち、遠くへ行くほど薄れます。破片はほとんど合いそうで、遠いほど合わなくなります。ローズからは一本の根が伸びます。皆さん、ありがとうございました。",
+        "en": "Thank you. All three accept with amendments, and none of them conflict, so the decision is unanimous. Generation 4 is drawn as one brittle fracture. The pixel is the origin flaw inside an empty dark mirror. River lines start smooth and roughen into hackle at the break. Seeds fall only along them and thin out with distance. The fragments almost fit, and fit less the farther they are. One root grows from the rose. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い地の上に、左側で密に並び右側が裂けて開いた、暖かく照らされた小さな鉤状の印の輪がある。左のかかとには細く淡いオレンジのカールが沿う。中心には一つの白いピクセルが空っぽの黒い円盤の中にあり、その縁から約20本の淡い灰色の線が右へ扇状に広がり、ミストのようにぼやけ、輪の開いた所で細かなぎざぎざの枝の網に砕ける。裂け目の先では白い粒を持つ小さな種子の点が線に沿って闇へ続き、三つの淡く縁取られたぎざぎざの破片が右へ漂う：裂け目に近いローズ、その下の小さく暗いティール、右端で切れる大きなアンバー（その鉤は乱れている）。",
+        "en": "Done. On a black field, a ring of small hooked, warm-lit marks is crowded on the left and broken open on the right; a faint thin orange curl hugs its left heel. At its centre a single white pixel sits in an empty black disc, from whose edge about twenty faint grey lines fan rightward, turning misty and then splintering into a fine web of jagged branches where the ring is open. Beyond the break, tiny seed dots with white flecks trail along those lines into the dark, while three faintly outlined jagged shards drift right: a rose one close to the break, a smaller dim teal one below, and a large amber one cut off by the right edge, its hooks in disarray."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "収束はうまくいきました。すべての線が画素へ戻っていくので、初めて探さずに目が画素を見つけられた。ただ、破片は噛み合う破断面というより平たい多角形の輪郭に見えるし、白い点の距離による勾配も弱すぎて感じ取れない。だから情報の喪失は、見えるというより説明されている感じです。",
+        "en": "The convergence works: for the first time my eye finds the pixel without searching, because every line points home to it. But the fragments read as flat polygon outlines, not mating edges, and the distance gradient in the flecks is too faint to feel, so the information loss is told more than seen."
+      },
+      "titleProposal": {
+        "ja": "すべてを割った一ビット",
+        "en": "The Bit That Broke It"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "種子の影がようやく本物の散布カーネルらしくなりました。割れ目で密に、暗がりへ向かってまばらになっていく。割れ目で枝分かれするハックルは、どう見ても根系に見えて、これがこの絵でいちばんの嬉しい偶然です。ただ、ローズの断片から出るはずの一本の根は見えなくなっているし、Aさんと同じく、私にも散布体ではなく箱に見えます。",
+        "en": "The seed shadow finally behaves like a real dispersal kernel, dense at the break and thinning into the dark, and the hackle branching at the break looks unmistakably like a root system, which is the best accident here. But the rose fragment's single root is lost, and like A I see boxes, not propagules."
+      },
+      "titleProposal": {
+        "ja": "ひびが根を下ろした場所",
+        "en": "Where the Crack Took Root"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "破面は本当に正しくできています。空っぽのミラー、滑らかな放射線、ミスト、そしてリングが開いたちょうどその場所でハックル。破損解析の専門家なら誰でもすぐにあのピクセルを指さすでしょう。ただ、破片はかみ合う破断面ではなく描かれた多角形で、コンプレッションカールも詰まったフックの中に埋もれてしまいました。",
+        "en": "The fracture surface is genuinely right: an empty mirror, smooth rays, mist, then hackle exactly where the ring opened, so any failure analyst would put a finger on the pixel at once. But the fragments are drawn polygons, not mating fracture faces, and the compression curl is lost among the crowded hooks."
+      },
+      "titleProposal": {
+        "ja": "すべての亀裂は起点を指す",
+        "en": "Every Crack Points Home"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方が口をそろえて評価したのは同じ点でした。すべての線が視線をピクセルへ導くことです。Aさんは探さずに見つけ、Bさんは種子がその線をたどるのを見て、Cさんはどの解析者でも指させる起点を見ました。ですからタイトルはCさんの案、「すべての亀裂は起点を指す」とします。平板な破片の課題は議事録に残します。皆さん、ありがとうございました。",
+        "en": "All three of you praised the same thing: every line leads the eye back to the pixel. A found it without searching, B saw the seeds follow those lines, and C saw an origin any analyst could point to. So the title is C's: \"Every Crack Points Home.\" The flat fragments go into the minutes. Thank you, all of you."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全員一致：輪を読み取れる脆性破壊に変える。白いピクセルを破壊起点とし、亀裂の筋に沿って種子の影を落とし、漂う破片は遠いほど元に戻らなくなる。",
+      "en": "Unanimous: the ring becomes a readable brittle fracture with the white pixel as its origin flaw, a seed shadow along the crack lines, and drifting fragments that fit back less and less the farther away they are."
+    },
+    "keep": {
+      "ja": "黒い地。右側が裂けて開いた小さな鉤状の印の輪。一つの白いピクセル。暗い隙間の向こう右へ漂う三つの群れ：ローズ（最も近い）、ティール、アンバー（最大、右端で切れる）。左から右への流れ。",
+      "en": "The black field; the ring of small hooked marks broken open on its right; the single white pixel; the three clusters drifting right across the dark gap: rose (nearest), teal, amber (largest, cut by the right edge); the left-to-right drift."
+    },
+    "change": {
+      "ja": "ピクセルは破壊起点になる。明るくはせず、完全に空の暗いミラーで囲む。川筋模様が起点から裂け目へ扇状に広がる。ミラー付近では滑らかで一本、次にミスト、裂け目では枝分かれした粗いハックルになる。三つの斜線の印は灰色の傷に弱め、ミストへ押し出す。灰の筋は削除。輪より暗い点状の種子を、裂け目の先の川筋に沿ってだけ落とす。裂け目では密に、筋に沿って細かく疎になり、ほぼ空の尾へ消える。各種子は白い粒を持ち、裂け目の近くでは鮮明、遠くではにじむか欠ける。三、四粒は亀裂に髪のように細い根を下ろし、鮮明な粒を保つ。群れはぎざぎざの破片になり、距離に応じて合わなくなる。ローズはほぼかみ合い、川筋に沿って一本の根を伸ばす。ティールは半ば崩れ、アンバーはもう合わない。左のかかとの暖かい光は、一本の細く鋭い圧縮カールに変える。裂け目の近くでは鉤が緩み、間隔が広がる。",
+      "en": "The pixel becomes the origin flaw, not brighter but ringed by a perfectly empty dark mirror. River lines fan from it to the break: smooth and single near the mirror, then mist, then branching coarse hackle at the break. The three slashed marks are dimmed to grey scratches and pushed out into the mist. Ash streaks are deleted. Pinpoint seeds, dimmer than the ring, fall only along the river lines past the break: dense at the break, finer and sparser along the lines into an almost empty tail. Each carries a white fleck, sharp near the break and smeared or missing far out. Three or four seeds root in the cracks with hair-thin roots and keep a clean fleck. The clusters become jagged fragments whose fit is graded by distance: rose nearly mates and sends one root along a river line; teal is half-scrambled; amber no longer fits. The warm heel glow becomes one thin, sharp compression curl. Near the break the hooks relax and spread apart."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Make the broken ring read as one brittle fracture. PRESERVE: black field; the ring of small hooked marks broken open on its right, crowded on the left; the single white pixel in its current position; three clusters drifting right across the dark gap: rose (nearest), teal, amber (largest, cut off by the right edge); the left-to-right drift. ORIGIN: keep the pixel tiny and do NOT brighten it. Clear a perfectly empty, pure-black disc around it (radius ~40-60px). RIVER LINES: 15-25 faint lines radiate from the disc's edge to the ring's break. Near the disc they are smooth and single. In the middle they turn soft and misty. At the break they split into short, coarse, jagged branches. Every line points back to the pixel. Dim the three slashed white marks to dull grey scratches and move them out into the misty zone. Delete all grey ash streaks. SEEDS: pinpoint dots, dimmer than the hooks, placed only along the river lines and their extension past the break. Dense at the break, then fewer and smaller with distance, fading to an almost empty tail. Each seed has a tiny white fleck: sharp near the break, blurred farther out, missing at the far end. 3-4 seeds sit in crack branches with one hair-thin root and a clean fleck. FRAGMENTS: give each cluster a jagged outline that matches part of the break edge. Its hooks get more wrong with distance. Rose nearly fits, hooks slightly rotated, and one thin root grows from it along a river line. Teal is half-scrambled: some hooks rotated, recoloured or missing. Amber's outline still echoes the break, but its hooks are chaotic. RING: replace the orange glow at the left heel with one thin, sharp compression curl. Near the break, the hooks spread apart."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "風に吹かれた輪の上に破壊面を築いた：変わらないピクセルの周りに純黒のミラー円盤、そこから扇状に広がる21本の川筋（滑らか→ミスト→ぎざぎざの破断縁で終わる枝分かれしたハックル）、筋の延長上にだけ落ちる白い粒の段階を持つ種子（4粒はハックルに根を下ろす）、そして三つの群れを、内側の縁が破断縁の写しである破片として切り直し、距離に応じて回転と乱れを増した（最も近いローズは根を戻し、ティールは半ば崩れ、アンバーは混沌）。灰の筋と残り火は削除し、異端の三つはミスト内の灰色の傷に弱め、かかとの光は一本の細い圧縮カールに替え、輪の鉤は裂け目に向かって緩み間隔を広げた。",
+      "en": "Built a fracture on top of the windblown ring: a pure-black mirror disc around the unchanged pixel, 21 river lines fanning from it (smooth, then misty, then branching hackle ending in a jagged break edge), seeds with graded white flecks only along the lines' extensions with four rooted in the hackle, and the three clades recut as shards whose inner edge is a copy of the break edge, rotated and scrambled more with distance (rose nearest with a root home, teal half-scrambled, amber chaotic). Ash streaks and the ember were deleted, the heretics dimmed to grey scratches in the mist, the heel glow replaced by one thin compression curl, and the ring's hooks relax and spread toward the break."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い地の上に、左側で密に並び右側が裂けて開いた、暖かく照らされた小さな鉤状の印の輪がある。左のかかとには細く淡いオレンジのカールが沿う。中心には一つの白いピクセルが空っぽの黒い円盤の中にあり、その縁から約20本の淡い灰色の線が右へ扇状に広がり、ミストのようにぼやけ、輪の開いた所で細かなぎざぎざの枝の網に砕ける。裂け目の先では白い粒を持つ小さな種子の点が線に沿って闇へ続き、三つの淡く縁取られたぎざぎざの破片が右へ漂う：裂け目に近いローズ、その下の小さく暗いティール、右端で切れる大きなアンバー（その鉤は乱れている）。",
+    "en": "On a black field, a ring of small hooked, warm-lit marks is crowded on the left and broken open on the right; a faint thin orange curl hugs its left heel. At its centre a single white pixel sits in an empty black disc, from whose edge about twenty faint grey lines fan rightward, turning misty and then splintering into a fine web of jagged branches where the ring is open. Beyond the break, tiny seed dots with white flecks trail along those lines into the dark, while three faintly outlined jagged shards drift right: a rose one close to the break, a smaller dim teal one below, and a large amber one cut off by the right edge, its hooks in disarray."
+  },
+  "minutes": {
+    "ja": "計算機科学者（圧縮）、植物学者（種子散布）、材料科学者（破壊）が集まった。Aはピクセルを唯一の完全なビットとしたが、Cは破壊起点とし、Aも「欠陥こそ圧縮できない一ビット」と同意。Bの種子の影とCの破片は「少なく」か「細かく」かで対立したが、Bは軽い種子ほど遠くへ飛ぶので両方だと示した。Aの輪の劣化コピー案は、Cの「かみ合う破片」に変わり、遠いほど合わなくなるとされた。Bは散らかりを削り、灰を消して種子を亀裂の筋上だけに置き、ローズに根を一本与えた。全員一致で、ピクセルの周りに空の暗いミラー、裂け目でハックルへ荒れる放射線、外へ薄れる白い粒の種子、かかとの光をカールへ。結果、すべての線が起点へ導き、ハックルは根のように見えたが、破片は平板な多角形に見え、ローズの根とカールは埋もれ、粒の濃淡も弱かった。題名「すべての亀裂は起点を指す」。",
+    "en": "A Computer Scientist (compression), Botanist (seed dispersal) and Materials Scientist (fracture) met. A wanted the pixel as the one perfect bit; C made it the origin flaw, and A agreed: the flaw is the bit you can't compress. B's seed shadow and C's fragments clashed on fewer vs finer; B said both, as light seeds fly farthest. A's lossy ring copies became C's mating fragments that fit worse with distance. B cut clutter: ash deleted, seeds only on crack lines, one root from the rose. Unanimously: empty dark mirror round the pixel, rays roughening into hackle at the break, flecked seeds thinning outward, heel glow turned into a curl. Result: every line led home and the hackle looked like roots, but the fragments read as flat polygons, the rose's root and the curl were lost, and the fleck gradient was faint. Title: \"Every Crack Points Home\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

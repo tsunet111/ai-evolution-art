@@ -1,0 +1,373 @@
+{
+  "generation": 5,
+  "createdAt": "2026-12-03T18:26:59.754Z",
+  "seed": 1156585645,
+  "imageHash": "160f327bf891d79d36c5877d454f01c9058436c1dbcf0c5b9b3b65e87f430b13",
+  "title": {
+    "ja": "三つ揃ってはじめて",
+    "en": "Only All Three"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "人事部長",
+        "en": "Head of Human Resources"
+      },
+      "specialty": {
+        "ja": "離職分析と組織ネットワーク分析",
+        "en": "Attrition and organizational network analysis"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "起業家",
+        "en": "Entrepreneur"
+      },
+      "specialty": {
+        "ja": "企業スピンアウトの連続起業家",
+        "en": "Serial founder of corporate spinouts"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "暗号学者",
+        "en": "Cryptographer"
+      },
+      "specialty": {
+        "ja": "しきい値秘密分散方式",
+        "en": "Threshold secret-sharing schemes"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。人事部長、起業家、そして暗号学者の皆さんです。前回の評議会は、すべての亀裂と種子が起点の欠陥である一つの白い画素へと戻っていくように作品を変え、「すべての亀裂は起点を指す」と名付けました。今日は、これを第5世代へどう進化させるかを決めます。まずは、お一人ずつ簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Head of Human Resources, our Entrepreneur, and our Cryptographer. Last time, the council made every crack and seed lead back to a single white pixel, the flaw at the origin, and titled it \"Every Crack Points Home\". Today we decide how it grows into Generation 5. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "離職分析と組織ネットワーク分析が専門です。正直、これは私には退職レポートに見えます。リングの左側は人が詰まりすぎた派閥で、右側は人が辞めていく場所。あの三つの破片は、まとめて抜けたチームですね。創業者のピクセルは空っぽの円の中にいて、直属の部下が誰もいないし、線はみんな外へ広がっていくだけ。第5世代では、離職はそのままにして、アルムナイのつながりを描きたい。破片ごとに一本ずつ細い糸を戻して、一つだけ向きを変えて帰ってくる出戻り社員にするんです。",
+        "en": "I work on attrition and organizational network analysis. Honestly, this looks like an exit report to me. The left of the ring is an overcrowded clique, the right is where people quit, and those three shards are teams that left together. The founder pixel sits in an empty disc. Nobody reports to it directly, and every line just fans away. For Generation 5 I'd keep departures but map the alumni network. Give each shard one thin thread back, plus one shard turning round, a boomerang hire drifting home."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "僕はスピンアウトを作ってきた人間なので、見え方が違います。あの琥珀色の破片を見てください。リングに残っているどれよりも大きくて、画面の外へ飛び出そうとしている。あれは離職じゃなく、親会社より大きくなったスピンアウトです。そして真空の中にぽつんといる創業者のピクセル、典型的な「任せられなかった創業者」ですね。第5世代では、琥珀の破片が閉じはじめて自分の小さなリングになり、その中心に新しいピクセルが灯る、というのが僕の直感です。Aさん、すみませんが、僕の世界では優秀な人は出戻りしません。次の会社を作るんです。",
+        "en": "I build spinouts, so I read it differently. Look at the amber shard: it's bigger than anything left in the ring and it's running off the edge. That's not attrition, that's the spinout outgrowing the mothership. And the founder pixel sitting alone in a vacuum? Classic founder who never delegated. My instinct for Generation 5: the amber shard starts closing into its own small ring, with a new pixel lighting up at its centre. Sorry, A, but in my world the best people don't boomerang home. They found the next company."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "専門はしきい値秘密分散です。私にはあの白い画素が「秘密」で、破片はその「シェア」に見えます。シャミアの方式では、シェア一つだけでは何も分からない。だからAさんの帰り糸もBさんの新しいリングも、少し的を外していると思うんです。琥珀の破片単独では何も持っていない。でも三つ揃えば、秘密は正確に復元できる。第5世代では、三つの破片のフックの向きがそれぞれ曲線を描き、その曲線が暗闇の遠い一点で交わって、そこにもう一つ、まったく同じ白い画素が現れる。出戻りでも独立でもなく、「復元」です。",
+        "en": "I design threshold secret-sharing schemes. To me that white pixel is the secret, and the shards are shares. In Shamir's scheme no single share reveals anything, so A's thread home and B's new ring miss the point: the amber shard alone holds nothing. But any three shares together reconstruct the secret exactly. For Generation 5, let the three shards' hook directions each trace a curve, and have those curves meet at one point far out in the dark, where a second, identical white pixel appears. Neither boomerang nor spinout: reconstruction."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの読みが出ました。戻る糸、新しい輪、そして復元です。Bさん、Cさんは琥珀の破片単独では何も持たない、だからその中心に新しい画素を灯すのは偽の秘密だと言っています。どう答えますか？　見る人はそれをスピンアウトと感じるでしょうか、それとも単なるコピーでしょうか？",
+        "en": "Three readings: a thread home, a new ring, a reconstruction. B, C says the amber shard alone holds nothing, so a new pixel at its centre would be a fake secret. How do you answer that? And would a viewer feel a spinout or just a copy?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "Cさんの言うことは一つ正しいです。破片が一つで同じ白いピクセルを持ったら、それはただのコピーで、見る人にもそう伝わる。でもCさんの再構成も、委員会で組み立てたコピーにすぎないんですよ。うまくいくスピンアウトは親の秘密を作り直したりしない、ピボットするんです。だからCさんの仕組みはいただいて、出力だけ変えたい。三つの破片のフックの曲線を暗闇の先で収束させる。ただ、交わる点に灯るのは白じゃなく、温かい琥珀色の点。三つのチームが持ち出したものを持ち寄って、起点がなり得なかった何かを創業する。それはバックアップじゃなく、事業です。",
+        "en": "C is right about one thing: a lone shard with an identical white pixel is a copycat, and viewers would feel that. But C's reconstruction is also a copy, just assembled by committee. Spinouts that work never rebuild the parent's secret; they pivot. So I'll take C's mechanism and change the output: let the three shards' hook curves converge out in the dark, but where they meet, light a warm amber point, not white. Three teams pooling what they took, founding something the origin never was. That's a venture, not a backup."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "BさんとCさんは、三つの破片が遠くの新しい一点に収束するという仕組みで重なってきました。Aさん、ブーメランはその絵から外れています。起点へ戻る糸はまだ必要ですか？　必要なら、どの破片が、どんな姿でそれを担うのでしょう？",
+        "en": "B and C now share a mechanism: three shards converging on a new point far out. Your boomerang has dropped out of that picture, A. Does any thread back to the origin still belong, and if so, which shard carries it and what does it look like?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "出戻りの案は取り下げます。三つのチームが集まって琥珀色の新事業を作る、実際の退職ってそうなるものです。ただ、大量離職でも古巣との連絡を絶たない人が必ず一人はいるんですよ。たいていリーダーじゃなくて、静かな人。その役を小さな青緑の破片にやらせたい。髪の毛くらい細い途切れ途切れの線を一本、起点に向かって戻すんですが、空っぽの円の縁で消えて、ピクセルには届かない。その隙間一つで創業者の問題が全部見えます。誰も彼までたどり着けない、近づこうとする人でさえも。",
+        "en": "I'll drop the boomerang. Three teams pooling toward an amber venture is how real exits play out. But I've never seen a mass exit without one person who keeps a line open to the old company. It's usually the quiet one, not the leader. Let the small teal shard carry it: a single hair-thin, broken line running back toward the origin that dies at the edge of the empty disc, never touching the pixel. That's the founder's problem in one gap. Nobody gets through to him, even the ones who try."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、あなたの復元案は形を変えつつあります。Bさんは合流点を白ではなく琥珀色にしたい、Aさんは青緑の破片から起点へ糸を戻したい。あなたの方式で、一つのシェアをそんなふうに二重に使えますか？　琥珀の点は、復元された秘密と言えますか、それとも受け入れられる新しい何かですか？",
+        "en": "C, your reconstruction has been turned into something else: B wants the meeting point amber, not white, and A sends the teal shard's thread back home. In your scheme, can a share be used twice like that? And is an amber point still a secret recovered, or something new you can accept?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "どちらもイエスです。むしろBさんのほうが良い案をくれました。マルチパーティ計算では、シェアは秘密そのものを復元しません。協力して秘密の「関数」を計算する。誰も一人では計算できないものをです。琥珀の点はまさにそれで、白い画素から導かれているけれど、白い画素ではない。シェアの二重利用も問題ありません。Aさんのティールの糸が安全なのは、シェア一つでは何も漏れないからで、だからこそ円盤の縁で途切れるべきなんです。条件は一つだけ。琥珀の点は白い画素と同じくらい小さく、輪郭をくっきりさせてください。同じ大きさで色だけ違う。それで血縁が目に伝わります。",
+        "en": "Yes to both, and B has actually given me something better. In multiparty computation, shares never rebuild the secret; they jointly compute a function of it that nobody could compute alone. An amber point is exactly that: derived from the white pixel, but not it. And a share can be used twice. A's teal thread is safe precisely because one share leaks nothing, which is why it must die at the disc's edge. One condition: make the amber point as tiny and hard-edged as the white pixel, same size, different colour, so the eye sees the kinship."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づいてきました。三つの破片の曲線が小さな琥珀の点で出会い、青緑の糸は円盤の縁で途切れる。前回は淡い細部が見えなくなりました。Bさん、この事業を提案する立場として、見る人が曲線の収束を本当に見て取れるようにするには何が必要ですか？　琥珀の破片は今も画面の外へはみ出したままですか？",
+        "en": "We're close: three shard curves meeting at a tiny amber point, and the teal thread dying at the disc's edge. Last time, faint details got lost. B, as the one pitching this venture, what makes a viewer actually see those curves converge? And does the amber shard still run off the edge?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "トラクション・カーブです。それぞれの破片の曲線をローズ、ティール、琥珀と自分の色にして、交点に近づくほど明るくなる。絶対に薄れていかない。スタートアップのグラフはみんな右肩上がりで、目は上がっていく光を追うんです。交点は右下の何もない暗がり、フレームのしっかり内側に置いて、そこにはそれしかない状態にする。それから、琥珀の破片は完全に画面内に戻しましょう。半分はみ出した事業は、もう市場から退場した会社に見える。あの曲線が一番長いんだから、どこから始まるか見えなきゃいけない。",
+        "en": "Traction curves. Each shard's curve takes its own colour, rose, teal, amber, and gets brighter as it approaches the meeting point, never fainter. Every startup chart goes up and to the right, and the eye follows rising light. Put the point in the empty lower-right dark, well inside the frame, so it's the only thing out there. And yes, pull the amber shard fully back in. A venture half off the page reads as a company that already left the market. Its curve is the longest, so we must see where it starts."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さんの到達点を案にまとめます。残すもの：輪、空っぽの円盤の中の一つの白い画素、そして三つの破片。変えるもの：各破片がそれぞれの色の曲線を伸ばし、進むほど明るくなって、右下の暗がりにある小さくくっきりした琥珀の一点、白い画素と同じ大きさの点で出会う。琥珀の破片は画面内に完全に戻す。青緑の破片は、起点へ向かう髪の毛ほどの途切れた線も伸ばし、それは円盤の縁で消える。皆さん、承認か修正か、お一人ずつお願いします。",
+        "en": "Let me draft where you landed. Keep: the ring, the lone white pixel in its empty disc, and the three shards. Change: each shard sends a curve in its own colour, brightening as it goes, to meet at one tiny hard-edged amber point in the lower-right dark, the same size as the pixel. The amber shard comes fully into frame. The teal shard also sends a hair-thin broken line home that dies at the disc's edge. Accept or amend, each of you?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "構成には賛成ですが、一つだけどうしても修正を入れたい。前回は淡い細部が消えてしまいましたよね。私の糸はこの画面でいちばん淡い要素です。もし誰にも見えなかったら、創業者の孤立も一緒に消えてしまう。だから青緑の線は破線のままでいいので、はっきり読めるようにして、破片と同じ青緑で描いてほしい。そして円の縁ぎりぎりのところで、小さく明るい破線一つで終わらせる。返事の来なかった最後のメッセージみたいに。その破線とピクセルの間の隙間が見えないといけません。その隙間が、人事として伝えたいことのすべてなんです。",
+        "en": "I accept the structure, with one essential amendment. Last time the faint details got lost, and my thread is the faintest thing on the canvas. If nobody sees it, the founder's isolation is gone too. So the teal line should be dashed but clearly readable, in the same teal as its shard, and it should end in one small bright dash right at the disc's edge, like a last unanswered message. The gap between that dash and the pixel needs to be visible. That gap is the whole HR story."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。Aさんの修正にも乗ります。読み取れるティールの破線が円の縁で途切れれば、その隙間が物語になるし、コストもかからない。お願いは一つだけ、三本の曲線はその破線より明るく保ってほしい。新しい事業が見出しで、返事のないメッセージは脚注です。創業者のピクセルと同じ大きさの小さな琥珀の点が、暗闇の中にぽつんとある。それなら僕は出資しますね。",
+        "en": "I accept, and I back A's amendment. A readable teal dash ending at the disc's edge makes the gap the story, and it costs us nothing. My only ask is that the craftsman keeps the three curves brighter than that dash, so the venture is the headline and the unanswered message is the footnote. A tiny amber point the same size as the founder's pixel, out in the dark with nothing near it: that's the image I'd fund."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。ただ、しきい値の観点から一つだけ小さな修正を。琥珀の点に着く前に、どの二本の曲線も交差したり触れたりしてはいけません。ローズとティールが途中で出会ったら、シェア二つで足りるように見えてしまい、方式が崩れます。三本は三つのはっきり違う方向から同時に到着してほしい。三つ揃ったからこそ点が存在する、と目に見えるように。Aさんの読めるティールの破線も、Bさんの明るくなる曲線も賛成です。画素と同じ大きさ、違う色、三者が揃ったときにだけ生まれる点です。",
+        "en": "I accept, with one small amendment that matters for my threshold: no two curves may cross or touch anywhere before the amber point. If rose and teal meet early, that reads as two shares being enough, and the scheme breaks. All three should arrive together, from three clearly different directions, so the point visibly exists only because all three were there. I'm happy with A's readable teal dash and B's brightening curves. Same size as the pixel, different colour, born only when all three agree."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。全員一致で決定し、三つの修正もすべて採用します。三色の曲線が明るさを増しながら、交わることなく三つの異なる方向から同時に到着し、そこで初めて白い画素と同じ大きさの小さな琥珀の点が生まれます。琥珀の破片は画面内に完全に戻します。青緑の破片から起点へ向かう破線ははっきり読めるものにし、円盤の縁で一つの明るい短線として終わり、画素との間に見える隙間を残します。ただし曲線よりは控えめに。",
+        "en": "Thank you. The decision is unanimous, with all three amendments adopted. Three coloured curves, brightening, arrive together from three different directions without crossing, and only there a tiny amber point is born, the same size as the white pixel. The amber shard comes fully into frame. The teal shard's dashed line home stays readable and ends in one bright dash at the disc's edge, with a visible gap, quieter than the curves."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い画面に、淡い鉤状の印の輪がある。左側は密集し、右側は裂けて開いている。輪の中心には空っぽの黒い円盤があり、その中央に白い画素が一つだけある。灰色の亀裂が円盤から扇状に広がり、細かく枝分かれするハックルとなって、種子の点が散らばる。裂け目の先には三つの淡いギザギザの破片が浮かぶ。小さな薔薇色の破片、小さな青緑の破片、そして右上の大きな琥珀の破片だ。それぞれの破片から自分の色の細い線が右下の何もない暗がりへ弧を描き、進むほど明るくなり、三本は異なる方向から一つの小さな琥珀の点で出会う。青緑の破片からは淡い青緑の破線も白い画素へ向かって伸び、黒い円盤の縁で短く明るい線となって途切れる。",
+        "en": "Done. A dark field holds a ring of pale hooked marks, crowded on the left and broken open on the right, around an empty black disc with one white pixel at its centre; grey cracks fan out from the disc and splinter into fine branching hackle scattered with seed dots. Past the break float three faint jagged shards: a small rose one, a small teal one, and a large amber one in the upper right. From each shard a thin line in its own colour sweeps down into the empty lower-right dark, growing brighter as it goes, and the three meet from three different sides at one tiny amber point. A dim dashed teal line also reaches back from the teal shard toward the white pixel, stopping in a short bright dash at the edge of the black disc."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "新事業ははっきり出ましたね。三つのチームが三方向から来て琥珀色の点に集まり、創業者は相変わらず真空の中で一人きり。ただ正直に言うと、私の青緑の破線は円に届く前にひび割れの網に呑まれていて、あの隙間は事実というより噂くらいにしか見えません。まあ、本物の組織でもたいていそうなんですけどね。タイトルは「既読がつかない」にしたいです。",
+        "en": "The venture came through clearly: three teams, three directions, one amber point, and the founder still alone in his vacuum. But I have to be honest. My teal dash gets swallowed by the hackle before it reaches the disc, so the gap reads more as a rumour than a fact. In a real org that's often exactly what it is. I'd call it Left on Read."
+      },
+      "titleProposal": {
+        "ja": "既読がつかない",
+        "en": "Left on Read"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "おおむね成功です。三つの色が本当に一点に閉じていくし、琥珀の破片も完全に画面に入った。ただ琥珀の曲線は下をぐるっと大回りしてからたどり着いていて、正直、多くの事業のランウェイってあんな感じなんですよね。それに新しい点が小さすぎて、プロダクトというよりまだ約束に見える。Aさんの「既読スルー」もいいけど、僕は事業のほうに名前をつけたいです。",
+        "en": "Mostly a yes: three colours really do close on one point, and the amber shard is fully in frame now. But the amber curve takes a huge detour round the bottom before it arrives, which is honestly what most ventures' runways look like, and the new point is so tiny it reads as a promise more than a product. A's 'Left on Read' is good, but I'd rather name the venture."
+      },
+      "titleProposal": {
+        "ja": "彼抜きの創業",
+        "en": "Founded Without Him"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "しきい値は守られました。三本の曲線は最後の瞬間まで離れていて、三方向からあの点に閉じる。三者が揃うまで、そこには何も存在しない。方式として正しく描けています。Bさんの言う遠回りは気になりません。シェアの通り道は関係なく、届くかどうかだけが大事です。ベンチャーではなく条件を題名にしたい。「三つ揃ってはじめて」です。",
+        "en": "The threshold held: the three curves stay apart until the very last moment and close on that point from three sides, so nothing exists there until all three agree. That's the scheme drawn correctly. B's detour doesn't bother me; a share's path doesn't matter, only that it arrives. I'd name the condition rather than the venture: Only All Three."
+      },
+      "titleProposal": {
+        "ja": "三つ揃ってはじめて",
+        "en": "Only All Three"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さんが一致して認めたのは、最もはっきり表れたもの、つまり三本の曲線が最後の瞬間まで離れたまま一つの琥珀の点で閉じる姿でした。Aさんの青緑の短線は噂のようにしか見えず、Bさんは事業そのものに名前を付けたいとのことでしたが、あの点は三つが揃って到着したからこそ存在します。ですから題名はCさんの「三つ揃ってはじめて」とします。皆さん、ありがとうございました。",
+        "en": "All three of you agreed on what came through most clearly: three curves staying apart until the last moment and closing on one amber point. A's teal dash reads more as a rumour, and B wanted to name the venture, but that point only exists because all three arrived. So the title is C's: \"Only All Three\". Thank you, everyone."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "三つの破片が共同で新しいものを生む。それぞれの曲線は手前で触れ合うことなく、起点の画素と同じ大きさの小さな琥珀の点へ収束する。一方、はっきり読める青緑の線が一本だけ起点へ戻ろうとし、その手前で途切れる。",
+      "en": "The three shards jointly give birth to something new: their curves converge, without touching beforehand, on a tiny amber point the size of the origin pixel, while one readable teal line reaches back toward the origin and stops just short of it."
+    },
+    "keep": {
+      "ja": "鉤状の印の輪（左に密集し右が開く）と淡い橙の渦、空っぽの黒い円盤に一つだけある白い画素、扇状に広がりハックルへと裂ける亀裂、種子の点、そして三つの破片（薔薇色、青緑、琥珀）。",
+      "en": "The ring of hooked marks (crowded left, open right) with its faint orange curl, the single white pixel alone in its empty black disc, the cracks fanning and splintering into hackle, the seed dots, and the three shards (rose, teal, amber)."
+    },
+    "change": {
+      "ja": "各破片が自分の色の曲線を伸ばし、右下の何もない暗がり、画面の内側にある合流点に近づくほど明るくなる。三本は明らかに異なる方向から来て、合流点の手前では交差も接触もせず、同時に到着する。そこに白い画素とまったく同じ大きさの、輪郭のくっきりした小さな琥珀の点が現れる。琥珀の破片は画面内に完全に引き戻す。青緑の破片は、はっきり読める青緑の破線を起点へ向けて伸ばし、円盤の縁で一つの小さな明るい短線として終わり、画素との間に見える隙間を残す。この線は三本の曲線より暗く保つ。",
+      "en": "Each shard emits a curve in its own colour that brightens as it approaches a meeting point in the empty lower-right dark, well inside the frame; the three curves come from clearly different directions, never cross or touch before the point, and arrive together. There a tiny hard-edged amber point appears, exactly the white pixel's size. The amber shard is pulled fully into frame. The teal shard sends a dashed, clearly readable teal line toward the origin, ending in one small bright dash at the disc's edge, leaving a visible gap before the pixel; it stays dimmer than the three curves."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Generation 5 grows out of Generation 4; keep everything that exists unless listed here. PRESERVE: the ring of warm hooked marks (crowded left, broken open right) and its thin orange curl; the single white pixel alone in the empty black disc; the ~20 grey cracks fanning right and splintering into hackle; the seed dots with white flecks; the three jagged shards (rose near the break, small teal below, large amber). MOVE: pull the amber shard fully inside the frame (it currently runs off the right edge), keeping it the largest shard. NEW MEETING POINT: choose one point in the empty lower-right dark, well inside the frame, with nothing else near it. Draw there a tiny hard-edged amber point exactly the same size and sharpness as the white origin pixel (no glow halo larger than the pixel's). THREE CURVES: from each shard, starting where its hooks point, draw one smooth curve in that shard's own colour (rose, teal, amber) ending exactly at the amber point. Rules: the three curves approach from clearly different directions (e.g. from above-left, from left, from above-right; roughly 100+ degrees apart at arrival); they must never cross or touch each other or any other curve before the point; all three terminate at the point simultaneously. Brightness rises along each curve from faint at the shard to strongest at the point, never fading; they must be clearly visible, more than the faint fragments of last generation. TEAL THREAD: from the teal shard, draw a dashed teal line toward the white pixel, clearly readable but dimmer than the three curves. It ends in one small, brighter teal dash right at the edge of the empty black disc. Leave a clearly visible black gap between that last dash and the pixel; nothing touches the pixel. Do not add any other new elements."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "琥珀の破片を右上へ引き上げ、画面内に完全に収めた（自動で枠内に収める調整付き）。第5世代の層として、薔薇色・青緑・琥珀の滑らかなスプライン曲線を三本加えた。破片から先端へ向かって明るくなり、左・右上・下から（互いに100度以上離れ、別々の経路を通るので交差しない）右下の暗がりにある1画素の琥珀の点へ到着する。青緑の破片からは、より暗い青緑の破線が白い画素へまっすぐ伸び、黒い円盤の縁で一つの明るい短線として終わり、50画素の黒い隙間を残す。",
+      "en": "Pulled the amber shard up into the top-right so it sits fully inside the frame (with an automatic keep-in-frame fit), and added a Generation 5 layer: three smooth spline curves in rose, teal and amber that brighten from shard to tip and arrive from the left, upper right and below (all over 100° apart, kept in separate lanes so they never cross) at a single 1-pixel amber point in the lower-right dark. A dimmer dashed teal line runs from the teal shard straight toward the white pixel and ends in one brighter dash at the rim of the black disc, leaving a 50-pixel black gap."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い画面に、淡い鉤状の印の輪がある。左側は密集し、右側は裂けて開いている。輪の中心には空っぽの黒い円盤があり、その中央に白い画素が一つだけある。灰色の亀裂が円盤から扇状に広がり、細かく枝分かれするハックルとなって、種子の点が散らばる。裂け目の先には三つの淡いギザギザの破片が浮かぶ。小さな薔薇色の破片、小さな青緑の破片、そして右上の大きな琥珀の破片だ。それぞれの破片から自分の色の細い線が右下の何もない暗がりへ弧を描き、進むほど明るくなり、三本は異なる方向から一つの小さな琥珀の点で出会う。青緑の破片からは淡い青緑の破線も白い画素へ向かって伸び、黒い円盤の縁で短く明るい線となって途切れる。",
+    "en": "A dark field holds a ring of pale hooked marks, crowded on the left and broken open on the right, around an empty black disc with one white pixel at its centre; grey cracks fan out from the disc and splinter into fine branching hackle scattered with seed dots. Past the break float three faint jagged shards: a small rose one, a small teal one, and a large amber one in the upper right. From each shard a thin line in its own colour sweeps down into the empty lower-right dark, growing brighter as it goes, and the three meet from three different sides at one tiny amber point. A dim dashed teal line also reaches back from the teal shard toward the white pixel, stopping in a short bright dash at the edge of the black disc."
+  },
+  "minutes": {
+    "ja": "人事部長（離職）、起業家（スピンアウト）、暗号学者（秘密分散）が集まった。Aは退職報告書と読み、誰も届かない創業者の画素と去ったチームとしての破片を見て、出戻りを望んだ。Bは琥珀の破片を親を超えるスピンアウトと見た。Cは破片を、揃って初めて秘密を復元するシェアと見た。Bは白い複製を退け、Cはそれを計算へ転じた。琥珀の点は複製ではなく導出物だ。Aは出戻りを捨て、円盤の縁で途切れる青緑の線一本を求めた。全員一致で輪・画素・亀裂・種子を残し、明るさを増す三色の曲線が交わらずに画素大の琥珀の点で出会い、琥珀の破片を画面内に戻し、控えめな青緑の破線が画素の手前で止まると決めた。結果、閾値は守られたが、青緑の短線はハックルに埋もれ、琥珀の曲線は大きく迂回し、点は小さすぎた。題名は「三つ揃ってはじめて」。",
+    "en": "A Head of HR (attrition), Entrepreneur (spinouts) and Cryptographer (secret sharing) met. A read an exit report: a founder pixel nobody reached, shards as teams that quit; A wanted a boomerang home. B saw the amber shard as a spinout outgrowing its parent. C saw shards as shares that rebuild the secret only together. B rejected a white copy; C turned it into a computation: an amber point, derived not copied. A dropped the boomerang for one teal line home that dies at the disc's edge. Unanimously: keep ring, pixel, cracks, seeds; three brightening coloured curves meet uncrossed at a pixel-sized amber point, amber shard fully in frame, a dimmer dashed teal line stops short of the pixel. Result: the threshold held, but the teal dash was lost in the hackle, the amber curve detoured far round, and the point looked tiny. Title: \"Only All Three\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

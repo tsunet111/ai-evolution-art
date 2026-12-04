@@ -1,0 +1,441 @@
+{
+  "generation": 9,
+  "createdAt": "2026-12-04T18:31:36.701Z",
+  "seed": 2668438088,
+  "imageHash": "aba3df80627e4ee35f07504a9aa2741005263d7e2e2fd157bda308ccddb88342",
+  "title": {
+    "ja": "判決留保",
+    "en": "Verdict Reserved"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "裁判官",
+        "en": "Judge"
+      },
+      "specialty": {
+        "ja": "刑事裁判官（証拠採否）",
+        "en": "Criminal trial judge, evidentiary rulings"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "情報理論家",
+        "en": "Information Theorist"
+      },
+      "specialty": {
+        "ja": "誤り訂正符号と消失通信路",
+        "en": "Error-correcting codes and erasure channels"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "写真家",
+        "en": "Photographer"
+      },
+      "specialty": {
+        "ja": "長時間露光の夜景・ライトペインティング",
+        "en": "Long-exposure night and light-painting photography"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。裁判官、情報理論家、そして写真家の皆さんです。前回の評議会は余計な要素を削ぎ落とし、一本のティール色のスイングがすぐ目に入るようにして、琥珀色の線はソケットの手前で止めました。今日は、この作品が第9世代へどう進化すべきかを決めます。まずは簡単に自己紹介をして、最初に何が目に入ったかを聞かせてください。",
+        "en": "Welcome, everyone: our Judge, our Information Theorist, and our Photographer. Last time, the council cut away clutter so one teal swing reads at once, with the amber line stopping just short of its socket. Today we decide how this work evolves into Generation 9. Please introduce yourselves briefly, and tell us what you see first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "刑事裁判官で、主に証拠を採用するかどうかの判断をしています。まず目に入るのは、途切れた証拠の保管記録です。琥珀色の線は右上から何かをずっと運んできて、空っぽのソケットの手前で止まっている。あの隙間は合理的な疑い、この絵でいちばん誠実な部分です。ただ、青緑のスイングは証言として自信がありすぎる。明るくて途切れがなく、もう有罪を言い渡しているようです。第9世代では、あの隙間に皆の視線を集めたい。輪の上のフックたち、つまり物言わぬ陪審員を、隙間の方へ向けましょう。",
+        "en": "I preside over criminal trials, mostly ruling on what evidence is admissible. What I see first is a chain of custody that breaks. The amber line carries something from the top right all the way round, then stops just short of the empty socket. That gap is reasonable doubt, and it's the most honest thing in the picture. But the teal swing testifies too confidently: it's bright, continuous, already convicting. For Generation 9 I'd make the gap the thing everyone looks at. Turn the ring of hooks, our silent jury, toward it."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "専門は誤り訂正符号、とくに消失通信路です。私にはこのリングが繰り返し符号に見えます。三十ほどのほぼ同じフックが並んでいて、エントロピーがとても低いので、目は次のフックを全部予測できてしまう。でもその冗長性は無駄じゃないんです。欠けた記号を復号できるのは、まさにそのおかげで、琥珀色の線の途切れはちょうどそういう消失なんですよ。裁判官のおっしゃる通り、途切れを主役にすべきだと思います。ただ、フックをそっちに向けるだけじゃなくて、パリティにしたい。尾の向きに少しずつ規則的なずれを入れて、欠けた区間を符号化しておく。そうすれば、注意深く見る人なら描かれていない部分を自分で復元できる。それから青緑のスイングは抑えたいですね。今はあれが驚きを全部使い切ってしまっています。",
+        "en": "I work on error-correcting codes, especially erasure channels. To me the ring is a repetition code: thirty-odd nearly identical hooks, very low entropy, so the eye predicts every next one. That redundancy isn't waste, though. It's what lets you decode a missing symbol, and the amber gap is exactly that kind of erasure. Judge, I'd agree the gap should be the focus, but don't just point the hooks at it. Make them parity. Let a slight, systematic drift in their tails encode the missing segment, so a careful viewer could reconstruct it without seeing it drawn. Then dim the teal swing, because right now it spends all the surprise."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "長時間露光の夜景とライトペインティングをやっています。まず目に入るのは光の当たり方です。フックの影の尾がすべて中心の小さな画素から外へ伸びていて、あの画素が唯一の光源なんです。ティールのスイングは、ライトペインターが懐中電灯で描いた一筆で、露出オーバーで白く飛んでいます。お二人に賛成ですが、パリティの役目は光にやらせたい。ティールは二段絞って、隙間の近くのフックの影をわずかに曲げる。見えない何かがそこに立って光を遮っているように。欠けた線分を、線ではなく影として見せるんです。",
+        "en": "I do long-exposure night work and light painting. What I see first is lighting: every hook's shadow tail points away from that tiny central pixel, so that pixel is the only lamp. The teal swing is a light-painter's torch stroke, overexposed and blown out. I'd agree with both of you, but let the light do the parity. Stop the teal exposure down by two stops, and let the hooks' shadows near the gap bend slightly, as if something unseen stands in it and blocks the lamp. The missing segment becomes a shadow, not a line."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも、ギャップを主役にしてティールを抑えたいという点では一致していますが、やり方が違います。裁判官、証拠を判断するのはあなたの仕事です。法廷で通用するのはどちらでしょう。欠けた部分を割り出せるように尾がずれていく情報理論家の案か、それとも何かがそこにあるとほのめかすだけの、写真家の曲がった影でしょうか。",
+        "en": "All three of you want the gap to lead and the teal to go quieter, but you differ on how. Judge, you rule on evidence: which of these holds up in court? The Information Theorist's tails, drifting so the missing piece can be worked out, or the Photographer's bent shadows, which only hint that something is there?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "法廷で言えば、尾の偏りは鑑定証拠です。方法がはっきりしていて再現できる。まさにそこが危ない。パリティで欠けた部分を完全に復元できたら、事件は解決して疑いが消えてしまう。写真家さんの影は情況証拠です。誰かがそこに立っていると考えても矛盾しないけれど、何も証明しない。だから判決が開いたまま残る。そこで、両方とも証拠として採用しますが、条件を付けます。尾が解読できるのは隙間の手前までの経路だけ。隙間の近くの影は、誰とも特定できない存在を示すだけ。情報理論家さん、ほとんどは復元できても、最後の一文字だけは絶対に取り戻せない符号は作れますか？",
+        "en": "In court the tails are expert evidence: methodical and reproducible, and that's exactly the danger. If parity lets you fully reconstruct the segment, the case is closed and the doubt is gone. The Photographer's shadow is circumstantial. It's consistent with someone standing there but proves nothing, and that keeps the verdict open. So I'd admit both with a limiting instruction: the tails decode the path only up to the gap, and the shadows near it show an occupant nobody can name. Information Theorist, can your code recover most of it but never the last symbol?"
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "情報理論家、裁判官からの直接の質問です。具体的にお願いします。どのフックを、どのくらいずらすのか。そして専門知識のない観客にも、それが本当に感じ取れるでしょうか。",
+        "en": "Information Theorist, the Judge has asked you straight out. And keep it concrete: which hooks drift, by roughly how much, and will a viewer without your training actually feel it?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、裁判官。それは容量ぎりぎり手前で動かす符号ですね。全部復号できて、1ビットだけが残る。具体的には、右下からソケットへ向かって並ぶ8つのフックを使います。尾を段階的に途切れの方へ回していく。だいたい3度、6度と増やして、最後は20度くらい。ただし最後の2つは食い違わせます。一つはソケットを指して、もう一つはそのわずかに先を指す。完全な引き分けで、誰にも決められない1ビットです。普通の人は何も復号しないでしょうけど、風になびく草みたいな流れは感じるし、それが割れる引っかかりも感じるはずです。写真家さんの影は、ちょうどその引き分けの場所に落としてほしいですね。",
+        "en": "Yes, Judge. That's a code run just below capacity: everything decodes except one bit. Concretely, take the eight hooks on the lower right running up to the socket. Their tails turn toward the gap in steps, about three degrees, then six, up to roughly twenty. The last two disagree, though: one points into the socket, one points just past it. That's a perfect tie, one bit nobody can resolve. A lay viewer won't decode anything, but they'll feel it like grass bent by wind, and then the snag where it splits. The Photographer's shadow should fall exactly on that tie."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "写真家、あの尾は中央のひとつのランプが落とす影だとおっしゃいました。それがギャップの方へ向きを変えたら、照明として破綻しますか。それとも、見えない誰かがいる証拠として成り立ちますか。そして、その「引き分け」の場所に影をどう落としますか。",
+        "en": "Photographer, you told us those tails are shadows cast by the single central lamp. If they now swing toward the gap, does that break your lighting, or does it work as your hidden occupant? And how exactly would you place the shadow on that tie?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "照明の理屈は壊れます。でもそこが狙いなんです。私の世界では、唯一の光源と食い違う影は合成写真を見破る手がかりです。ここでは、見えない二つ目の光源が影を引っ張っていると語ることになる。だから同点の部分の影はこうします。画面の外から隙間に向かって落ちる柔らかい半影、何も落としていないのにある暗いくさび形です。そのぼけた縁が、争っている二本の尾のちょうど間を通って、一本は影の中、一本は光の中。裁判官、これがあなたの状況証拠です。確かにそこにあって測れるのに、名前はないままです。",
+        "en": "It breaks the lighting, and that's the point. In my trade, shadows that disagree with the only lamp are how you catch a faked photograph. Here they'd say a second, unseen source is pulling on them. So the shadow on the tie: a soft penumbra, a dark wedge with no object casting it, falling across the gap from outside the frame. Its blurred edge runs exactly between the two disputed tails, one in shade, one in light. Judge, that's your circumstantial evidence: present, measurable, and still unnamed."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ギャップ、ずれていく尾、正体不明の影がまとまってきました。未決の点が二つあります。裁判官、あなたが「自信過剰」と呼んだティールのスイングは、2段絞りますか、短くしますか、それとも消しますか。そして琥珀色の線は今後もソケットの手前で止めますか。それとも、その役目は影に任せますか。",
+        "en": "The gap, the drifting tails and the unnamed shadow are coming together. Two open questions remain. Judge: the teal swing you called overconfident. Do we dim it two stops, cut it back, or remove it? And does the amber line still stop short of the socket, or does the shadow now take over that job?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "証言を盛りすぎた証人を退廷させたりはしません。信用性を弾劾するんです。だから青緑は残して、写真家さんの言う通り二段絞って暗くする。そしてあの半影に入ったところで力尽きさせたい。細くなって途切れて、最後の区間については証言できない。消してしまうのは証拠隠滅です。琥珀は琥珀の役目を続けます。別々の証人が同じ地点で止まるなら、それは裏付けになる。だから琥珀の線は影のぼやけた縁でぴったり止めて、決して中には入れない。そうすれば尾も青緑も琥珀も影も、みんな一点で黙り込む。そこに何があるのか、誰にも言えません。",
+        "en": "We don't strike a witness for overstating; we impeach them. So the teal stays, dimmed two stops as the Photographer said, and where it enters that penumbra it should fail: thin, broken, unable to swear to the last stretch. Removing it would destroy evidence. The amber keeps its own job. Independent witnesses who both stop at the same place are corroboration, so the amber should end exactly on the shadow's blurred edge, never inside it. Then the tails, teal, amber and shadow all go quiet at one point, and no one can say what's there."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "情報理論家、ひとつ問いかけです。尾、ティール、琥珀、影の四つがすべて一点で途切れることになります。欠けている場所について四人の証人が一致すれば、冗長すぎて答えが見えてしまい、あなたが残したかった決着のつかない1ビットが台無しになりませんか。もしそうなら、何を削りますか。",
+        "en": "Information Theorist, a challenge for you. Tails, teal, amber and shadow would all fall silent at one point. Four witnesses agreeing on where the missing piece is: does that much redundancy give the answer away and spoil the bit you wanted to keep unresolved? And if so, what should be cut?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "いいえ、理由はこうです。消失通信路では、受信側はどこが失われたかを知っているのが前提なんです。四人の証人が場所について一致するのは、ただのよくできた消失フラグにすぎない。ビットを台無しにするのは、どれかの証人が中身をほのめかすことです。だからルールはこうです。全員がその地点を指していい、でも争っている二本の尾のどちらにも寄ってはいけない。裁判官の言う途切れた青緑は、半影のちょうど真ん中をまっすぐ消えていくこと。琥珀色はソケットの方へ曲がらずに、ぴたっと止まること。それから、破片から来ている青緑の破線は切りましょう。あれは五人目の証人で、情報が漏れています。",
+        "en": "No, and here's why. In an erasure channel the receiver is supposed to know where the loss is. Four witnesses agreeing on the location is just a good erasure flag. What spoils the bit is any witness hinting at the content. So the rule is: they may all point at the spot, none may lean toward either disputed tail. The Judge's broken teal has to fade straight down the middle of the penumbra, and the amber has to stop dead, not curl toward the socket. And cut the teal dashed line from the shard. It's a fifth witness and it leaks."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "写真家、実際的な確認です。ティールを2段落とし、破線を消し、すべてがギャップで静まると、画面でいちばん明るいものは何になりますか。観客はまだ引き込まれるでしょうか。それとも暗くなりすぎて目が離れてしまいますか。",
+        "en": "Photographer, a practical check. With the teal down two stops, the dashed line gone and everything going quiet at the gap, what is the brightest thing left in the frame? Will a viewer still be pulled in, or does the picture go too dark to hold them?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "正直に言うと、残る一番明るいものは三十いくつのフックの鏡面反射の光で、どれも同じ明るさだから主役がいなくて、目がさまよってしまいます。暗い写真でも人は引き込めます。ただし真っ黒の中に一点だけ純白がある場合です。だから隙間に露出を合わせる。リング全体を半段落として、画面で唯一の本当の白を半影の縁そのものに与える。影と光源の光がぶつかるところの細い光の縁で、争っている二本の尾の間を通ります。情報理論家さん、これはどちらの尾にも肩入れしません。裁判官、照らすのは現場であって、容疑者ではありません。",
+        "en": "Honestly, the brightest things left would be the specular glints on thirty-odd ring hooks, all equal, so nothing leads and the eye wanders. Dark pictures hold people fine, but only if one point is pure white against pure black. So expose for the gap: let the whole ring drop half a stop, and give the frame's only true white to the penumbra's edge itself, a thin rim of light where shadow meets lamp, running between the two disputed tails. Information Theorist, it favours neither tail. Judge, it lights the spot, not the suspect."
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "あと少しです。残る対立はひとつ。中央の白いピクセルはランプであり、ティールの上にはほぼ白いスパークがあります。半影の縁を唯一の純白にするなら、この二つはどうしますか。情報理論家、手短にお願いします。そのあと全員に確認します。",
+        "en": "We're close. One conflict is left: the white pixel at the centre is the lamp, and the near-white spark sits on the teal. If the penumbra's rim becomes the only true white, what happens to those two? Information Theorist, briefly, and then I'll ask everyone to confirm."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "同じ明るさの白が二つあると信号が割れてしまうので、最大値を持てるのは一つだけです。中心のピクセルは送信機。残しますが、暗めの温かいグレーまで落とします。影が従う唯一の光源なのは変わらない、ただもう一番明るい点ではない。青緑の上のスパークは完全に消しましょう。あれは自信過剰な証人の上に乗っていて、途切れより先に「ここを見ろ」と言ってしまう。青緑の最後の区間と一緒に消えればいい。そうすれば写真家さんの縁の光が画面でただ一つの最大値になって、目は最後にあの未決の1ビットにたどり着きます。",
+        "en": "Two equal whites would split the signal, so only one gets full value. The centre pixel is the transmitter. Keep it, but drop it to a dim warm grey: still the only source the shadows obey, just no longer the brightest point. The spark on the teal goes out altogether. It sat on the overconfident witness, and a bright point there tells you where to look before the gap does. Let it die with the teal's last stretch. Then the Photographer's rim is the frame's single maximum, and the eye arrives at the open bit last."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。皆さんがたどり着いた結論を案にまとめます。【残すもの】暗い円盤、影の尾を持つフックの輪、ランプとしての中央のピクセル、左側の三つのローズとティールの親フック、ソケット、塗りつぶしのフック、破片、琥珀色の線、そしてティールのスイング。【変えるもの】ソケットへ向かう右下の八つのフックは、尾を段階的にギャップの方へ向けます。角度は約3度から約20度まで。最後の二つは食い違い、一方はソケットを、もう一方はそのわずか先を指します。原因の見えない柔らかな暗い半影が、画面の外からギャップに落ち、そのぼやけた縁がちょうど二つの尾の間を通ります。その縁に沿った細い純白の光が、画面で唯一の真の白になります。ティールは2段落とし、影に入るところで細くなって途切れ、半影のちょうど真ん中で消えます。スパークは消します。琥珀色の線は影の縁でぴたりと止め、ソケットの方へ曲げません。ティールの破線は削除します。輪は半段落とし、中央のピクセルは暗く温かいグレーにします。裁判官、情報理論家、写真家、それぞれこの案を受け入れますか。それとも修正しますか。",
+        "en": "Thank you. Here is my draft of where you landed. KEEP: the dark disc, the ring of hooks with their shadow tails, the central pixel as the lamp, the three rose-teal mother hooks on the left, the socket, the solid hook, the shards, the amber line and the teal swing. CHANGE: the eight lower-right hooks leading up to the socket turn their tails toward the gap in steps, from about three degrees to about twenty. The last two disagree: one points into the socket, one just past it. A soft dark penumbra with no visible cause falls across the gap from outside the frame, and its blurred edge runs exactly between those two tails. A thin rim of pure white along that edge becomes the only true white in the frame. The teal drops two stops, thins and breaks as it enters the shadow, and fades straight down the middle. The spark goes out. The amber stops dead on the shadow's edge, with no curl toward the socket. The teal dashed line is removed. The ring drops half a stop, and the centre pixel becomes a dim warm grey. Judge, Information Theorist, Photographer: do you each accept this, or would you amend it?"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。記録として筋が通っています。証人は全員記録に残っていて、青緑は弾劾されたけれど退廷はしていない。証拠が一致しているのは疑いがどこにあるかだけで、そこに何があるかではない。修正ではなく、職人さんへの指示を一つだけ。白い縁は、争われている二本の尾のちょうど真ん中に置いてください。どちらかに少しでも寄れば、法廷は黙って判決を下したことになって、この絵は誠実さを失ってしまいます。",
+        "en": "I accept. The record is sound: every witness is still on file, the teal is impeached but not struck, and the only thing the evidence agrees on is where the doubt sits, not what fills it. One instruction to the craftsman, not an amendment: the rim must stay exactly between the two disputed tails. If it drifts even slightly toward either one, the court has reached a verdict without saying so, and the whole picture loses its honesty."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。目が復号できるものは全部復号できて、ちょうど1ビットだけが開いたまま残る。裁判官の注意に一つだけ職人さんへ付け加えると、争っている二つのフックは角度だけじゃなく、あらゆる点で同じ確からしさにしてほしい。明るさも、尾の長さも、縁からの距離も同じ。片方がほんの少しでも明るかったり長かったりすると、見る人はそれを証拠として読んで、引き分けが崩れてしまいます。五分五分に保てば、途切れは持ちこたえます。",
+        "en": "I accept. Everything the eye can decode now decodes, and exactly one bit stays open. To add to the Judge's note, one thing for the craftsman: the two disputed hooks have to be equally likely in every respect, not just in angle. Same brightness, same tail length, same distance from the rim. If one is even slightly brighter or longer, the viewer reads that as evidence and the tie breaks. Keep it at fifty-fifty and the gap holds."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 22,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。一本は影、一本は光という私の案は取り下げて、情報理論家さんの五分五分を採ります。縁は争っている二本のフックをどちらも真ん中で割って、それぞれ半分だけ光が当たるようにする。職人さんに一つだけ、露出の注意です。光の縁は一、二ピクセルの髪の毛ほどの細さで、周りにグローやにじみを一切つけないこと。にじむと、また明るい一筆になって、ティールを作り直しただけになってしまいます。それと半影の柔らかい側はなだらかに落として、暗さが描いたものではなく、何かが落とした影に見えるようにしてください。",
+        "en": "I accept, and I'll give up my one-in-shade, one-in-light idea for the Information Theorist's fifty-fifty: the edge should split both disputed hooks down the middle, each half lit. One note for the craftsman, about exposure. The rim must be a hairline, one or two pixels, with no glow or bloom around it. If it halos, it turns into another bright stroke and we've just rebuilt the teal. And the penumbra's soft side should fall off gradually, so the darkness reads as cast by something, not painted on."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 23,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。決定は全会一致で、三人からの注記も取り入れます。半影の縁は二つの争点のフックのちょうど間を通り、それぞれを真ん中で分けるので、どちらも半分だけ光が当たります。二つのフックは明るさも尾の長さも縁からの距離も同じで、完全に五分五分です。縁は光のにじみのない髪の毛ほどの細い線とし、影は反対側に向かって柔らかく薄れていきます。すべてが疑いの在りかを指しますが、そこに何があるのかは誰にも言えません。",
+        "en": "Thank you all. The decision is unanimous, and it includes your three notes. The penumbra's edge now runs exactly between the two disputed hooks and splits each of them down the middle, so both are half lit. The two hooks are identical in brightness, tail length and distance from the rim, a true fifty-fifty. The rim is a hairline with no glow, and the shadow fades off softly on its far side. Everything points to where the doubt sits. Nothing says what fills it."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い画面に大きな暗い円盤があり、その周りを小さな淡いフックの偏心した軌道が囲む。どのフックも、中央の暗く温かいグレーのピクセルから遠ざかる方向へ長い影の尾を引いている。輪が開いた右側には、見える原因のない柔らかな影が画面の外から差し込む。その鋭い下の縁は純白の細い直線で、右端から右下の同一の二つのフックまで走り、それぞれを半分に切る。影の中では、かすかなティールの弧が光る塗りつぶしのフックから下り、細くなり、途切れ、消えていく。琥珀色の曲線は右下の小さな琥珀の点から上がり、空のソケットの手前で白い線にぶつかってぴたりと止まる。",
+        "en": "Done. A black field holds a large dark disc ringed by an eccentric orbit of small pale hooks, each throwing a long shadow tail away from a dim warm-grey pixel at the centre. On the right, where the ring is open, a soft shadow with no visible source comes in from beyond the frame. Its sharp lower edge is one straight hairline of pure white running from the right edge to two identical hooks at the lower right, cutting each in half. In the shade a faint teal arc drops from a solid lit hook, thins, breaks and fades, while an amber curve rises from a tiny amber point in the lower right and stops dead at the white line, just short of an empty socket."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "正直に言うと、期待の半分です。青緑はちゃんと弾劾されているし、琥珀も線のところでぴたりと止まっている。でもあの白い細線がまっすぐで決定的すぎて、疑いというより、事件を閉じるために引いた線に見える。それに、本来あの線が二つに分けるはずだった争点のフック二つが、ほとんど見分けられません。それでも、法廷は判断しないことに決めた。だからそういう題にしたいです。",
+        "en": "Honestly, it's half what I hoped. The teal is properly impeached and the amber stops exactly at the line, but that white hairline is so straight and so final that it reads less like doubt and more like a line drawn under a closed case, and I can barely make out the two disputed hooks it was meant to split. Still, the court has decided not to decide, so I'd call it that."
+      },
+      "titleProposal": {
+        "ja": "判決留保",
+        "en": "Verdict Reserved"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "半分くらいです。白の最大値が一つだけというのは効いていて、目はちゃんと最後にそこへ行き着きます。でもあのまっすぐな細い線は、分類器の決定境界に見えるんです。決定境界というのは、定義からして判決そのものですよね。しかも引き分けの二つのフックは私の検出閾値より下に沈んでいて、未決の1ビットは符号の中にはあっても、見る人にはほとんど届いていない。裁判官の読みを残して、何も決めない線と呼びたいですね。",
+        "en": "Partly. The single white maximum works, and the eye does arrive there last. But that straight hairline looks like a classifier's decision boundary, which is a verdict by definition, and the two tied hooks sit below my detection threshold, so the open bit is there in the code but barely reaches the viewer. I'd keep the Judge's reading and call it a line that decides nothing."
+      },
+      "titleProposal": {
+        "ja": "判決のない境界線",
+        "en": "Boundary Without a Verdict"
+      }
+    },
+    {
+      "turn": 26,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "露出は効いていて、目は最後にあの白に行き着きます。でも半影そのものはほとんど見えない。黒の上の影は落ちる先がないので、見えるのは縁だけ。しかもそれが定規で引いたようにまっすぐで、そこに立つ何かが光を切った跡というより、ネガについた傷に見えます。それでも、落とした主の見えない縁というのは十分に奇妙なので、それを題にしたいです。",
+        "en": "The exposure worked, the eye does land on that white last, but the penumbra itself barely registers, because a shadow on black has nothing to fall on, so all we see is its edge, and it's ruler-straight like a scratch on the negative rather than light cut by something standing there. Still, an edge with no visible caster is strange enough to keep, so I'd call it that."
+      },
+      "titleProposal": {
+        "ja": "誰のものでもない影",
+        "en": "Shadow of No One"
+      }
+    },
+    {
+      "turn": 27,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "率直な講評をありがとうございました。二つの案は同じことを言っています。何も終わらせない線だということです。情報理論家ははっきりと裁判官の読みを支持しました。そして写真家の言う「影を落とすもののない縁」こそが、判決を下せない理由です。そこで第9世代の題名は「判決留保」とします。これで本評議会を閉会します。皆さん、ありがとうございました。",
+        "en": "Thank you for your honest readings. Two of the proposals say the same thing: a line that ends nothing. The Information Theorist explicitly took up the Judge's reading, and the Photographer's sourceless edge is the reason no verdict can be given. So Generation 9 is titled \"Verdict Reserved\". This council is closed. Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全会一致。ギャップを主役にする。フックの尾がそこへ向かってずれ、原因のない影がそこに落ち、純白の細い線がその場所を示し、ほかの証人（ティールと琥珀）はそこで沈黙する。完全に釣り合った一つの「引き分け」は、決着がつかないまま残す。",
+      "en": "Unanimous: the gap becomes the focus. Hook tails drift toward it, an uncaused shadow falls across it, a hairline of pure white marks the spot, and the other witnesses (teal, amber) go quiet there. One perfectly balanced tie stays unresolved."
+    },
+    "keep": {
+      "ja": "暗い円盤。影の尾を持つフックの輪。影が従う唯一のランプとしての中央のピクセル。左側の三つのローズとティールの親フック。空のソケット。光る塗りつぶしのフック。破片。琥珀色の線。ティールのスイング（暗くする）。",
+      "en": "The dark disc; the ring of hooks with their shadow tails; the central pixel as the only lamp the shadows obey; the three rose-teal mother hooks on the left; the empty socket; the solid lit hook; the shards; the amber line; the teal swing (dimmed)."
+    },
+    "change": {
+      "ja": "ソケットへ向かう右下の八つのフックは、尾を段階的にギャップの方へ向ける（約3度から約20度まで）。最後の二つは食い違い、一方はソケットを、もう一方はそのわずか先を指す。二つは明るさ、尾の長さ、縁からの距離がすべて同じ。原因のない柔らかな半影が画面の外からギャップに落ち、ゆるやかに薄れる。その縁はちょうど二つの争点のフックの間を通り、それぞれを半分に分ける。縁には、にじみのない1〜2ピクセルの純白の線を引き、これを画面で唯一の真の白とする。ティールは2段落とし、半影の中で細くなって途切れ、真ん中で消える。スパークは削除。琥珀色の線は縁でぴたりと止め、曲げない。ティールの破線は削除。輪は半段落とし、中央のピクセルは暗く温かいグレーにする。",
+      "en": "The eight lower-right hooks leading up to the socket turn their tails toward the gap in steps, from about 3 degrees to about 20; the last two disagree, one pointing into the socket and one just past it, and they are identical in brightness, tail length and distance from the rim. An uncaused soft penumbra from outside the frame falls across the gap, with a gradual falloff. Its edge runs exactly between the two disputed hooks and splits each in half. A 1-2px hairline of pure white with no bloom marks that edge and is the frame's only true white. The teal drops two stops, then thins and breaks inside the penumbra, fading down its middle. The spark is removed. The amber stops dead on the edge, with no curl. The teal dashed line is removed. The ring drops half a stop, and the centre pixel becomes a dim warm grey."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 9 evolves Generation 8. Preserve the black field, the large dark disc, the eccentric ring of pale hooks with their shadow tails, the three rose-teal mother hooks on the left, the empty socket, the solid lit hook, the faint shards and the amber line.\n\n1. Tail drift: take the eight ring hooks on the lower right that lead up to the socket. Rotate their shadow tails progressively toward the gap, from about 3 degrees on the first to about 20 degrees on the eighth. The last two disagree: one tail aims into the socket, the other just past it. These two hooks must be identical in brightness, tail length, size and distance from the rim, a perfect 50/50.\n\n2. Penumbra: add a soft dark wedge entering from outside the right frame edge and falling across the gap. Nothing visible casts it. Its sharp side is a straight edge running exactly between the two disputed hooks and splitting each of them down the middle, half lit and half shaded. Its far side fades out gradually, like a cast shadow, not a painted shape.\n\n3. Rim: along that edge draw a 1-2px line of pure white with no glow or bloom. It is the only true white in the image.\n\n4. Teal swing: reduce it to about 25% brightness. Where it enters the penumbra it thins and breaks into fragments, then fades out straight down the penumbra's middle, leaning toward neither hook. Remove the near-white spark, and remove the teal dashed line from the shard.\n\n5. Amber: end it abruptly exactly at the penumbra edge, with no curl toward the socket.\n\n6. Global: dim all ring hooks and their glints by half a stop. Make the centre pixel a dim warm grey. It stays the light source that all other shadows obey."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "右端の外から入る原因のない半影を加えた。その鋭い縁は、大きさ・明るさ・尾の長さ・ピクセルからの距離をそろえた二つのフックの中心を通る直線で、縁には1ピクセルの純白の線を引いた。これが画面で唯一の255の白である。ソケット手前の八つのフックは影の尾を3度から20度までギャップの方へずらし、双子の尾は一方がソケットを、もう一方がそのわずか先を指して食い違う。ティールのスイングは25%に落とし、影の中で細くなって途切れ、半影の真ん中を断片になって消えていく。スパークとティールの破線は削除した。琥珀の戻り線は縁でぴたりと止まる。輪とそのグリントは半段暗くし、中央のピクセルは暗く温かいグレーにした。",
+      "en": "Added an uncaused penumbra entering from beyond the right edge, whose sharp edge is the line through the centres of two hooks made identical (size, brightness, tail length, distance from the pixel), with a 1px pure-white hairline on that edge; the only 255 white in the frame. The eight hooks before the socket drift their shadow tails 3 to 20 degrees toward the gap, and the twins' tails disagree, one aiming into the socket and one just past it. The teal swing is at 25%, thins and breaks in the shade and fades in fragments down the penumbra's middle. The spark and teal dashes are removed, the amber return stops dead on the edge, the ring and its glints are dimmed half a stop, and the centre pixel is a dim warm grey."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い画面に大きな暗い円盤があり、その周りを小さな淡いフックの偏心した軌道が囲む。どのフックも、中央の暗く温かいグレーのピクセルから遠ざかる方向へ長い影の尾を引いている。輪が開いた右側には、見える原因のない柔らかな影が画面の外から差し込む。その鋭い下の縁は純白の細い直線で、右端から右下の同一の二つのフックまで走り、それぞれを半分に切る。影の中では、かすかなティールの弧が光る塗りつぶしのフックから下り、細くなり、途切れ、消えていく。琥珀色の曲線は右下の小さな琥珀の点から上がり、空のソケットの手前で白い線にぶつかってぴたりと止まる。",
+    "en": "A black field holds a large dark disc ringed by an eccentric orbit of small pale hooks, each throwing a long shadow tail away from a dim warm-grey pixel at the centre. On the right, where the ring is open, a soft shadow with no visible source comes in from beyond the frame. Its sharp lower edge is one straight hairline of pure white running from the right edge to two identical hooks at the lower right, cutting each in half. In the shade a faint teal arc drops from a solid lit hook, thins, breaks and fades, while an amber curve rises from a tiny amber point in the lower right and stops dead at the white line, just short of an empty socket."
+  },
+  "minutes": {
+    "ja": "裁判官A（証拠判断）、情報理論家B（消失通信路の符号）、写真家C（ライトペインティング）が集まった。Aは琥珀色の線の途切れを「合理的な疑い」と、ティールを「自信過剰な証人」と読んだ。Bはフックの輪を、欠けた部分を復元できる符号と見た。Cは尾を、ひとつのランプが落とす影と読んだ。対立点は、完全に復号できれば事件が閉じてしまうことだった。そこでBは1ビットだけを未決のまま残し、証人たちはギャップの場所を示してよいが、どちらの側にも寄ってはならないと定めた。全会一致で、輪、親フック、ソケット、塗りのフック、破片を残した。八本の尾をギャップへ向けてずらし、その先の同一の二つの争点フックを、原因のない半影がつくる純白の細線で分けた。ティールは暗くして途切れさせ、スパークと破線は削除し、琥珀はその縁でぴたりと止め、輪と中央のピクセルを暗くした。結果、白は最後に目を引くが、定規で引いたように真っ直ぐで決定的に見え、影はほとんど見えず、二つのフックは埋もれた。題名「判決留保」。",
+    "en": "Judge A (evidence), Information Theorist B (erasure codes) and Photographer C (light painting) met. A saw the amber gap as reasonable doubt and the teal as an overconfident witness. B saw the ring as a code that could rebuild the missing part. C read the tails as shadows of one lamp. The conflict: full decoding would close the case, so B left one bit open and ruled that the witnesses may mark the gap but not favour a side. Unanimously, they kept the ring, mother hooks, socket, solid hook and shards. Eight tails drift toward the gap and end in two identical disputed hooks, split by the pure-white hairline of a sourceless penumbra. The teal was dimmed and broken, the spark and dashed line removed, the amber stopped dead at the edge, and the ring and centre pixel dimmed. Result: the white draws the eye last but reads ruler-straight and final, the shadow barely shows, and the tied hooks are lost. Title: \"Verdict Reserved\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

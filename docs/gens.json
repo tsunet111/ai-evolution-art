@@ -202,8 +202,32 @@
       "createdAt": "2026-12-04T12:27:05.042Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DghtB3EGvx2/"
+    },
+    {
+      "n": 9,
+      "title": {
+        "ja": "判決留保",
+        "en": "Verdict Reserved"
+      },
+      "experts": [
+        {
+          "ja": "裁判官",
+          "en": "Judge"
+        },
+        {
+          "ja": "情報理論家",
+          "en": "Information Theorist"
+        },
+        {
+          "ja": "写真家",
+          "en": "Photographer"
+        }
+      ],
+      "createdAt": "2026-12-04T18:31:36.701Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 8,
-  "updatedAt": "2026-12-04T12:28:05.572Z"
+  "latest": 9,
+  "updatedAt": "2026-12-04T18:31:36.702Z"
 }

@@ -178,8 +178,32 @@
       "createdAt": "2026-12-04T06:35:07.287Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DghE0B6mmB6/"
+    },
+    {
+      "n": 8,
+      "title": {
+        "ja": "開いたままのスイング",
+        "en": "The Swing Left Open"
+      },
+      "experts": [
+        {
+          "ja": "計算機科学者",
+          "en": "Computer Scientist"
+        },
+        {
+          "ja": "マーケター",
+          "en": "Marketer"
+        },
+        {
+          "ja": "林業家",
+          "en": "Forester"
+        }
+      ],
+      "createdAt": "2026-12-04T12:27:05.042Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 7,
-  "updatedAt": "2026-12-04T06:36:40.299Z"
+  "latest": 8,
+  "updatedAt": "2026-12-04T12:27:05.043Z"
 }

@@ -154,8 +154,32 @@
       "createdAt": "2026-12-04T00:28:19.780Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 7,
+      "title": {
+        "ja": "近点で結ばれる手首",
+        "en": "Wrists Locked at Pericentre"
+      },
+      "experts": [
+        {
+          "ja": "サーカス曲芸師",
+          "en": "Circus Acrobat"
+        },
+        {
+          "ja": "会計士",
+          "en": "Accountant"
+        },
+        {
+          "ja": "天文学者",
+          "en": "Astronomer"
+        }
+      ],
+      "createdAt": "2026-12-04T06:35:07.287Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 6,
-  "updatedAt": "2026-12-04T00:28:19.781Z"
+  "latest": 7,
+  "updatedAt": "2026-12-04T06:35:07.288Z"
 }

@@ -226,8 +226,32 @@
       "createdAt": "2026-12-04T18:31:36.701Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 10,
+      "title": {
+        "ja": "幽霊の国境、潜伏",
+        "en": "Ghost Border, Latency"
+      },
+      "experts": [
+        {
+          "ja": "地図製作者",
+          "en": "Cartographer"
+        },
+        {
+          "ja": "林業家",
+          "en": "Forester"
+        },
+        {
+          "ja": "免疫学者",
+          "en": "Immunologist"
+        }
+      ],
+      "createdAt": "2026-12-05T00:36:02.032Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 9,
-  "updatedAt": "2026-12-04T18:31:36.702Z"
+  "latest": 10,
+  "updatedAt": "2026-12-05T00:36:02.034Z"
 }

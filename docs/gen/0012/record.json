@@ -1,0 +1,437 @@
+{
+  "generation": 12,
+  "createdAt": "2026-12-05T12:35:05.215Z",
+  "seed": 3437221081,
+  "imageHash": "76642a96ec3526129364ae6ce9f3e4fcfdaf64b2731a56fe6f76e68aa1083054",
+  "title": {
+    "ja": "二人が寄りかかる一点",
+    "en": "The Point They Lean On"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "分子生物学者",
+        "en": "Molecular Biologist"
+      },
+      "specialty": {
+        "ja": "1分子蛍光イメージングとFRET",
+        "en": "Single-molecule fluorescence and FRET"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "振付家",
+        "en": "Choreographer"
+      },
+      "specialty": {
+        "ja": "コンタクト・インプロヴィゼーションとデュエット",
+        "en": "Contact improvisation and duet partnering"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "テキスタイル作家",
+        "en": "Textile Artist"
+      },
+      "specialty": {
+        "ja": "ボビンレースと糸の張力",
+        "en": "Bobbin lace and thread tension"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。分子生物学者さん、振付家さん、テキスタイル作家さんです。前回の評議会は、右から見えない光を一本斜めに差し込ませ、七つのフックがその光に向かって開き、根に光が当たるようにしました。タイトルは「土の下の最初の光」です。今日は、この作品が第12世代へどう育つかを決めます。まずは一人ずつ、簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Molecular Biologist, our Choreographer, and our Textile Artist. Last time, the council sent one invisible raking beam from the right, so seven hooks leaned open toward it and the roots caught the light, and they titled it \"First Light Under the Soil\". Today we decide how it grows into Generation 12. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は分子が一つずつ光る瞬間を観察しています。針の輪の中にいる二つの同じフックは、複製直後の姉妹染色分体に見えますね。青緑と琥珀の糸は二種類の蛍光プローブで、標的のほんの数ナノメートル手前で止まっている。まだ何も結合していないから、信号がないんです。両方の糸を実際に双子まで届かせたい。青緑と琥珀が近づいたところでエネルギーが移り、その接点一か所だけに、三つ目の色、鋭い赤が閃くべきです。",
+        "en": "I image single molecules lighting up. To me those two identical twins inside the needle rings look like sister chromatids just after replication, and the teal and amber threads are two fluorescent probes that stop a few nanometres short of their target. Nothing has bound yet, so there is no signal. I'd let both threads actually reach the twins. Where teal and amber come close, energy transfers between them and a third colour, a sharp red, should flash at that one contact point and nowhere else."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私はコンタクト・インプロヴィゼーションでデュエットを作っています。二つの身体が、転がっていく一点の接触を通して体重を分け合う踊りです。この輪は、全員が同じステップで同じ傾きをとる群舞、ユニゾンに見えます。双子はまだ始まっていないデュエットですね。同じポーズで立っていて、触れ合っていない。Aさんの「接触点はひとつだけ」という案は好きです。でも私の仕事では、接触は閃光じゃなくて体重なんです。双子を互いに寄りかからせてフックどうしを触れさせ、その赤い点を、二人が支え合う場所にしたいです。",
+        "en": "I make duets built on contact improvisation, where two bodies share weight through one rolling point of contact. The ring reads to me as a corps in unison, every hook doing the same step and the same lean. The twins are a duet that hasn't started. They stand in identical poses, not touching. A, I like your single contact point, but in my work contact is weight, not a flash. Let the twins lean into each other until their hooks meet, and make the red point the place where they hold each other up."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私はボビンレースを作っています。レースでは、糸はピンに留められて張っているから形を保てるんです。この絵はレースピローに見えます。フックの輪はピンの列です。でも青緑と琥珀の糸はたるんでいて、まだ誰も編んでいないボビンが二つ転がっているだけ。光るだけ、もたれるだけでは形は残りません。レースでは、二本の糸が交差して、撚って、一本のピンに掛かったときに初めて接点が留まるんです。だから青緑と琥珀をピンと張って、双子のあいだで二回交差させて、その交点のピンを赤にしましょう。赤は張力が留まっている場所です。",
+        "en": "I make bobbin lace, where every thread only holds because a pin holds it under tension. I see a lace pillow. The ring of hooks is a row of pins, but the teal and amber threads are slack, two bobbins lying loose that nobody has worked yet. A flash or a lean won't last on its own. In lace a contact holds when two threads cross, twist and go round one pin. So pull teal and amber taut, cross them twice between the twins, and put the red at that pin. The red is where the tension holds."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも双子の間に赤い一点を置きたいという点では一致していますが、それを生むものが違いますね。閃光なのか、支え合う体重なのか、ピンで交差する張った糸なのか。Aさん、Bさんは双子自身が動いて寄りかかり合うことを、Cさんは糸の張力で支えることを求めています。双子が動いても、あなたの赤い信号は成り立ちますか？それとも双子は静止していなければなりませんか？",
+        "en": "All three of you want one red point between the twins, but you disagree on what makes it: a flash, shared weight, or taut threads crossing at a pin. A, B wants the twins themselves to move and lean together, and C wants the threads to hold them under tension. Does your red signal still work if the twins move, or must they stay still?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "動いても大丈夫です。むしろFRETには動きが必要なんです。これは分子の物差しで、信号は距離の6乗で弱まる。だから二つがほとんど触れるまでは真っ暗で、そこで一気に跳ね上がる。私の中ではBさんとCさんの案はつながります。Cさんの張った糸がピンで交差してドナーとアクセプターを近づけ、Bさんの寄りかかりが最後の隙間を埋める。職人さんへの具体的なルールを一つ。その交差点のところで青緑と琥珀は暗くなるべきです。エネルギーが赤に移ったんですから。赤は二本の糸から奪った光なんです。",
+        "en": "They can move. In fact FRET needs movement. It's a molecular ruler: the signal falls with the sixth power of distance, so it's dark until two partners are almost touching, then it jumps. So B and C fit together for me. C's taut threads crossing at the pin bring donor and acceptor close, and B's lean closes the last gap. One concrete rule for the craftsman: right at that crossing, the teal and amber should dim, because their energy has gone into the red. The red is light taken from the two threads."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさんが三つの案を一つの仕組みにまとめてくれました。でも決める前に、Bさん。この二重奏は画面の下の隅で、とても小さいですよね。あなたは輪を「揃って踊る群舞」と呼びました。双子がついに触れ合ったとき、その群舞は反応すべきですか？それとも凍ったままで、出来事はすべてその小さな一点だけで起こるべきでしょうか？",
+        "en": "A has folded all three ideas into one mechanism. Before we accept it, B: this duet is small, low in the corner. You called the ring a corps in unison. Should the corps respond when the twins finally touch, or stay frozen while the whole event happens in one tiny point?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "固まったままではなく、でも一斉にでもないです。群舞が全員そろって反応したら、デュエットの意味がなくなってしまう。カノンで振り付けたいですね。双子にいちばん近いフックが赤い点のほうへ首を向けて、その次はもう少し小さく向く。そのさざ波が輪の途中で消えていきます。向こう側はまだ聞こえていないみたいに、元のユニゾンのまま。Aさん、これはあなたの「暗くなる」ルールとも合います。振り向いたフックはどれも少し暗くして、自分の光を接触点に渡したように見せたいんです。",
+        "en": "Not frozen, but not all at once either. If the whole corps reacts in unison, the duet stops mattering. I'd stage it as a canon. The hooks nearest the twins turn their heads toward the red point, the next ones turn a little less, and the ripple dies out partway round the ring. The far side stays in the old unison, as if it hasn't heard yet. A, that fits your dimming. Each hook that turns should be a little dimmer, as if it gave its light to the contact."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、接点は張力があってこそ持続するとおっしゃいました。糸を張るには両端に留める場所が要ります。ティールと琥珀の糸は、反対側の端をどこに留めますか？それからBさんの波紋では、フックが自分の意思で向きを変えます。あなたのレースの論理では、フックは自ら向くのでしょうか、それとも糸に赤い点へ引っ張られるのでしょうか？",
+        "en": "C, you said a contact only lasts under tension. A taut thread needs anchors at both ends. Where are teal and amber pinned at their far ends? And B's ripple has hooks turning by choice. In your lace logic, would they turn, or be pulled toward the red by the threads?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "青緑はもう輪の右上のフックから出ているので、そこをピンにしましょう。琥珀は右端に垂れているゆるいループをなくして、消えかけた白い線の最後のフックに留めます。そうすれば二本ともピンと張った直線で交点まで降りてきます。それから、レースではピンが自分で動くことはありません。Bさん、カノンはそのまま使います。でも原因は糸です。糸が張ると、近くのフックが内側に引っぱられます。遠いフックほど曲がりは小さくて、反対側はまったく動かない。波は張力がどこまで届いているかを示しているんです。",
+        "en": "Teal already starts at a hook on the upper right of the ring, so pin it there. Amber should lose that loose loop down the right edge and be pinned to the last hook of the dying white line. Then both threads run tight, straight lines down to the crossing. And no, in lace pins don't choose. B, I'll keep your canon, but the threads cause it. When they tighten, they drag the nearest hooks inward. The ones further round bend less, and the far side doesn't move at all. The ripple shows how far the tension reaches."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、Cさんはあなたの群舞から「選択」を取り去りました。フックは自分で顔を向けるのではなく、糸に引きずられるのだと。振付家として、引っ張られる身体と応える身体は同じものですか？それを受け入れられますか？それともカノンが、あなたの求めたものを失ってしまいますか？",
+        "en": "B, C has just taken the choice away from your corps: the hooks don't turn their heads, they are dragged by the threads. For a choreographer, is a body that is pulled the same as a body that responds? Can you accept that, or does the canon lose what you wanted?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "同じではないです。でもコンタクト・インプロは、まさにその境目で踊るものなんです。引っぱられたらまず身をゆだねて、それからついていくことを自分で選ぶ。だからCさんの力学は受け入れます。いちばん近いフックは引きずられて、茎が糸のほうへ曲がる。ただ、張力が届く範囲の外にひとつだけ足させてください。最後に引かれたフックのすぐ先の二、三本が、茎はまっすぐ曲がらないまま、赤い点のほうへ少しだけ傾く。何にも引っぱられていないのに。そこで「引かれる身体」が「耳を澄ます身体」に変わるんです。見る人はそれを感じると思います。",
+        "en": "They aren't the same thing, but contact improvisation lives on the line between them. You give in to a pull, and then you choose to follow it. So I accept C's mechanics. The nearest hooks are dragged, with their stems bent toward the threads. But give me one thing beyond where the tension reaches. Two or three hooks just past the last pulled one tilt slightly toward the red with straight, unbent stems. Nothing is pulling them. That's where a body that's pulled becomes a body that listens, and the viewer will feel it."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づいてきました。Aさん、職人のために具体的に二点お願いします。赤はどのくらいの大きさと明るさですか？針の先ほどの点ですか、それとも部屋の向こうからでも見えるものですか？それと、張力の届かない先で耳を傾けるBさんの二、三本のフック。あなたの物理では、何か信号が届いているのですか、それとも傾きはあえて説明できないままにしますか？",
+        "en": "We're close. A, two concrete points for the craftsman. How big and how bright is the red: a pinpoint, or something a viewer sees from across the room? And B's two or three listening hooks, beyond the pull: in your physics, is there any signal reaching them, or is their tilt unexplained on purpose?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "まず大きさ。顕微鏡で見る1分子は、決してシャープな点にはなりません。光学系で決まるぼやけ方をする。6ピクセルほどの飽和した小さな芯があって、その周りに幅40ピクセルくらいの柔らかい赤いハロー、さらに外側にかすかなリングが一本。小さいけれど画面で一番明るいから、部屋の向こうからでも見える。それからBさんの「聴いている」フックには、ちゃんと信号が届いています。張力は最後に引かれたフックで止まるけど、放たれた光は止まらない。その2、3本には、点に向いた側にかすかな赤い縁取りを入れてください。光のほうへ向いているんです。",
+        "en": "Size first. A single molecule under my microscope is never a sharp dot. It's a blur set by the optics: a tiny saturated core, maybe six pixels, inside a soft red halo about forty pixels wide with one faint ring around it. Small, but the brightest thing in the picture, so you see it from across the room. And B's listeners do get a signal. Tension stops at the last pulled hook, but emitted light doesn't. Give those two or three hooks a faint red rim on the side facing the point. They're turning toward the light."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、決める前に最後の確認です。Aさんは今、Bさんの「耳を傾けるフック」に理由を与えました。張力ではなく、赤い光です。張力だけが支えるあなたのレースと、それは両立しますか？それから、置き換えではなく進化にするために。琥珀の糸のたるんだ輪のほかに、取り除きたいものはありますか？それとも他はすべて残しますか？",
+        "en": "C, a final check before we decide. A has just given B's listeners a cause: red light, not tension. Does that sit with your lace, where only tension holds? And to keep this evolution, not replacement: besides amber's loose loop, is there anything else you'd remove, or does everything else stay?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "問題ありません。レースでは構造を保つのはピンで、張力が開けた穴から透けるのが光です。Aさんの赤い縁取りがBさんの聴いているフックに届くのは、その透けた光なんです。張力が留めて、光はその先まで届く。どちらも納得です。取り除くものは、あと一つだけ。輪の左側で、青緑と琥珀の短い糸端がいくつかのフックに絡まっています。レース職人ならそこは切り落とします。そうすれば、青緑と琥珀は一本ずつで、どちらもちゃんと仕事をしているとわかる。それ以外はすべて残しましょう。",
+        "en": "It sits fine. In lace the pins hold the structure, and light is what shows through the holes the tension leaves open. A's red rim on B's listeners is that light passing through. Tension holds and light reaches further, so I'm happy with both. On removing things, just one more. On the left of the ring there are small loose ends of teal and amber curling around a few hooks. A lacemaker would cut those off, so the eye knows there's one teal and one amber and both are working. Everything else stays."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方、ありがとうございました。決定案をまとめます。残すもの：円盤と輪、中心の一点、消えかけた白い線、針の輪、根、そして双子。変えるもの：ティールと琥珀の糸をぴんと張り、互いに寄りかかる双子の間で二度交差させ、そのピンに赤い光の一点を置きます。そこで糸は暗くなります。近くのフックは引き寄せられ、薄れていくカノンになり、その先の数本は赤い縁を帯びて赤へ傾きます。たるんだ糸の端は切ります。承認か修正をお願いします。",
+        "en": "Thank you, all three. Here is my draft. Keep: the disc and ring, the centre pixel, the dying white line, the needle rings, roots and twins. Change: pull teal and amber taut, cross them twice between the twins, which lean into each other, and put one red point of light at that pin; the threads dim there; nearby hooks are dragged inward in a fading canon, a few beyond it tilt toward the red with a red rim; loose thread ends are cut. Please accept or amend."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただ、どうしても必要な修正を一つ。赤の大きさを決定に書き込んでください。そうしないと職人さんは大きな光のにじみを描いてしまう。6ピクセルの飽和した芯、直径40ピクセルほどの柔らかいハロー、外側にかすかなリングが一本、それだけです。画面で一番明るい点だけど、赤がこぼれるのは聴いているフックの縁だけ。それから青緑と琥珀が暗くなるのは交差点の近くだけで、糸全体ではありません。",
+        "en": "I accept, with one amendment I consider essential: write the size of the red into the decision, or the craftsman will paint a big glow. It's a six-pixel saturated core, a soft halo about forty pixels across, one faint outer ring, and nothing more. It's the brightest point in the image, but it doesn't spill red anywhere except the rims of the listening hooks. And the teal and amber should dim only near the crossing, not along their whole length."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "受け入れます。ただ、ひとつだけ欠かせない修正があります。「互いに寄りかかる」だけでは弱くて、職人さんが隙間を残してしまうかもしれない。双子のフックの先端は、交差点のちょうど赤い点の下で、本当に触れ合っていないといけません。どちらも自分の垂直からかなり傾けて、相手がいなかったら倒れてしまうくらいに。それが体重を分け合う接触で、二人が並んでポーズをとっているのとは違います。それから違いが見えるようにしてください。引きずられたフックは茎が曲がっていて、耳を澄ますフックは茎がまっすぐのまま傾くだけです。",
+        "en": "I accept, with one amendment I consider essential. \"Lean into each other\" is too soft, and the craftsman could leave a gap. The twins' hook tips must actually touch, right at the crossing, under the red. Each one should tilt so far off its own vertical that it would fall over if the other weren't there. That's a shared-weight contact, not two dancers posing side by side. And keep the difference visible: dragged hooks have bent stems, while the listeners' stems stay straight and only tilt."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "AさんとBさんの修正には賛成です。そのうえで、私からも一つ、どうしても入れたい修正があります。草案には「ピンと張る」とあるのに、糸を何に留めるのかが書かれていません。留める先がない糸は張れません。なので書き入れてください。青緑は輪の右上のフックに、琥珀は消えかけた白い線の最後のフックに留めます。どちらもたるみのない直線で、双子のところの二重の交差まで降りていきます。右端の琥珀のループはなくします。引っぱられるフックは、この糸の方へ曲がります。",
+        "en": "I accept A's and B's amendments, and I have one of my own that I consider essential. The draft says \"taut\" but never says what the threads are pinned to, and a thread with no anchor can't be taut. So write it in. Teal is pinned at its upper-right hook on the ring, and amber at the last hook of the dying white line. Both run in straight lines, with no sag, down to the double crossing at the twins. Amber's loop along the right edge goes. The dragged hooks bend toward these threads."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。決定は全会一致です。三つの修正をすべて取り入れます。赤は厳密に小さく保ち、糸が暗くなるのは交差点の近くだけ。双子のフックの先は本当に触れ合い、それぞれが自分の重心を越えて傾く。二本の糸は両端を留め、たるみなく直線で張る。引かれたフックは曲がり、耳を傾けるフックは傾くだけ。では職人に指示書を渡します。",
+        "en": "Thank you. The decision is unanimous, with all three amendments taken in: the red stays strictly small and dims the threads only near the crossing; the twins' hook tips truly touch, each leaning past its own balance; and both threads are anchored and run straight, with no sag. Dragged hooks bend, listeners only tilt. The brief goes to the craftsman now."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒地の上で、暗い円盤を長い影の尾を持つ淡いフックの輪が囲む。消えかけた白い線が小さなフックの列を通って右から入り、下縁では七本の明るいフックが傾いている。縁の下には落ちた針が四重の輪をなす窪みがあり、そこで同じ形の二本のフックがアーチのように互いへ傾き、先端が触れ合う。その一点に小さな赤い光が灯り、画面で最も明るい。かすかなティールと琥珀の糸が完全な直線でそこまで下り、その周りで二度ねじれる。糸に近い輪のフック数本は糸の方へ曲がり、その先の数本はかすかな赤い縁を帯びる。",
+        "en": "Done. On black, a dark disc is ringed by pale hooks with long shadow tails. A dying white line enters from the right through a row of small hooks, and seven bright hooks lean along the lower rim. Below the rim, in a hollow ringed by four circles of fallen needles, two identical hooks lean toward each other like an arch until their tips touch. At that point a small red light burns, the brightest thing in the image. A faint teal thread and a faint amber thread run perfectly straight down to it and twist twice around it, and a few ring hooks near the threads are bent toward them, while a few farther hooks carry a faint red edge."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "赤は正しくできています。飽和した小さな点に柔らかいハロー。1分子観察の動画で最初の本物のイベントが起きた瞬間みたいに、目がまっすぐそこへ行く。正直に言うと不満は、琥珀の糸がほとんど消えていること。だから赤が、二つのパートナーから受け取ったエネルギーには少し見えにくい。でも、その下でアーチを作って触れ合う双子は、たった今できた結合に見えます。",
+        "en": "The red is right: a small saturated spot with a soft halo, and the eye goes straight to it, exactly like the first real event in a single-molecule movie. My honest complaint is that the amber thread has almost disappeared, so the red reads less like energy taken from two partners. But the arched twins touching under it look like a bond that has just formed."
+      },
+      "titleProposal": {
+        "ja": "分け合った光子",
+        "en": "The Shared Photon"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "デュエットは成功しました。二本のフックが本当にアーチになって出会っていて、どちらも相手なしでは立てない。まさに私が望んだ形です。でも群舞のほうは残念でした。カノンがほとんど見えないし、赤い縁取りは接触点から波のように広がらずに、輪のてっぺんのほうへ行ってしまった。だから出来事は、まだほとんど隅っこでひとりきりで起きています。",
+        "en": "The duet landed. Those two hooks meet in a real arch, and neither could stand without the other, which is what I wanted. The corps is a disappointment, though. I can barely see the canon, and the red edges went up to the top of the ring instead of rippling out from the contact. So the event still happens almost alone in its corner."
+      },
+      "titleProposal": {
+        "ja": "二人が寄りかかる一点",
+        "en": "The Point They Lean On"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "青緑はやっとまっすぐピンと張って、左側の糸端もなくなりました。ようやくピローに仕事が始まったように見えます。でも琥珀が薄すぎて二回の撚りが読めないし、赤が交点を覆ってしまっている。糸が一本しか掛かっていないピンに見えて、一本の糸では留まりません。それでも、アーチはちゃんと立っています。",
+        "en": "Teal finally runs straight and taut, and the loose ends on the left are gone, so the pillow looks worked at last. But amber is so faint that I can't read the double twist, and the red covers the crossing. It looks like a pin with only one thread on it, and a single thread can't hold. The arch holds, though."
+      },
+      "titleProposal": {
+        "ja": "一本のピンに留まる",
+        "en": "Held at One Pin"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "糸とカノンについては意見が分かれましたが、三人とも一つの点では一致していました。アーチは成り立ち、双子は赤い光の下で本当に寄りかかり合っている。ですから、皆さんが成功を認めたものを名指すBさんの案をタイトルにします。「二人が寄りかかる一点」。琥珀の糸の淡さと弱いカノンは、次の評議会のために議事録に残します。皆さん、ありがとうございました。",
+        "en": "You disagreed on the threads and the canon, but all three of you agreed on one thing: the arch holds, the twins truly lean on each other under the red. So the title is B's, the one that names what you all saw succeed: \"The Point They Lean On\". Amber's faintness and the weak canon go into the minutes for the next council. Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "たるんでいた二本の糸をぴんと張り、双子の間で二度交差させる。双子はフックの先が触れ合い、体重を預け合って傾く。そのピンに小さな赤い光が一点灯り、糸から光を受け取り、近くの輪のフックを薄れていくカノンのように内へ引き寄せ、その先の数本を、引かれることなく赤へ傾かせ、かすかに赤く縁取る。",
+      "en": "The two loose threads are pulled taut and crossed twice between the twins, whose hook tips now touch in a shared-weight lean; a single small red point of light burns at that pin, drawing light from the threads, dragging nearby ring hooks inward in a fading canon, and faintly reddening a few hooks beyond, which tilt toward it unpulled."
+    },
+    "keep": {
+      "ja": "暗い円盤と影の尾を持つフックの輪、中心のかすかな一点、右から入るフックの列を伴う消えかけた白い線、下縁で傾く七本のフック、針の四重の輪、光を受けた根、双子のフック、輪の反対側はそのまま。「変えるもの」にないものはすべて残す。",
+      "en": "The dark disc and ring of hooks with shadow tails, the dim centre pixel, the dying white line and its row of hooks from the right, the seven leaning lower-rim hooks, the four needle rings, the lit roots, the twin hooks, the far side of the ring unchanged. Everything not listed under change stays."
+    },
+    "change": {
+      "ja": "ティールは輪の右上のフックに、琥珀は白い線の最後のフックに留める（右端の輪は削除）。どちらもたるみのない直線で双子の二重交差まで下りる。双子は垂直から大きく傾き、フックの先が交差点で触れ合う。そこに赤い点：約6pxの飽和した芯、約40pxの柔らかな光暈、かすかな輪一つ。画面で最も明るく、聞き手の縁以外に赤は広がらない。糸は交差点の近くだけ暗くなる。最寄りの輪のフックは茎を曲げて内へ引かれ、輪を回るにつれ弱まる。その先の二、三本は茎をまっすぐに保って赤へ傾き、かすかな赤い縁を帯びる。輪の左側の糸の端切れは削除。",
+      "en": "Teal pinned at its upper-right ring hook, amber pinned at the last hook of the white line (its right-edge loop removed); both straight, no sag, down to a double crossing at the twins. The twins tilt far off vertical until their hook tips touch at the crossing. A red point there: ~6 px saturated core, ~40 px soft halo, one faint ring, the brightest thing in the image, no red spill except listener rims. Threads dim only near the crossing. Nearest ring hooks dragged inward with bent stems, fading round the ring. Two or three hooks beyond tilt toward the red, stems straight, faint red rim. Loose teal/amber ends on the ring's left removed."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Generation 12: evolve the current image; do not redraw it. PRESERVE exactly: black background, dark disc, ring of pale hooks with long outward shadow tails, dim centre pixel, the dying white line entering from the right through its straight row of small hooks, the seven brighter lower-rim hooks leaning right, the warm rim sheen, the four rings of fallen needles, the thick lit roots, and the far (left/upper-left) side of the ring unchanged.\n\nTHREADS: Remove amber's loose loop down the right edge, and remove the small teal/amber loose ends curling round hooks on the left of the ring. Teal is anchored at its existing upper-right ring hook; amber is anchored at the last (innermost) hook of the white line. Each runs as a perfectly straight, taut line (no sag, no curve) down to the twins, where they cross twice, forming a tight twist around a single pin point.\n\nTWINS: The two identical hooks tilt toward each other, each far off vertical (roughly 30-40 degrees), so their hook tips actually touch at the pin; neither could stand alone. No gap.\n\nRED POINT at the pin: ~6 px saturated core (near white-red), soft red halo ~40 px wide, one faint thin outer ring (Airy-like). Brightest thing in the image. No red spill elsewhere. Teal and amber dim to about 40% only within ~60 px of the crossing; full brightness elsewhere.\n\nCANON: The 4-6 ring hooks nearest the thread paths are dragged inward toward the threads, stems visibly bent; strongest bend nearest, decreasing round the ring, each dragged hook slightly dimmer. Then 2-3 hooks just beyond the last dragged one: stems perfectly straight, whole hook tilted slightly toward the red point, with a faint red rim only on the side facing it. Keep shadows crisp."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "右端を回る琥珀の輪、輪のかかとで巻く琥珀の端、余剰フックを囲むローズとティールの縁を取り除いた。ティールは右上の輪のフックから、琥珀は白い線の上にまだ残る最も内側のフックから、それぞれ直線で走り、一つのピンへ編み込まれる。一度交差し、ピンでもう一度交差し、ピンから60px以内では明るさが40%まで落ちる。双子は一つの描画とその鏡像になり、35度傾いてフックの先がピンで触れ合う。そこには白に近い芯、柔らかな光暈、かすかな輪を持つ赤い点が灯る。糸に最も近い輪のフック五本は茎を曲げて糸の方へ引かれ、一本ごとに引きが弱く、暗くなる。その先の三本は赤へ傾き、かすかな赤い縁を帯びる。",
+      "en": "Removed amber's right-edge loop, the curled amber end on the ring's heel and the rose/teal edges round the surplus hooks. Teal and amber now run as straight lines, teal from its upper-right ring hook and amber from the innermost hook still on the white line, and they braid into one pin, crossing once and then again at the pin, dimming to 40% within 60 px of it. The twins are now one drawing and its mirror, tilted 35 degrees so their hook tips touch at the pin, where a red point burns with a near-white core, a soft halo and one faint ring. The five ring hooks nearest the threads are dragged toward them with bent stems, each pulled less and drawn dimmer than the last, and the next three tilt toward the red with a faint red rim."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "Rendering failed: SyntaxError: Unexpected token '}'\nConsole:\n"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒地の上で、暗い円盤を長い影の尾を持つ淡いフックの輪が囲む。消えかけた白い線が小さなフックの列を通って右から入り、下縁では七本の明るいフックが傾いている。縁の下には落ちた針が四重の輪をなす窪みがあり、そこで同じ形の二本のフックがアーチのように互いへ傾き、先端が触れ合う。その一点に小さな赤い光が灯り、画面で最も明るい。かすかなティールと琥珀の糸が完全な直線でそこまで下り、その周りで二度ねじれる。糸に近い輪のフック数本は糸の方へ曲がり、その先の数本はかすかな赤い縁を帯びる。",
+    "en": "On black, a dark disc is ringed by pale hooks with long shadow tails. A dying white line enters from the right through a row of small hooks, and seven bright hooks lean along the lower rim. Below the rim, in a hollow ringed by four circles of fallen needles, two identical hooks lean toward each other like an arch until their tips touch. At that point a small red light burns, the brightest thing in the image. A faint teal thread and a faint amber thread run perfectly straight down to it and twist twice around it, and a few ring hooks near the threads are bent toward them, while a few farther hooks carry a faint red edge."
+  },
+  "minutes": {
+    "ja": "分子生物学者A（一分子FRET）、振付家B（コンタクト・デュエット）、テキスタイル作家C（ボビンレース）は、双子をまだ結ばれていない関係と見た。三人とも二人の間に赤い一点を望んだが、その本質で割れた。Aはエネルギー移動の閃光、Bは預け合う体重、Cはピンにかかる張力。Aが統合した：張った糸が距離を詰め、傾きが最後の隙間を閉じ、赤が光を奪うので糸は暗くなる。Bは輪がカノンで応えることを求め、Cは「ピンは選ばない、糸が引く」と主張。Bは受け入れ、張力の先で引かれずに傾くフックを条件とし、Aがその縁に赤を与えた。残したもの：円盤、輪、白い線、針の輪、根。変えたもの：糸の両端を留めて直線に、双子の先端が触れ合うアーチ、小さな赤い光、糸の端切れを削除。結果：アーチは成功したが、琥珀はほぼ消え、二重の撚りは読めず、カノンもほとんど見えなかった。全会一致。題「二人が寄りかかる一点」。",
+    "en": "Molecular biologist A (single-molecule FRET), choreographer B (contact duets) and textile artist C (bobbin lace) saw the twins as an unstarted bond. All wanted one red point between them, but split on its nature: A a flash of transferred energy, B shared weight, C tension at a pin. A merged them: taut threads close the gap, the lean finishes it, threads dim as red takes their light. B wanted the ring to answer as a canon; C insisted pins don't choose, threads drag them. B accepted, if unpulled hooks beyond still tilt; A gave them red rims. Kept: disc, ring, white line, needle rings, roots. Changed: threads anchored and straight, twins' tips touching in an arch, a small red light, loose ends cut. Result: the arch held, but amber nearly vanished, the double twist was unreadable, and the canon barely showed. Unanimous. Title: \"The Point They Lean On\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

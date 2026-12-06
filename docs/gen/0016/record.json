@@ -1,0 +1,405 @@
+{
+  "generation": 16,
+  "createdAt": "2026-12-06T12:35:25.296Z",
+  "seed": 3338838482,
+  "imageHash": "417ad0a679cc1f923caa7f5ff0187f2b7ea44966be68aa3144362ef80cc00c20",
+  "title": {
+    "ja": "オーブンの終わるところの初芽",
+    "en": "First Sprout Where the Oven Stops"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "パティシエ",
+        "en": "Pastry Chef"
+      },
+      "specialty": {
+        "ja": "飴細工（引き飴・吹き飴）",
+        "en": "Pulled and blown sugar work"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "物流マネージャー",
+        "en": "Logistics Manager"
+      },
+      "specialty": {
+        "ja": "クロスドック拠点の処理能力設計",
+        "en": "Cross-dock hub throughput planning"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "農家",
+        "en": "Farmer"
+      },
+      "specialty": {
+        "ja": "棚田の水管理",
+        "en": "Terraced rice paddy water management"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。パティシエさん、物流マネージャーさん、そして農家さん。前回の評議会は、糸を外へ渦巻かせ、赤いフックをひとつ反対者として外に向け、光ひとつ分の隙間を開けて「光ひとつ分の隙間」と名付けました。今日は、この作品を第16世代へどう育てるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Pastry Chef, our Logistics Manager, and our Farmer. Last time, the council set the threads spiralling outward, turned one red hook away as a dissenter, and opened a gap one light wide, titled \"One Light Wide.\" Today we decide how this work grows into Generation 16. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "飴細工、引き飴と吹き飴が専門のパティシエです。私にはこれ、仕上げる前に冷めてしまった飴のフックが並んだトレーに見えます。糸は飴の糸なんですが、もろくて灰色。本当に熱を持っているのはあの赤い光だけなのに、周りの飴はまったく反応していない。飴は火のそばに置けばカラメル化して柔らかくなるものです。だから光が触れたものには火を通したい。光に近いフックは琥珀色になって垂れ下がり、糸は熱い飴を引いたときみたいに長く細く伸びる、そんなふうに。",
+        "en": "I'm a pastry chef who works in pulled and blown sugar. To me this looks like a tray of sugar hooks that went cold before anyone finished it. The threads are spun sugar, but brittle and grey. The only real heat is that red light, and the sugar around it hasn't reacted at all. Sugar near a flame caramelises and goes soft. So I'd let the glow cook what it touches: hooks close to the light turn amber and sag, and their threads stretch long and thin, the way hot sugar pulls."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "クロスドック拠点の処理能力設計をやっています。私にはこれがハブ＆スポーク型のネットワークに見えます。入ってくるレーンが全部ひとつの搬入口に集まっていて、その口が光ひとつ分の幅しかない。完全なボトルネックですが、その代償がまだ絵に出ていないんです。フックが光の手前まで等間隔に並んでいる、現場ではまずありえません。シェフの言う熱で垂れるフック、それを私の言う滞留にしませんか。隙間の手前でフックが詰まって二重三重に重なり、口を抜けた先では、解放された数個のフックが彼女の赤い糸に沿ってきれいな等間隔で外へ出ていく。",
+        "en": "I plan throughput at cross-dock hubs. What I see is a hub-and-spoke network with every inbound lane converging on one dock door, and that door is one light wide. That's a bottleneck, and the picture doesn't show its cost yet. The hooks are evenly spaced right up to the light, which never happens. Chef, your sagging hooks near the heat could be my backlog: let them bunch up and stack two or three deep before the gap, and past the door let a few released hooks travel out along her red thread at clean, even intervals."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "棚田で米を作っていて、水の管理をしています。私にはあの輪が苗を植えた畦に見えます。糸は水の流れで同じ向きに梳かれた根で、隙間は下の段に水を落とすために切った水口ですね。でもまだ水が一滴も通っていない。シェフ、水口の近くの稲は実はやわらかくなるんじゃなくて、背が伸びずに育ちが悪くなるんですよ。だから、隙間から出たフックが下に落ちて根づくようにしたい。右下に新しく、まばらな棚田の段ができていって、フックがひとつずつ短い根を下ろしていく感じです。",
+        "en": "I farm terraced rice, and I manage the water. To me that ring is a bund planted with seedlings, the threads are roots all combed one way by the current, and the gap is the cut we open to let water down to the next terrace. But no water has gone through yet. Chef, near the inlet our plants actually come up stunted, not soft. So I'd have the released hooks land below the gap and take root: a new, sparser terrace step forming in the lower right, each hook putting down a short root."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "パティシエさん、農家さんが反論しました。取水口の近くでは、柔らかくなるどころか苗が育ちきらない、と。物流マネージャーさんは、垂れたフックを滞留として積み上げたいそうです。光のそばのフックは溶けて垂れるのか、縮んで育たないのか、それとも詰まって重なるのか。どれを選びますか、その理由は？",
+        "en": "Chef, the Farmer just contradicted you: near the inlet, things come up stunted, not soft. And the Logistics Manager wants your sagging hooks to pile up as backlog. Do the hooks by the light melt and sag, shrink and stunt, or jam together? Which one is it, and why?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "正直、農家さんのほうが私より正しいです。火のすぐそばの飴は柔らかいままじゃいられない。焦げて、黒ずんで、縮んで、ざらついてしまう。それに溶けかけの飴同士がくっつくと、ひとかたまりになるんです。だから答えは三つ全部で、距離で決まります。隙間のすぐ手前の最後のフックは小さく黒ずんで、ひとつの塊に溶け合う。その塊がマネージャーさんの言う滞留です。少し離れたところは琥珀色でだらんとしている。そして通り抜けたいくつかは細く引き伸ばされて、冷めるうちに固まる。だから着地して根を張れるんです。",
+        "en": "Honestly, the Farmer is closer than I was. Sugar right at the flame doesn't stay soft. It overcooks: it darkens, shrinks and goes grainy. And melting sugar pieces that touch fuse into one lump. So it's all three, by distance. Right at the gap the last hooks are small, dark and fused into a single clump, and that clump is the Manager's backlog. A little further back they're amber and slack. The few that do get through are pulled out thin and set hard as they cool, so they can land and take root."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "物流マネージャーさん、パティシエさんは搬出口のすぐ前に固まった塊を置きました。あれほど固い詰まりで、まだ何かが通り抜けられますか？通れるとして、あの塊から出てくるものが、きれいな等間隔というのは信じられますか？何個のフックが、どのくらいの間隔で出ていくんでしょう？",
+        "en": "Manager, the Chef just handed you a fused clump sitting right at your dock door. Does a jam that solid still let anything through? And if it does, are your clean, even intervals still believable coming out of a lump like that? How many hooks get out, and how far apart?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "実は、詰まっているからこそ等間隔が説得力を持つんです。ボトルネックがペースを決める。後ろの列がどれだけ混乱していても、搬入口は一定のレートで一個ずつしか出さない。だからシェフの固まった塊は隙間の中じゃなく、すぐ手前に置いて、フック一個分ちょうどの通り道を残す。そこから出てくるのは五個。最初は口の幅ひとつ分の間隔で、彼女の赤い糸に沿って加速するにつれて少しずつ間が開いていく。そして五個目が農家さんの新しい段に着地して、根を張る。",
+        "en": "Actually, a jam is exactly what makes even spacing believable. A bottleneck sets the pace: the door releases one unit at a time at a fixed rate, however chaotic the queue is behind it. So keep the Chef's fused clump just upstream, not in the gap, leaving a throat exactly one hook wide. Out of it come five hooks, one door-width apart at first, the gaps widening slightly as they pick up speed down her red thread, and the fifth lands on the Farmer's new terrace and roots."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "農家さん、物流マネージャーさんの案では、5つのうち新しい段に着いて根を張るのは1つだけです。根付いたフック1つで段と呼べますか、それともただのこぼれ苗でしょうか？それに、切り口を抜けた水は本当に整然と一定量ずつ流れるのか、畦を越えたら違う動きをするのか、どうでしょう？",
+        "en": "Farmer, the Manager gives you just one hook out of five landing on your new terrace. Is a single rooted hook a terrace, or just a stray seedling? And does water through a cut really move in neat, metered units, or does it behave differently once it's past the bund?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "苗一本じゃ棚田じゃなくて、はぐれ苗です。棚田はまず畦から始まるんです。等高線に沿って曲がった、低い土の壁ですね。それと、水は水口を越えたらもう一定の量じゃ流れません。落ちて、扇みたいに広がって、遅くなる。だからマネージャー、出口で一定に出すのはそのままでいいけど、落ちていくうちに五つのフックがばらけて横に流れるようにしてほしい。五つとも右下に薄く描いた新しい弧に沿って落ち着く。それが新しい輪の最初の一段です。根づいたのは今のところ隙間にいちばん近い一本だけで、残りはまだ転がっているだけです。",
+        "en": "One seedling is a stray, not a terrace. A terrace starts as a bund, a low curved wall following the contour. And no, water doesn't stay metered once it's past the cut. It drops, spreads into a fan, and slows down. So Manager, keep your even release at the throat, but let the five hooks drift apart and slide sideways as they fall. All five settle along a faint new arc, the first step of a ring, low on the right. Only the one nearest the gap has rooted so far. The rest are still lying loose."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "方向が見えてきました。塊、一つ分の喉、そして5つのフックが扇状に新しい弧へ。ただ前回は変化が淡すぎて読み取れませんでした。パティシエさん、琥珀色や黒い塊は、どれくらい強くすれば本当に伝わりますか？それと、外を向いた赤い反対者のフックがすぐそこにいます。彼女も一緒に焦げるのか、それとも離れたままでいるのか？",
+        "en": "We're converging: clump, throat, five released hooks fanning onto a new arc. But last time's changes came out too faint to read. Chef, how strong must the amber and the dark clump be to really register? And the outward-facing red dissenter hook sits right there: does she cook with the rest, or stay apart?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "薄いのは火が足りないってことです。琥珀色は白いフックと同じくらいの明るさが要る。うっすら色がついた程度じゃなく、本物のカラメルの色で、塊の手前の最後の八つくらいのフックに通します。塊そのものは黒に近い焦げ茶で、フック三つ分くらいの量感。艶のハイライトをひとつ入れて、穴じゃなく溶けた飴だと分かるようにする。反対者のフックは溶け合いません。熱に背を向けているから、背中は黒く焦げて、外を向いた顔は白くパリッとしたまま。その焦げた背中が、拒んだことの代償です。",
+        "en": "Faint is undercooked. The amber has to be as bright as the pale hooks, a real caramel colour, not a tint, running through the last eight or so hooks before the clump. The clump itself should be near-black brown, about three hooks' mass, with one glossy highlight so it reads as melted sugar and not a hole. The dissenter doesn't fuse. She's turned her back to the heat, so her back scorches dark while the face looking away stays pale and crisp. That burnt back is what refusing costs her."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "物流マネージャーさん、残る点が二つです。前回、赤い指はまだほとんど閉じて見えました。フック一つ分の喉には、目に見えて広い隙間が必要ですか？それと農家さんは、5つのフックが赤い糸に乗るのではなく、横へ扇状に流れると言っています。受け入れられますか？そのうえで、円盤、切り欠き、白い線のうち、何をそのまま残しますか？",
+        "en": "Manager, two loose ends. Last time the red fingers still looked nearly shut. Does your one-hook throat need them visibly wider? And the Farmer has your five hooks fanning sideways off the red thread rather than riding it. Can you accept that? Then tell us what stays untouched: disc, notch, white line?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "ええ、広げるべきです。開いているのが見えない搬入口は、搬入口じゃない。指を開いて、フック一個がまるごと収まる幅にする。そしてその隙間に、ちょうど通過中のフックを一個置いて、通り道が実際に使われているのが見えるようにしたい。農家さん、扇状に広がる案は受け入れます。物流で言えば幹線輸送からラストワンマイルへの切り替えです。五個は口を出てしばらく彼女の赤い糸に沿って一緒に進み、そこから横に分かれて、新しい弧の上のそれぞれの配送先に降りる。円盤、切り欠き、白い線、渦状の糸はそのまま残しましょう。",
+        "en": "Yes, wider. A door you can't see is open isn't a door. Swing the fingers apart until a whole hook fits between them, and put one hook caught mid-passage in the gap, so the throat is visibly in use. And Farmer, I'll take your fan. That's simply line-haul then last mile: the five ride her red thread together for a short stretch past the door, then peel off sideways to their drop points on your new arc. Leave the disc, the notch, the white line and the spiral threads untouched."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございます。草案です。残すもの：円盤、切り欠き、白い線、渦巻く糸。変えるもの：光の手前の最後の8つほどのフックを鮮やかなカラメル色にしてたるませる。そのすぐ上流に、フック3つ分ほどの、艶のある黒に近い塊を詰まらせる。指をフック一つ分開き、通過中のフックを一つ置く。5つのフックは赤い糸に乗ってから扇状に分かれ、低い新しい弧に落ち、隙間に一番近い一つだけが根を張る。反対者のフックは背中が焦げて黒くなる。皆さん、承認か修正か、お聞かせください。",
+        "en": "Thank you. Here is the draft. Keep: the disc, the notch, the white line, the spiral threads. Change: the last eight hooks before the light turn bright caramel and slack; a near-black, glossy clump about three hooks' mass jams just upstream; the fingers swing open one hook wide, with one hook mid-passage; five hooks ride the red thread, then fan onto a new low arc, the nearest one rooted; the dissenter's back scorches dark. Each of you, accept or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "受け入れます。ただ、ひとつ修正を。出ていく五つのフックが、最後までカラメル色のままではおかしい。飴は冷めると固まるものです。だから喉を出るときは琥珀色で細く引き伸ばされていて、糸に乗って扇状に広がるうちに、また白くガラスみたいに硬く戻っていく。農家さんの弧に着くころには、根を張れるくらい冷めている。それがないと熱に境目がないように見える。それがあれば、オーブンがどこで終わるのかが読めるんです。",
+        "en": "I accept, with one amendment. The five released hooks can't stay caramel all the way out. Sugar sets as it cools. So they leave the throat amber and pulled thin, and fade back to pale, glassy and hard as they ride the thread and fan out. By the time they reach the Farmer's arc they're cool enough to take root. Without that, the heat seems to have no edge. With it, you can read where the oven stops."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。シェフの冷えていくグラデーションも支持します。熱の範囲の終わりが見えるので。ただ、ひとつ欠かせない修正があります。キャラメル色の八個のフックは、間隔も詰めてほしい。一歩ごとに間が狭まって、塊の手前ではほとんど触れ合うくらいに。色だけだと熱しか伝わらない。間隔が詰まって初めて行列になるんです。それがないと、詰まりがただの等間隔の在庫に見えて、通り道に押し寄せる力がない。それがあれば、上流の圧力、口を抜ける一個、そして弧へ広がる五個が一目で読めます。",
+        "en": "I accept, and I back the Chef's cooling gradient; it shows where the hot zone ends. One amendment I consider essential: those eight caramel hooks must also close up, their spacing shrinking step by step until they're nearly touching the clump. Colour alone says heat; compression says queue. Without it, the jam still reads as evenly spaced stock, and the throat has nothing pushing against it. With it, you see pressure upstream, one unit through the door, and five spreading out to the arc."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。お二人の修正にも賛成します。冷めていくのも、詰まっていくのも、目に見えることなので。ただ、私のも譲れない修正です。新しい弧は、何もないところに五つのフックが転がっているだけじゃだめで、ちゃんとした畦にしてほしい。くすんだ土色の、低くて曲がった盛り上がりを、古い輪の下に等高線に沿わせて、ひと目でわかるくらいはっきりと。それから根づいたフックには根が見えないといけない。短い暗い糸がくるっと畦の中に潜っていって、できれば小さな白っぽい芽がひとつ出ている。そうでないと「根づいた」は議事録の中の言葉で終わってしまいます。",
+        "en": "I accept, and I back both amendments; cooling and crowding are both things you can see. Mine is essential too. The new arc has to be an actual bund, not five hooks lying on nothing: a low curved ridge of dim earth tone, clear enough to read at a glance, following the contour under the old ring. And the rooted hook needs a visible root, a short dark thread curling down into it, maybe with one tiny pale shoot coming up. Without that, 'rooted' is just a word in our minutes."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。決定は全会一致、三つの修正もすべて採用します。放たれたフックは進むにつれて琥珀色から淡いガラス色へ冷え、カラメル色のフックは塊に向かってだんだん詰まっていき、新しい弧は土の畦となって、一つのフックがはっきりと根を張ります。上流の圧力、扉を一つずつ抜ける流れ、そして下に始まる新しい段です。",
+        "en": "Thank you all. The decision is unanimous, with all three amendments adopted: the released hooks cool from amber back to pale glass as they travel, the caramel hooks crowd closer and closer into the clump, and the new arc becomes a real earthen bund with one visibly rooted hook. Upstream pressure, one unit through the door, and a new terrace beginning below."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。大きな暗い卵形の空洞を、時計回りの渦巻く糸を引く小さな淡いフックの輪が囲む。左上には暗い四角の切り欠きがあり、右からはフックのついた淡い白い線が入ってくる。下のほうでは、開いた二本の丸まった赤い指の間に小さな赤い光がある。そのすぐ上では、鮮やかな琥珀色のフックが輪の右側を下りながらどんどん詰まり、白い光点が一つある艶やかな黒褐色の塊へ寄っていく。開いた口には光るフックが一つ挟まっている。右下では点線の軌跡が淡い赤い糸に沿ってから扇状に低い黄土色の畦へ降り、そこに細いフックが5つ横たわる。色は琥珀色から氷のようなガラス色へ移り、最初の一つだけが立って、黒い根と小さな淡い芽を持つ。",
+        "en": "Done. A large dark egg-shaped void is ringed by small pale hooks trailing clockwise spiral threads, with a dark square notch at the top left and a faint white line of hooks entering from the right. Near the bottom, a small red light sits between two curled red fingers that stand open. Just above them, bright amber hooks crowd ever closer down the right side of the ring into a glossy black-brown lump with one white glint, and one glowing hook is caught in the opening. To the lower right, dotted paths follow a faint red thread and fan down onto a low ochre ridge, where five thin hooks rest, shading from amber to icy glass; the first stands upright with a dark root and a tiny pale sprout."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "やっとカラメルが読めるようになりました。輪を下ってぎゅっと詰まっていく琥珀色のフックは本当に熱そうだし、畝の上では引き飴が固まるのとまったく同じように、琥珀色からガラスへ冷めていく。ただ、塊はフック三つ分の溶けた量感じゃなく小さな黒い粒になってしまったし、赤い指もまだ私が思うより閉じて見えますね。",
+        "en": "The caramel finally reads. Those amber hooks crowding down the ring look truly hot, and on the ridge they cool from amber to glass exactly the way pulled sugar sets. But the clump came out as a small dark bead, not three hooks of melted mass, and the red fingers still look tighter than I'd like."
+      },
+      "titleProposal": {
+        "ja": "オーブンの終わるところ",
+        "en": "Where the Oven Stops"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "ようやく行列が読めるようになりました。琥珀色のフックが輪に沿ってどんどん詰まっていくし、点線のレーンが畝へ扇状に広がるのは、ちゃんとしたラストワンマイルの配送です。ただシェフの言う通り、塊が小さすぎて何も塞いでいないので、口がボトルネックというより改札口に見えます。それでも流れそのものは正直に描けています。",
+        "en": "The queue finally reads: the amber hooks crowd tighter and tighter down the ring, and the dotted lanes fanning out to the ridge are a proper last-mile drop. I agree with the Chef, though: the clump is too small to block anything, so the door looks less like a bottleneck than a turnstile, but the flow itself is honest."
+      },
+      "titleProposal": {
+        "ja": "ひとつずつ",
+        "en": "One at a Time"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "畦はちゃんとできました。黄土色の本物の盛り上がりに五本の苗が並んでいて、最初の一本は根を張って芽を出して立っている。新しい棚田はまさにこうやって始まるんです。ただ、画面の端ぎりぎりの細い帯なので、水を張れる段というより田んぼの縁みたいですね。題は、水口の下の最初の芽、です。",
+        "en": "The bund is there. It's a real ochre ridge with five seedlings lying along it and the first one standing on its root with a sprout, which is exactly how a new terrace starts. But it's a thin sliver at the very edge of the frame, more like a field margin than a step you could flood. I'd call it the first sprout below the cut."
+      },
+      "titleProposal": {
+        "ja": "水口の下の初芽",
+        "en": "First Sprout Below the Cut"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さんが一致して評価したのは、熱と、フックがガラス色に冷えるその境目、そして畦に根付いた最初の芽でした。そこでパティシエさんと農家さんの案を組み合わせます。両者をつなぐのは、物流マネージャーさんの言う、ひとつずつの正直な流れです。第16世代のタイトルは「オーブンの終わるところの初芽」です。",
+        "en": "All three of you agreed on what reads best: the heat, its edge where the hooks cool to glass, and the first rooted sprout on the ridge. So I'm combining the Chef's and the Farmer's proposals. The Manager's honest one-at-a-time flow is what carries the hooks between them. Generation 16 is titled \"First Sprout Where the Oven Stops.\""
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "赤い光が炎のそばの飴のように輪を焼く。フックは詰まり、カラメル化し、目に見えて開いたフック一つ分の喉の前で溶け固まる。放たれた5つのフックはガラス色に冷えて扇状に広がり、新しい土の畦に落ち着き、そのうち一つが根を張る。",
+      "en": "The red light now cooks the ring like sugar near a flame: hooks crowd, caramelise and fuse into a jam at a visibly opened one-hook throat; five released hooks cool to glass, fan out, and settle on a new earthen bund where one takes root."
+    },
+    "keep": {
+      "ja": "大きな暗い円盤、黒い四角の切り欠き、小さなフックのついた淡い白い線、時計回りの渦巻く糸、淡いフックの輪、赤い光、赤い糸。",
+      "en": "The large dark disc, the dark square notch, the faint white line with small hooks, the clockwise spiral threads, the ring of pale hooks, the red light and the red thread."
+    },
+    "change": {
+      "ja": "光の手前の約8つのフックを鮮やかなカラメル色にしてたるませ、間隔を段々詰めて、隙間のすぐ上流にあるフック3つ分ほどの艶のある黒い塊にほぼ接するまで寄せる。赤い指はフック一つ分丸ごと開き、通過中のフックを一つ置く。放たれた5つのフックは広がっていく間隔で出ていき、最初は琥珀色で細く、淡いガラス色へと冷える。しばらく赤い糸に乗った後、横へ分かれ、右下の低い新しい土の畦に落ちる。根を張るのは一番近い一つだけで、黒い根と小さな淡い芽が見える。反対者のフックは背中が黒く焦げ、顔は淡いまま。",
+      "en": "The last ~8 hooks before the light turn bright caramel, slacken and close up step by step until nearly touching a near-black glossy clump of fused hooks (about three hooks' mass) just upstream of the gap. The red fingers open one whole hook wide, with one hook mid-passage. Five released hooks leave at even spacing that widens, amber and thin at first, cooling to pale glass; they ride the red thread briefly, then peel off sideways onto a new low earthen bund at the lower right. Only the nearest is rooted, with a visible dark root and a tiny pale shoot. The dissenter hook's back scorches dark while her face stays pale."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 15; do not redraw it. PRESERVE exactly: the dark disc, the square notch top-left, the white line with hooks entering from the right, all clockwise spiral threads, the ring of pale hooks, the red light, its glow and the red wavering thread.\n\nCHANGES (all must read clearly at a glance; last generation's edits were too faint):\n1. Heat gradient: the last ~8 ring hooks before the light become a true caramel amber (about #E0902A), as bright as the pale hooks, slightly slack and drooping. Their spacing shrinks step by step (e.g. each gap ~75% of the previous) so they crowd until nearly touching the clump.\n2. Clump: just upstream of the gap, the final hooks are small, dark and fused into one near-black brown mass (#2A140A) about three hooks in size, with one small glossy specular highlight so it reads as melted sugar, not a hole.\n3. Throat: swing the two red curled fingers apart until one whole hook fits between them. Place one hook caught mid-passage in the gap.\n4. Released hooks: five hooks beyond the gap, pulled thinner/elongated, at even spacing that widens slightly with distance. They follow the red thread for a short stretch, then peel off sideways in a fan. Colour fades from amber at the throat to pale, glassy, hard-edged white as they travel.\n5. New bund: they settle on a low curved ridge of dim earth tone (muted brown-ochre, clearly visible) at the lower right, following the contour beneath the old ring like a new terrace step. Only the hook nearest the gap is rooted: a short dark root thread curling down into the ridge, plus one tiny pale shoot. The other four lie loose.\n6. Dissenter: the outward-facing deep-red hook does not fuse; its back (side toward the light) scorches dark while its outward face stays pale and crisp."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "右側の輪の最後の座を、垂れながら間隔を詰めていく（各間隔は前の約3/4）鮮やかなカラメル色のフック8つに置き換え、溶け合った砂糖の艶のある黒褐色の塊に寄せた。赤い二本の指はどちらも開いてフック一つ分の喉にし、その中に熱い琥珀色のフックを一つ挟んだ。細く引き伸ばされた放出フック5つを加え、その点線の軌跡が赤い糸に乗ってから扇状に右下の新しい黄土色の畦へ降りるようにした。フックは琥珀色からガラス色へ冷え、根を張るのは一番近い一つだけで、黒い根と淡い芽がある。反対者は群れから一歩離れ、光に向いた背中は焦げ、外向きの顔は淡いまま。新しい要素には別の乱数を使ったので、従来の揺らぎはそのまま。",
+      "en": "Replaced the last right-hand ring seats with eight bright caramel hooks that droop and close up (each gap about 3/4 of the one before) against a glossy near-black clump of fused sugar, and swung both red fingers apart to a one-hook-wide throat with a hot amber hook caught inside it. Added five thin released hooks whose dotted flight paths ride the red thread and fan down onto a new ochre earth bund at lower right. They cool from amber to glass, and only the nearest is rooted, with a dark root and a pale shoot. The dissenter steps out of the crowd with her light-facing back scorched and her outward face pale. New elements use a separate PRNG, so the old jitter stays unchanged."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "大きな暗い卵形の空洞を、時計回りの渦巻く糸を引く小さな淡いフックの輪が囲む。左上には暗い四角の切り欠きがあり、右からはフックのついた淡い白い線が入ってくる。下のほうでは、開いた二本の丸まった赤い指の間に小さな赤い光がある。そのすぐ上では、鮮やかな琥珀色のフックが輪の右側を下りながらどんどん詰まり、白い光点が一つある艶やかな黒褐色の塊へ寄っていく。開いた口には光るフックが一つ挟まっている。右下では点線の軌跡が淡い赤い糸に沿ってから扇状に低い黄土色の畦へ降り、そこに細いフックが5つ横たわる。色は琥珀色から氷のようなガラス色へ移り、最初の一つだけが立って、黒い根と小さな淡い芽を持つ。",
+    "en": "A large dark egg-shaped void is ringed by small pale hooks trailing clockwise spiral threads, with a dark square notch at the top left and a faint white line of hooks entering from the right. Near the bottom, a small red light sits between two curled red fingers that stand open. Just above them, bright amber hooks crowd ever closer down the right side of the ring into a glossy black-brown lump with one white glint, and one glowing hook is caught in the opening. To the lower right, dotted paths follow a faint red thread and fan down onto a low ochre ridge, where five thin hooks rest, shading from amber to icy glass; the first stands upright with a dark root and a tiny pale sprout."
+  },
+  "minutes": {
+    "ja": "パティシエA（引き飴）、物流マネージャーB（クロスドック）、農家C（棚田の水管理）は、冷えた飴、扉一つのボトルネック、まだ水の通らない水口を見た。Aは光の熱でフックを柔らかくしたいと述べたが、Cは取水口近くの苗は育ちが悪いと反論し、Aは「炎のそばの飴は焦げて縮み、溶け合う」と認めた。Bはその塊を滞留とし、一つずつ等間隔で送り出す案を出した。Cは水口を越えた水は扇状に広がると主張し、Bは幹線輸送とラストワンマイルとして受け入れた。変更：カラメル色のフックが詰まって黒い塊へ、指はフック一つ分開く、5つのフックが琥珀色からガラス色へ冷えつつ新しい黄土色の畦へ扇状に落ち、一つが根と芽を出す、反対者の背中は焦げる。維持：円盤、輪、切り欠き、白い線、渦。結果：熱と冷却は伝わったが、塊は小さな粒、指はまだ狭く、畦は画面端の細い帯。全会一致。題「オーブンの終わるところの初芽」。",
+    "en": "Pastry chef A (pulled sugar), logistics manager B (cross-dock flow) and farmer C (terraced paddy water) saw cold sugar, a one-door bottleneck and a paddy cut no water had passed. A wanted heat to soften hooks; C said plants by an inlet come up stunted, and A conceded: by a flame sugar darkens, shrinks and fuses. B made the fused clump his backlog with metered release; C said water fans out past a cut, and B took it as line-haul then last mile. Changed: caramel hooks crowd into a dark clump; fingers open one hook wide; five hooks cool from amber to glass as they fan onto a new ochre bund, one rooted with a sprout; the dissenter's back scorched. Kept: disc, ring, notch, white line, spirals. Result: heat and cooling read, but the clump is a small bead, the fingers still tight, the bund a thin sliver at the edge. Unanimous. Title: \"First Sprout Where the Oven Stops\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

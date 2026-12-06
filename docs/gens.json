@@ -394,8 +394,32 @@
       "createdAt": "2026-12-06T12:35:25.296Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dgm3lslDKRM/"
+    },
+    {
+      "n": 17,
+      "title": {
+        "ja": "手の中の二つの蹄、奥はまだ熱い",
+        "en": "Two Hooves in the Hand, Still Hot Behind"
+      },
+      "experts": [
+        {
+          "ja": "彫刻家",
+          "en": "Sculptor"
+        },
+        {
+          "ja": "獣医師",
+          "en": "Veterinarian"
+        },
+        {
+          "ja": "写真家",
+          "en": "Photographer"
+        }
+      ],
+      "createdAt": "2026-12-06T18:31:28.109Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 16,
-  "updatedAt": "2026-12-06T12:36:35.893Z"
+  "latest": 17,
+  "updatedAt": "2026-12-06T18:31:28.110Z"
 }

@@ -1,0 +1,423 @@
+{
+  "generation": 17,
+  "createdAt": "2026-12-06T18:31:28.109Z",
+  "seed": 997278634,
+  "imageHash": "41fbb1030665019d57f585e6367ffb89ff550f45a5a4b27e1cb48b1539fa435d",
+  "title": {
+    "ja": "手の中の二つの蹄、奥はまだ熱い",
+    "en": "Two Hooves in the Hand, Still Hot Behind"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "彫刻家",
+        "en": "Sculptor"
+      },
+      "specialty": {
+        "ja": "ロストワックス鋳造",
+        "en": "Lost-wax bronze casting"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "獣医師",
+        "en": "Veterinarian"
+      },
+      "specialty": {
+        "ja": "牛の産科・難産対応",
+        "en": "Bovine obstetrics and dystocia"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "写真家",
+        "en": "Photographer"
+      },
+      "specialty": {
+        "ja": "長時間露光の星景・星の軌跡撮影",
+        "en": "Long-exposure star-trail night photography"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。彫刻家の方、獣医師の方、そして写真家の方です。前回の評議会では、琥珀色のフックが赤い指のそばで黒い塊に溶け合い、扇状に広がりながらガラスのように冷えて黄土色の畝に降り立ち、そこに最初の芽が生まれました。今日は、これが第17世代へどう育っていくかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our sculptor, our veterinarian, and our photographer. Last time, the council let amber hooks fuse into a dark clump by the red fingers, then cool into glass as they fanned onto an ochre ridge where the first sprout appeared. Today we decide how this grows into Generation 17. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私はロストワックスでブロンズを鋳造しています。私から見ると、あの黒い卵形は湯を待っている鋳型の空洞で、周りのフックはガス抜き、赤い指のそばの黒い塊は何も流し込まないまま冷えてしまった湯口なんです。熱い琥珀色は縁を流れるだけで、どこにも行っていない。第17世代では、あの塊を本物の湯道として開きたい。太い溶けた流れが一本、輪を突き破って空洞に流れ込み、卵の底から光る金属で満ち始める、そういう姿にしたいですね。",
+        "en": "I cast bronze by lost wax. To me that black egg is a mould cavity still waiting for its pour, the hooks around it are vents, and the dark clump by the red fingers is a pouring cup gone cold before it ever fed anything. Hot amber flows along the rim and goes nowhere. For Generation 17 I want that clump opened as a real sprue: one thick molten channel breaking through the ring and running into the void, so the bottom of the egg starts filling with glowing metal."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は難産の牛からお産を取り上げる仕事をしています。あの黒い塊は産道に詰まった子牛に見えますし、赤い指は中に差し入れた私の手です。後ろで押し寄せる琥珀色のフックは、行き場のない陣痛ですね。これは難産です。彫刻家さんは卵の中へ流し込みたいとのことですが、私の本能は逆向きです。胎位を直したい。塊を頭と二本の前脚の形に伸ばして、指の間をまっすぐ通し、輪の外へ、あの黄土色の地面へと引き出してやりたいんです。",
+        "en": "I deliver calves from cows in trouble. To me that dark clump is a calf stuck in the birth canal, and those red fingers are my hand reaching in. The amber hooks crowding behind it are contractions with nowhere to go. That's dystocia. Our sculptor wants to pour into the egg, but my instinct runs the other way: correct the presentation. Stretch the clump into a head with two forelegs, aligned through the fingers, and draw it out, past the ring, toward that ochre ground."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "長時間露光で星の軌跡を撮っています。この絵はまさにそれに見えます。フックが北極星を回る星みたいに、黒い卵のまわりに時計回りの軌跡を引いていて、他はひどい露出不足です。止まって写っているのはキャッチライトのある塊だけ。だから彫刻家さん、獣医さん、塊が中へ行くにせよ外へ出るにせよ、別の物体として描き直さないでほしい。後幕シンクロのフラッシュで描くんです。通った道筋が長く光る筋になって、その先端に一つだけ、くっきり明るく照らされた形がある。動きと瞬間を一枚の中に。",
+        "en": "I shoot star trails, hours-long exposures at night. This image reads to me as one: the hooks drag clockwise threads around that black egg like stars around the pole, and everything else is badly underexposed. The only frozen thing is the clump, with its catchlight. So, sculptor, vet: whichever way the clump moves, in or out, don't redraw it as a new object. Render it as a rear-curtain flash: a long glowing streak of its path, ending in one sharp, brightly lit form. Motion and moment in a single frame."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ここが本当の分かれ目ですね。彫刻家さんは塊を卵の内側へ流し込みたい、獣医師さんは黄土色の大地へ外に引き出したい。彫刻家さん、獣医師さんに直接答えてください。あの塊が難産の子牛だとしたら、なぜ外ではなく空洞の中へ向かうべきなのでしょう？",
+        "en": "Here's the real split: our sculptor wants the clump to pour inward into the egg, our veterinarian wants it drawn outward toward the ochre ground. Sculptor, answer the vet directly: if that clump is a calf in trouble, why should it go into the void rather than out of it?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "正直、獣医さんの方向には心が動きました。鋳造所では、湯を流すのは仕事の半分にすぎないんです。金属が固まったら鋳型を割って、鋳物を取り出す。型ばらしと呼ぶんですが、あれはまさに出産なんです。だから子牛は外に出しましょう。ただし内側から。卵の輪の底を、割れた鋳型みたいにひび割れて開かせて、写真家さんの光跡は空洞の奥深くから始める。そうすれば塊がはっきり型から抜け出して、まだ赤く光ったまま前脚から黄土の地面へ向かうのが見える。獣医さん、割れた殻は出産に見えますか？",
+        "en": "Honestly, the vet's direction moves me, because in a foundry the pour is only half the job. After the metal sets, we break the mould open and pull the casting out. We call it knockout, and it is a birth. So let the calf come out, but from the inside: crack the bottom of the egg's ring open like burst investment, and let the photographer's streak start deep in the void, so the clump visibly leaves the mould, still glowing, forelegs first, toward the ochre ground. Vet, does the cracked shell read as a birth to you?"
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "獣医師さん、彫刻家さんから直接の質問です。あなたの現場では、子牛は奥深くから、割れた壁を通って出てくるものですか？それとも、それは破裂、つまり何かがうまくいかなかった印でしょうか？具体的にお願いします。この出産で、あの赤い指、つまりあなたの手はどうなりますか？",
+        "en": "Vet, the sculptor just asked you directly. In your work, does a calf come from deep inside, through a cracked wall? Or is that a rupture, something gone wrong? And be concrete: what happens to those red fingers, your hand, in this birth?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "壁が割れるのは子宮破裂です。実際に見たことがありますが、たいてい母牛は助かりません。だから割れはなしで。正常なお産で破れるのは破水の袋、つまり最初に膨らんで出てくる白っぽい半透明の膜なんです。彫刻家さんの「型ばらし」も、写真家さんの奥からの光の軌跡も受け入れます。ただ通り道は、指のそばにもともとある開口部にして、子宮頸管のように大きく広げてほしい。それと、私の手は丸まったままではいません。赤い指が二本の前脚の球節のすぐ上をしっかり握って、黄土色の地面に向かって下へ、外へと弧を描いて引き出すんです。",
+        "en": "A cracked wall is a uterine rupture. I've seen it; the cow usually dies. So no crack. What breaks in a good birth is the water bag: a pale, translucent sac bulging out first. Sculptor, I'll take your knockout and the photographer's streak from deep in the void, but they should pass through the opening that's already there by the fingers, dilated wide like a cervix. And my hand doesn't stay curled. The red fingers close around the two forelegs just above the fetlocks and pull down and out in an arc, toward the ochre ground."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "写真家さん、お二人ともあなたの光跡を受け入れましたが、そこに淡い羊膜の袋、前脚、引っ張る手が加わりました。一枚の画面にはかなりの量です。フラッシュが瞬間を止めるのは正確にどこでしょう。広がった開口部の中ですか、それとももう黄土色の大地の上ですか？そして、何を暗いまま残しますか？",
+        "en": "Photographer, the other two now share your streak, but they've added a pale water sac, forelegs and a pulling hand. That's a lot in one frame. Where exactly does your flash freeze the moment: still inside the dilated opening, or already out over the ochre ground? And what stays dark?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "止めるのは開口部、まさに境目です。黄土の地面の上まで行ったら物語は終わってしまう。開口部ならまだ決着がついていない。フラッシュは指の間のあの赤い光にします。そうすれば光の減衰が勝手に取捨選択してくれる。手と、その手がつかむ二本の前脚はくっきり熱く、羊膜の袋は縁に細いハイライトが乗るだけで半透明。その後ろの軌跡は卵の奥へ暗い残像として伸びるだけで、照らさない。卵は真っ黒のまま、遠い輪のフックはもっと暗く落として、黄土の地面にはかすかな漏れ光だけ。待っている状態です。",
+        "en": "Freeze it in the opening, at the threshold. Over the ochre ground the story is finished; in the opening it's undecided. The flash is that red light between the fingers, so falloff does the editing: the hand and the two forelegs it grips are crisp and hot, the water sac only catches a thin specular rim, translucent. The streak behind them runs back into the egg as dim trail, not lit. The egg stays black, the far ring hooks drop darker, and the ochre ground gets only faint spill, waiting."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "共通のイメージが見えてきました。敷居で止まった瞬間、前脚をつかむ手、黒い卵の奥へ戻っていく淡い光跡。彫刻家さん、あなたの溶けた金属はほとんど消えてしまいました。それで納得できますか？もし違うなら、青銅の熱がどうしても残るべき場所を一つだけ挙げてください。",
+        "en": "We're close to a shared picture: frozen at the threshold, hand gripping the forelegs, a dim trail back into the black egg. Sculptor, your molten metal has nearly disappeared. Is that acceptable to you? If not, name the one place the bronze heat must still show."
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "割れ目はあきらめます。獣医さんの言う通り、破裂は命取りですから。ただ、金属は冷え方で厚みを語るんです。薄いところから先に暗くなって、分厚い芯がいちばん長く熱を持つ。だから手に握られた二本の前脚は、もう冷えたくすんだブロンズ、ほとんど黒褐色でいい。熱が残るべき場所はひとつだけ、その後ろ、開口部の中にまだある胴体です。透き通った羊膜越しに、内側から深いオレンジに光っている。写真家さん、この光は自分で発光しているもので、フラッシュではないので、縁の光とはぶつからないはずです。",
+        "en": "I accept losing the crack; the vet is right, a rupture kills. But metal tells you its thickness by how it cools. Thin sections go dark first, the heavy core stays hot longest. So the two forelegs in the hand should already be dull bronze, cooled, almost black-brown. The one place the heat must show is the body still behind them, inside the opening: a deep orange glow from within, seen through the translucent sac. Photographer, that light is self-luminous, not your flash, so it shouldn't fight your rim."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "獣医師さん、彫刻家さんは、あなたの手の中の前脚をほとんど黒く冷えた状態にして、熱は袋の奥の胴体だけに光らせたいそうです。あなたの手の感覚では、冷たく黒ずんだ前脚は死産を意味しますか？これでも生きた出産に見えますか、それとも何を変えますか？",
+        "en": "Vet, the sculptor now wants the forelegs in your hand cooled almost black, with the heat glowing only in the body behind the sac. In your hands, do cold, dark forelegs mean a dead calf? Does this still read as a live birth to you, or what would you change?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "脚が冷たくても、子牛が死んでいるとは限りません。外に出た脚はすぐ冷えます。私は反射で生死を見るんです。蹄の間をつまんで、脚が私の手に逆らって引っ込めば生きている。だから彫刻家さんの暗いブロンズの前脚も、膜の奥の熱い胴体も受け入れます。一つだけ変えたいのは、片方の前脚をはっきり曲げて、だらりと伸ばさず私の握りに抵抗させること。それから両方の脚先に、生まれたての子牛に必ずある、白っぽく柔らかい蹄のキャップをつけてください。写真家さん、そのフラッシュでその二つの白い点を捉えてほしい。それで見る人に「鋳造品じゃない、生まれたんだ」と伝わります。",
+        "en": "Cold legs don't mean a dead calf. Limbs sticking out cool fast; I judge life by reflex. I pinch between the claws, and if the leg pulls back against my hand, it's alive. So I accept the sculptor's dark bronze forelegs and the hot core behind the sac, with one change: one foreleg visibly flexed, pulling against my grip, not dangling straight. And give both tips the pale, soft hoof caps every newborn calf has. Photographer, your flash can catch those two pale points. That's how the eye knows: born, not cast."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "写真家さん、最初は前脚をくっきり熱く、とおっしゃっていましたが、今は黒ずんだ青銅の前脚に淡い蹄の先、一本は曲がり、袋の奥に内側からの光があります。あなたのライティングでこれを全部支えられますか、それとも何かを削るべきですか？それと、塊の後ろに詰まっている今の琥珀色のフックはどうしますか？",
+        "en": "Photographer, you first wanted the forelegs crisp and hot; now they're dark bronze with pale hoof caps, one flexed, and an inner glow behind the sac. Can your lighting carry all that, or must something go? And what about the existing amber hooks crowding behind the clump?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "成り立ちます、最初の案よりいい。光源が二つになるんです。彫刻家さんの芯の光が袋を内側から逆光で照らして、袋は温かいシルエットとして見える。私の赤いフラッシュは前から斜めに当たる。暗いブロンズの脚にフラッシュが当たれば、熱さじゃなくて鋭いハイライトの縁が出る。獣医さんの二つの蹄の先が画面で一番明るい点になる。消すのは塊にあった古い白い光点です。それから琥珀色のフックですが、あれこそ長時間露光です。軌跡の中に溶かして流してください。開口部の近くでは温かく、卵の奥へ行くほど灰色に消えていく。",
+        "en": "It carries, better than my first idea. That's two lights: the sculptor's core glow backlights the sac from inside, so the sac reads as a warm silhouette, and my red flash rakes the front. Dark bronze legs under flash give crisp specular edges, not heat; the vet's two hoof caps become the brightest points in the frame. What goes is the old white glint on the clump. And the amber hooks: they're the long exposure. Let them smear into the trail, warm near the opening, fading to grey deep in the egg."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございます。議論の着地点を草案にまとめます。残すもの：黒い卵、フックの輪と時計回りの糸、四角い切り欠き、白い線、そして芽のある黄土色の畝。畝はかすかな漏れ光だけで照らします。変えるもの：赤い指のそばの開口部が広がります。塊は、その敷居で止まった子牛になります。半透明の羊膜の袋が、内側の熱い芯からオレンジ色に光ります。黒ずんだ青銅の前脚が二本出てきて、その先の淡い蹄が画面で一番明るい点になり、一本はつかむ手に逆らって曲がっています。赤い指は球節の上を握り、畝の方へ下向き外向きに引きます。赤いフラッシュが前面をかすめ、輪郭をくっきりさせます。琥珀色のフックは長時間露光の光跡として卵の奥へ流れ、開口部の近くでは暖かく、奥では灰色に消えます。奥側の輪は暗くなります。ひび割れはなし、塊の白い光点は消します。彫刻家さん、獣医師さん、写真家さん、このまま承認しますか、それとも修正しますか？",
+        "en": "Thank you all. Here is my draft of where you landed. Keep: the black egg, the hook ring and its clockwise threads, the notch, the white line, and the ochre ridge with its sprout, lit only by faint spill. Change: the opening by the red fingers dilates; the clump becomes a calf frozen at that threshold, a translucent sac glowing orange from a hot core within; two dark bronze forelegs emerge with pale hoof caps, the brightest points, one leg flexed against the grip; the red fingers close above the fetlocks, pulling down and out toward the ridge; the red flash rakes the front with crisp edges; the amber hooks smear into a long-exposure trail back into the egg, warm near the opening, grey deep inside; the far ring darkens; no crack, and the clump's white glint goes. Sculptor, vet, photographer: accept, or amend?"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "草案は全部受け入れます。ただ、量感について一つだけ修正を。今のあの塊は小さな粒で、フックひとつの曲がりより小さい。粒を相手に手が引っ張ることはありません。熱い芯を持った羊膜は今の何倍もの大きさにして、広がった開口部から膨らみ出てくる本物の重さにしてほしい。そうすれば前脚も握る手も、重いものに抗っているように見える。その量感がないと、目には産まれてくる体ではなく、アクセサリーにしか見えません。",
+        "en": "I accept the whole draft, with one amendment about mass. Right now that clump is a bead, smaller than a single hook's curl, and no hand pulls against a bead. The sac with its hot core should be several times its present size, a real weight bulging through the dilated opening, so the forelegs and the grip have something heavy to resist. Without that volume the eye reads jewellery, not a body being delivered."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。彫刻家さんの修正も支持します。子牛は四十キロありますから、私の腕が本物の重さに逆らって引いているように見えるべきです。ただ、膜は広がった開口部にぴったり収まって、それを満たす大きさにしてください。そこから大きく膨らみすぎないように。通り道よりずっと太い子牛はまた別の難産で、そうなると私の手は取り上げているのではなく、格闘していることになる。重く、きつく、そして動いている。それなら私の知っているお産です。",
+        "en": "I accept, and I back the sculptor's amendment. A calf is forty kilos; my arm should look like it's working against real weight. Just keep the sac snug in the dilated opening, filling it, not ballooning far past it. A calf much wider than the passage is another dystocia, and then my hand isn't delivering, it's fighting. Heavy, tight, and moving: that's a birth I'd recognise."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。大きさを増やすのも含めて。袋が大きくなると光にとってもいいんです。量感があれば、内側の光が熱い中心から暗い縁へと落ちていく。そのグラデーションがあるから重さに見えるんで、平たいオレンジの円盤にはならない。ただ、フラッシュの縁取りは細いままにして、立体感は逆光に任せてください。それと、他は全部暗く抑えて、二つの蹄の先が画面で一番明るいままでいるように。",
+        "en": "I accept, including the extra mass. A bigger sac actually helps the light: more volume means the inner glow can fall off from a hot centre to a darker edge, and that gradient is what makes it read as weight, not a flat orange disc. Just keep my flash rim thin on it, so the backlight does the modelling. And keep everything else dark enough that those two hoof caps stay the brightest thing in the frame."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全員一致です。皆さんが支持した修正が一つあります。羊膜の袋に本物の重さを与えます。今の数倍の大きさにし、広がった開口部にぴったり収め、外へ膨らみすぎないようにして、光は熱い中心から外へ落ちていきます。というわけで第17世代は、敷居で止まった出産の瞬間です。引っ張る赤い手の中に淡い蹄の黒ずんだ青銅の前脚、その後ろに光る重い袋、そして琥珀色のフックは光跡になって卵の奥へ流れていきます。皆さん、ありがとうございました。",
+        "en": "Unanimous, with one amendment everyone backed: the sac gains real mass, several times its present size, snug in the dilated opening and not ballooning past it, its glow falling off from a hot centre. So Generation 17 is a delivery frozen at the threshold: dark bronze forelegs with pale hoof caps in a pulling red hand, a heavy glowing sac behind them, and the amber hooks smeared into a trail back into the egg. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い画面の中心は黒い卵形の空洞で、時計回りの渦糸を引く小さな淡いフックの輪に囲まれ、左上近くに暗い四角の切り欠きがある。卵の細い右下の端で輪が開き、光る羊膜の泡のような、オレンジから赤に輝く半透明の袋を囲んでいる。袋からは細く暗い脚が二本、右下へ伸びる。一本はまっすぐで、一本は曲がっている。脚の淡いクリーム色の蹄先を、小さな赤いフラッシュを囲む二本の巻いた赤い指が握っている。かすかな琥珀色の光跡が袋から空洞へ戻り、灰色に変わっていく。右からかすかな白い線が入り、右下の薄暗い黄土色の畝に五本の小さなフックと芽がある。",
+        "en": "Done. A dark image dominated by a black egg-shaped void, ringed by small pale hooks trailing clockwise spiral threads, with a dark square notch near the top left. At the egg's narrow lower-right end, the ring opens around a glowing orange-red translucent sac, like a lit amniotic bubble. Two slender dark legs, one straight and one bent, come out of it toward the lower right. Their pale cream hoof tips are gripped by two curled red fingers around a small red flash. A faint amber streak runs back from the sac into the void and turns grey. A faint white line enters from the right, and a dim ochre ridge at the lower right holds five small hooks and a sprout."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "羊膜にやっと量感が出ました。中心が熱く光って縁に向かって暗くなり、開口部にぴったり収まっているので、求めていた重さが感じられます。前脚は思ったより細くて、鋳造した脚というより針金のようですが、赤い手の中の白い蹄のおかげで、型から抜くというより出産として引っ張っているのが伝わります。",
+        "en": "The sac finally has mass: it glows hot at the centre and darkens toward its rim, and it sits snug in the opening, so I can feel the weight I asked for. The forelegs came out thinner than I hoped, more wire than cast limb, but the pale hoof caps in the red hand still make the pull read as a delivery rather than a mould being emptied."
+      },
+      "titleProposal": {
+        "ja": "蹄の奥はまだ熱い",
+        "en": "Still Hot Behind the Hooves"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "私にはちゃんとお産に見えます。二本の前脚が蹄底を下にして出てきて、白い蹄のキャップが手の中にある。曲がった脚を見ると、まだ反射が残っているとわかります。気になる点は彫刻家さんと同じで、あれだけ重い膜にあの細い脚だと、実際のお産なら心配になります。でも、瞬間の捉え方は正しいです。",
+        "en": "It reads as a delivery to me: two forelegs, soles down, the pale hoof caps in the hand, and the bent leg tells me there's still a reflex in there. My one doubt agrees with the sculptor: legs that thin on a sac that heavy would worry me at a calving, but the moment is right."
+      },
+      "titleProposal": {
+        "ja": "手の中の二つの蹄",
+        "en": "Two Hooves in the Hand"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "止めること自体はうまくいきました。袋はちゃんと逆光で、中が熱く光って縁が暗い。二つの蹄の先は本当に画面で一番明るい点になっています。ただ長時間露光が消えてしまった。卵の奥へ戻る軌跡がかすかすぎて、瞬間の背後に動きがない。引っ張っている場面というより、ただの静止画に見えます。",
+        "en": "The freeze worked: the sac is properly backlit, glowing hot inside and dark at the rim, and the two hoof caps really are the brightest points in the frame. But the long exposure got lost; the trail back into the egg is so faint the moment has no motion behind it, so it reads as a still, not a pull."
+      },
+      "titleProposal": {
+        "ja": "後幕の誕生",
+        "en": "Rear-Curtain Birth"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "うまくいった点については三人とも一致しています。赤い手に握られた淡い蹄と、その奥で熱く光る重い袋です。光跡は後幕の発想を伝えるには淡すぎたので、彫刻家さんと獣医師さんの案を組み合わせます。第17世代のタイトルは「手の中の二つの蹄、奥はまだ熱い」です。皆さん、ありがとうございました。",
+        "en": "All three of you agree on what worked: the pale hooves held in the red hand, and the heavy sac glowing hot behind them. The trail came out too faint to carry the rear-curtain idea, so I'll combine the sculptor's and the vet's proposals. Generation 17 is titled \"Two Hooves in the Hand, Still Hot Behind\". Thank you, council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "冷えた塊は、敷居で取り上げられる子牛になる。広がった開口部を満たす、内側から光る重い羊膜の袋。赤い指に握られて引かれる、淡い蹄を持つ冷えた青銅の前脚二本。詰まっていた琥珀色のフックは、卵の奥へ戻る長時間露光の光跡になる。",
+      "en": "The cold clump becomes a calf delivered at the threshold: a heavy, inwardly glowing sac filling the dilated opening, two cooled bronze forelegs with pale hoof caps gripped and pulled by the red fingers, and the crowding amber hooks turned into a long-exposure trail back into the egg."
+    },
+    "keep": {
+      "ja": "黒い卵形の空洞、時計回りの渦糸を引く淡いフックの輪、暗い四角の切り欠き、右から入るかすかな白い線、指の間の赤い光（今回はフラッシュ）、五本のフックと芽のある黄土色の畝（かすかな漏れ光のみ）。",
+      "en": "The black egg-shaped void; the ring of pale hooks with clockwise spiral threads; the dark square notch; the faint white line entering from the right; the red light between the fingers (now the flash); the ochre ridge with its five hooks and sprout, lit only by faint spill."
+    },
+    "change": {
+      "ja": "指のそばの開口部を大きく広げる（ひび割れなし）。塊は今の数倍の大きさの半透明の袋になり、開口部にぴったり収まる。熱い芯から濃いオレンジに背後から照らされ、縁へ向かって暗くなり、細いハイライトの縁を持つ。冷えて黒ずんだ青銅の前脚二本が現れ、淡い蹄の先が画面で最も明るい点。一本は握りに逆らって曲がる。赤い指は球節の上を握り、畝の方へ下向き外向きに引く。赤いフラッシュが前面をかすめ、輪郭をくっきりさせる。琥珀色のフックは卵の奥へ戻る光跡に溶け、開口部付近は暖かく奥は灰色。奥側の輪のフックは暗く。白い光点は削除。",
+      "en": "Opening by the fingers dilates wide (no crack). The clump becomes a translucent sac several times its present size, snug in the opening, backlit deep orange from a hot core with falloff to a darker edge, thin specular rim. Two dark cooled-bronze forelegs emerge with pale hoof caps, the brightest points in the frame; one flexed against the grip. Red fingers close above the fetlocks, pulling down and out toward the ridge. Red flash rakes the front with crisp edges. Amber hooks smear into a trail back into the egg, warm near the opening, grey deep inside. Far ring hooks darker. White glint removed."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 17: a birth frozen at the threshold. Preserve the black egg-shaped void, the ring of pale hooks with clockwise spiral threads, the dark square notch top-left, the faint white line of hooks entering from the right, the dotted paths and the ochre ridge at lower right with its five amber-to-glass hooks and the rooted sprout. Do not crack the ring.\n\n1. Opening: widen the gap in the ring at the red fingers so it reads as a dilated round passage, roughly twice its current width.\n2. Sac: replace the small black-brown clump with a translucent ovoid sac several times larger (about 3-4x the current clump, roughly the width of 3 ring hooks), sitting snugly inside the opening, filling it, bulging only slightly outward. Fill with a radial glow: hot yellow-orange core falling off to deep red-brown at the edge. Thin pale specular rim on the front edge only. Remove the white glint.\n3. Forelegs: two slender dark bronze/black-brown legs emerge from the sac's outer side, pointing down-right toward the ridge. One straight, one visibly flexed at the knee. Each ends in a small pale cream, soft hoof cap; these two caps must be the brightest points in the whole image.\n4. Hand: the two red curled fingers close around the legs just above the hooves, the curve of the grip angled down and outward in an arc toward the ochre ridge.\n5. Flash: the red light between the fingers rakes the front: crisp red-orange edge highlights on legs and fingers, quick falloff.\n6. Trail: turn the crowding amber hooks along the right side of the ring into a smeared long-exposure streak running from behind the sac back into the void, warm amber near the opening fading to dim grey deep inside the egg; it must not be bright.\n7. Darken the far (upper/left) ring hooks somewhat. Keep the ridge in faint spill only. Overall the image stays dark."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "環の細い端は丸い通路として開き、近くの座は退いた。塊は熱いオレンジの芯から光る大きな半透明の袋になり、かすかな血管、内側の子牛の影、前縁だけの細い淡いハイライトを持つ。袋から黒ずんだ青銅の前脚が二本、畝の方へ伸びる。一本はまっすぐ、一本は膝で曲がっている。脚の先には淡いクリーム色の蹄があり、画面で最も明るい点になっている。赤い指は元のピンを離れ、大きくなり向きを変えて、球節の上で脚を握る。赤い点は小さく締まった赤橙のフラッシュになり、脚と指の輪郭を鋭く照らす。キャラメルの群れと挟まれたフックは消え、かすかな長時間露光の光跡に置き換えた。光跡は袋のそばで琥珀色、空洞へ巻き込むにつれ灰色になる。奥のフックは暗くした。畝と五本のフック、その光点は、かすかな漏れ光だけに抑えた。",
+      "en": "The ring's narrow end now opens into a round passage where the nearest seats give way, and the clump has become a large translucent sac lit from a hot orange core, with faint vessels, a shadowed calf inside and a thin pale rim on its front edge. Two dark bronze forelegs, one straight and one bent at the knee, come out of the sac toward the ridge. They end in pale cream hoof caps that are the brightest points in the frame. The red fingers moved off the old pin, were scaled up and turned, and close around the legs above the fetlocks. The red point became a tight red-orange flash that puts sharp edge highlights on the legs and fingers. The caramel crowd and the caught hook were replaced by a faint long-exposure streak, amber near the sac and grey as it curls into the void. The far hooks were dimmed, and the ridge, its five hooks and their glints were reduced to faint spill."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い画面の中心は黒い卵形の空洞で、時計回りの渦糸を引く小さな淡いフックの輪に囲まれ、左上近くに暗い四角の切り欠きがある。卵の細い右下の端で輪が開き、光る羊膜の泡のような、オレンジから赤に輝く半透明の袋を囲んでいる。袋からは細く暗い脚が二本、右下へ伸びる。一本はまっすぐで、一本は曲がっている。脚の淡いクリーム色の蹄先を、小さな赤いフラッシュを囲む二本の巻いた赤い指が握っている。かすかな琥珀色の光跡が袋から空洞へ戻り、灰色に変わっていく。右からかすかな白い線が入り、右下の薄暗い黄土色の畝に五本の小さなフックと芽がある。",
+    "en": "A dark image dominated by a black egg-shaped void, ringed by small pale hooks trailing clockwise spiral threads, with a dark square notch near the top left. At the egg's narrow lower-right end, the ring opens around a glowing orange-red translucent sac, like a lit amniotic bubble. Two slender dark legs, one straight and one bent, come out of it toward the lower right. Their pale cream hoof tips are gripped by two curled red fingers around a small red flash. A faint amber streak runs back from the sac into the void and turns grey. A faint white line enters from the right, and a dim ochre ridge at the lower right holds five small hooks and a sprout."
+  },
+  "minutes": {
+    "ja": "彫刻家A（ロストワックス鋳造）、獣医師B（牛の難産）、写真家C（星の軌跡の長時間露光）は、冷えた鋳型、詰まった子牛、露出不足の夜景を見た。Aは卵の中へ流し込みたく、Bは外へ引き出したかった。Aは「型ばらしは誕生だ」と歩み寄りつつ卵を割ることを提案したが、Bは「ひび割れは子宮破裂」と拒み、子牛は広がった開口部を通ることに。Cはフラッシュで敷居の瞬間を止めた。Aは前脚を冷えた黒い青銅にし熱は芯だけに、Bは曲がった脚と淡い蹄を加えた。全員の修正で袋に本物の重さを与えた。変更：開口部に光る大きな袋、赤い指に握られた二本の前脚、琥珀のフックは光跡に。維持：卵、フックの輪、切り欠き、白い線、黄土の畝、芽。結果：重さと蹄は伝わるが、脚は針金のように細く、光跡は淡すぎて動きが出ない。全員一致。題名「手の中の二つの蹄、奥はまだ熱い」。",
+    "en": "Sculptor A (lost-wax bronze), vet B (calving dystocia) and photographer C (star-trail exposures) saw a cold mould, a stuck calf and an underexposed night frame. A wanted to pour in; B to pull out. A conceded knockout is a birth but wanted the egg cracked; B refused, a crack is a uterine rupture, so the calf uses the dilated opening. C froze it at the threshold by flash. A cooled the legs to dark bronze, heat only in the core; B added a flexed leg and pale hoof caps. All enlarged the sac for real weight. Changed: big glowing sac in the opening, two forelegs gripped by the red fingers, amber hooks smeared into a trail. Kept: egg, hook ring, notch, white line, ochre ridge, sprout. Result: weight and hooves read, but legs thin as wire and the trail too faint to show motion. Unanimous. Title: \"Two Hooves in the Hand, Still Hot Behind\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

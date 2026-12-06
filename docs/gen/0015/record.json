@@ -1,0 +1,405 @@
+{
+  "generation": 15,
+  "createdAt": "2026-12-06T06:32:57.746Z",
+  "seed": 2672860881,
+  "imageHash": "34197b3636a34a06560f21d72a8d5221a62c8841e5cc2f21086b846e754499d4",
+  "title": {
+    "ja": "光ひとつ分の隙間",
+    "en": "One Light Wide"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "倫理学者",
+        "en": "Ethicist"
+      },
+      "specialty": {
+        "ja": "同意と強制の倫理",
+        "en": "Ethics of consent and coercion"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "気象予報士",
+        "en": "Weather Forecaster"
+      },
+      "specialty": {
+        "ja": "台風の構造予報",
+        "en": "Tropical cyclone structure forecasting"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "調律師",
+        "en": "Piano Tuner"
+      },
+      "specialty": {
+        "ja": "コンサートグランドの耳による調律",
+        "en": "Concert grand aural tuning"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。倫理学者さん、気象予報士さん、そして調律師さんです。前回の評議会は、鏡写しの赤い二本の指先を、光をつかむ寸前、黒いひと息ぶん手前で止めて、「閉じる前のひと息」と名づけました。今日は、これを第15世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Ethicist, our Weather Forecaster, and our Piano Tuner. Last time, the council stopped two mirrored red fingertips one breath of black short of closing on the light, and titled it \"One Breath Before Closing\". Today we decide how it evolves into Generation 15. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "専門は同意です。その「はい」が本当に「はい」なのか、を考える仕事です。この絵では、輪の鉤も影の筋も全部があの小さな赤い光を指している。誰も目をそらせないんです。囲まれて多勢に無勢の相手に指が閉じかけている。これは優しい瞬間じゃなくて、強制です。断ることができて初めて同意に意味がある。だから最初の案として、鉤をひとつだけ、光に背を向けさせたい。その影の筋は外の開けた黒へ向ける。目に見える異議です。",
+        "en": "I work on consent: when a yes is really a yes. What I see is a ring where every hook, every shadow streak, points at that small red light. Nobody in this picture can look away. Fingers about to close on someone who is surrounded and outnumbered is not a tender moment. It's coercion. Consent only means something if refusal is possible. So my first idea is that one hook, just one, turns its back on the light, with its streak aimed out into the open black. That's a dissent we can see."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "台風の構造予報をしています。私にはこれが台風に見えます。暗い目があって、鉤の輪が眼の壁雲、筋は吹き込む風です。ただ、これは死んだ台風ですね。空気が定規で引いたような直線で、等間隔に、一点へ収束することはありません。下で吹き込みが続くのは、上で空気が発散しているからです。なので倫理学者さんの案をもう一歩進めたい。鉤を一本だけ背かせるのではなく、筋を全部曲げて渦巻く降水帯にして、赤い光の反対側では一つの扇形まるごとを外へ吹き出す流出ジェットにする。その拒否こそが、台風に息をさせるんです。",
+        "en": "I forecast tropical cyclone structure. To me this is a storm: a dark eye, a ring of hooks for the eyewall, streaks as inflow. But it's a dead storm. Air never converges on one point with ruler-straight lines and perfect spacing. Inflow at the bottom only survives if air diverges at the top. So I'd push our Ethicist's idea further. Don't turn one hook away. Bend every streak into a curved spiral band, and on the far side from the red light, let a whole sector fan outward as an outflow jet. That refusal is what keeps the storm breathing."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "コンサートグランドを耳で調律しています。これはピン板に見えます。フックがチューニングピンで、影の筋が弦、全部がひとつの音に引っ張られている。しかも等間隔、つまり平均律です。どの音程もわずかに狂っているのに、誰も気づかない。予報士さん、筋を全部曲げたら弦が緩みますよ。緩んだ弦も死んだ弦です。私の案は、筋を振動させること。一本一本にかすかな定常波のゆらぎを入れて、赤から遠いほどうなりが速く、近づくほど遅くなる。そしてあの黒い隙間で、うなりが止まるんです。",
+        "en": "I tune concert grands by ear. I see a pin block: hooks as tuning pins, streaks as strings, all pulled toward one note. And it's equal temperament, perfectly even spacing, which means every interval is slightly out and nobody hears it. Forecaster, if you curve every streak you slacken the strings, and a slack string is just as dead. My idea: let the streaks vibrate. Each one gets a faint standing-wave shimmer, beating fast far from the red and slowing as it nears it, until the black slit is where the beating stops."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "予報士さん、調律師さんは、筋を全部曲げたら弦がゆるんで、結局死んでしまうと言っています。らせんの帯でも張りは保てますか？それと、外へ吹き出す扇形全体は、倫理学者さんの「ひとつだけの反対」をちゃんと見せられますか。それとも群れの中に埋もれさせてしまいますか？",
+        "en": "Forecaster, our Tuner says curving every streak slackens the strings and kills them just the same. Can a spiral band stay taut? And does your whole outflow sector still keep the Ethicist's single dissenter visible, or does it drown her one refusal in a crowd?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "ジェット気流は曲がっていますが、天気図で一番速くて張りつめた空気です。張りというのは真っ直ぐさじゃなく、勾配なんです。だから渦巻きは赤に近づくほど、等圧線が混み合うように締まっていく。調律師さんのうなりもそこにぴったり合います。風が強いところほど揺らぎが速い。反対者の件は、ごもっともです、譲ります。彼女は一人のままにしましょう。鉤が一本だけ背を向けて、流出はそこから始まる。彼女のすぐ風下の数本の筋だけが外へ傾いて、薄れていく。群衆の一人じゃなく、発散の種になるんです。",
+        "en": "A jet stream is curved, and it's the fastest, tightest air on the chart. Tautness isn't straightness, it's gradient. So the spirals tighten as they near the red, like isobars packing together, and our Tuner's beating fits right in: faster shimmer where the wind is stronger. On the dissenter, fair point, I'll concede. Keep her alone. One hook turns its back, and the outflow starts from her: only the few streaks just downwind of her lean outward, fading. She's the seed of divergence, not one face in a crowd."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "調律師さん、食い違いがあります。予報士さんは、風がいちばん強い赤の近くほど揺らぎが速くなると言いました。あなたは、赤に近づくほどうなりが遅くなり、すき間で止まると言いましたね。向きが正反対です。どちらにしますか？それと、そうやって締まっていく曲線の弦なら、受け入れられますか？",
+        "en": "Tuner, notice a clash. The Forecaster just said shimmer should beat faster near the red, where the wind is strongest. You said the beating slows as it nears the red and stops at the slit. Those run opposite ways. Which is it, and are curved strings acceptable to you if they tighten like that?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "どちらも正しいんです。違うものの話をしているので。音の高さは波の細かさで、張力が上がれば高くなる。だから予報士さんの締まっていく渦巻きは、赤に近づくほど波を細かく密にすればいい。うなりは弦に沿ってゆっくり明暗がふくらむもので、二つの音がこすれ合っている状態です。これは赤に近づくほど遅くなって、あの隙間で完全なユニゾンになる。曲線も、勾配が正直なら受け入れます。そして反対者のフックだけは、私なら狂ったまま残します。速いうなりが止まらない、誰にも調律できないウルフ音として。",
+        "en": "We're both right, because we mean two different things. Pitch is how dense the ripples are, and that rises with tension, so the Forecaster's tightening spirals should get finer, tighter waves near the red. Beating is the slow swell in brightness along each string, two notes rubbing against each other, and that slows toward the red until the slit is pure unison. Curved I accept if the gradient is honest. And the dissenter is the one string I'd leave out of tune: it keeps beating fast, a wolf note nobody can tune away."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "倫理学者さん、お二人ともあなたの「反対者」を土台にしました。吹き出しの種、そして調律しきれないウルフ音です。でも残りはすべて赤へ締まっていき、すき間で「完全なユニゾン」に落ち着きます。それは同意でしょうか、それとももっと美しい強制でしょうか？そして、赤い指先そのものはどうすべきですか？",
+        "en": "Ethicist, both have built on your dissenter: a seed of outflow, a wolf note that won't tune. But everything else still tightens toward the red and resolves into 'pure unison' at the slit. Is that consent, or a more beautiful coercion? And what should the red fingers themselves do?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "正直に言えば、もっと美しい強制です。ただ容認されているだけの異議、飾りとして残された狼の音は、お飾りにすぎない。倫理的に問題なのは、彼女の拒否が多数派に何か代償を払わせるかどうかです。だから結果をつけましょう。指は閉じない。異議を唱える鉤の側にある二股の指が開いて戻り、黒いすき間は彼女の流出に向かって本物の隙間に広がる。光が選べば通れる出口ができるんです。調律師さん、すき間のユニゾンは残してください。ただしそれは捕らえた静けさではなく、まだ開いている選択の静けさであってほしい。",
+        "en": "Honestly, a more beautiful coercion. A dissenter who is only tolerated, a wolf note kept as decoration, is a token. What matters ethically is whether her refusal costs the majority anything. So here's the consequence: the fingers don't close. The forked finger, the one on the dissenter's side, opens back, and the black slit widens into a real gap facing her outflow. The light gets an exit it could take. Tuner, keep your unison at the slit, but let it be the stillness of a choice still open, not a capture."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "予報士さん、倫理学者さんは、二股の指を開かせて、すき間を反対者の方へ向いた本当の出口に広げたいそうです。あなたの言葉で言えば、目の壁が片側で崩れるのは、ふつう台風が弱まるサインですよね。その隙間は前回の評議会が築いた緊張を殺しますか、それとも生かしますか？具体的に、どれくらいの幅ですか？",
+        "en": "Forecaster, the Ethicist wants the forked finger to open back and the slit to widen into a real exit toward the dissenter. In your terms, an eyewall breaking open on one side usually means a storm weakening. Does that gap kill the tension the last council built, or keep it alive? Be concrete: how wide?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "眼の壁が開いた台風は死んでいません。私が出す予報の中で一番難しいものです。崩れるか、もっと強く再建されるか、誰にも分からない。その不確かさこそ緊張なので、倫理学者さんを支持します。具体的には、フォーク側の指が四十度ほど後ろへ開き、隙間はちょうど赤い光そのものと同じ幅にする。光がぎりぎり通れて、ペグ側の指もまだ届く幅です。その隙間を反対者の流出の方向に向けて、針の円もそこで途切れさせる。調律師さん、うなりはスリットで止まっていい。でも光の輝きは、その開口から外へ漏れ出させてください。",
+        "en": "An open eyewall isn't a dead storm, it's the hardest forecast I ever make: it either collapses or rebuilds stronger, and nobody knows which. That uncertainty is the tension, so I back the Ethicist. Concretely: the forked finger swings back about forty degrees, and the gap becomes exactly as wide as the red light itself, so the light could just pass, and the peg could still reach. Aim that gap along the dissenter's outflow, and break the needle circle there too. Tuner, the beating can stop at the slit, but leave the light's glow leaking out through the opening."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "調律師さん、形が見えてきました。締まっていくらせんの弦、外への流れの種になるウルフ音の反対者、四十度開いた二股の指、光一つぶんの隙間、そこで途切れる針の円。開いた隙間でもユニゾンは鳴りますか、それとも弦がゆるみますか？それと、まだ誰も決めていないこと。反対者はどのフックですか？",
+        "en": "Tuner, a shape is forming: tightening spiral strings, one wolf-note dissenter seeding outflow, forked finger swung back forty degrees, a gap one light wide, needle circle broken there. Does an open gap still let your unison ring, or does it go slack? And one thing nobody has said: which hook is the dissenter?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "ちゃんと鳴ります。ユニゾンの二本の弦は触れ合いません。調律中は間にフェルトのミュートを挟んでいて、それを抜いた瞬間に二本が一緒に響き出す。フォークの指が四十度開くのは、私がミュートを抜くのと同じです。だから隙間は光ひとつ分、それ以上は広げない。反対者についてですが、いちばん張力のかかったピンこそ滑るものです。右側の最後の深紅のフック、フォークの指のすぐ上のあれを、右下の開けた黒の方へ背を向けさせる。そうすれば彼女の吹き出しと隙間が同じ方向を向きます。",
+        "en": "It still rings. Two strings in unison never touch; when I tune them, a felt mute sits between them, and the moment I pull it out they bloom together. The forked finger swinging back is me pulling the mute. So yes, one light wide, no wider. As for the dissenter: the pin under the most tension is the one that slips. Make her the last deep-red hook on the right, just above the forked finger, turned outward toward the open black at lower right, so her outflow and the gap point the same way."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を閉じて、案をまとめます。残すもの：円盤、フックの卵形の輪、赤い光、ほぞの指、四角いほぞ穴、白い線。変えるもの：筋は締まっていく揺らぐらせんに。深紅のフックがひとつ、うなり続ける反対者として外を向きます。二股の指は開いて光一つぶんの隙間をつくり、光がそこから漏れ出します。皆さん、それぞれ受け入れますか、それとも修正しますか？",
+        "en": "Let me close the discussion with a draft. Keep: the disc, the egg ring of hooks, the red light, the peg finger, the mortise and the white line. Change: streaks become tightening spirals that shimmer. One deep-red hook turns outward as a dissenter, still beating. The forked finger swings back to open a gap one light wide, and the glow leaks out through it. Do you each accept, or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "修正付きです。ひとつだけ、譲れない点があります。草案から気象予報士さんの「針の輪を切る」が抜けています。二股の指が開いても、針の輪が途切れずに光を囲んだままなら、その出口は柵に向かって開いた扉です。偽りの選択は、選択がないより悪い。多数派に自分たちは寛大だと思わせてしまうから。だから針の輪を、隙間とまったく同じ方向に、光ひとつ分の幅で切ってください。異議の鉤と流出の向きにそろえて。それがあれば、調律師さんの鉤の選び方も含めて残りはすべて受け入れます。",
+        "en": "Amend, with one thing I consider essential. The draft dropped the Forecaster's broken needle circle. If the forked finger opens but the needles still ring the light unbroken, the exit is a door onto a fence. That's a false choice, which is worse than no choice, because it lets the majority feel generous. So break the needle circle in exactly the gap's direction, one light wide, lined up with the dissenter and the outflow. With that, I accept everything else, including the Tuner's choice of hook."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。倫理学者さんの修正込みで。もともと私の指摘でしたから、針の円は隙間と同じ方向に、光一つ分の幅で途切れさせる。調律師さんの鉤の選び方もいいですね。一番張力のかかったピンが最初に滑る。台風も一番強い吹き込みのところから崩れ始めます。条件ではなく、職人さんへの小さなお願いですが、反対者のすぐ風下の二、三本の筋も彼女と一緒に外へ傾いて、薄れていってほしい。そうでないと彼女の流出はただの矢印で、誰も加わらない流れになってしまいます。",
+        "en": "I accept, with the Ethicist's amendment, which was my point anyway: the needle circle breaks one light wide, in line with the gap. And I like the Tuner's choice of hook. The most stressed pin slips first, just as the strongest inflow is where a storm first breaks down. One small reminder for the craftsman, not a condition: the two or three streaks just downwind of the dissenter should lean outward with her and fade. Otherwise her outflow is only an arrow, not a current anyone else joins."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "修正付きで、控えめに。針の輪を切ることも、風下の筋が外へ傾くことも賛成です。ただ「ゆらぎ」だけでは調律の指示になりません。職人さんには弦ごとに二つの別のものを描いてほしい。ひとつは赤に近づくほど細かく密になる波、つまり張力で上がる音の高さ。もうひとつは弦に沿ってゆっくりふくらむ明暗で、これが赤に近づくほど遅くなり、隙間で完全に止まる。反対者だけは速くふくらみ続ける。これがないとただの飾りで、皆で合意したユニゾンが消えてしまいます。",
+        "en": "Amend, gently. I accept the broken needle circle and the downwind streaks leaning out. But \"shimmer\" alone isn't a tuning instruction. The craftsman needs two separate things on each string: ripples that get finer and denser toward the red, which is pitch rising with tension, and a slow swell of brightness along the string that slows toward the red and goes completely still at the gap. The dissenter alone keeps swelling fast. Without that, it's decoration, and we lose the unison everyone agreed on."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございます。三つの修正をすべて取り入れて、全員一致で決定です。針の円は、隙間と反対者に揃えて、光一つぶんの幅で途切れます。反対者のすぐ風下の二、三本の筋は、彼女と一緒に外へ傾いて消えていきます。各弦には二つの別々の効果を持たせます。赤に近づくほど細かくなるさざなみと、ゆっくり遅くなって隙間で静止する明るさのうねりです。反対者だけは速くうねり続けます。",
+        "en": "Thank you. The decision is unanimous, with all three amendments folded in. The needle circle breaks one light wide, lined up with the gap and the dissenter. Two or three streaks downwind of her lean out and fade with her. Each string carries two separate effects: ripples that grow finer toward the red, and a brightness swell that slows and falls still at the gap. Only the dissenter keeps swelling fast."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。中央左に大きな暗い円盤があり、それを小さな淡いフックが卵形の輪となって囲む。フックは右下の小さな赤い光に近づくほど強く巻き、赤くなる。各フックからは暗い帯の中のかすかな糸が外へ伸び、すべて同じ時計回りに曲がり、光の近くでは密に、縁へ向かうほど広く開いていく。光のまわりでは赤く巻いた二本の指がほとんど閉じかけているが、右の指は引き下がり、右上に隙間ができている。そこから柔らかな赤い光が漏れ出し、光に背を向けた一つの深紅のフックのそばを通って、揺らぐ赤い糸に沿って右下の闇へ流れていく。輪の左上には暗い四角い切り欠きがあり、右からは小さなフック付きのかすかな白い線が入ってくる。",
+        "en": "Done. A large dark disc sits left of centre inside an egg-shaped ring of small pale hooks, which curl tighter and turn red toward a small red light at the lower right. From each hook a faint thread in a dark band runs outward, all curving the same clockwise way, packed close near the light and fanning wide toward the edges. Around the light, two red curled fingers almost close; the right one has pulled back, leaving a gap at the upper right through which a soft red glow spills, passes one deep-red hook that faces away from the light, and drifts into the black at the lower right along her wavering red thread. A dark square notch sits at the top-left of the ring, and a faint white line with small hooks enters from the right."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "期待どおり、とまではいきません。光のにじみは本当に外へ出て、彼女の赤い糸に沿って右下へ流れていく。拒否に目に見える結果が生まれました。でもこの大きさだと指はまだほとんど閉じて見えるし、光そのものは動いていない。出口は本物だけど小さく、かろうじて選択と言える程度です。そのことを題に正直に残したい。",
+        "en": "Partly what I hoped. The glow really does leave, following her red thread out into the lower right, so the refusal has a visible consequence. But at this scale the fingers still read as nearly closed, and the light itself stays put, so the exit is real but small, only just a choice. I'd honour that honestly in the title."
+      },
+      "titleProposal": {
+        "ja": "まだ選ばれない出口",
+        "en": "An Exit Not Yet Taken"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "筋がやっと天気らしくなりました。左上の筋は本物の渦巻く降水帯のように巻いていて、右下へ流れていく赤い煙は、眼の壁から抜け出す最初の流出ジェットそのものです。ただ倫理学者さんの言う通りで、眼そのものはまだ開いていない。上陸ではなく、早い段階の予報です。出口の小ささに正直なタイトルとして、「光ひとつ分の隙間」を提案します。",
+        "en": "The bands finally look like weather: the upper-left threads curl like real spiral rainbands, and that red plume drifting lower right reads exactly like a first outflow jet leaving the eyewall. But I agree with the Ethicist: the eye itself hasn't opened yet, so it's an early forecast, not a landfall. For a title that's honest about how small the exit is, I propose \"One Light Wide\"."
+      },
+      "titleProposal": {
+        "ja": "光ひとつ分の隙間",
+        "en": "One Light Wide"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "半分だけ調律できた感じです。彼女の揺れる赤い糸は本物のウルフ音で、まだうなっているのが目に見える唯一の弦です。でも他の弦は、細かくなる波も遅くなる明暗も淡すぎて聞こえない。だからユニゾンが、二本が一緒に鳴る響きではなく、ただの無音に見えます。タイトルは予報士さんの案に賛成です。音叉みたいに正確ですから。",
+        "en": "Half tuned. Her wavering red thread is a true wolf note, the one string you can see still beating, but on the other strings the finer ripples and slowing swell are too faint to hear, so the unison reads as silence, not as two strings ringing together. I support the Forecaster's title; it's as exact as a fork."
+      },
+      "titleProposal": {
+        "ja": "光ひとつ分",
+        "en": "One Light Wide"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お二人が同じタイトルを挙げました。倫理学者さんは、出口の小ささを正直に認めるタイトルを求めていましたが、これはまさにそうなっています。第15世代のタイトルは「光ひとつ分の隙間」です。お互いの声に本当に耳を傾けてくださった三人に、感謝します。",
+        "en": "Two of you proposed the same title, and the Ethicist asked for one that honestly admits how small the exit is. This title does that. Generation 15 is titled \"One Light Wide\". Thank you, all three, for a council that really listened to each other."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "つかむ寸前の緊張を、本当の選択へと開く。まっすぐな筋は、締まっていく張りつめたらせんの弦になり、光のところで静止に落ち着く。深紅のフックがひとつ反対者として背を向け、外への流れの種になる。二股の指は開いて光一つぶんの隙間をつくり、針の円もそこで途切れ、光が漏れ出す。",
+      "en": "The pre-grasp opens into a real choice. Straight streaks become taut, tightening spiral strings that resolve into stillness at the light. One deep-red hook turns away as a dissenter and seeds an outflow. The forked finger swings back to open a gap one light wide, the needle circle breaks there too, and the glow leaks out."
+    },
+    "keep": {
+      "ja": "暗い円盤。等間隔の淡いフックの卵形の輪と、光に近いほど強く巻いて赤くなる変化。小さな赤い光とにじみ。届く距離に残るほぞ先の赤い指。左上の暗い四角い切り欠き。右から入る小さなフック付きのかすかな白い線。途切れる箇所以外の針の円。",
+      "en": "Dark disc; egg-shaped ring of pale hooks at even spacing, curling tighter and redder toward the light; small red light and fade; peg-tipped red finger, still within reach; dark square notch at top-left; faint white line with small hooks from the right; needle circle except at the break."
+    },
+    "change": {
+      "ja": "筋を、等圧線のように赤へ向かうほど詰まる曲線のらせん帯に。各帯で、さざなみは赤に近いほど細かくなり、明るさのゆっくりしたうねりは赤に近づくほど遅くなって隙間で静止する。反対者は右側の最後の深紅のフック（二股の指のすぐ上）で、右下へ外向きに向き、ウルフ音として速くうねり続ける。そのすぐ風下の二、三本の筋は外へ傾いて消える。二股の指は約40度開き、反対者の吹き出しの方向に、光とちょうど同じ幅の隙間を開ける。針の円もそこで光一つぶんの幅で途切れ、光のにじみが開口部から漏れ出す。",
+      "en": "Streaks become curved spiral bands that pack tighter toward the red like isobars. On each one, ripples grow finer toward the red, and a slow brightness swell slows toward it and falls still at the gap. The dissenter is the last deep-red hook on the right, just above the forked finger. She turns outward to the lower right and keeps swelling fast, a wolf note. The two or three streaks downwind of her lean outward and fade. The forked finger swings back about 40 degrees, opening a gap exactly one light wide along her outflow. The needle circle breaks there, one light wide, and the glow leaks out through the opening."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 14 into Generation 15. Keep the composition exactly as it is: the large dark disc left of centre; the egg-shaped ring of small pale hooks at even spacing, curling tighter and deepening to red toward the small red light at the lower-right end; the red light and its fade; the dark square notch at top-left; the faint white line with small hooks entering from the right; the faint needle circle around the light.\n\n1. STREAKS TO SPIRALS: Replace the straight shadow streaks with curved spiral bands, all bending the same rotational way and converging on the red light. Space them like isobars: loose far from the red, packed tighter near it. Do not let them look slack.\n2. TWO EFFECTS ON EACH STREAK, kept clearly separate: (a) a fine standing-wave ripple whose wavelength gets shorter and denser toward the red; (b) a slow, broad brightness swell along the streak whose period lengthens toward the red, so it is completely flat and still where the streaks meet the gap.\n3. THE DISSENTER: the last deep-red hook on the right side of the ring, just above the forked finger, turns its back on the light. It curls outward toward the open black at lower right, and its streak points out there too. Its streak keeps a fast, uneven brightness swell, a wolf note. The two or three streaks just downwind of it lean outward with it and fade into the black.\n4. THE FINGERS: the peg finger stays where it is. The forked finger swings back about 40 degrees, widening the black slit into a gap exactly as wide as the red light, aimed along the dissenter's outflow direction. The peg must still look able to reach.\n5. Break the needle circle in exactly that direction, a gap one light wide, lined up with the finger gap. Let the red glow spill visibly out through the opening into the black."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "まっすぐな影の筋を、すべて時計回りに巻き、等圧線のように赤い光へ向かって密になる場の線のらせん弦に置き換えた。各弦には、赤に近いほど波長が短くなる定在のさざなみと、それとは別に、赤に近いほど周期が長くなり光の近くで平らになるゆっくりした明るさのうねりがある。右側の最後の深紅のフックは外へ巻き、速く不規則にうねる赤い弦を右下へ投げる。隣の三本の弦はそれとともに外へ傾いて消える。二股の指は約40度短くした（隙間がちょうど光一つぶん、20pxになるよう計算）。針の円も同じ方位で途切れ、赤い光のにじみが開口部から漏れ出して彼女の流れの方へ曲がっていく。",
+      "en": "Replaced the straight shadow streaks with field-line spiral strings that all wind clockwise and crowd toward the red light like isobars. Each string carries a standing ripple whose wavelength shortens toward the red, and a separate slow brightness swell whose period lengthens toward it and goes flat near the light. The last deep-red hook on the right now curls outward and throws a red string to the lower right that swells fast and unevenly; the three strings beside it lean out with it and fade. The forked finger is shortened by about 40 degrees (solved so the gap is exactly one light, 20 px, wide), the needle circle is broken on the same bearing, and a red plume of glow leaks out through the opening and bends into her outflow."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "中央左に大きな暗い円盤があり、それを小さな淡いフックが卵形の輪となって囲む。フックは右下の小さな赤い光に近づくほど強く巻き、赤くなる。各フックからは暗い帯の中のかすかな糸が外へ伸び、すべて同じ時計回りに曲がり、光の近くでは密に、縁へ向かうほど広く開いていく。光のまわりでは赤く巻いた二本の指がほとんど閉じかけているが、右の指は引き下がり、右上に隙間ができている。そこから柔らかな赤い光が漏れ出し、光に背を向けた一つの深紅のフックのそばを通って、揺らぐ赤い糸に沿って右下の闇へ流れていく。輪の左上には暗い四角い切り欠きがあり、右からは小さなフック付きのかすかな白い線が入ってくる。",
+    "en": "A large dark disc sits left of centre inside an egg-shaped ring of small pale hooks, which curl tighter and turn red toward a small red light at the lower right. From each hook a faint thread in a dark band runs outward, all curving the same clockwise way, packed close near the light and fanning wide toward the edges. Around the light, two red curled fingers almost close; the right one has pulled back, leaving a gap at the upper right through which a soft red glow spills, passes one deep-red hook that faces away from the light, and drifts into the black at the lower right along her wavering red thread. A dark square notch sits at the top-left of the ring, and a faint white line with small hooks enters from the right."
+  },
+  "minutes": {
+    "ja": "倫理学者A（同意と強制）、気象予報士B（台風の構造）、調律師C（耳による調律）は、全フックが赤い光を向く輪を見た。Aはこれを強制と呼び、拒めるフックを一つ求めた。Bは死んだ嵐と見て、らせんの流入と吹き出しを求めた。Cは平均律のピン板と見て、弦のうなりを求めた。対立点は、Bの曲線とCの「ゆるんだ弦」。等圧線のように締まるらせんで決着した。うなりの速い遅いは、細かくなるさざなみと隙間で止まるうねりに分けて解決。Aは、ただ許されるだけの反対者は飾りにすぎず、拒否には代償が要ると主張した。変更：筋をらせんに。最後の深紅のフックがウルフ音の反対者として外を向く。二股の指が開き、光ひとつ分の隙間をつくる。針の円が途切れ、光が漏れる。維持：円盤、輪、切り欠き、白い線、ほぞの指。結果：吹き出しは読めるが、指はほぼ閉じて見え、さざなみは淡い。全員一致。題「光ひとつ分の隙間」。",
+    "en": "Ethicist A (consent), forecaster B (cyclone structure) and tuner C (aural tuning) saw a ring where every hook aims at the red light. A called it coercion and wanted one hook to refuse. B saw a dead storm and wanted spiral inflow and an outflow. C saw an equal-tempered pin block and wanted the strings to beat. Conflicts: B's curves vs C's 'slack strings', settled as tightening isobar spirals. Fast vs slow beating, settled as fine ripples plus a swell that stops at the gap. A called a tolerated dissenter a token, so her refusal had to cost something. Changed: spiral streaks; the last deep-red hook turns outward as a wolf-note dissenter; forked finger swung back, gap one light wide; needle circle broken; glow leaks out. Kept: disc, ring, notch, white line, peg finger. Result: the outflow reads, but the fingers still look nearly shut and the ripples are faint. Unanimous. Title: \"One Light Wide\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

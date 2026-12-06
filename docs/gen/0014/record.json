@@ -1,0 +1,387 @@
+{
+  "generation": 14,
+  "createdAt": "2026-12-06T00:30:03.793Z",
+  "seed": 3469294468,
+  "imageHash": "c841ac5204096d508f0dc05064ed886378333b02ffbb14bfb635a7fbc0ca345b",
+  "title": {
+    "ja": "閉じる前のひと息",
+    "en": "One Breath Before Closing"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "俳人",
+        "en": "Haiku Poet"
+      },
+      "specialty": {
+        "ja": "切れ字と「切れ」の技法",
+        "en": "kireji: the cut in haiku"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "宮大工",
+        "en": "Temple Carpenter"
+      },
+      "specialty": {
+        "ja": "木組みと木割り",
+        "en": "Kigumi joinery and kiwari proportion"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "ロボット工学者",
+        "en": "Roboticist"
+      },
+      "specialty": {
+        "ja": "ソフトロボットの把持と腱駆動",
+        "en": "Soft robotic grasping and tendon actuation"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。俳人の方、宮大工の方、そしてロボット工学者の方です。前回の評議会は、輪を卵形に変えて赤く燃える一点へ鉤を寄せ、温かな線を頂の空いた一席へと導きました。題は「こだまのために空けた席」です。今日は、これを第十四世代へどう進化させるかを決めます。まずはお一人ずつ、簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Haiku Poet, our Temple Carpenter, and our Roboticist. Last time, the council turned the ring into an egg crowding toward a burning red point, with a warm path leading to one empty, faintly lit seat at the top: \"A Seat Kept for the Echo.\" Today we decide how it grows into Generation 14. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "俳人です。専門は切れ字、つまり「切れ」です。正直、この絵は説明しすぎだと感じます。鉤はみな赤い点のほうへ傾き、温かい線が空席まで手を引いて連れていく。これでは見る人が自分で補う余地がありません。俳句ならあの線を切ります。最初の案としては、道筋の線を消して、席の灯りも落として本当の闇にする。そして光のそばの赤い鉤を一つだけ外して、落ちていく途中の姿にしたい。そうすれば、あとは間が語ってくれます。",
+        "en": "I'm a haiku poet, and my craft is kireji, the cut. To my eye this image explains itself too much. Every hook leans toward the red point and a warm line walks you up to the empty seat, so nothing is left for the viewer to finish. A haiku would cut that line. My first idea is to erase the path, take the glow off the seat so it is honestly dark, and let one red hook near the light drift loose, mid-fall. Then the gap does the speaking."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "宮大工です。釘を使わない木組みと、寸法の体系である木割りが専門です。私にはあの鉤が栓に見えますが、それが支える枠が狂っています。右側は柱のように真っすぐになってしまったし、赤い点の二本の鉤は先端が触れているだけで、継手になっていません。俳人さん、道を消すのには賛成です。ただ、空席を光らせたまま空けておくのは違うと思う。輪にきちんと枘穴を刻んで、枘が来るのを待つ形にしたい。そして赤い継ぎ目はしっかり組み合わせたいですね。",
+        "en": "Temple carpenter. I work in kigumi, joinery without nails, and kiwari, the system of proportion. To me those hooks are pegs, and the frame they hold is out of true. The right side has gone dead straight like a post, and the two hooks at the red point only touch tip to tip, which is not a joint. Poet, I agree about the path, take it out. But I would not leave the seat empty and glowing. I would cut it as a mortise, a real notch in the ring that waits for its tenon, and lock the red joint."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "ロボット工学者です。腱で動かすソフトグリッパーをやっています。私にはこのフックが指先に見えて、長い影の尾は張力のかかっていない腱に見えますね。大工さん、赤い点のご指摘はその通りです。先端同士がちょうど触れているだけというのは力の閉じがない指先つまみで、触れた瞬間に滑ります。私ならその二本の指を光に巻きつけて本当に掴ませ、尾を全部その光へ向けてぴんと張って、フックがそれに応じてしなるようにしたい。俳人さん、落ちるフックは残してもいいですが、把持に失敗した指として。",
+        "en": "Roboticist, I work on soft grippers driven by tendons. To me these hooks are fingertips, and their long shadow tails look like tendons with no tension on them. Carpenter, you're right about the red point: two tips meeting at the very end is a fingertip pinch with no force closure, and it slips at the first touch. I'd have those two fingers curl around the light and actually hold it, and pull every tail taut toward it so the hooks bend in proportion. Poet, a dropped hook could stay, but as a grasp that failed."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "道の線を消すことは三人とも一致しましたね。分かれているのは赤い点です。宮大工さんとロボット工学者さんは、そこを組んで握らせたい。俳人さんは手放したい。俳人さん、二本の指が光を握りしめたら、それは切れになりますか。それとも、さっきおっしゃった説明しすぎになりますか。",
+        "en": "All three of you cut the path, so that's agreed. The real split is at the red point: the Carpenter and the Roboticist want it locked and gripped, and you want things let go. Poet, if the two fingers close around the light, is that the cut, or the over-explaining you warned about?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "握りしめた拳は句点であって、切れではありません。指が光をがっちり掴めば、句は枠の中で終わってしまう。ただ、ロボット工学者さんの張った腱は歓迎します。腱を引いて指を巻かせて、閉じきる髪一本手前で止めてほしい。赤との間に、ひと息ぶんの闇を残す。張りつめているのに閉じない、それが切れです。大工さんの枘穴も受け入れます、暗いままであれば。枘を待つ切り欠きのほうが、灯った席よりずっと良い空白です。",
+        "en": "A closed fist is a full stop, not a cut. If the fingers lock around the light, the poem ends inside the frame. But Roboticist, your taut tendons I welcome: let them curl and pull, and stop the fingertips a hair short of closing, one breath of black between them and the red. Tension without closure, that is the cut. Carpenter, your mortise I accept too, as long as it stays dark. A notch waiting for its tenon is a better emptiness than a lit seat."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "宮大工さん、俳人さんは暗いほぞ穴は受け入れつつ、赤い継ぎ目は閉じる一息手前で止めたいそうです。あなたは組んで締めたいとおっしゃった。閉じきらない継ぎ目でも、あなたにとって正しい仕口になり得ますか。それと、まっすぐになってしまった右側はどうしますか。",
+        "en": "Carpenter, the Poet accepts your dark mortise but wants the red joint left a breath short of closing. You asked to lock it. Can a joint that never quite closes still be true to you? And while you're at it, what would you do about that dead-straight right side?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "隙間が正直なら、ありです。良い継手は二つの面がぴったり鏡合わせになるように刻んで、最後の一打ちの前で止めておく。どうせ木は何年もかけて痩せますから。だから赤い二本の先端を、男木と女木のように対になる形に刻んで、誰が見ても合うと分かるようにする。そのうえで俳人さんの言う一呼吸の黒を残す。いい加減な隙間は失敗ですが、正確な隙間は約束です。真っすぐな右側には、お寺の軒のような緩やかな反りをつけたい。ロボット工学者さんの張った腱で外へ引いて、間隔は一つの基準寸法にそろえます。",
+        "en": "Yes, if the gap is honest. A good joint is cut so the two faces are exact mirrors, then left before the last mallet blow, and wood shrinks over years anyway. So shape the two red tips as matching profiles, one male, one female, so anyone can see they fit, and leave the Poet's breath of black between them. A sloppy gap is a mistake; an exact gap is a promise. The straight right side I would give sori, the gentle bow of a temple eave, pulled outward by the Roboticist's taut tendons, spacing evened to one module."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ロボット工学者さん、二つ伺います。指先は鏡合わせの形で、一息手前で止まることになりました。張力はかかっているのに閉じない把持は、機械として成り立ちますか。それから、宮大工さんは間隔を一つの木割にそろえたい。あなたは腱が光へ引くにつれて鉤が比例して曲がるようにしたい。この二つはぶつかりませんか。",
+        "en": "Roboticist, two things land on you. The fingertips now stop a breath short, with mirrored profiles. Does a grasp under tension that never closes make sense mechanically? And the Carpenter wants the spacing evened to one module, while you wanted the hooks to bend in proportion as tendons pull toward the light. Do those clash?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "成り立ちます。私たちはプリグラスプと呼んでいて、手の形はもう決まっていて、腱には力がかかり、指先は接触の一ミリ手前で止まっている状態です。力を一番溜め込んでいる瞬間なので、俳人さんの「ひと息の黒」はいただきます。それから大工さんとはぶつかりません。指の関節がフレームに一定のピッチで並ぶように、フックの付け根は大工さんの一つの木割にそろえて、曲がり具合だけを変えればいい。尾はすべて赤い点へぴんと張って、近いフックほど強くしなる。",
+        "en": "It makes sense. We call it the pre-grasp: the hand is already shaped, the tendons are loaded, and the fingertips hover a millimetre from contact. That's the moment with the most force held back, so I'll take the Poet's breath of black. And no clash with the Carpenter. Put the hook bases on his single module, the way finger joints sit at a fixed pitch on a frame, and let only the curl vary. Every tail runs taut to the red point, and the closer a hook is, the harder it bends."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。道は消す、頂に暗いほぞ穴、鏡合わせの赤い先端は一息離す、右側には反り、根元は一つの木割、腱は光へ張る。俳人さん、残る一点はあなたのものです。宙に落ちかけた一本の鉤。これだけ張り詰めた枠の中で、まだ必要ですか。それとも、あの一息の黒がその役目を引き継ぎましたか。",
+        "en": "We're converging: path gone, a dark mortise at the top, mirrored red tips a breath apart, the right side bowed, bases on one module, tails taut toward the light. Poet, one loose end is yours: the hook drifting free, mid-fall. In a frame this taut, does it still belong, or has the breath of black taken its job?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "役目は終わりました。喜んで手放します。俳句では一句に切れ字を二つ重ねるのを嫌います。切れが二つあると読み手の注意が割れて、どちらも緩んでしまう。いまは鏡合わせの指先の間にあるひと息の闇が切れで、上の暗い枘穴がその余韻、不在に不在が応えている。そこへ落ちる鉤を足せば、三つ目の声が叫ぶことになる。だから漂う鉤はなし。釘はすべて一つの木割に、腱はすべて張って、句全体をあの閉じない隙間ひとつに預けましょう。",
+        "en": "It has lost its job, and I let it go gladly. In haiku we avoid two cutting words in one poem; two cuts split the reader's attention and both go slack. The breath of black between the mirrored tips is now the cut, and the dark mortise at the top is its echo, the absence answered by another absence. A falling hook would be a third voice shouting. So, no drift. Every peg on the module, every tendon taut, and the whole poem held in that one unclosed gap."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "まとめ案です。残すもの：暗い円盤、それを囲む鉤の輪、細い先端の赤い光、そこへ向かって深まる赤。変えるもの：温かな道の線を消す。頂の席は光のないほぞ穴、本物の切り欠きにする。二つの赤い先端は鏡合わせの雄と雌の形で光を包むように曲がり、閉じる一息手前、黒をひと呼吸残して止める。まっすぐな右側は軒のように外へ反らせる。鉤の根元は一つの均等な木割に置き、すべての尾を赤い点へ向けて張り、近い鉤ほど強く曲げる。落ちる鉤はなし。俳人さん、宮大工さん、ロボット工学者さん、このままでよいか、修正があるか、お聞かせください。",
+        "en": "Here's my draft. Keep: the dark disc, the ring of hooks around it, the red light at the narrow end and the red deepening toward it. Change: remove the warm path. The top seat becomes an unlit mortise, a real notch. The two red tips curl around the light as mirrored male and female profiles, stopped a breath of black short of closing. The straight right side bows outward like an eave. Hook bases sit on one even module, every tail pulled taut toward the red point, the closer hooks curling harder. Nothing falls. Poet, Carpenter, Roboticist: accept, or amend?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。修正ではなく、職人さんへのお願いをひとつ。ひと息の闇は一目で読めないといけません。赤に触れているもののなかで一番暗く、細くても輪郭ははっきりと、光の滲みで埋めないでほしい。光が隙間を越えて滲めば切れは消えて、句全体が緩んでしまいます。",
+        "en": "I accept. One request to the craftsman, not an amendment: the breath of black has to be readable at a glance. It should be the darkest thing touching the red, narrow but clean, never blurred over by glow. If the light bleeds across the gap, the cut is lost and the whole poem goes slack."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。刻む前に梁に墨を打つつもりで、職人さんに一言。上の枘穴は、ただぼんやり抜けた隙間ではなく、角のきっちり立った、輪より少し暗い刻みに見えるようにしてください。幅はちょうど一つの基準寸法分。そうすれば、どの栓がそこに入るべきか目で分かります。それから右側の軒の反りは、卵の形とつながるところで折れずに滑らかに。そこさえ守れば、この枠は真っすぐ通ります。",
+        "en": "I accept. A note for the craftsman, the way I would mark a beam before cutting: the mortise at the top must read as cut, with crisp square shoulders and a little darker than the ring, not a soft missing gap. Its width should be exactly one module, so the eye knows which peg belongs there. And the eave on the right should bow smoothly with no kink where it meets the egg. If those hold, the frame is true."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。張力が飾りではなく荷重として見えるように、職人さんに一つだけお願いがあります。尾はぴんと張ったケーブルのように直線にして、すべて赤い点に向け、垂れたり波打ったりしないこと。曲がり具合は近づくにつれて一定に強くなり、二本の赤い指がリングの中で一番深く曲がったフックになるようにしてください。上の遠いフックはほとんどしならず、近いものははっきり巻き上がっている。そうなれば、言われなくても引っ張られている力が目に伝わります。",
+        "en": "I accept. One note for the craftsman, so the tension reads as load and not decoration: the tails must be straight lines, as taut cable is, all aimed at the red point, never drooping or wavy. The curl should grow steadily with closeness, so the two red fingers are the most bent hooks in the ring. If the far hooks at the top barely flex and the near ones are clearly wound up, the eye feels the pull without being told."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全員一致です。第十四世代では道の線を消し、輪全体を張力の中に置きます。頂には四角く刻まれた暗いほぞ穴、鏡合わせの赤い指は光を包み、閉じる手前でくっきりした一息の黒を残して止める。右側は軒のように反らせ、鉤は一つの木割に並べ、尾は赤へまっすぐ張る。皆さんの三つの注意書きは、そのまま職人に渡します。ありがとうございました。",
+        "en": "Unanimous. Generation 14 removes the path and holds the whole ring in tension: a dark, square-cut mortise at the top, mirrored red fingers curled around the light and stopped a clean breath of black short of closing, the right side bowed like an eave, pegs on one module, tails pulled straight toward the red. Your three notes go to the craftsman as written. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い地の中央やや左に大きな暗い円盤があり、それを完全に等間隔に並んだ小さな淡い鉤の卵形の輪が囲む。鉤からは長くまっすぐな影の筋が外へ扇状に伸び、すべて輪の細い右下端にある小さな赤い光と一直線に並ぶ。鉤はその光に近いほど強く巻き、赤く深まり、輪の左上の一席はくっきりした暗い四角い切り欠きになっている。赤い光の上では、一方はほぞ、もう一方は二股で終わる鏡合わせの赤い二本の鉤が、閉じかけた指先のように光を包み、細い純黒の隙間で隔てられている。右からはかすかな白い線と小さな鉤が入り込み、光の周りをかすかな針の円が囲む。",
+        "en": "Done. On a black ground, a large dark disc sits left of centre inside an egg-shaped ring of small pale hooks set at perfectly even spacing; long straight shadow streaks fan outward from them, all lined up with a small red light at the ring's narrow lower-right end. The hooks curl more tightly and turn deeper red the closer they are to that light, and at the top-left of the ring one seat is a crisp, dark square notch. At the red light, two mirrored red hooks, one ending in a peg and the other in a fork, curl over it like fingertips about to close, separated by a thin pure-black slit; a faint white line with small hooks enters from the right, and a faint circle of needles surrounds the light."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "切れは生きています。道筋が消えたので、目は張りつめた輪を自分の力でたどって、光の上の細い黒い裂け目で止まる。上の暗い切り欠きがそれに静かに応えています。心残りは、赤い指がほとんど閉じた輪に見えて、ひと息が思ったより細いこと。それでも、句は持ちこたえています。",
+        "en": "The cut is there: with the path gone, the eye now runs the whole taut ring by itself and stops at that thin black slit above the light, and the dark notch at the top answers it quietly. My one regret is that the red fingers nearly read as a closed ring, so the breath is thinner than I wished, but it holds."
+      },
+      "titleProposal": {
+        "ja": "閉じる前のひと息",
+        "en": "One Breath Before Closing"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "栓がようやく一つの基準寸法にそろって、右側にもちゃんと反りが出たので、枠としては真っすぐ通って見えます。正直に言うと、気になるのは枘穴です。角はきっちり立っていますが、輪の線から少しずれていて、枠に刻んだ穴というより、枠の脇に置いた木片に見える。それと俳人さんと同じで、赤い継ぎ目はほとんど閉じかけて見えますね。",
+        "en": "The pegs finally sit on one module and the right side carries a real bow, so the frame reads true to me. My honest complaint is the mortise: it is crisp and square, but it sits a little off the ring line, more like a block set beside the frame than a notch cut into it, and like the Poet I find the red joint nearly closed."
+      },
+      "titleProposal": {
+        "ja": "最後の一打ちの前",
+        "en": "Before the Last Mallet Blow"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "腱はうまく出ました。尾はどれもまっすぐなケーブルで、遠いフックはほとんどしならず、近いものはきつく巻き上がっているので、リング全体が光に向かって荷重をかけているのが感じられます。正直な心残りはお二人と同じです。二本の赤い指がリングから離れて浮いていて、そこへ入る腱がない。しかも深く巻きつきすぎて、一ミリ手前の把持ではなく、もう掴んだ後に見えてしまう。",
+        "en": "The tendons came out right: every tail is a straight cable, the far hooks barely flex and the near ones are wound tight, so I feel the whole ring loaded toward the light. My honest regret matches yours: the two red fingers float apart from the ring, with no tendon running into them, and they wrap so far around that it reads as a grasp already made, not one a millimetre away."
+      },
+      "titleProposal": {
+        "ja": "閉じる手前の手",
+        "en": "The Hand Before It Closes"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題はどれも同じ瞬間、閉じきる手前を指しています。そして皆さん三人とも、赤い継ぎ目はほとんど閉じて見えるとおっしゃいました。俳人さんの「ひと息」は、議論の中で宮大工さんもロボット工学者さんも使った言葉ですから、全員の考えを担っています。第十四世代の題は「閉じる前のひと息」とします。お三方、ありがとうございました。",
+        "en": "All three titles name the same moment, just short of closing, and all three of you said the red joint came out almost closed. The Poet's \"breath\" is the word the Carpenter and the Roboticist both took up in the discussion, so it carries everyone's idea. Generation 14 is titled \"One Breath Before Closing.\" Thank you, all three."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "導く道の線を消し、輪を力をためた「握る直前」に変える。鏡合わせの赤い先端の間にくっきりした暗い隙間、頂に四角い暗いほぞ穴、軒のように反った右側、均等な木割、赤へ向かうほど強まる曲がりと、まっすぐ張った尾。",
+      "en": "Remove the guiding path and turn the ring into a loaded pre-grasp: mirrored red tips a clean dark gap apart, a square dark mortise at the top, an eave-bowed right side, even module, taut straight tails with curl growing toward the red."
+    },
+    "keep": {
+      "ja": "中央やや左の暗い円盤。影の尾を持つ淡い鉤の卵形の輪。右下の細い先端の小さな赤い光。そこへ向かって赤く深まる鉤。右から入る淡い白い線とかすかな針の円。",
+      "en": "Dark round disc left of centre; the egg-shaped ring of pale hooks with shadow tails; the small red light at the narrow lower-right end; hooks deepening to red toward it; the dim white line from the right and the faint needle circle."
+    },
+    "change": {
+      "ja": "温かな道の線を消す。光る席は光のない、肩の角張った幅一木割のほぞ穴にし、輪よりわずかに暗くする。二つの赤い先端は光を包む鏡合わせの雄と雌の形にし、光がにじまない細くくっきりした黒い隙間で隔てる。右側はなめらかに外へ反らせ、折れ目を作らない。鉤の根元は均等な木割に置く。尾は赤い点を向くまっすぐな張った線とし、近いほど曲がりを強め、赤い二本が最も曲がる。落ちる鉤は置かない。",
+      "en": "Warm path removed. Glowing seat becomes an unlit, square-shouldered mortise one module wide, slightly darker than the ring. The two red tips become mirrored male/female profiles curled around the light, separated by a narrow, crisp black gap that glow never crosses. Right side bowed outward smoothly, no kink. Hook bases on one even module. Tails are straight taut lines aimed at the red point; curl increases steadily with closeness, the red pair most bent. No falling hook."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 13; do not rebuild. PRESERVE: black ground, the dark round disc left of centre, the egg-shaped ring of pale hooks around it with the narrow end at lower right, the small bright red light at that narrow end, the red colouring that deepens step by step toward it, the dim white line with small hooks entering from the right edge, and the faint needle circle near the red light. REMOVE: the thin warm line climbing the left side, and the red glow on the empty seat at the top. MORTISE: the top gap becomes an unlit notch exactly one hook-spacing wide, with crisp square shoulders, slightly darker than the surrounding ring, so it reads as cut, not missing. RING GEOMETRY: the straight right side bows smoothly outward like a temple eave (sori), blending into the egg with no kink. Place all hook bases at one equal arc-length spacing (one module) around the ring; remove the crowding. RED JOINT: the two hooks at the red point become mirror-image profiles (one male, one female, visibly matching) that curl around the light like fingertips about to grasp, stopping short of contact. Between them leave a narrow, clean, pure-black gap: the darkest thing touching the red. Keep the glow from bleeding across it (mask or clip the bloom there). TENSION: every shadow tail is a straight, taut line aimed at the red point, never drooping or wavy. Hook curl increases monotonically with proximity to the red point: far top hooks almost straight, near hooks clearly wound, the red pair the most bent of all. No loose or falling hooks."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "温かな道の線と空席の赤い光を消し、頂の隙間を光のない一木割幅の四角いほぞ穴にした。鉤を均等な弧長の木割に置き直し、卵形の右側をなめらかに外へ反らせ、影はすべて赤い点からの放射線上のまっすぐな筋にし、曲がりは近さに応じて単調に強めた。双子は赤い光の上に巻きつく鏡合わせの雄（ほぞ）と雌（二股）の渦に作り直し、光を遮った純黒の細い隙間で隔て、先端が見えるよう光の輪を締めた。",
+      "en": "Removed the warm path and the red glow of the empty seat; the top gap is now an unlit square mortise one module wide. Hooks now sit on one even arc-length module, the egg's right side bows smoothly outward (sori), every shadow is a straight windless streak on the ray from the red point, and curl grows monotonically with nearness. The twins were rebuilt as mirrored male (peg) and female (fork) spirals curled over the red light, split by a clipped pure-black slit, with the halo tightened so the tips read."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い地の中央やや左に大きな暗い円盤があり、それを完全に等間隔に並んだ小さな淡い鉤の卵形の輪が囲む。鉤からは長くまっすぐな影の筋が外へ扇状に伸び、すべて輪の細い右下端にある小さな赤い光と一直線に並ぶ。鉤はその光に近いほど強く巻き、赤く深まり、輪の左上の一席はくっきりした暗い四角い切り欠きになっている。赤い光の上では、一方はほぞ、もう一方は二股で終わる鏡合わせの赤い二本の鉤が、閉じかけた指先のように光を包み、細い純黒の隙間で隔てられている。右からはかすかな白い線と小さな鉤が入り込み、光の周りをかすかな針の円が囲む。",
+    "en": "On a black ground, a large dark disc sits left of centre inside an egg-shaped ring of small pale hooks set at perfectly even spacing; long straight shadow streaks fan outward from them, all lined up with a small red light at the ring's narrow lower-right end. The hooks curl more tightly and turn deeper red the closer they are to that light, and at the top-left of the ring one seat is a crisp, dark square notch. At the red light, two mirrored red hooks, one ending in a peg and the other in a fork, curl over it like fingertips about to close, separated by a thin pure-black slit; a faint white line with small hooks enters from the right, and a faint circle of needles surrounds the light."
+  },
+  "minutes": {
+    "ja": "俳人A（切れ字）、宮大工B（木組・木割）、ロボット工学者C（腱駆動のソフトグリッパー）は、作品が説明過多で張りがないと見た。温かな道の線は全員一致で消した。対立は赤い点。Aは手放すこと、暗い席、落ちる鉤を望み、Bは継ぎ目を締めたい、Cは指で光を握らせたいと主張した。Aは「握った拳は句点であって切れではない」と反論。結局、鏡合わせの雄と雌の先端を、触れる一息手前で黒を残して止める「握る直前」で合意し、Aは落ちる鉤を取り下げた。残したもの：円盤、卵形の輪、赤い光と赤の濃淡、白い線、針の円。変えたもの：頂に四角い暗いほぞ穴、軒のように反った右側、均等な間隔、赤へまっすぐ張る尾、赤に近いほど強まる曲がり。結果：張力は伝わるが、赤い指はほぼ閉じて輪から浮き、ほぞ穴は輪の線からずれた。全員一致。題は「閉じる前のひと息」。",
+    "en": "Haiku poet A (kireji, the cut), temple carpenter B (kigumi joinery, proportion) and roboticist C (tendon-driven soft grippers) found the work over-explained and slack. All cut the warm path at once. The fight was the red point: A wanted release, a dark seat, a falling hook; B wanted the joint locked; C wanted fingers to grip the light. A called a closed fist a full stop, not a cut. They settled on mirrored male/female tips stopped one breath of black short of touching, a loaded pre-grasp; A dropped the falling hook. Kept: disc, egg ring, red light and fade, white line, needle circle. Changed: dark square mortise at top, eave-bowed right side, even spacing, straight taut tails aimed at the red, curl rising toward it. Result: tension reads, but the red fingers look nearly closed and detached, and the mortise sits off the ring. Unanimous. Title: \"One Breath Before Closing\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

@@ -1,0 +1,455 @@
+{
+  "generation": 20,
+  "createdAt": "2026-12-07T12:33:38.072Z",
+  "seed": 1311570149,
+  "imageHash": "e327b07f49fecd064c20b0b593b8706fd8bf1702192e569f79411d1186c23e55",
+  "title": {
+    "ja": "血は不動点に還る",
+    "en": "Blood Returns to the Fixed Point"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "数学者",
+        "en": "Mathematician"
+      },
+      "specialty": {
+        "ja": "曲線の微分幾何学",
+        "en": "Differential geometry of curves"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "会計士",
+        "en": "Accountant"
+      },
+      "specialty": {
+        "ja": "不正調査監査と減損会計",
+        "en": "Forensic audit and asset impairment"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "外科医",
+        "en": "Surgeon"
+      },
+      "specialty": {
+        "ja": "胎児外科（子宮内手術）",
+        "en": "Fetal surgery, in-utero repair"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそお集まりくださいました。数学者さん、会計士さん、そして外科医さん。前回の評議会は、光るロープをぴんと張って涙形の袋へ垂らし、子牛の目をいちばん明るくするよう求めましたが、出来上がりは重たいものになりました。今日は、これを第20世代へどう進化させるかを決めます。まずは自己紹介と、最初に目に入ったものを聞かせてください。",
+        "en": "Welcome, everyone: our Mathematician, our Accountant, and our Surgeon. Last time the council dropped a taut glowing rope into a teardrop sac and asked that the calf's eye become the brightest point, though the result came out heavy. Today we decide how this grows into Generation 20. Please introduce yourselves, and tell us what you see first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は曲率を通して曲線を研究しています。まず目に入るのは、曲率がなめらかに減っていく螺旋です。それが急に折れてまっすぐになり、垂れ下がっている。あの袋はほとんど懸垂液滴、つまり重力に対して表面張力が作る形なんですが、太く描かれすぎていて、釣り合いではなく重さに見えてしまう。提案です。袋を本物の懸垂液滴の輪郭にして、もっと細く張りつめた形にする。そして子牛の目を、螺旋の曲率中心、曲線全体が回っているその一点にぴたりと置く。そこを特異点として光らせたいんです。",
+        "en": "I study curves through their curvature. What I see first is a spiral that winds with smoothly decreasing curvature, then a kink where it suddenly goes straight, then a drop. That sac is almost a pendant drop, the shape surface tension takes against gravity, but it's drawn too fat, so it reads as weight and not as balance. My proposal: give the sac the true pendant-drop profile, narrower and more tense, and put the calf's eye exactly at the spiral's centre of curvature, the one point the whole curve is turning around. Light it as a singularity."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "不正調査と減損が専門の会計士です。帳簿価額が実態とずれているものを見るのが仕事です。私にはこれが、貸借の合わない帳簿に見えます。周りのフックは照合済みのチェックマークの列なのに、左上の黒い四角だけが未照合のまま残っている。そして価値、つまり光のほとんどが袋というひとつの勘定に計上されていて、卵の巨大な黒い中心は評価ゼロのまま放置されている。これは減損の予備軍です。私は複式簿記にしたい。袋の輝きひとつひとつに、卵の中の対応する燠火を仕訳して、帳尻を合わせる。数学者さん、あなたの言う曲率中心がその貸借の一致点になりますか？",
+        "en": "Forensic auditor; I value things that are carried at the wrong price. I see a ledger that doesn't balance. That ring of hooks is a column of tick marks, every entry checked, yet the dark square at upper left is an unreconciled item. Then nearly all the value, all the light, is booked on one account, the sac, while the egg's huge black centre sits there unvalued. That's an impairment waiting to happen. I'd like double entry: every glow on the sac posted against a matching ember somewhere in the egg, so the books close. Mathematician, would your centre of curvature be that balancing point?"
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "胎児外科医です。まだ生まれていない患者を手術しています。まず見えるのは、結節縫合で閉じた切開線、つまりあのフックの列と、危険なほどピンと張った臍帯です。臍帯が引き伸ばされると血管が締めつけられる。だからあの胎児は灰色で重たく見えるんです、血が足りていない。会計士さん、あなたの複式簿記はもう体の中にあります。本物の臍帯は、動脈二本が出ていき、静脈一本が戻ってくる、それが螺旋にねじれている。ロープをねじらせて、卵の暗い中心から出ていく赤い流れと戻ってくる青い流れを見せましょう。血がようやく届けば、目は自然に明るくなります。",
+        "en": "Fetal surgeon; I operate on patients who haven't been born yet. I see an incision closed with interrupted sutures, the hooks, and a cord pulled dangerously taut. A stretched cord means its vessels are clamped, which is why that fetus looks grey and heavy: it's under-perfused. Accountant, your double entry already exists in the body. A real cord carries two arteries out and one vein back, twisted in a helix. Let the rope coil, show a red current leaving the egg's dark centre and a blue one returning, and the eye will brighten because blood finally reaches it."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "数学者さん、ここで本当にぶつかっていますね。あなたは袋をもっと細く、張りつめた形にしたい。ところが外科医さんは、その張りこそが子牛を弱らせているので、ロープをらせん状にねじりたいと言う。らせんの臍帯からペンダント・ドロップは吊り下げられますか？それとも、まっすぐな垂れ下がりは手放すべきでしょうか？",
+        "en": "Mathematician, here's a real clash. You want the sac tighter and more tense, while the Surgeon says that tension is exactly what's starving the calf, and wants the rope to coil into a helix. Can a pendant drop hang from a coiled cord, or does the straight drop have to go?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "矛盾はありません。螺旋、つまりヘリックスは曲率も捩率も一定で、その軸は完全にまっすぐなままでいられる。だから液滴は垂直の軸を保ったまま、外科医さんの臍帯がその周りに巻きつけばいい。それに、私が言った張力は袋の膜の張力で、臍帯の張力じゃないんです。会計士さん、そうです。赤い糸は今ある渦巻きに沿って卵の中心からほどけて出ていき、青い糸はその鏡像の渦巻きとして戻ってくる。二本は袋の中の曲率中心でちょうど一度だけ交わる。その交点が目です。",
+        "en": "No contradiction. A helix has constant curvature and constant torsion, and its axis can still be perfectly straight. So the drop keeps its vertical axis, and the Surgeon's cord winds around it. And the tension I meant is in the skin of the sac, not in the cord. Accountant, yes: let the red strand unwind out of the egg's centre along the existing spiral, and the blue strand return as its mirror spiral. The two strands cross exactly once, at the centre of curvature inside the sac. That crossing is the eye."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "会計士さん、数学者さんはたった今、目を袋の中のただ一つの交点に計上しました。これで帳尻は合いますか？それとも、また価値がすべて一つの勘定に集中しているだけでしょうか？そして左上の黒い四角、あの未照合の項目はどう処理しますか？",
+        "en": "Accountant, the Mathematician has just booked the eye at the single crossing point inside the sac. Does that close your books, or is it all the value posted to one account again? And what happens to your unreconciled item, the dark square at upper left?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "半分は締まりました。外科医さんの「出ていく二本、戻る一本」は立派な借方と貸方ですし、交点を目にするのは良いコントロール・トータルです。でも袋の中の交点は仕訳の片側にすぎない。赤は卵の中心から出ていくのが見えないといけないし、青はどこかに着地しないといけない。でないと卵はまだ誰も評価しない資産のままです。だから左上の黒い四角に計上しましょう。戻ってくる青い糸がその切り欠きで終わり、そこに小さな白いチェックマークがひとつ付く。仮勘定は消すんじゃなくて、精算するんです。外科医さん、静脈がああいう傷口に流れ込むことってありえますか？",
+        "en": "Half closed. The Surgeon's two-out, one-back is a proper debit and credit, and the crossing as the eye is a fine control total. But a crossing in the sac is only one side of the entry. The red must visibly leave the egg's centre, and the blue must visibly land somewhere, or the egg is still an asset nobody values. Post it to the dark square: the returning blue strand ends in that notch, and the notch gets one small pale tick. Suspense account cleared, not erased. Surgeon, can a vein drain into a wound like that?"
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "外科医さん、会計士さんの問いはあなた宛てです。戻ってくる静脈は、あの黒い切り欠きに流れ込めますか？それと、前回の課題は、光る脚が目より目立ってしまったことでした。血が子牛に届いたら、あの脚と赤い指はどうなるでしょう？",
+        "en": "Surgeon, the Accountant's question is yours: can the returning vein drain into that dark notch? And while you're at it, last council's flaw was that the glowing legs outshine the eye. Once blood reaches the calf, what happens to those legs and the red fingers?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "会計士さん、開いた傷に静脈をつなげば、それはただの出血です。でも血管に縫いつければ吻合で、それなら毎週やっています。だから青い流れは、あの切り欠きで小さな縫い目の輪に囲まれて終わる。あなたの白い印は、最後に結んだ結び目です。脚について言うと、今は炎症を起こした組織みたいに光っています。ストレス下の胎児はまず脳を守るので、血は頭へ向かう。脚はくすんだピンクまで冷まして、赤い指は軽く支えるだけに緩める。そうすれば、目がいちばん熱い点になります。",
+        "en": "A vein into an open wound is a haemorrhage, Accountant. But a vein sewn into a vessel is an anastomosis, and that I do every week. So the blue strand ends at the notch with a tiny ring of stitches, and your pale tick is the last knot tied. As for the legs: right now they glow like inflamed tissue. A fetus under stress spares the brain first, so perfusion flows to the head. Cool the legs to dull pink, loosen the red fingers to a light supporting hold, and the eye becomes the hottest point."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん急速にまとまってきたので、少し試させてください。数学者さん、ここまでは足し算ばかりです。二本の糸、縫い目、チェックマーク。何か引くものはありますか？右から袋を引っ張っている震える張り線と、途切れた弧はまだ残っています。それと、あなたのペンダント・ドロップは具体的にどこまで細くなりますか？",
+        "en": "You're converging fast, so let me test it. Mathematician, everything here is being added: two strands, stitches, a tick. Is anything taken away? The trembling guy wire and the broken arc still pull on the sac from the right. And how narrow, exactly, does your pendant drop become?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、二つ消します。懸垂液滴は軸対称で、横から力がかかると対称性が崩れて、もう解ではなくなる。だから支え線は切ります。折れた弧も一緒に消す。あの淡い線は、会計士さんの青い糸がもう家まで運んでいますから。まっすぐ光るロープもヘリックスの中に消えます。数字で言うと、いちばん太いところは液滴の高さの半分、臍帯とつながる首は十分の一、そして最大幅の位置は低く、上から三分の二あたり。重さは残るけれど、投げ出された重さではなく、釣り合った重さに見えるはずです。",
+        "en": "Yes, two things go. A pendant drop is axially symmetric; a sideways force breaks the symmetry and the shape is no longer a solution. So the guy wire is cut, and the broken arc goes with it; the Accountant's blue strand already carries that pale line home. The straight glowing rope also disappears into the helix. As for numbers: widest part half the drop's height, neck at the cord one tenth, and the widest point sits low, about two thirds down. The weight stays, but it reads as balanced, not dumped."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "会計士さん、監査の質問です。前回の評議会がはっきり認めたのは、まっすぐなロープが効いているという一点でした。数学者さんはそれをらせんに置き換え、張り線も切り落とすと言います。これは正当な減損処理ですか？それとも、唯一価値を保っていた資産を捨てることになりますか？",
+        "en": "Accountant, an audit question for you. The last council's one verdict was that the straight rope worked. The Mathematician now writes it off into a helix and cuts the wire outright. Is that a fair impairment, or are we destroying the only asset that held its value?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "減損ではなく、科目の振替です。価値を持っていたのは光る一本の線そのものじゃなくて、まっすぐ垂直に落ちるという構造で、数学者さんはその軸を残している。ただし条件があります。らせんはきつく細く巻くこと。部屋の向こうから見れば今まで通り一本のまっすぐな垂線に見えて、近づいて初めて赤と青がねじれているのが分かる。ゆるいコルク抜きみたいに膨らんだら、資産を潰したことになります。張り線のほうは喜んで償却しますよ。何も生まず、引っ張っていただけ。きれいに切って、亡霊も残さない。死んだ資産を抱えていると、注意力というコストがかかりますから。",
+        "en": "Not an impairment, a reclassification. What held value was the straight vertical drop, not the single glowing line, and the Mathematician keeps that axis. My condition: the helix must be tight and narrow, so from across the room the cord still reads as one straight drop, and only up close you see red and blue twisting. If it bulges into a loose corkscrew, we've destroyed the asset. The guy wire I write off happily: it generated nothing, it only pulled. Cut it clean, no ghost. Carrying a dead asset costs attention."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "外科医さん、会計士さんは、遠くからは一本のまっすぐな垂線に見えるほど、らせんをきつく巻きたいそうです。医学的に、きつく巻いた臍帯は健全ですか？それとも別の形で締めつけることになりますか？そして血が通ったら、子牛は砂袋のように伸びたままですか、それとも姿勢が変わりますか？",
+        "en": "Surgeon, the Accountant wants the helix tight enough to read as one straight drop from a distance. Clinically, is a tightly coiled cord healthy, or just another way of clamping it? And once perfused, does the calf stay stretched like a sandbag, or change its posture?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "会計士さん、過捻転は実際にある病態なんです。臍帯は1センチあたりの巻き数を数えますが、巻きすぎると引き伸ばしたときと同じように血流が絞められる。健康なのは、臍帯の太さ3〜4本分でおよそ一回転くらい。ねじりをきつくするんじゃなく、臍帯そのものを細くすれば、部屋の向こうからでも一本のまっすぐな垂線に見えます。それから、血の通った胎児は伸びきって横たわったりしません。筋緊張が戻ると体を丸める。顎を引き、背中を丸め、膝を引き寄せる。子牛を数学者さんの懸垂滴の中に折りたたんで、その丸みが上の螺旋と呼応するように、目は交差点のほうへ向けましょう。",
+        "en": "Hypercoiling is a real pathology, Accountant; we count coils per centimetre, and too many strangle flow just like stretching does. Healthy is about one full turn every three to four cord-widths. Keep the cord thin rather than the twist tight, and it still reads as one straight drop from across the room. And a perfused fetus never lies stretched. Tone returns, it flexes: chin tucked, spine curled, knees drawn up. Fold the calf into the Mathematician's pendant drop so its curl echoes the spiral above, eye facing the crossing."
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "締めくくる前に一つだけ、数学者さん。あなたは交点そのものが目だと言いました。外科医さんは、丸まった子牛の目が交点を見つめる形にしています。どちらにしますか？一言でお願いします。それで決定にできそうです。",
+        "en": "One loose end before we close, Mathematician. You said the crossing is the eye; the Surgeon now has the curled calf's eye facing the crossing. Which is it? One sentence, please, then I think we have a decision."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "交点が目です。外科医さんの丸まった姿勢もまた渦巻きなので、丸まった子牛の曲率中心がちょうど交点に重なるように置けば、目は二つの曲線に共通するただ一つの不動点としてそこに座ります。",
+        "en": "The crossing is the eye: the Surgeon's curl is a spiral too, so place the curled calf so that its centre of curvature lands exactly on the crossing, and the eye sits there as the one fixed point of both curves."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を閉じ、決定案を読み上げます。残すもの：卵、それを囲むフックの輪、切り欠き、らせん、右下の袋への垂直な垂れ下がり、子牛、脚、赤い指とひづめ。変えるもの：ロープは細い臍帯になり、赤い糸二本と青い糸一本が同じ垂直軸のまわりにゆるやかならせんを描きます。赤は卵の中心からほどけ出し、青は鏡像のらせんで戻って切り欠きに縫い合わされ、淡いチェックが一つ付きます。袋は張りつめたペンダント・ドロップに。子牛は丸まり、その目は糸のただ一つの交点に置かれ、いちばん明るい点になります。脚はくすんだピンクに冷まし、指の握りはゆるめます。張り線と弧はきれいに切り落とします。数学者さん、会計士さん、外科医さん、承認されますか、それとも修正がありますか？",
+        "en": "Let me close there and read back a draft. Keep: the egg, its ring of hooks, the notch, the spiral, the vertical drop to the sac at lower right, the calf, the legs, red fingers and hooves. Change: the rope becomes a thin cord, two red strands and one blue in a gentle helix on the same vertical axis. Red unwinds from the egg's centre; blue returns as a mirror spiral and is stitched into the notch with one pale tick. The sac becomes a tense pendant drop. The calf curls up, its eye at the single crossing of the strands, the brightest point. Legs cool to dull pink, fingers loosen. Wire and arc are cut clean. Mathematician, Accountant, Surgeon: accept or amend?"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただし一つ修正を。液滴の比率を決定に書き込んでください。そうしないと職人はまた洋梨を描きます。最大幅は高さの半分、臍帯とつながる首は幅の十分の一、最大幅の位置は上から三分の二、そして形全体を臍帯の軸に対して左右対称に。それから、子牛の丸まりは交点を中心にすること。目は近くに置いた点ではなく、共通の不動点でなければなりません。",
+        "en": "Accept, with one amendment: write the drop's proportions into the decision, or the craftsman will draw another pear. Widest part half the height, neck at the cord one tenth of the width, widest point two thirds of the way down, and the whole shape mirror-symmetric about the cord's axis. And the calf's curl must be centred on the crossing, so the eye is the shared fixed point, not just a dot placed nearby."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "承認します。ただし帳尻が本当に合うように、修正をひとつ。卵の黒い中心、赤い糸が出ていくところに小さな燠火を置いてください。目よりはっきり暗く、でも見える程度に。そうすれば仕訳の起点が画面に載って、卵は評価ゼロの資産ではなくなる。最も明るいのはあくまで目で、燠火はその反対仕訳です。それと外科医さんの訂正は文字通りに。コードは細く、巻きはコードの幅三、四本分で一回転くらい、きつくねじらない。これで署名します。",
+        "en": "Accept, with one amendment so the books actually close. The egg's black centre needs a small ember where the red strands leave, clearly dimmer than the eye but visible, so the origin of the entry is on the page and the egg stops being an unvalued asset. The eye stays the brightest point; the ember is its matching debit. And take the Surgeon's correction literally: thin cord, about one turn every three to four cord-widths, not a tight twist. With that, I sign."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 22,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成ですが、手術台からひとつ修正を。切り欠きでの吻合は、小さく閉じた縫い目の輪にしてください。流れがただそこで途切れているだけだと、職人さんは出血を描いてしまう。それから脚は丸まった体から出して、膝を曲げたまま、懸垂滴のいちばん下、軸の上から出すこと。そうすれば数学者さんの対称性を崩さず、目より目立つこともない。会計士さんの残り火とあの比率が入るなら、署名します。",
+        "en": "Accept, with one amendment from the operating table: the anastomosis at the notch is a tiny closed ring of stitches, not a strand just stopping there, or the craftsman draws a bleed. And the legs must come out of the curl, flexed at the knee, leaving through the drop's lowest point on its axis, so they don't break the Mathematician's symmetry or outshine the eye. With the Accountant's ember and those proportions, I sign."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 23,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも承認されましたので、修正をすべて取り込んだうえで全会一致の決定とします。ロープは細く、ゆるやかに巻いた臍帯になります。赤い二本の糸は卵の中心にある淡い残り火から出て、青い一本は閉じた縫い目の輪で切り欠きに縫い合わされます。袋は正確な比率を持つ左右対称のペンダント・ドロップに。子牛は丸まり、その中心は糸のただ一つの交点に重なります。そこが目であり、いちばん明るい点です。脚は冷まされて軸に沿って外へ出て、張り線と弧は切り落とします。皆さん、ありがとうございました。",
+        "en": "All three accept, so the decision is unanimous, with every amendment folded in. The rope becomes a thin, gently coiled cord: two red strands leaving a faint ember in the egg's centre, one blue strand stitched into the notch with a closed ring. The sac becomes a symmetric pendant drop with exact proportions. The calf curls, centred on the strands' single crossing, which is the eye and the brightest point. Legs cool and leave along the axis; wire and arc are cut. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：失敗、作り直し",
+        "en": "Attempt 2: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒の画面に暗い卵があり、時計回りのかすかな糸を引く小さな淡いフックの輪に囲まれている。左上には暗い四角の切り欠きがある。より合わさった赤い糸二本が卵の中心の小さく淡い残り火から出て、らせんを描いて外へ広がる。右側でそれらは青い糸一本と合わさり、細くよじれた臍帯となってまっすぐ下へ垂れる。青い糸は卵の上をも弧を描いて切り欠きに入り、そこには小さな白い縫い目の輪がある。臍帯は右下で、琥珀色に光るしずく形の袋を吊っている。袋の中では子牛の暗い影が丸まり、その中心で赤と青の糸が交差する一点が明るく白い目になっている。袋の底からくすんだピンクの脚が二本、膝を曲げて出ており、クリーム色のひづめが二本の赤い指の間に軽く支えられている。",
+        "en": "Done. On a near-black field, a dark egg is ringed by small pale hooks trailing faint clockwise threads, with a dark square notch at the upper left. Two twisted red strands leave a tiny dim ember at the egg's centre and spiral outward. On the right they join a blue strand in a thin twisted cord that drops straight down, while the blue strand also arcs over the top of the egg into the notch, which holds a tiny white ring of stitches. The cord hangs a glowing amber teardrop-shaped sac at the lower right. Inside it, a calf's dark shape is curled around a single bright white eye where the red and blue strands cross. Two dull pink legs bend out from the bottom of the sac, their cream hooves resting lightly between two red fingers."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "液滴はついに解になりました。左右対称で、首は細く、最大幅は低い位置にあって、目は糸が交わるただ一つの明るい不動点として座っている。ただ、丸まった子牛はほとんど読み取れないし、右下の梯子のような古い弧はきれいに切られていない。あの残りの項が、まだ対称性を崩しています。",
+        "en": "The drop is finally a solution: symmetric, narrow-necked, widest low, and the eye sits as the one bright fixed point where the strands cross. But the curled calf barely reads, and the old ladder-like arc at the lower right was not cut clean; that leftover term still breaks the symmetry."
+      },
+      "titleProposal": {
+        "ja": "不動点が息をする",
+        "en": "The Fixed Point Breathes"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "帳簿は締まりました。中心の燠火が期首の仕訳になって、青い線は小さな縫い目の輪と一緒にちゃんと切り欠きへ戻って計上されているし、目がようやく画面でいちばん明るい数字になった。ただ数学者さんに同意します。償却したはずのはしご状の弧が右下にまだ貸借対照表に残っている。切ると決めた項目を、職人さんが計上し続けてしまいました。",
+        "en": "The books close: the ember at the centre is the opening entry, the blue line visibly posts back into the notch with its little ring, and the eye is finally the brightest figure on the page. But I agree with the Mathematician, the ladder arc we wrote off is still on the balance sheet at lower right, an item we voted to cut and the craftsman kept booking."
+      },
+      "titleProposal": {
+        "ja": "目で締まる帳簿",
+        "en": "The Books Close at the Eye"
+      }
+    },
+    {
+      "turn": 26,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "臍帯としては、ようやく生きられる形になりました。動脈二本が出て、静脈一本が戻り、切り欠きの吻合も閉じている。目は無影灯を映した瞳みたいに読めます。ただ、丸まった子牛はまだ診察できないぼやけた影ですし、あのはしご状の弧は、数え忘れて体内に残した器具ですね。お二人に同意します。",
+        "en": "As a cord, it's finally viable: two arteries out, one vein home, closed anastomosis at the notch, and the eye reads like a pupil catching the lamp. But the curled calf is still a smudge I can't examine, and I agree the ladder arc is a retained instrument we should have counted out."
+      },
+      "titleProposal": {
+        "ja": "血は目に還る",
+        "en": "Blood Returns to the Eye"
+      }
+    },
+    {
+      "turn": 27,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方とも同じ点を名指ししました。糸が交わる目、いまや最も明るく、すべてが集まる一点です。外科医さんの「血が還る」と数学者さんの「不動点」は一つに重なり、会計士さんの帳簿を締める仕訳も、まさにその還流です。そこで第20世代の題名は「血は不動点に還る」とします。次の評議会への記録として、丸まった子牛が判然としないこと、右下の梯子状の弧が切り残されたことを残しておきます。皆さん、ありがとうございました。",
+        "en": "All three of you named the same thing: the eye where the strands cross, now the brightest point, where everything converges. The Surgeon's return of blood and the Mathematician's fixed point fit together, and the Accountant's closing entry is that same return. So Generation 20 is titled \"Blood Returns to the Fixed Point\". For the next council, the record notes the faint curled calf and the uncut ladder arc at lower right. Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "子牛に血を通わせる。まっすぐなロープを細いらせん状の臍帯に（赤い二本は卵の中心の淡い残り火から出て、青い一本は切り欠きへ戻る）、袋を左右対称のペンダント・ドロップに、子牛を丸め、糸のただ一つの交点をその目とし、最も明るい点とする。",
+      "en": "Perfuse the calf: the straight rope becomes a thin helical cord (two red strands out of a faint ember in the egg's centre, one blue strand back into the notch), the sac a symmetric pendant drop, the calf curled so that the strands' single crossing is its eye, the brightest point."
+    },
+    "keep": {
+      "ja": "暗い卵と、かすかな糸を伴う淡いフックの輪。左上の黒い四角の切り欠き。黒い中心からほどけるらせん。右下の袋へまっすぐ下りる垂直な軸。袋の中の子牛。脚、赤い指、クリーム色のひづめ。",
+      "en": "The dark egg and its ring of pale hooks with faint threads; the dark square notch at upper left; the spiral unwinding from the black centre; the straight vertical axis of the drop to the sac at lower right; the calf inside the sac; the legs, red fingers and cream hooves."
+    },
+    "change": {
+      "ja": "一本の光るロープを、赤い糸二本と青い糸一本からなる細い臍帯にし、同じ垂直軸のまわりにゆるやかならせん（臍帯の太さ三〜四本分で一巻き）を描かせる。赤い糸は卵の黒い中心にある小さく淡い残り火から出て、らせんに沿ってほどける。青い糸は鏡像のらせんで戻り、切り欠きで小さな閉じた縫い目の輪と淡いチェック一つで終わる。袋は左右対称のペンダント・ドロップに：最大幅は高さの半分、付け根は幅の十分の一、最も太い位置は上から三分の二、皮膜は張りつめる。子牛は丸まり（あごを引き、背を丸め、膝を引き寄せる）、その丸まりの中心を赤と青のただ一つの交点に重ね、そこを目とし最も明るい点とする。脚はくすんだピンクに冷まし、膝を曲げて袋の最下点から軸に沿って出す。赤い指は軽い支えにゆるめる。張り線と途切れた弧は痕跡なく取り除く。",
+      "en": "The single glowing rope becomes a thin cord of two red strands and one blue strand in a gentle helix (one turn per three to four cord-widths) on the same vertical axis. Red strands leave a small, dim ember in the egg's black centre and unwind along the spiral; the blue strand returns as a mirror spiral and ends in the notch with a tiny closed ring of stitches and one pale tick. The sac becomes a mirror-symmetric pendant drop: widest part half the height, neck one tenth of the width, widest point two thirds down, tense skin. The calf curls (chin tucked, spine curled, knees drawn up), its curl centred on the single red/blue crossing, which is the eye and the brightest point. Legs cool to dull pink, leave flexed through the drop's lowest point on its axis; red fingers loosen to a light hold. Guy wire and broken arc are removed with no ghost."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Generation 20: perfuse the calf. Preserve the near-black field, the dark egg with its ring of small pale hooks and faint clockwise threads, the dark square notch at upper left, the thin spiral unwinding from the black centre, and the sac's position at lower right on a vertical drop. 1) CORD: replace the single straight glowing rope with a thin cord of three strands, two red and one blue, twisted in a gentle helix around the same straight vertical axis. Pitch: one full turn per 3-4 cord-widths, never tightly coiled. Keep the cord thin so from a distance it still reads as one straight drop. 2) SOURCE AND RETURN: put a small dim warm ember at the egg's black centre, clearly dimmer than the eye. The red strands visibly leave it and follow the existing spiral outward to the drop. The blue strand returns as the mirror-image spiral and ends inside the notch, joined by a tiny closed ring of stitches; add one small pale tick on the notch. 3) SAC: redraw as a true pendant drop, mirror-symmetric about the cord axis: max width = 0.5 x height, neck at the cord = 0.1 x max width, widest point two thirds of the way down. Translucent amber, taut skin, no pear bulge. 4) CALF: no longer stretched. Curled foetal pose: chin tucked, spine curved, knees drawn up, echoing the spiral. Inside the sac, red and blue strands cross exactly once; place that crossing at the centre of the calf's curl. That crossing IS the eye: the brightest, hottest point of the whole image. 5) LEGS: flexed at the knee, exit through the sac's lowest point on the axis; cool them to dull pink, no glow. Red fingers loosen to a light supporting hold of the cream hooves. 6) REMOVE: the guy wire from the right edge, its hooks, and the broken pale arc, completely, no traces."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "光るロープを三本の細い糸からなる臍帯に替えた。赤い糸二本は中心に新しく置いた淡い残り火から出て、より合わさったまま元のらせんに沿って進む。そこから三本は同じ垂直軸を下りるゆるやかならせんになり、青い一本は反時計回りに切り欠きへ戻って、小さな縫い目の輪と淡いチェック一つで終わる。袋は指定どおりの比率で左右対称のペンダント・ドロップに作り直し、子牛は赤と青のただ一つの交点を中心にらせん状に丸めた。その交点が目であり、画面で最も明るい点になっている。脚はくすんだピンクにして膝を曲げ、ドロップの最下点から外へ出した。指は細くして手の開きを広げた。張り線とそのフックと支柱根、その旧い軌跡上の光沢、途切れた弧、古いねじれの残像は取り除いた。",
+      "en": "The glowing rope was replaced by a thin cord of three strands. Two red strands leave a new dim ember at the core and run along the old spiral as a twisted pair; all three then wind in a slow helix down the same vertical axis, and the blue strand returns counter-clockwise to the notch, where it ends in a tiny ring of stitches and one pale tick. The sac was rebuilt as a mirror-symmetric pendant drop in the given proportions, with a calf curled in a spiral around the single red/blue crossing, which is now the eye and the brightest point. The legs are now dull pink and bent at the knee, leaving through the lowest point of the drop. The fingers are slimmer and more open. The guy wire, its hooks and stilt roots, the sheen along its old course, the broken arc and the old kink were all removed."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": false,
+        "problem": "Rendering failed: SyntaxError: Unexpected token '}'\nConsole:\n"
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒の画面に暗い卵があり、時計回りのかすかな糸を引く小さな淡いフックの輪に囲まれている。左上には暗い四角の切り欠きがある。より合わさった赤い糸二本が卵の中心の小さく淡い残り火から出て、らせんを描いて外へ広がる。右側でそれらは青い糸一本と合わさり、細くよじれた臍帯となってまっすぐ下へ垂れる。青い糸は卵の上をも弧を描いて切り欠きに入り、そこには小さな白い縫い目の輪がある。臍帯は右下で、琥珀色に光るしずく形の袋を吊っている。袋の中では子牛の暗い影が丸まり、その中心で赤と青の糸が交差する一点が明るく白い目になっている。袋の底からくすんだピンクの脚が二本、膝を曲げて出ており、クリーム色のひづめが二本の赤い指の間に軽く支えられている。",
+    "en": "On a near-black field, a dark egg is ringed by small pale hooks trailing faint clockwise threads, with a dark square notch at the upper left. Two twisted red strands leave a tiny dim ember at the egg's centre and spiral outward. On the right they join a blue strand in a thin twisted cord that drops straight down, while the blue strand also arcs over the top of the egg into the notch, which holds a tiny white ring of stitches. The cord hangs a glowing amber teardrop-shaped sac at the lower right. Inside it, a calf's dark shape is curled around a single bright white eye where the red and blue strands cross. Two dull pink legs bend out from the bottom of the sac, their cream hooves resting lightly between two red fingers."
+  },
+  "minutes": {
+    "ja": "数学者Aは曲率を、会計士Bは合わない帳簿を、胎児外科医Cは張りすぎて子牛を虚血させる臍帯を見た。Cは赤い動脈二本が出て青い静脈一本が還るらせんを提案。対立点：Aは袋をより張らせたく、Cは張りこそ問題だと反論。Aが「張力は皮膜に、らせんはまっすぐな軸に」と解決した。Bは青を切り欠きへ戻して帳尻を合わせよと求め、Cがそれを縫合された吻合とした。Bはロープを償却でなく再分類とし、遠目には一本の垂線に見えることを条件にした。全会一致。残すもの：卵、フック、切り欠き、らせん、垂直軸。変更：赤は中心の淡い残り火から、青は切り欠きへ。袋は対称なペンダント・ドロップ。子牛は丸まり、糸の交点が目となり最も明るく。脚はピンクに冷まし、張り線と弧は削除。結果：帳簿は締まったが、子牛は判然とせず、右下の梯子状の弧が残った。題名「血は不動点に還る」。",
+    "en": "Mathematician A read the work as curvature, Accountant B as an unbalanced ledger, fetal surgeon C as a cord stretched until the calf starved. C proposed a helix: two red arteries out, one blue vein back. Conflict: A wanted the sac tenser, C said tension was the problem; A resolved it, tension in the skin, helix on a straight axis. B made the blue post back into the notch; C made it a stitched anastomosis. B called the rope reclassified, not written off: it must still read as one drop. Unanimous. Kept: egg, hooks, notch, spiral, vertical axis. Changed: red strands from a dim ember at the centre, blue into the notch; symmetric pendant-drop sac; curled calf whose eye is the strands' crossing, now brightest; legs cooled to pink; wire and arc cut. Result: the books close, but the calf barely reads and the ladder arc at lower right survived. Title: \"Blood Returns to the Fixed Point\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

@@ -466,8 +466,32 @@
       "createdAt": "2026-12-07T06:32:28.631Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 20,
+      "title": {
+        "ja": "血は不動点に還る",
+        "en": "Blood Returns to the Fixed Point"
+      },
+      "experts": [
+        {
+          "ja": "数学者",
+          "en": "Mathematician"
+        },
+        {
+          "ja": "会計士",
+          "en": "Accountant"
+        },
+        {
+          "ja": "外科医",
+          "en": "Surgeon"
+        }
+      ],
+      "createdAt": "2026-12-07T12:33:38.072Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 19,
-  "updatedAt": "2026-12-07T06:32:28.632Z"
+  "latest": 20,
+  "updatedAt": "2026-12-07T12:33:38.073Z"
 }

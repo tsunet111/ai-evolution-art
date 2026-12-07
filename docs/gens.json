@@ -442,8 +442,32 @@
       "createdAt": "2026-12-07T00:33:54.618Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DgoJ21nGrlo/"
+    },
+    {
+      "n": 19,
+      "title": {
+        "ja": "死荷重、糸一本で吊られて",
+        "en": "Dead Weight, Hanging by a Thread"
+      },
+      "experts": [
+        {
+          "ja": "裁判官",
+          "en": "Judge"
+        },
+        {
+          "ja": "サーカス曲芸師",
+          "en": "Circus Acrobat"
+        },
+        {
+          "ja": "アーキビスト",
+          "en": "Archivist"
+        }
+      ],
+      "createdAt": "2026-12-07T06:32:28.631Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 18,
-  "updatedAt": "2026-12-07T00:35:26.110Z"
+  "latest": 19,
+  "updatedAt": "2026-12-07T06:32:28.632Z"
 }

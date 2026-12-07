@@ -1,0 +1,437 @@
+{
+  "generation": 19,
+  "createdAt": "2026-12-07T06:32:28.631Z",
+  "seed": 670823691,
+  "imageHash": "190d6c15f15d86e32437214388145ccc9adfb970c96feef9471bd855cbafaa07",
+  "title": {
+    "ja": "死荷重、糸一本で吊られて",
+    "en": "Dead Weight, Hanging by a Thread"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "裁判官",
+        "en": "Judge"
+      },
+      "specialty": {
+        "ja": "刑事裁判の裁判長",
+        "en": "Criminal trial court presiding judge"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "サーカス曲芸師",
+        "en": "Circus Acrobat"
+      },
+      "specialty": {
+        "ja": "空中ブランコのキャッチャー",
+        "en": "Flying trapeze catcher"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "アーキビスト",
+        "en": "Archivist"
+      },
+      "specialty": {
+        "ja": "来歴と原秩序の評価",
+        "en": "Provenance and original-order appraisal"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそ。裁判官、サーカス曲芸師、アーキビストの皆さん。前回の評議会は、冷えた芯から泡を含んだ熱い糸を引き出して子牛の袋へつなぎ、鼻先と目を加えました。顔が漫画のようになり、輪がかすかに終わったことは全員が認めています。今日は、ここから第19世代をどう育てるかを決めます。まずは簡単に自己紹介と、最初に目に留まったものを聞かせてください。",
+        "en": "Welcome, our Judge, our Circus Acrobat and our Archivist. Last time the council drew a hot bubbled thread from the cold core into the calf's sac and added a snout and eye. They agreed the face looked cartoonish and the ring came out faint. Today we decide how Generation 19 grows from this. Please introduce yourselves briefly, and tell us what you see first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は刑事裁判の裁判長ですので、これを証拠の保管の連鎖として読みます。糸は証拠の筋道で、芯では灰色、袋では熱く、途切れずにつながっている。そこは成立しています。ただ、袋の中のあの明るい折れ目が判決を台無しにしている。部屋で一番声が大きいのに、何も証言していないんです。子牛は被告人のはずなのに、顔が漫画で、証人になっていない。まず私の判断として、折れ目は却下。糸全体が答えている唯一の光点を、目にすべきです。",
+        "en": "I preside over criminal trials, so I read this as a chain of custody. The thread is the evidence trail, and it holds: grey at the core, hot at the sac, unbroken. But the verdict is undermined by that bright kink inside the sac. It's the loudest thing in the room and it testifies to nothing. The calf is our defendant, yet its face is a cartoon, not a witness. My first ruling: strike the kink, and let the eye become the one point of light the whole thread is answering to."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "空中ブランコのキャッチャーです。芯のリグから垂れたロープの先、スイングの最下点に飛び手がぶら下がっているように見えます。裁判長、あの折れ曲がりは手首が折れた状態です。体重がそこに乗って、ラインが崩れている。私も削るのに賛成ですが、消すだけでなく置き換えたい。糸をピンと張ってまっすぐ袋に入れ、子牛の向きを変えて、目がロープ伝いに芯を見上げるようにする。飛び手は必ずキャッチを目で捉えるものです。今はこっちを見ているから、漫画っぽく見えるんですよ。",
+        "en": "Flying trapeze catcher. I see a rope dropped from the rig at the core, and a flyer hanging at the bottom of the swing. Your Honour, that kink is a broken wrist: the weight lands there and the line collapses. I'd strike it too, but replace it rather than just erase it. Pull the thread taut and straight into the sac, and turn the calf so its eye looks up the rope toward the core. A flyer always spots the catch. Right now it's looking at us, which is why it reads as a cartoon."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "アーキビストです、専門は来歴と原秩序。私にはこれが一冊の綴じた記録に見えます。周りのフックは背の綴じ穴で、左上の暗い四角は切り取られた一葉、記録の欠落です。裁判長、あの折れ目を消すことには異議があります。アーカイブは消しません、上書きして残すんです。糸は受け手の方の言う通りピンと張っていい。でも古い折れ目は袋の中に冷えた灰色の痕跡として、注記付きの誤りとして残したい。そして子牛の目は糸をたどって上へ、あの欠けた一葉の方を見上げてほしい。",
+        "en": "Archivist, provenance and original order. I see a bound volume: those hooks are the sewing stations of a spine, and the dark square notch is a leaf cut out, a gap in the record. Your Honour, I object to striking the kink. Archives never erase; we supersede. Let the thread run taut as our catcher wants, but leave the old kink inside the sac as a cooled grey ghost, an annotated error. And let the calf's eye look up the rope, toward that missing leaf."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "裁判官、アーキビストがあなたの判断に異議を唱えています。折れ目を消すのではなく、冷えた灰色の痕跡として残すべきだと。訂正された誤りは記録に残すべきですか、それともまだ陪審の気を散らしますか？それから子牛の視線も意見が割れています。ロープを上って芯を見るのか、欠けた一葉を見るのか。",
+        "en": "Your Honour, the Archivist objects to your ruling: keep the kink as a cooled grey ghost rather than strike it. Does a superseded error belong in the record, or does it still distract the jury? And the calf's gaze is now contested: up the rope to the core, or to the missing leaf?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "異議は一部認めます。法廷では、削除された証言も記録には残る。ただ証拠としての重みを持たないだけです。だから折れ目は残す。ただし冷たく、灰色で、生きている糸より細く、目より明るくしてはいけない。視線については、キャッチャーの側に立ちます。証人は自分と事件をつなぐものについて証言するもので、子牛と芯をつなぐ証拠はあのロープだけです。欠けた一枚は、保管の連鎖のない申し立てにすぎない。暗いまま、開いたまま、答えずに置いておきましょう。答えのない空白のほうが、視線を向けるよりも見る人を不安にさせます。",
+        "en": "Objection sustained, in part. A court keeps struck testimony in the transcript; it just carries no weight. So the kink stays, but cold, grey, thinner than the live thread, never brighter than the eye. On the gaze, I rule for the catcher. A witness testifies to what connects them to the case, and the rope is the only evidence linking calf to core. The missing leaf is an allegation with no chain of custody. Let it stay dark and open, unanswered. That unanswered gap will unsettle viewers more than a glance would."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "キャッチャーさん、視線については裁判官があなたの側につきました。では具体的に。糸を張るなら、芯からの渦巻き全体がまっすぐになるのですか、それとも袋に落ちる最後の部分だけですか？張ったロープは、子牛の体や蹄をつかむ赤い指にどう作用しますか？",
+        "en": "Catcher, the Judge has given you the gaze. Now make it physical: if the thread goes taut, does the whole spiral from the core straighten, or only the last drop into the sac? And what does a taut rope do to the calf's body and those red fingers holding its hooves?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "最後の垂れだけです。渦はバーへの巻きつけで、シルクでは巻きが荷重を受けるから、そこは巻いたまま残す。卵の縁から下だけ、真っ直ぐに張る。すると子牛は二つの引っ張りの間に挟まれる。上はロープ、下は赤い指。それがキャッチです。だから伸ばしてください。頭はロープに沿って上、胴は長く、脚は下へ伸びきって、袋は涙のしずく形に引き伸ばされる。指はもっと強く握って、拳を閉じ、ロープと逆方向に引く。アーキビストさん、あなたの灰色の幽霊の折れ目は、その横にたるんで垂らしておけばいい。かつて線がたわんでいた場所の証拠として。",
+        "en": "Only the last drop. The spiral is the wrap around the bar; on silks, the wraps are what take the load, so they stay curled. From the egg's rim down, the line goes dead straight. Then the calf is caught between two pulls: rope above, red fingers below. That's a catch. So stretch it: head up along the rope, body long, legs extended down, the sac pulled into a teardrop. And the fingers must grip harder, knuckles closed, pulling against the rope. Archivist, your grey ghost kink can hang slack beside it, showing where the line used to sag."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "アーキビストさん、視線の件は通りませんでした。そしてキャッチャーは、丸い袋を涙形に引き伸ばし、子牛を二つの力の間で長く伸ばしたいと言っています。原秩序への大きな変更です。受け入れますか？また、欠けた一葉を暗く答えのないままにするなら、作品の中で何かがそれに触れるべきでしょうか？",
+        "en": "Archivist, you've lost the gaze, and the catcher now wants to stretch the round sac into a teardrop and the calf long between two pulls. That's a big change to the original order. Do you accept it? And if the missing leaf stays dark and unanswered, should anything in the work acknowledge it at all?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。原秩序が守るのは形ではなく関係です。袋は縁に、指は下に、糸は芯から子牛へ。涙型に伸ばしても、何も並べ替えていません。視線も譲ります。答えのない欠落の方が強い、という裁判長の言う通りです。ただ、アーカイブは抜き取りを黙って済ませません。必ず抜き取り票を挟みます。だから切り欠きに光は当てない。代わりに、その両脇の綴じフック二つだけ糸を短く切って、ほつれたままにする。見る人は綴じがそこで壊れているのに気づく、でも誰も理由は説明しない。",
+        "en": "I accept. Original order protects relationships, not shapes: sac still at the rim, fingers still below, thread still from core to calf. Stretching it into a teardrop reorders nothing. And I concede the gaze, the Judge is right that the gap is stronger unanswered. But archives never leave a removal silent; we insert a withdrawal sheet. So, no light on the notch. Instead, the two sewing hooks either side of it lose their threads, cut short and loose. A viewer sees the binding broken there, and nobody explains why."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "方向は見えてきました。縁からまっすぐ落ちる糸、上を見上げて伸びる子牛、強く握る指、灰色の折れ目の痕跡、そして切り欠きの両側の切れた二つのフック。残る論点は二つ。開口部を囲むかすかな煙の輪と、右へ伸びる細い線です。キャッチャーさん、張りつめた捕獲の場面で、これらは残すべきか、強めるべきか、消すべきか？",
+        "en": "We're converging: straight drop from the rim, stretched calf looking up, harder grip, grey ghost kink, two cut hooks at the notch. Two loose ends remain. The faint smoke ring around the opening, and the thin line running off to the right. Catcher, in a catch under tension, do they earn their place, get stronger, or go?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "輪は、輪としては消します。キャッチに煙はない。でもチョークはある。手が組み合った瞬間、握りから白い粉がぱっと散る。だからあのもやを赤い指と蹄のところへ下ろして、小さく明るく、衝撃の証拠にする。右へ伸びる細い線は残して、強くする。あれはガイワイヤー、リグの揺れを止める三本目の引きです。ピンと張って袋に結ぶ。三本の線が一点に集まる。それとアーキビストさん、切れたフック、いいですね。ほつれた吊り点は、飛び手なら誰もが恐れるものです。",
+        "en": "The ring goes, as a ring. A catch has no smoke, but it has chalk: when hands lock, a pale puff bursts off the grip. So move that haze down to the red fingers and the hooves, small and bright, the proof of impact. The thin line to the right stays and gets stronger. That's a guy wire, the third pull that keeps a rig from swinging. Make it taut, tie it to the sac. Three lines, one point. And Archivist, I like your cut hooks: a frayed rigging point is what every flyer fears."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "裁判官、あなたの最初の判断と衝突する点があります。あなたは目を唯一の光点にしたいと言いましたが、キャッチャーは握った手に小さく明るいチョークの粉の破裂を加えたいと言っています。両立しますか？それから、袋に結ばれた張り綱、一点に三つの引っ張りという案は認めますか？",
+        "en": "Your Honour, a conflict with your first ruling: you wanted the eye to be the one point of light, and the catcher now wants small bright chalk bursts at the grip. Can both stand? And do you accept the guy wire tied to the sac, making three pulls on one point?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "順位をつければ、両方とも成り立ちます。証拠には重さの格がある。目は直接証言で、鋭い白い点はただ一つ。チョークは補強証拠です。つや消しで粉っぽく、目の光より暗く、輪郭も硬くしない。ギラつくチョークは、仕込まれた証人ですよ。支え線は認めます。さらに言えば、一点に三本の力がかかるのは、検察と弁護と裁判官がそろった法廷です。でも張力が等しければ膠着してしまう。キャッチャー、どの線が勝つんですか。私としては、芯からのロープが一番強く張っていて、支え線は目に見えて震えている、と判断したい。",
+        "en": "Both can stand, if they're ranked. Evidence has weight classes. The eye is direct testimony: the single sharp white point. The chalk is corroboration: matte, powdery, dimmer than the glint, no hard edges. Chalk that glares is a coached witness. The guy wire I accept, and I'd go further. Three pulls on one point is a court with prosecution, defence and the bench. But equal tension means deadlock. Catcher, which line wins? I'd rule the rope from the core carries the most strain, and the wire visibly trembles."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "アーキビストさん、アーカイブは決して消さないとおっしゃいました。ところが煙の輪は完全に消え、握りのチョークに置き換えられようとしています。手放しますか、それとも痕跡が必要ですか？それと手短に、ロープが最も強く、張り綱が震えるという裁判官の序列は受け入れますか？",
+        "en": "Archivist, you said archives never erase, yet the smoke ring is about to vanish entirely, replaced by chalk at the grip. Do you let it go, or does it need a trace? And briefly: do you accept the Judge's ranking, rope strongest, wire trembling?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "移すことは消すことではありません、移管の記録さえ残せば。だから輪を消して新しくチョークを描くのではなく、チョークを輪から生まれさせてほしい。開口部の近くに輪の切れた弧を一つ残して、下へほどけながら細くなり、握りの粉へつながっていく。そうすればチョークに来歴ができる、前にどこにあったか見えるんです。順位付けも受け入れます。芯からの糸は原本だから荷重を担う。ワイヤーは後からの注記、震えていていい。記録は自分の不確かさを示すべきです。",
+        "en": "Moving it isn't erasing it, if the transfer is documented. So don't delete the ring and paint fresh chalk; let the chalk come from the ring. Keep one broken arc of it near the opening, uncoiling downward, thinning into the powder at the grip. Then the chalk has provenance: you can see where it was before. And yes, I accept the ranking. The rope from the core is the original record, so it bears the load. The wire is a later annotation; let it tremble. A record should show where it is uncertain."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めくくり、案をお示しします。残すもの：卵、フック、暗いままの切り欠き、芯からの渦巻き、縁の袋、赤い指、黄土色の稜線。変えるもの：縁から袋へまっすぐ張った糸、折れ目は冷えた灰色の痕跡に、子牛は伸びてロープを見上げ、握りは強く、切り欠き両側のフックは切断、輪はほどけてマットなチョークへ、震える張り綱を追加。裁判官、キャッチャー、アーキビスト、承認か修正をお願いします。",
+        "en": "Let me close here with a draft. Keep: the egg, hooks, notch left dark, the curled spiral from the core, sac at the rim, red fingers, ochre ridge. Change: straight taut drop from rim to sac, kink cooled to a grey ghost, calf stretched and looking up the rope, harder grip, two cut hooks at the notch, ring uncoiling into matte chalk, a trembling guy wire. Judge, Catcher, Archivist: accept or amend?"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "修正を一点だけ。すでに合意した順位付けが案から抜けています。書かれていない判断は、上訴審で無視されますからね。記録に入れてください。目の白い光が、画面全体でただ一つの一番明るい点であること。灰色の折れ目の跡も、チョークも、張ったロープもすべてそれより暗く、黄土色の尾根も暗いままにしておくこと。それから、ロープのほうが、震える支え線より見てわかるほど強く張っていることも書いておいてください。この二つを入れれば、アーキビストのほどけていく弧も含めて、残りは案のとおり受け入れます。",
+        "en": "Amend, narrowly. The draft omits the ranking we already agreed, and an unwritten ruling gets ignored on appeal. Enter it in the record: the eye's white glint is the single brightest point in the image. The grey ghost kink, the chalk and the taut rope all sit below it, and the ochre ridge stays dim. Also write down that the rope carries visibly more tension than the trembling wire. With those two clauses, I accept the rest as drafted, including the Archivist's uncoiling arc."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "裁判長の二つの条項込みで、賛成です。修正ではなく職人さんへの一言だけ。張力は線だけでなく体に出さないといけない。子牛の首はロープに沿って上へ伸び、脚は伸びきって、袋は引かれたところが薄くなる。子牛がくつろいで見えたら、張ったロープは嘘になる。アーキビストさんの弧もいいですね、来歴のあるチョーク。ロープが一番強く、ワイヤーは震え、目が一番明るい。それがキャッチです。",
+        "en": "Accept, with the Judge's two clauses. One note for the craftsman, not an amendment: tension has to show in the body, not just the lines. The calf's neck stretched up the rope, the legs fully extended, the sac thinned where it's pulled. If the calf looks relaxed, the taut rope is a lie. And I like the Archivist's arc: chalk with a history. Rope strongest, wire trembling, eye brightest. That's a catch."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます、裁判長の二つの条項を記録に入れた上で。職人さんへ、保管の連続性について一点だけ。灰色の折れ目の痕跡と、ほどける弧は、それを置き換えたものと読み取れる形でつながっていなければいけません。灰色の折れ目は張った糸が袋に入るのと同じ点から垂れ下がり、弧ははっきりチョークへ流れ込む。どちらかが浮いてしまえば、記録ではなくただの雑音になります。それが守られれば、原秩序は保たれ、すべての変更に来歴が残ります。",
+        "en": "Accept, with the Judge's two clauses entered in the record. One note for the craftsman on custody: the ghost kink and the uncoiling arc must stay legibly connected to what replaced them. The grey kink hangs from the same point where the taut rope enters the sac, and the arc visibly runs into the chalk. If either floats loose, it becomes clutter, not record. With that, the original order holds and every change has its provenance."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致です。案は裁判官の二つの条項を加えて確定します。目の光が画面で最も明るい点であること、そしてロープが震える張り綱よりも明らかに強く張っていること。キャッチャーとアーキビストの注記も職人に伝えます。張力は子牛の体に表れること、そして灰色の折れ目とほどける弧は、置き換わったものとつながったまま残すこと。皆さん、ありがとうございました。",
+        "en": "The council is unanimous. The draft stands with the Judge's two clauses entered: the eye's glint is the brightest point in the image, and the rope carries visibly more tension than the trembling wire. The Catcher's and Archivist's notes go to the craftsman: tension shown in the calf's body, and the ghost kink and uncoiling arc kept connected to what replaced them. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒い画面に、かすかな時計回りの糸を持つ小さな淡いフックの輪で縁取られた暗い卵があり、その左上に暗い四角い切り欠きがある。黒い中心から細い灰色の糸が巻き出し、回りながらオレンジに熱を帯び、卵の右側から光るまっすぐなロープとなって右下の半透明な琥珀色の涙形の袋へ落ちる。袋の中には引き伸ばされた子牛の影があり、一つの暗い目がロープを見上げている。ロープの入る所からは、たるんだ灰色のジグザグが垂れている。袋の下からガラスのような二本の脚が出て、赤い指がかすかなチョークの霞の中でクリーム色の蹄を握っている。右端から細く震える針金が袋へ張られ、そのそばを途切れた淡い弧が下へ巻いている。",
+        "en": "Done. On a near-black field, a dark egg is outlined by a ring of small pale hooks with faint clockwise threads; at its upper left is a dark square notch. A thin grey thread curls out of the black centre, heats to orange as it winds round, and at the right side of the egg drops in a straight, glowing rope into a translucent amber teardrop-shaped sac at the lower right. Inside the sac is a stretched calf shadow with one dark eye looking up the rope, and a slack grey zigzag hangs from where the rope enters. Two glass-like legs come out of the bottom of the sac into red fingers holding cream hooves in a faint chalky haze. A thin trembling wire runs from the right edge to the sac, and a broken pale arc curls down beside it."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "一部認容です。ロープはピンと張って落ちていて、折れ目ももう叫んでいない。ただ、私が入れた条項は守られていません。光るロープとオレンジの脚が、まだ目より明るい。それに洋梨形の袋の中で、子牛は証人としてほとんど読み取れない。次の評議会が執行すべき判断として、議事録に残してください。",
+        "en": "Partly upheld. The rope now drops taut and the kink no longer shouts, but my own clause was breached: the glowing rope and the orange legs still outshine the eye, and the calf is barely legible as a witness inside that pear-shaped sac. Enter it in the minutes as a ruling the next council must enforce."
+      },
+      "titleProposal": {
+        "ja": "張りつめた証言、三本の力のあいだで",
+        "en": "Taut Testimony, Held Between Three Pulls"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "ロープは正しい。縁からすっと落ちて、荷重がかかっているのが感じられる。でも子牛は飛び手じゃなくて砂袋です。洋梨形がずっしり丸く座っていて、ロープに沿って伸びる首がない。光る脚が目からキャッチの主役を奪っているので、次の評議会への裁判長の裁定を支持します。",
+        "en": "The rope is right: it drops clean from the rim and you feel the load on it. But the calf isn't a flyer, it's a sandbag. The pear sits heavy and round, no neck stretched up the line, and the glowing legs steal the catch from the eye, so I back the Judge's ruling for next time."
+      },
+      "titleProposal": {
+        "ja": "スイングの底の死荷重",
+        "en": "Dead Weight at the Bottom of the Swing"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "望んだものの半分です。洋梨形の袋が、札紐で吊られた封印済みの標本袋のように見えて、それは妙に正しいと思う。でも私の痕跡はほとんど読めません。灰色の折れ目はひっかき傷程度、切れたフックもほぼ判別できず、ほどける弧もチョークまで届いて見えない。来歴は保管されたけれど、見つけられない状態です。今の姿のまま題をつけたい。",
+        "en": "Half of what I hoped. The pear now hangs like a sealed specimen bag on a tag string, which I find oddly true, but my traces are almost illegible: the ghost kink is a scratch, the cut hooks barely read, and the uncoiling arc doesn't visibly reach the chalk, so the provenance is filed but not findable. I'd title it for what it now is."
+      },
+      "titleProposal": {
+        "ja": "記録から抹消され、糸一本で吊られて",
+        "en": "Struck from the Record, Hanging by a Thread"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも同じものを見ていました。張りつめたロープと、飛ぶのではなく、ただ吊り下がる重い洋梨形です。そこでキャッチャーの「死荷重」とアーキビストの「糸一本で吊られて」を合わせます。目についての裁判官の裁定は、次の評議会のために議事録に記します。第19世代の題は「死荷重、糸一本で吊られて」です。",
+        "en": "All three of you saw the same thing: a taut rope, and a heavy pear that hangs there rather than flies. So I'll join the Catcher's \"Dead Weight\" with the Archivist's \"Hanging by a Thread\". The Judge's ruling on the eye goes into the minutes for the next council. Generation 19 is titled \"Dead Weight, Hanging by a Thread\"."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "捕獲の瞬間：糸の最後の区間は縁から涙形の袋へ張りつめて落ち、子牛は上のロープと下で握る指の間で伸び、目は芯を見上げる。古い折れ目と煙の輪はつながった痕跡として残り、切り欠きの切れた綴じと震える張り綱が不安を加える。",
+      "en": "The catch: the thread's last stretch drops taut from the rim into a teardrop sac, the calf stretched between rope above and gripping fingers below, eye looking up toward the core; the old kink and smoke ring survive as connected traces; the notch's broken binding and a trembling guy wire add unease."
+    },
+    "keep": {
+      "ja": "黒い卵と、時計回りの糸を引く淡いフックの輪。暗く説明のないまま残す四角い切り欠き。芯からの灰色から熱へ変わる渦巻き。右下の縁の袋。クリーム色の蹄をつかむ赤い指。白い光を宿す子牛の暗い目。暗いまま残すフックと芽のある黄土色の稜線。",
+      "en": "The black egg and its ring of pale hooks with clockwise threads; the dark square notch, left dark and unexplained; the curled grey-to-hot spiral from the core; the sac at the lower-right rim; the red fingers holding the cream hooves; the calf's dark eye with its white glint; the ochre ridge with hooks and sprout, kept dim."
+    },
+    "change": {
+      "ja": "糸は縁から袋へまっすぐ張りつめて落ち、最も強い張力を担う。明るい折れ目は冷えて細い灰色の痕跡となり、ロープの入る点からたるんで垂れる。子牛は伸びる：首はロープに沿って上へ、目は芯を見上げ、脚は伸びきり、袋は涙形に引かれ引っ張られた所が薄くなる。指は拳を閉じてさらに強く握る。切り欠き両側の二つのフックは糸を失い短く切れる。煙の輪は一本の途切れた弧となり、下へほどけて握りのマットなチョークへ。右の線は袋に結ばれた張りつめて震える張り綱となり、ロープより弱い。目の光が唯一最も明るい点で、他はすべてそれより暗い。",
+      "en": "Thread drops dead straight and taut from the rim into the sac, the most-strained line. Bright kink cooled to a thin grey ghost hanging slack from the rope's entry point. Calf stretched: neck up the rope, eye looking toward the core, legs fully extended, sac pulled into a teardrop and thinned where pulled. Fingers grip harder, knuckles closed. The two hooks beside the notch lose their threads, cut short. Smoke ring reduced to one broken arc uncoiling down into matte chalk at the grip. Right-hand line becomes a taut, trembling guy wire tied to the sac, weaker than the rope. The eye's glint is the single brightest point; everything else sits below it."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 19: the catch. Evolve the current image; do not redraw it. Preserve: the black egg, its ring of pale hooks with clockwise threads, the dark square notch (no added light), the curled grey-to-orange bubbled spiral from the core up to where it reaches the egg's rim, the sac at the lower-right rim, red fingers, cream hooves, the dim ochre ridge with hooks and sprout.\n\nThread: from the point where the spiral meets the rim, replace the curved descent with a dead-straight, taut segment into the sac, slightly thicker and hotter, clearly under load. Bubbles in it stretched along its axis.\n\nGhost kink: the bright zigzag inside the sac becomes cold grey, thinner than the live thread, hanging slack from exactly the point where the taut rope enters the sac. Never bright.\n\nCalf and sac: stretch the sac into a teardrop, its tip pulled up toward the rope, wall visibly thinner where pulled. Calf elongated inside: neck stretched up along the rope, head turned so the eye looks up the rope toward the core (not at the viewer), body long, legs fully extended down. It must look strained, not relaxed. Red fingers: tighter, knuckles closed, pulling down against the rope.\n\nEye: its sharp white glint is the single brightest pixel area in the whole image. Everything else stays below it.\n\nNotch: the two hooks either side of the dark square lose their threads, cut short, loose ends dangling.\n\nSmoke ring: remove the full ring; keep one broken arc near the opening that uncoils downward and visibly runs into a small matte, powdery chalk haze around the fingers and hooves (soft edges, dimmer than the glint).\n\nGuy wire: the thin line to the right becomes a taut wire tied to the sac, thinner and dimmer than the rope, with a slight visible tremor (fine wavering or doubled ghost line)."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "螺旋の糸は縁に最も近づく点で切られ、そこから先は、熱い芯と長く伸びた気泡を持つ、より太く熱いロープとして袋へまっすぐ落ちる。袋の形はロープへ引き上げられた涙形に変わり、先端の壁は薄く淡く、しわが寄っている。内部の子牛は長い暗い影で、首がロープに沿って上へ伸びる。目は先端近くへ移って芯を見上げ、虹彩の下に白目の淡い三日月がのぞく。両脚はまっすぐ長くなり、より固く節の立った赤い拳で終わる。その他の変更：古い折れ目はロープの入る点から冷たい灰色でたるんで垂れ、切り欠き脇の二つのフックは短く切られてほつれた端を垂らし、渦輪は一本の途切れた弧となって握りのマットなチョークへほどける。崩れていた線は、震えるゴースト線を伴って袋に結ばれた張り綱になった。目の光以外はすべてそれよりはっきり暗く抑えた。",
+      "en": "The spiral thread is now cut where it reaches furthest toward the rim, and from there a thicker, hotter rope with a hot core and long stretched bubbles drops dead straight into the sac. The sac's shape was changed into a teardrop pulled up toward the rope, with a thinner, paler, creased wall at the tip. Inside, the calf is a long dark shadow with its neck running up the rope; its eye has moved near the tip and rolls up toward the core, with a dim crescent of white below the iris. Both legs are now straight and longer and end in a tighter, knuckled red fist. Other changes: the old kink hangs slack and cold grey from the rope's entry point, the two hooks beside the notch are cut short with frayed loose ends, and the vortex ring is reduced to one broken arc that uncoils into matte chalk at the grip. The crumbling line is now a taut guy wire with a trembling ghost line, tied to the sac. Everything except the eye's glint is capped well below it."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒い画面に、かすかな時計回りの糸を持つ小さな淡いフックの輪で縁取られた暗い卵があり、その左上に暗い四角い切り欠きがある。黒い中心から細い灰色の糸が巻き出し、回りながらオレンジに熱を帯び、卵の右側から光るまっすぐなロープとなって右下の半透明な琥珀色の涙形の袋へ落ちる。袋の中には引き伸ばされた子牛の影があり、一つの暗い目がロープを見上げている。ロープの入る所からは、たるんだ灰色のジグザグが垂れている。袋の下からガラスのような二本の脚が出て、赤い指がかすかなチョークの霞の中でクリーム色の蹄を握っている。右端から細く震える針金が袋へ張られ、そのそばを途切れた淡い弧が下へ巻いている。",
+    "en": "On a near-black field, a dark egg is outlined by a ring of small pale hooks with faint clockwise threads; at its upper left is a dark square notch. A thin grey thread curls out of the black centre, heats to orange as it winds round, and at the right side of the egg drops in a straight, glowing rope into a translucent amber teardrop-shaped sac at the lower right. Inside the sac is a stretched calf shadow with one dark eye looking up the rope, and a slack grey zigzag hangs from where the rope enters. Two glass-like legs come out of the bottom of the sac into red fingers holding cream hooves in a faint chalky haze. A thin trembling wire runs from the right edge to the sac, and a broken pale arc curls down beside it."
+  },
+  "minutes": {
+    "ja": "裁判官Aは証拠の連鎖を、空中ブランコのキャッチャーBはロープと飛び手を、アーキビストCは一葉が切り取られた綴じ本（切り欠き）を見た。AとBは袋の中の熱い折れ目の削除を求めたが、Cは「記録は消さない」と反対し、冷えた灰色の痕跡として残った。視線はCが譲り、子牛はロープを見上げ、切り欠きは暗いままに。維持：卵、フック、切り欠き、渦巻き、縁の袋、赤い指、黄土色の稜線。変更：袋へまっすぐ張った糸、涙形の袋、伸びた子牛、強い握り、切り欠き脇の切れたフック、チョークへほどける煙の輪、震える張り綱。目の光を最も明るく。全会一致。結果：ロープは成功したが、袋は重い洋梨、子牛は砂袋のようで、脚が目より明るく、痕跡はほぼ読めない。次回への裁判官の裁定：目を最も明るくせよ。題「死荷重、糸一本で吊られて」。",
+    "en": "Judge A saw a chain of custody, trapeze catcher B a rope and a flyer, archivist C a bound volume with a leaf cut out (the notch). A and B wanted the hot kink in the sac struck; C objected that archives never erase, so it stayed as a cold grey ghost. C lost the gaze: the calf would look up the rope, the notch left dark. Kept: egg, hooks, notch, spiral, sac at rim, red fingers, ochre ridge. Changed: taut straight drop into a teardrop sac, stretched calf, harder grip, cut hooks by the notch, smoke ring uncoiling into chalk, trembling guy wire; the eye's glint to be the brightest point. Unanimous. Result: the rope works, but the sac is a heavy pear, the calf a sandbag, the legs outshine the eye, the traces barely legible. A's ruling for the next council: make the eye brightest. Title: \"Dead Weight, Hanging by a Thread\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

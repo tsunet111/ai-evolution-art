@@ -1,0 +1,441 @@
+{
+  "generation": 21,
+  "createdAt": "2026-12-07T18:31:02.325Z",
+  "seed": 2175611600,
+  "imageHash": "6a9044ec2879f00c09252b63a2396ab78daf5661e570ac8ffaaec4584d603fe0",
+  "title": {
+    "ja": "一拍おいて、切開口からひと息",
+    "en": "One Beat, Then a Breath Through the Incision"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "落語家",
+        "en": "Rakugo Storyteller"
+      },
+      "specialty": {
+        "ja": "江戸古典の人情噺とサゲ",
+        "en": "Edo classical ninjō-banashi, the ochi"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "農家",
+        "en": "Farmer"
+      },
+      "specialty": {
+        "ja": "肉牛繁殖農家、夜間の分娩介助",
+        "en": "Beef cow-calf operation, night calving"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "外科医",
+        "en": "Surgeon"
+      },
+      "specialty": {
+        "ja": "産科外科・緊急帝王切開",
+        "en": "Obstetric surgery, emergency caesarean delivery"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会へようこそ。落語家さん、農家さん、外科医さん、よろしくお願いします。前回の評議会は帳尻を合わせました。二本の赤い糸が小さな残り火から渦を巻いて出ていき、青い静脈が切り欠きへ還り、琥珀色の袋の中に子牛が丸まって吊るされています。今日は、これを第21世代へどう育てるかを決めます。まずは自己紹介をお願いします。",
+        "en": "Welcome to the council, our Rakugo Storyteller, our Farmer, and our Surgeon. Last time, the council closed the books: two red strands spiral out from a dim ember, a blue vein returns into the notch, and a calf hangs curled in an amber sac. Today we decide how this grows into Generation 21. First, please introduce yourselves."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "江戸の古典落語、主に人情噺をやっております。私の商売はサゲ、噺の締めの一言です。この渦巻きは、よくできたマクラですな。あの小さな火種からゆっくりほどけていって、目が自然とついていく。ところが紐が袋に落ちて、さあサゲだというところで、子牛がもごもご口ごもってる。オチが客席に届いてない。右下の梯子みたいな弧は、高座に置き忘れた小道具です。落語は扇子と手ぬぐいだけでやるもんです。あれは片付けて、子牛の顔を紐の上、火種の方へ向けてやりたい。上下を切るみたいにね。",
+        "en": "Edo classical rakugo, mostly ninjō-banashi, and my trade is the ochi, the closing line. To me this spiral is a well-told makura: it winds out slowly from that small ember, and the eye follows it. Then the cord drops into the sac where the ochi should land, and the calf mumbles it. Nobody hears the punchline. That ladder arc at lower right is a prop left on the stage. Rakugo uses only a fan and a cloth. Cut it, and turn the calf's head up the cord to face the ember, like a kamishimo head turn."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "肉牛の繁殖農家です。夜中の三時に牛舎にいるのが私の仕事でね。噺家さん、臍の緒をたどって首を上に向けた子牛、あれは難産ですよ。いちばん子牛が死ぬ形です。ちゃんと生まれる子は飛び込むみたいに出てくる。前脚が二本、蹄の裏を下にして、その上に鼻が乗ってる。今の絵は蹄だけ見えて鼻がない。しかも子牛はまだ袋の中に閉じ込められたままだ。右下のあの弧、私には余計な小道具に見えませんね。あれは牽引器ですよ。あの蹄にチェーンを掛けて、袋を破って、蹄の間から鼻を出してやりましょう。",
+        "en": "Beef cow-calf, I'm the one in the barn at 3 a.m. Storyteller, a calf with its head turned back up the cord is a dystocia. That's the one that kills calves. A live birth is a dive: two front feet, soles down, nose resting on them. Right now I see hooves and no nose, and the calf is still sealed in the bag. That arc at lower right isn't a stray prop to me. It's a calf jack. Hook its chains to those hooves, tear the sac, and let the nose come out between the feet."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "産科外科、緊急帝王切開が専門です。頭が後ろを向くのは胎位異常だという農家さんの指摘はその通り。でもあの臍帯を見てください。真っ直ぐ張りつめて、子牛がそれにぶら下がっている。あの蹄にジャッキを掛けたら、鼻が出る前に臍帯がちぎれます。牽引が危ないときは、引かずに切る。琥珀の膜に縦一本、きれいに切開を入れて、膜を幕のように左右に開き、蹄の間から鼻を出す。それから臍帯に余裕を、膜の上にゆるいループを一つ。落語家さん、開いた膜こそオチの落ちどころかもしれませんよ。",
+        "en": "Obstetric surgeon, emergency caesareans. Farmer is right that head-back is malpresentation, but look at that cord: dead straight, under tension, the calf hanging from it. If you hook a jack to those hooves, you avulse the cord before the nose clears. When traction is unsafe, I don't pull, I cut. One clean vertical incision down the amber sac, membranes peeled open like two curtains, nose out between the feet. And give the cord slack: one relaxed loop above the sac. Storyteller, maybe the open sac is where your ochi lands."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "落語家さん、お二人とも上下を切る首の向きには反対です。後ろ向きは死ぬ子牛だと。外科医さんは、袋を切り開いて蹄の間から鼻が出る形を差し出しています。そこでオチは決まりますか。それから農家さんはあの弧を牽引器として残したいそうです。それでもまだ、舞台に置き忘れた小道具ですか。",
+        "en": "Storyteller, both of them just ruled out your head turn: backwards is the calf that dies. The Surgeon offers you a cut sac and a nose coming out between the feet. Does your ochi land there? And the Farmer wants that arc kept as a calf jack. Is it still a stray prop to you?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "首を返すのは取り下げます。子牛が死ぬオチなんてオチじゃない。先生の切開はいいですな。オチってのは落とすもんで、張り詰めたもんが一気に緩む。ただ、幕を大きく開けすぎないでほしい。落語は控えめにやるもんです。細い切れ目から、蹄の間に鼻先だけちょっと出す。で、一番明るい点を目からその鼻の穴に移す。牧場の旦那、ジャッキは扇子でキセルを見せるみたいに、輪郭だけ匂わせて、蹄に鎖はかけない。紐にたるみの輪ができるなら、引っ張る必要はないでしょう。",
+        "en": "I withdraw the head turn. A punchline that kills the calf is not a punchline. The Surgeon's cut works for me because an ochi is a drop: the tension breaks all at once. But don't open the curtains wide. In rakugo we hold back. A narrow slit, the nose just out between the hooves, and move the brightest point from the eye to that nostril. The jack, Farmer, I'd keep only as a fan keeps a pipe: the outline hinted, no chains on the hooves. If the cord gets its slack loop, the pull isn't needed."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "農家さん、落語家さんは牽引器を鎖なしの輪郭だけに抑えて、一番明るい点を鼻先に移したいそうです。夜中の3時に牛舎にいるのはあなたです。鎖のない牽引器はまだ牽引器ですか、それともただの幻ですか。細い切れ目から鼻先だけ出ている姿は、生きた子牛に見えますか。",
+        "en": "Farmer, the Storyteller wants your jack reduced to a hinted outline with no chains, and the brightest point moved to the nostril. You're the one in the barn at 3 a.m.: is a jack with no chains still a jack, or just a ghost? And does a narrow slit with only the nose out read as a live calf to you?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "チェーンのない牽引器、あれがいちばんいいんですよ。藁の上に用意しておいて、使わずに済むように祈る道具ですから。だから幽霊で残しましょう。外科医さんの臍の緒のたるみがあれば、使わずに済む理由にもなる。ただ、鼻が出ただけじゃ生きてるとは言えない。死んだ子の鼻だって何度も引っぱり出してきました。生きてるとわかるのは、鼻の穴から膜が拭われて息をしたときです。夜中三時の牛舎は寒い。いちばん明るい点は、そこに小さな白い息にしてください。それと、蹄は必ず裏が下向きで。",
+        "en": "A jack with no chains is the one I like best. You set it in the straw ready and pray you never use it. So yes, keep it as a ghost, and the Surgeon's slack loop is the reason it stays unused. But a nose alone doesn't say alive. I've pulled out plenty of dead noses. What tells me it's alive is membrane wiped off the nostril and breath. It's a cold barn at 3 a.m. Put the brightest point there as a small puff of steam. And the hooves must face soles down."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "外科医さん、二つの問いはあなたのものです。あなたは膜を大きく左右に開くと提案しましたが、落語家さんは細い切れ目だけを望んでいます。それほど小さな切開で、息をする子牛を取り出せますか。そして一番明るい点が農家さんの白い吐息に移るなら、赤と青の糸が交差するあの目はどうなりますか。へその緒はまだそこへ血を送るのですか。",
+        "en": "Surgeon, two open questions are yours. You proposed curtains peeled wide; the Storyteller wants only a narrow slit. Can a slit that small deliver a breathing calf? And if the brightest point moves to the Farmer's puff of breath, what happens to the eye where the red and blue strands cross? Does the cord still feed it?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "落語家さん、幕を大きく開くのは譲ります。でも鍵穴はだめです。小さすぎる切開は頭が引っかかって、結局子牛を失う。切開は出てくる部分に合わせる。蹄と鼻がちょうど通る長さで、縁を少しだけめくる。それから目のこと。農家さんの言う息が出た瞬間、臍帯の役目は終わるんです。最初の呼吸で血管は自然に閉じる。だから交差点の光は落として、普通の暗い、開いた目にする。膜に近い赤い糸は白っぽく褪せさせて、ゆるんだループに小さなクランプを二つ。もう灯は誰にも血を送らない。それが生きた出産です。",
+        "en": "Storyteller, I'll concede wide curtains, but not a keyhole. A slit too small traps the head and you lose the calf anyway. Size it to the presenting part: exactly hooves plus nose, edges rolled back just enough. And the eye: once the Farmer's breath comes, the cord's job is over. First breath, the vessels clamp shut. So the crossing dims to an ordinary dark, open eye, the red strands nearest the sac fade toward white, and two small clamps sit on the slack loop. The ember feeds no one now. That's a live birth."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "落語家さん、外科医さんは誰よりも踏み込みました。緩んだ輪に鉗子、袋に近い赤い糸は白く褪せ、残り火はもう誰も養わない。あの渦はあなたにとってのマクラでした。残り火を暗くすることは噺をきれいに閉じますか。それとも、オチが拠って立つ出だしを捨ててしまいますか。",
+        "en": "Storyteller, the Surgeon just went further than anyone: clamps on the loop, strands fading to white near the sac, the ember feeding no one. That spiral was your makura. Does letting the ember go dark close the story properly, or does it throw away the opening the whole ochi depends on?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "先生、暗くするのはいい。でも消しちゃいけない。いいサゲってのはマクラに返ってくるもんです。芝浜の女房の最後の一言が効くのは、最初の財布を客が覚えてるからでね。だから赤い渦は全部そのまま描いておく。火種だけ冷めて、灰色の灰の点として真ん中に残す。そうすりゃ明かりが、その灰から旦那の言う白い息へ、ただ移っただけになる。目が渦をたどって外へ出て、たるんだ紐を下りて、息に着地する。それがオチです。",
+        "en": "Let it go dark, Surgeon, but don't erase it. The best ochi calls back to the makura. In Shibahama the wife's last line only works because we remember the wallet from the opening. So keep the whole red spiral drawn, untouched, and let the ember cool to a grey ash dot, still there at the centre. Then the light has simply moved, from that ash to the Farmer's puff of steam. The eye travels the spiral out, down the slack cord, and lands on the breath. That's the drop."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "計画はまとまりつつあります。残る対立は一つ。落語家さんは赤い渦をそのまま残したい、外科医さんは袋に近い糸を白く褪せさせたい。農家さん、たくさんのへその緒を見てきたあなたに伺います。子牛が息をして一分後のへその緒はどう見えますか。決着をつけてください。そして、この絵でまだおかしいと感じるところがあれば教えてください。",
+        "en": "We're close to a plan. One clash remains: the Storyteller wants the red spiral drawn untouched, the Surgeon wants the strands near the sac fading to white. Farmer, you've cut a lot of cords: what does a cord look like a minute after the calf breathes? Settle it, and tell us if anything else in the picture is still wrong to you."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "お二人とも正しいんですよ。臍の緒は子牛の側から死んでいくから。息をして一分もすると、腹に近い手のひら一つ分くらいがだらんとして灰色がかった桃色になる。残りは赤いままです。だから渦巻きはそのまま、袋の上の最後のところだけ色を抜けばいい。ただ外科医さん、クリップは外してください。子牛の臍の緒は自分でぷつんと切れるもんだし、そのほうがいいんです。きれいに切れた跡と、ヨードで茶色く染めた短い臍を描いてください。もう一つ、蹄の下の赤い指二本。手は離しましょう。息をしてるなら、誰も引っぱる必要はない。",
+        "en": "You're both right, because a cord dies from the calf end. A minute after the breath, the hand-length nearest the belly goes limp and grey-pink, and the rest stays red. So the spiral stays untouched, and only the last stretch above the sac pales. But Surgeon, take the clamps off. A calf's cord snaps by itself, and it's better that way. Draw a clean break with a short stub dipped iodine-brown. One more thing: those two red fingers under the hooves. Hands off. If she's breathing, nobody's pulling."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "外科医さん、農家さんはあなたの道具を二つ取り上げようとしています。鉗子はなし、へその緒は自然に切れてヨードで茶色く染まった短い断端を残す、そして赤い指は蹄から離す。鉗子の代わりに切れた緒で良いですか。そして切れたなら、袋を吊るすものは何ですか。それとも袋は下りてきますか。",
+        "en": "Surgeon, the Farmer is taking two of your instruments away: no clamps, the cord snaps by itself with an iodine-brown stub, and the red fingers come off the hooves. Do you accept a broken cord instead of a clamped one? And if it breaks, what holds the sac up, or does it come down?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。子牛の臍帯は切れれば自分で閉じる。動脈が縮んで攣縮して、私のクランプより上手に止血するんです。それと、そう、術野から手を出す。赤い指は消しましょう。ただ、切れたら膜はもう吊られていられない。重力が勝ちます。開いた膜と子牛を下まで降ろして、画面の下の縁に、蹄を下にして脚を折った形で、産まれ落ちたように置く。上の臍帯はそのまま、白っぽく褪せた切れ端で残し、ヨードの残りは子牛のお腹に。二つの切れ端の間には、はっきり黒い隙間を空けてください。落語家さん、その隙間があなたの「落ち」です。",
+        "en": "I accept. A torn cord in a calf closes itself: the arteries recoil and spasm, better haemostasis than my clamps. And yes, hands out of the field, the red fingers go. But if it snaps, the sac can't hang anymore. Gravity wins. Let the opened sac and calf come down and rest on the bottom edge, delivered, legs folded soles down. Above, the cord stays put with its pale, broken end, and the iodine stub sits on the calf's belly. Keep a clear gap of black between the two ends. Storyteller, that gap is your drop."
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "落語家さん、外科医さんはあなたに「落ち」を手渡しました。子牛は下の縁まで降り、切れた緒と断端のあいだに黒い隙間が残る。細い切れ目よりずっと大きな動きです。目は今も、灰、渦、緒、隙間、そして吐息へと旅しますか。手短に、賛成か反対か、そして何を守りたいかを。",
+        "en": "Storyteller, the Surgeon has handed you the drop: the calf comes down to the bottom edge, a gap of black between the broken cord and the stub. That's a much bigger move than a slit. Does the eye still travel ash, spiral, cord, gap, breath? Briefly, yes or no, and what you'd guard."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、通ります。その隙間は私らの言う「間」でね、サゲの直前の一拍です。扇子と同じくらい大事に守りたい。一拍であって、沈黙じゃない。子牛は切れた端の真下に置いて、目が同じ縦の線をすとんと落ちるように、横へ逸れないように。隙間は跳べるくらい、手のひら一つ分の黒でいい。子牛は画面の端で切らずに、まるごと見せる。それと、白い息だけをこの絵で一番明るいものにしてください。ほかが光ると、客は違うところで笑っちまう。",
+        "en": "Yes. That gap is what we call ma, the pause before the last line, and I'd guard it like my fan. One beat, not a silence. Keep the calf straight below the broken end so the eye falls down the same vertical line and doesn't wander sideways. Keep the gap short enough to jump, maybe a hand's width of black. Keep the calf whole above the frame edge, not cropped. And let the puff of steam be the only bright thing in the picture. If anything else glows, the audience laughs at the wrong line."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございます。まさに一つの誕生でした。案をまとめます。残すもの：卵、鉤、切り欠き、青い静脈、手つかずの赤い渦全体、縦の軸、そして弧は鎖のない牽引器のかすかな輪郭としてだけ。変えるもの：残り火は灰色の灰に。へその緒は自然に切れ、末端は色褪せる。開かれた袋は手のひら一つ分の黒い隙間の下へ降り、子牛は生まれ、鼻を足裏を下にした蹄に乗せる。赤い指は消え、光るのは吐息だけ。落語家さん、農家さん、外科医さん、承認されますか、それとも修正しますか。",
+        "en": "Thank you, that was a real birth. Here is the draft. Keep: the egg, hooks, notch, blue vein, the whole red spiral untouched, the vertical axis, and the arc only as a faint chainless jack. Change: ember to grey ash; the cord snaps, its last stretch pale; the opened sac drops below a hand's width of black; calf delivered, nose on soles-down hooves; fingers gone; only the breath glows. Storyteller, Farmer, Surgeon: accept or amend?"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "一つだけ足させてください。それで賛成です。子牛は切れた端の真下、同じ縦の線上に着地して、画面の中にまるごと収まる、と書いておいてほしい。職人さんが横にずらしたり、下の端で切ったりしたら、目が間を外して、サゲが滑ります。それと旦那の言ったヨードの茶色い臍の緒の端をお腹に付けて、隙間の両端が揃うように。あとは喜んで賛成します。",
+        "en": "One small amendment, and then I'm with you. Write down that the calf lands directly below the broken end, on the same vertical, and stays whole inside the frame. If the craftsman nudges it sideways or crops it at the bottom edge, the eye loses the beat and the drop falls flat. Add the Farmer's iodine stub on the belly too, so the gap has two ends. Otherwise, accepted gladly."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。ただ一つだけ書き加えてください。生きてる子か死んでる子かの違いですから。鼻から膜がちゃんと拭われているのが見えること。破れた袋の縁が顔から押しのけられていて、鼻の穴は開いて濡れていて、そこから湯気が出ている。蹄の裏を下にして寝ていても、顔に袋がかぶったままの子は、朝になると冷たくなってるんです。それと噺家さんの、真下の同じ縦の線に置くという決まりがあれば、私は満足です。牽引器は薄いままで。用意はしてあったけど、使わずに済んだ道具ですから。",
+        "en": "Accept, with one thing written in, because it's the difference between a live calf and a dead one. The membrane must be visibly wiped back off the nose, a torn edge of sac pushed off the face, nostril open and wet, the steam coming out of it. A calf lying on soles-down hooves with the bag still on its face is the one you find cold in the morning. With that and the Storyteller's same-vertical rule, I'm happy. And keep the jack faint. It sat ready, and it went unused."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 22,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。二つの修正も書き込んだうえで。農家さんの修正は、私でも譲らなかった点です。膜がかぶったままの気道は気道じゃない。膜を拭い取って、鼻孔を開けて、そこから息を出す。落語家さんの垂直線も外科的に筋が通っています。切れ端、隙間、子牛が一直線に並べば、一つのきれいに終わった処置として読める。術野には何も残さない。手も、クランプもなし。ジャッキは使わずじまい。閉創です。",
+        "en": "Accept, with both amendments written in. The Farmer's is the one I'd have insisted on myself: an airway with membrane over it is not an airway. Wipe it back, nostril open, breath out of it. And the Storyteller's vertical is good surgical sense too: the stub, the gap and the calf on one line reads as one clean, completed procedure. Nothing left in the field, no hands, no clamps, the jack unused. Close."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 23,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致で決定しました。二つの修正も書き込みます。子牛は切れた緒の真下、同じ縦線上に降り、画面の中に全身が収まり、腹にはヨードの断端。そして膜ははっきりと顔から拭われ、鼻孔は開いて濡れ、そこから吐息が出る。へその緒は切れ、袋は降り、光るのは吐息だけです。皆さん、ありがとうございました。",
+        "en": "The council has decided, unanimously, with both amendments written in: the calf lands directly below the broken cord on the same vertical, whole inside the frame, with the iodine stub on its belly; and the membrane is visibly wiped off its face, nostril open and wet, the breath coming from it. The cord breaks, the sac comes down, and only the breath glows. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒地の上、淡い鉤とかすかな時計回りの糸に囲まれた暗い卵の中に赤い二重の渦があり、その中心は小さな灰色の点。青い糸が上を弧を描いて越え、白い縫い目の輪で閉じられた小さな四角い切り欠きへ入る。渦から赤と青のよじれたへその緒がまっすぐ下りて、ほつれた切れ口で終わり、最後の部分はぐったりとした灰桃色。短い黒い隙間の下、下端に暗い琥珀の袋が休み、縦の切れ目から濡れた茶色の子牛が、折った前脚とクリーム色の蹄に鼻を乗せて横たわり、膜は顔から押しのけられ、鼻孔から小さな白い湯気が立つ。右下には牽引器のかすかな細い輪郭が、使われずに横たわる。",
+        "en": "Done. On black, a dark egg ringed by pale hooks and faint clockwise threads holds a red double spiral whose centre is a tiny grey ash dot; a blue thread arcs over the top into a small square notch closed by a ring of white stitches. From the spiral a twisted red-and-blue cord drops straight down and ends in a frayed break, its last stretch limp and grey-pink. Below a short gap of black, a dim amber sac rests at the bottom edge, split by a vertical cut through which a wet brown calf lies with its muzzle on its folded forelegs and cream hooves, the membrane pushed back off its face, a small white puff of steam leaving its nostril. At the lower right lies the faint thin outline of a calf jack, untouched."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "サゲは落ちました。灰から渦、ほつれた紐、黒い一拍、そして袋へと、目がちゃんと歩いていく。いい仕事です。一つだけ文句を言えば、湯気が遠慮しすぎで、一番明るくなってない。それと子牛が、出番前に幕の隙間から客席を覗く噺家みたいに切れ目から顔を出してる。それでも、いいオチです。",
+        "en": "The drop lands: the eye walks ash, spiral, frayed cord, a beat of black, and steps into the sac. It's honest work. My one grumble is that the steam is too shy. It should be the brightest thing, and the calf peeks through the slit like a performer through the curtain before his entrance. Still, that's a fine ochi."
+      },
+      "titleProposal": {
+        "ja": "一拍おいて、ひと息",
+        "en": "One Beat, Then a Breath"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "鼻はきれいで、目は開いてて、鼻の穴から湯気が出てる。牽引器は隅にきれいなまま転がってる。夜中三時にこれを見たら、安心して寝に戻れる子牛ですよ。不満は噺家さんと同じで、まだ半分袋の中から覗いてる。本当なら藁の上に出て寝そべってるはずなんですがね。",
+        "en": "Nose clear, eye open, steam coming off the nostril, and the jack lying clean in the corner. That's a calf I'd walk away from at 3 a.m. and sleep. My only complaint matches the Storyteller's: it's still half inside the bag, peeking out, when it should be lying out on the straw."
+      },
+      "titleProposal": {
+        "ja": "引かずに生まれた",
+        "en": "Born Without Pulling"
+      }
+    },
+    {
+      "turn": 26,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "外科的には問題ありません。切開は出てくる部分にちょうど合っていて、気道は確保され、臍帯はちぎれて縮み、術野には何も残っていない。でも二人の言う通り、私の切開は小さすぎました。子牛は傷口から取り出されたというより、傷口越しに息をしている。次の評議会で藁の上に出してあげてほしいです。",
+        "en": "Surgically it's sound: incision sized to the presenting part, airway cleared, the cord torn and retracted with nothing left in the field. But the others are right that I sized it too tightly; the calf is breathing through my wound rather than delivered from it, so the next council should let it out onto the straw."
+      },
+      "titleProposal": {
+        "ja": "切開口から、最初の息",
+        "en": "First Breath Through the Incision"
+      }
+    },
+    {
+      "turn": 27,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方とも同じものを見ていました。落ちは決まったが、子牛は藁の上に出たのではなく、切開口から息をしている。そこで落語家さんの「一拍」と、外科医さんの正直な場所を合わせます。題は「一拍おいて、切開口からひと息」。農家さんの「引かずに生まれた」は、議事録と、使われなかった牽引器に残ります。皆さん、ありがとうございました。",
+        "en": "All three of you saw the same thing: the drop lands, but the calf breathes through the cut rather than lying out on the straw. So I'll join the Storyteller's beat to the Surgeon's honest place: \"One Beat, Then a Breath Through the Incision.\" The Farmer's unpulled birth stays in the minutes, and in the empty jack. Thank you, council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "生きた誕生。へその緒は自然に切れ、開かれた袋と子牛は短い黒い隙間を挟んで真下へ降り、残り火は灰に冷え、残る光は子牛の最初の吐息だけ。",
+      "en": "A live birth: the cord snaps by itself, the opened sac and calf drop straight down below a short gap of black, the ember cools to ash, and the only light left is the calf's first breath."
+    },
+    "keep": {
+      "ja": "淡い鉤と時計回りの糸に囲まれた暗い卵。白い縫い目の輪を持つ切り欠きと、そこへ入る青い静脈。手つかずの赤い渦全体。へその緒のまっすぐな縦軸。右下の梯子状の弧は、鎖のない牽引器のかすかな輪郭として、用意されたが使われないものとして残す。",
+      "en": "The dark egg with its ring of pale hooks and clockwise threads; the square notch with its white stitch ring and the blue vein arcing into it; the entire red spiral, untouched; the cord's straight vertical axis; the lower-right ladder arc, reduced to a faint chainless outline of a calf jack, ready but unused."
+    },
+    "change": {
+      "ja": "残り火は灰色の点に。へその緒は鉗子なしで切れ、切れた端は上に残り、最後の手のひら一つ分は灰がかった桃色にぐったりと。同じ縦線上、手のひら一つ分の黒の下で、袋は下端に全身が収まって休み、蹄と鼻に合わせた縦の切開で開かれる。子牛は正常な姿勢：前脚を足裏を下に折り、その上に鼻、膜ははっきりと顔から拭われ、鼻孔は開いて濡れ、腹にはヨード色の断端。明るい目は普通の暗い開いた目に。赤い指は取り除く。琥珀の輝きは抑え、唯一明るいのは鼻孔から出る小さな白い吐息。",
+      "en": "Ember cools to a grey ash dot. The cord snaps (no clamps): broken end stays above, its last hand-length limp grey-pink. Below a hand's width of black, on the same vertical, the sac rests at the bottom edge, whole, opened by a vertical incision sized to hooves plus nose. The calf lies in a normal dive: front legs folded soles down, nose on them, membrane visibly wiped off the face, nostril open and wet, iodine-brown stub on the belly. The bright eye becomes an ordinary dark open eye. Red fingers removed. Amber glow quieted; the only bright thing is a small puff of steam from the nostril."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 20 into a live birth. Preserve exactly: the dark egg, the ring of pale hooks with faint clockwise threads, the square notch with its tiny white stitch ring, the blue strand arcing over the egg into the notch, and the entire red double spiral, drawn as now. Only its centre changes: the orange ember becomes a small, dull grey ash dot, still visible.\n\nThe twisted red-blue cord still drops on its current straight vertical line, but now ends in a clean, slightly frayed break about where the top of the sac was. The last hand-length above the break turns limp, slightly sagging, desaturated grey-pink; everything above stays red and blue. No clamps.\n\nBelow the break: a gap of pure black, roughly 60-90 px. Then, centred on the same vertical as the cord, the amber sac has come down to rest near the bottom edge, fully inside the frame (leave a margin, never cropped). Dim its glow to a low warm amber. It is opened by one clean vertical incision, just wide enough for the hooves and nose, edges thin and slightly rolled back.\n\nThe calf, clearly readable, lies in a normal delivery posture: two front legs folded forward, cream hooves soles down, its muzzle resting on them, emerging through the slit. A torn flap of membrane is visibly pushed back off the face; the nostril is open, dark and wet-glossy. A short iodine-brown cord stub sits on its belly, aligned under the broken end. Its eye is an ordinary dark, open eye, no white glow. Remove the two red fingers entirely.\n\nThe ladder arc at lower right becomes a faint, thin, chainless outline of a calf jack lying beside the sac: no chains, nothing touching the calf.\n\nThe single brightest element in the whole image is a small, soft white puff of steam leaving the nostril. Nothing else may glow as brightly."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "卵、鉤の輪、縫い目のある切り欠き、青い弧、赤い渦はそのまま残し、残り火を灰色の点に冷まし、へその緒の螺旋を、ほつれた切れ口で止め、最後の手のひら一つ分をたるんで垂れる灰桃色にした。吊り下がる雫、光る目、赤い指、閃光、チョークを取り除き、同じ縦線上の下端に休む暗い琥珀の袋に置き換え、縦の切開の中に正常な姿勢の子牛（折った前脚、クリーム色の蹄、拭われた膜、濡れて開いた鼻孔、普通の暗い目、下にヨード色の断端）を描き、土手と放たれた鉤は鎖のない牽引器のかすかな輪郭にした。小さな白い吐息がいま最も明るい点である。",
+      "en": "Kept the egg, hooks, notch with its stitches, blue arc and red spiral as they were, cooled the ember to a grey ash dot, and stopped the cord's helix at a clean, frayed break whose last hand-length goes slack, sagging and grey-pink. Replaced the pendant drop, glowing eye, red fingers, flash and chalk with a dim amber sac resting at the bottom on the same vertical, opened by a vertical cut in which a calf lies in the dive (folded forelegs, cream hooves, membrane wiped back, wet open nostril, plain dark eye, iodine stub below), and turned the bund and released hooks into the faint chainless outline of a calf jack; a small white puff of breath is now the brightest pixel."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒地の上、淡い鉤とかすかな時計回りの糸に囲まれた暗い卵の中に赤い二重の渦があり、その中心は小さな灰色の点。青い糸が上を弧を描いて越え、白い縫い目の輪で閉じられた小さな四角い切り欠きへ入る。渦から赤と青のよじれたへその緒がまっすぐ下りて、ほつれた切れ口で終わり、最後の部分はぐったりとした灰桃色。短い黒い隙間の下、下端に暗い琥珀の袋が休み、縦の切れ目から濡れた茶色の子牛が、折った前脚とクリーム色の蹄に鼻を乗せて横たわり、膜は顔から押しのけられ、鼻孔から小さな白い湯気が立つ。右下には牽引器のかすかな細い輪郭が、使われずに横たわる。",
+    "en": "On black, a dark egg ringed by pale hooks and faint clockwise threads holds a red double spiral whose centre is a tiny grey ash dot; a blue thread arcs over the top into a small square notch closed by a ring of white stitches. From the spiral a twisted red-and-blue cord drops straight down and ends in a frayed break, its last stretch limp and grey-pink. Below a short gap of black, a dim amber sac rests at the bottom edge, split by a vertical cut through which a wet brown calf lies with its muzzle on its folded forelegs and cream hooves, the membrane pushed back off its face, a small white puff of steam leaving its nostril. At the lower right lies the faint thin outline of a calf jack, untouched."
+  },
+  "minutes": {
+    "ja": "落語家A（オチ）、肉牛繁殖農家B（夜間分娩）、産科外科医C（帝王切開）。Aは渦をマクラと読み、子牛がオチを呟くと評し、Bは膜に包まれ蹄だけで鼻のない子牛を見た。対立：Aは首を緒の上へ向けたいと言い、Bは致命的な胎位異常と退けた。Bは弧を牽引器として使いたいと言い、Cは引けば緒が裂けると切開を選んだ。Bは鉗子を外させ緒は自然に切れることに。Aはオチが冒頭に呼応するよう渦を残した。全会一致。残す：卵、鉤、切り欠き、青い静脈、赤い渦、縦軸、使われない牽引器の淡い輪郭。変更：残り火は灰に、緒は切れ端が色褪せ、袋は黒い隙間の下へ降りて切開され、子牛は蹄に鼻を乗せ膜を拭われ鼻孔から湯気、赤い指は除去。結果：子牛は藁に出ず切開口から息をしていると全員が指摘。題「一拍おいて、切開口からひと息」。",
+    "en": "Members: Rakugo storyteller A (the ochi), cow-calf farmer B (night calving), obstetric surgeon C (caesareans). A read the spiral as a makura whose punchline the calf mumbled; B saw a sealed calf, hooves but no nose. Conflict: A wanted the head turned up the cord, B called it a deadly malpresentation; B wanted the arc as a calf jack pulling, C said pulling would tear the cord and cut. B removed the clamps: the cord snaps itself. A kept the spiral intact for the callback. Unanimous. Kept: egg, hooks, notch, blue vein, red spiral, vertical axis, jack as a faint unused outline. Changed: ember to ash; cord broken, end pale; sac dropped below a gap of black, cut open; calf nose on hooves, membrane wiped, steam from the nostril; red fingers gone. Result: all agreed the calf breathes through the incision, not yet out on the straw. Title: \"One Beat, Then a Breath Through the Incision\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

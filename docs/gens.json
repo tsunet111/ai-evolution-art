@@ -418,8 +418,32 @@
       "createdAt": "2026-12-06T18:31:28.109Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 18,
+      "title": {
+        "ja": "糸をたどれ、冷えた芯から熱く引かれて",
+        "en": "Follow the Thread, Drawn Hot from the Cold Core"
+      },
+      "experts": [
+        {
+          "ja": "ガラス工芸家",
+          "en": "Glass Artist"
+        },
+        {
+          "ja": "流体力学者",
+          "en": "Fluid Dynamicist"
+        },
+        {
+          "ja": "ジャーナリスト",
+          "en": "Journalist"
+        }
+      ],
+      "createdAt": "2026-12-07T00:33:54.618Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 17,
-  "updatedAt": "2026-12-06T18:31:28.110Z"
+  "latest": 18,
+  "updatedAt": "2026-12-07T00:33:54.618Z"
 }

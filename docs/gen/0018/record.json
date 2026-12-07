@@ -1,0 +1,419 @@
+{
+  "generation": 18,
+  "createdAt": "2026-12-07T00:33:54.618Z",
+  "seed": 4003020119,
+  "imageHash": "b76047631bd6367e9016db163083cd611b91e4267328b6215de31f653367921b",
+  "title": {
+    "ja": "糸をたどれ、冷えた芯から熱く引かれて",
+    "en": "Follow the Thread, Drawn Hot from the Cold Core"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "ガラス工芸家",
+        "en": "Glass Artist"
+      },
+      "specialty": {
+        "ja": "ホットショップの吹きガラスと造形",
+        "en": "Hot-shop blown and sculpted glass"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "流体力学者",
+        "en": "Fluid Dynamicist"
+      },
+      "specialty": {
+        "ja": "粘性噴流と渦の後流",
+        "en": "Viscous jets and vortex wakes"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "ジャーナリスト",
+        "en": "Journalist"
+      },
+      "specialty": {
+        "ja": "通信社の速報デスク",
+        "en": "Wire-service breaking-news desk editor"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会へようこそ。ガラス工芸家、流体力学者、ジャーナリストの皆さんです。前回の評議会は、卵の開口部で光る羊膜と、赤い指に握られた二つの蹄、つまり生まれかけの子牛をその瞬間で止めました。ただ、脚は針金のように細く、動きの軌跡も薄すぎました。今日はこれを第18世代へどう進化させるかを決めます。まずは自己紹介をお願いします。",
+        "en": "Welcome to the council: our Glass Artist, our Fluid Dynamicist, and our Journalist. Last time, the council froze a calf at the egg's opening, a glowing sac with two hooves gripped by red fingers, though the legs ended up wire-thin and the motion trail too faint. Today we decide how this grows into Generation 18. Please introduce yourselves."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は炉の前の人間です。吹きガラスと、熱いうちに造形する塊のガラスをやっています。あのオレンジの袋は、グローリーホールから巻き取ったばかりの種に見えますね。脚が針金みたいなのは、質量を与えられていないからです。ガラスでは熱が許す以上に細く引けば、冷えて折れてしまう。脚は引き伸ばしたケインのように太くして、付け根は熱い琥珀色、蹄に向かって不透明に冷えていくようにしたい。軌跡も本物の引き糸に、子牛が出てくるにつれて虚空から実際に引き出される光る一本の糸にしたいです。",
+        "en": "I work the furnace: blown vessels and solid hot-sculpted forms. To me that orange sac is a gather pulled from the glory hole, and the legs are wire because nobody gave them mass. In glass you can't pull a limb thinner than its heat allows; it would freeze and snap. I'd thicken the legs into drawn cane, hot amber at the root cooling to opaque near the hooves, and make the trail a real stretched stringer, a glowing thread actually drawn out of the void as the calf comes."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "粘性噴流と、物体が後ろに残す後流が専門です。リングの周りの渦巻く糸は流線ですね。卵は排水口の渦に見えて、全部が内側に巻き込まれていく中で、仔牛だけが流れに逆らって出てくる。そこがドラマです。でも流体から抜け出す物体は、かすかな線一本なんて残しません。後流を残すんです。Aさん、ストリンガーの案はいいけど、熱い糸をあの速さで引けば、くびれて玉になる。レイリー・プラトー不安定です。だから脚は粘りのある太さにして、袋の後ろには光る糸がくびれて滴に分かれていき、その両脇に交互に剥がれた渦の対が巻いている、そうしたい。",
+        "en": "I study viscous jets and the wakes bodies leave behind. Those spiral threads around the ring are streamlines: the egg reads as a drain vortex, everything swirling inward, and the calf is the one thing exiting against the flow. That's the drama. But a body leaving a fluid doesn't leave one faint line, it sheds a wake. A, I like your stringer, but a hot thread pulled that fast necks and beads up, a Rayleigh-Plateau breakup. So: thick viscous legs, and behind the sac a glowing thread pinching into droplets, flanked by curling vortex pairs shed alternately."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "通信社で速報デスクをやっています。第一印象は、リードが埋もれているということ。誕生という本題が右下の隅で起きていて、画面の五分の四は空っぽの黒い穴です。これではスクロールする指は止まりません。AさんとBさんの、太い脚と粒になる航跡には賛成です。ただし証拠として使いたい。航跡は、子牛がどこから来て今どこにいるかを示す線として、視線を虚空の端から端まで引っぱるべきです。袋をもっと大きく、もっと中央寄りにして、輪のフックが群衆のようにそちらへ向き直るようにしたいですね。",
+        "en": "I run a wire-service breaking-news desk. My first reaction: we've buried the lede. The birth happens in the bottom-right corner while four-fifths of the frame is an empty black hole. Nobody stops scrolling for that. A and B, I'll take your thicker legs and your beaded wake, but use them as evidence: the wake should be the line that drags the eye across the void, from where the calf came to where it is now. Make the sac bigger and closer to centre, and let the ring turn its hooks toward it like a crowd watching."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、Cさんは羊膜をもっと大きく、中央寄りに動かしたいそうです。でもあなたは卵を排水渦と読み、子牛はその縁から抜け出していると見ていますよね。内側へ動かすと流れの筋書きが壊れますか？それとも後流そのものが、虚空を横切るというCさんの役目を果たせますか？",
+        "en": "B, C wants the sac moved bigger and toward the centre. But you read the egg as a drain vortex with the calf exiting at its edge. Does moving it inward break your flow story, or can the wake itself do C's job of crossing the void?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "中心に動かすと話が壊れます。排水渦の中心は渦核、つまり吸い込み口です。そこにいる物体は生まれているんじゃなく、飲み込まれている。でもCさん、見出しの役目は後流が担えます。回転流の中では後流はまっすぐ伸びず、回転に巻き取られるんです。だから玉になった糸を黒い渦核の奥から始めて、空洞を横切って螺旋状に出口まで巻き出させる。袋は大きくしていい、でも縁に置いたままで。それと、見守る群衆の案は物理的にも成り立ちます。出口近くのフックは、流れ出す勢いでそっちへ曲げられるはずですから。",
+        "en": "Moving it to the centre breaks it. The centre of a drain vortex is the core, the sink; a body sitting there is being swallowed, not born. But C, the wake can carry your lede. In a swirling flow the wake doesn't trail straight, it gets wound up by the rotation. So let the beaded thread start deep in the black core and spiral outward across the void to the exit. Make the sac bigger, yes, but keep it at the rim. And your watching crowd works physically: hooks near the exit get bent toward it by the outflow."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、Bさんはあなたのストリンガーを、芯から渦を描いて伸び、途中で玉になってちぎれる糸に変えました。吹きガラスの職人として、それは熱いガラスとして本当らしいですか？それとも一本の途切れない線にしますか？それと、ケインの脚は重さを感じさせるにはどれくらいの太さが必要でしょう？",
+        "en": "A, B has turned your stringer into a thread that beads into droplets and spirals out from the core. As a glassblower, is that true to hot glass, or would you keep it one continuous drawn line? And how thick do those cane legs need to be to finally carry weight?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "Bさん、正直に言うと、ガラスはそこまで柔らかくないんです。竿から引いた引き糸は、玉になる前に固まってしまう。玉になるのは垂れていく種だけです。だから私は、芯から渦を巻いて出てくる一本の続いた糸のままにしたい。袋の近くは太くてオレンジ、虚空の奥へ戻るほど冷えて細く灰色になる。ただ、その中に気泡を閉じ込めて、引いた方向に楕円に伸ばしておく。それで向きと速さが見える。あなたの水滴を、ガラスとして正直にやるとそうなります。脚は付け根で袋の幅の三分の一、蹄でもその半分より細くしない。袋は縁に置いたままにしましょう。",
+        "en": "B, honestly, glass is too stiff for that. A stringer pulled off the pipe freezes long before it can bead. Only a dripping gather beads up. So I'd keep one continuous drawn thread spiralling out from the core, thick and orange near the sac, thinning and going grey as it cools back in the void. But it carries trapped seed bubbles, stretched into ellipses along the pull, and they show direction and speed. That's the honest version of your droplets. Legs: a third of the sac's width at the root, never thinner than half that at the hoof. And keep the sac at the rim."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、AさんもBさんも羊膜は縁に置いたまま、黒い芯から誕生の場所まで糸を渦巻かせようと言っています。それで埋もれた見出しは救われますか？それとも隅ではまだ素通りされますか？縁を受け入れるなら、人の足を止めるには何が必要でしょう？",
+        "en": "C, both A and B now say keep the sac at the rim, and let a thread spiral from the black core out to the birth. Does that rescue your buried lede, or is the corner still too easy to scroll past? If you accept the rim, what would you need to make people stop?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "縁でいいです、受け入れます。被写体が中心からずれた報道写真でも、視線がそこへ導かれれば紙面に載ります。Aさんの、引き伸ばされた気泡を含む糸は最高の誘導線ですね。核では古く灰色で、出口では熱い、時系列として読める。でも、糸と蹄二つだけではまだキャプションであって写真じゃない。人の手を止めさせるのは顔です。紙面に載った出産写真には必ず顔があった。蹄のあいだから押し出てくる子牛の鼻先と、濡れて開いた片目を描いてほしい。それを画面でいちばん明るいハイライトにする。",
+        "en": "I'll accept the rim. A wire photo with the subject off-centre still runs if the eye is led there, and A's thread with stretched bubbles is a perfect leading line: it reads as a timeline, old and grey in the core, hot at the exit. But a thread and two hooves is still a caption, not a picture. What stops people is a face. Every birth photo that ever ran had one. Give the calf a nose and one wet, open eye pushing out between the hooves, the single brightest highlight in the frame."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、二点伺います。滴の代わりに、Aさんの引き伸ばされた気泡入りの途切れない糸を受け入れますか？渦の対はどうなりますか？それとCさんは、蹄の間から鼻と濡れた片目を出し、画面で一番明るい点にしたいそうです。顔は絵を強くしますか、それとも流れを牧場の写真に変えてしまいますか？",
+        "en": "B, two things. Do you accept A's continuous thread with stretched bubbles instead of your droplets, and what happens to your vortex pairs? And C now wants a nose and one wet eye between the hooves as the brightest point. Does a face strengthen the picture, or turn your flow into a farm photo?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "Aさんが正しい、認めます。ガラスの粘度だと玉になる不安定は遅すぎて、その前に糸が固まる。それに引き伸ばされた気泡は滴よりいい。トレーサー粒子なんです、伸び具合がそのままひずみ速度を示す。渦の列はやめます。代わりに一つだけ残したい。開口部の周りに巻き戻る始動渦輪、噴流は必ずこれで始まるんです。Cさん、顔は受け入れます、条件付きで。前に突き出る鼻は淀み点です。流線と近くのフックが鼻先ではっきり左右に分かれるようにしてほしい。そうすれば目のハイライトは流れ全体が割れる場所になって、牧場の写真にはなりません。",
+        "en": "A is right, I concede. At glass viscosity the beading instability is simply too slow; the thread freezes first. And stretched bubbles are better than droplets: they're tracer particles, their elongation literally shows the strain rate. Drop my vortex street. Keep one thing instead: a single starting vortex ring curling back around the opening, the way every jet announces itself. C, I'll take the face, with one condition. A nose pushing forward is the stagnation point. Let the streamlines and nearby hooks visibly split around the snout. Then the eye's highlight is where the whole flow parts, not a farm photo."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、顔についてまだ意見を出していないのはあなただけです。鼻先と濡れた片目は、あなたのガラスの言葉で正直に作れますか？それとも素材の論理が崩れますか？そして具体的に、羊膜はどれくらい大きくし、今の作品から何をそのまま残しますか？",
+        "en": "A, you're the only one who hasn't ruled on the face. Can a snout and one wet eye be made honestly in your glass language, or does it break the material? And let's get concrete: how much bigger should the sac become, and what do we keep unchanged from the current work?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、顔はガラスとして正直に作れます。鼻先を袋の内側から壁に押し当てて、その上で泡が薄く伸びるようにする。薄いガラスほど淡く光るから、オレンジの膜に明るい膨らみとして鼻が見えます。目は暗いミルフィオリの粒にして、ファイヤーポリッシュの鋭いハイライトを一つだけ。ガラスで濡れているように見せるならそれです。画面で一番明るい点にして、Bさんの言う流れが割れるところに置きましょう。袋は今の一・五倍、画面幅の六分の一くらい。黒い卵、フックの輪、切り欠き、赤い指、白い線、黄土色の尾根、芽はそのまま残します。",
+        "en": "Yes, the face is honest glass. Push the snout from inside against the sac wall, so the bubble stretches thin over it. Thin glass glows paler, so the nose shows as a bright bulge in the orange skin. The eye is a dark murrine, one sharp fire-polished highlight on it. That's what wet looks like in glass, and it should be the brightest point, sitting on B's split. Sac half again bigger, about a sixth of the canvas wide. Keep the black egg, hook ring, notch, red fingers, white line, ochre ridge and sprout exactly as they are."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "では議論を締めて、決定案をお示しします。残すもの：黒い卵、フックの輪、切り欠き、赤い指、白い線、黄土色の稜線と芽。羊膜は縁に置いたまま。変えるもの：羊膜を大きく、脚を太いケインに、芯から渦を描いて出る気泡入りの糸、渦輪をひとつ、そして流れが分かれる所に鼻先と濡れた目。お一人ずつ、承認か修正をお願いします。",
+        "en": "Let me close the discussion with a draft. Keep: the black egg, hook ring, notch, red fingers, white line, ochre ridge and sprout, with the sac staying at the rim. Change: a bigger sac, thick cane legs, a bubble-filled thread spiralling out from the core, one vortex ring, and a snout with a wet eye where the flow splits. Please each accept or amend."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。ただ、どうしても必要な修正が一つあります。熱のグラデーションを仕様に書き込んでください。それがないと、脚も糸もまた平板になってしまう。脚は付け根が熱い琥珀色で、クリーム色の蹄の手前で不透明な暗色まで冷える。太さは袋の幅の三分の一以上。糸は出口で太くオレンジ、芯に向かって細く灰色になり、気泡は引いた方向に伸ばす。ガラスは熱で時間を語るんです。",
+        "en": "I accept, with one amendment I consider essential: the heat gradient has to be in the spec. Without it the legs and thread go flat again. Legs hot amber at the root, cooling to opaque dark before the cream hooves, at least a third of the sac's width. Thread thick and orange at the exit, thinning to grey in the core, bubbles stretched along the pull. Heat is how glass tells time."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "受け入れます。Aさんの温度勾配も支持します。私の不可欠な修正は向きについてです。糸は既存のフックの糸と同じ回転方向、時計回りに巻かないといけない。そうすれば卵自身の渦に巻き取られたように読める。逆に回したら、流れ全体が矛盾してしまう。それから渦輪は開口部の縁ちょうどに置いて、空洞の方へ巻き戻るように。流線は鼻先ではっきり分かれること。回転も後流も淀み点も、全部ひとつの流れに属していなければなりません。",
+        "en": "I accept, and I back A's heat gradient. My one essential amendment is about direction. The thread has to spiral in the same rotational sense as the existing hook threads, clockwise, so it reads as wound up by the egg's own swirl. If it turns the other way, the whole flow contradicts itself. And put the vortex ring right at the lip of the opening, curling backward toward the void, with the streamlines visibly parting around the snout. Rotation, wake and stagnation point must all belong to one flow."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。ただ一点、見出しの序列について修正を入れたい。編集者が本当に揉めるのはそこなので。目のハイライトを画面全体でいちばん明るい一点にして、競合するものを置かないこと。今は指のあいだの赤い閃光と白い線がどちらも視線を奪っています。残していいけれど、目より暗く抑える。そして糸のいちばん熱い部分が鼻先に届くようにして、Aさんの熱とBさんの螺旋がどちらも読者をその一つの光へ運ぶようにする。見出しは一本、三本じゃない。",
+        "en": "I accept, with one amendment on hierarchy, because that's what an editor actually fights over. The eye's highlight must be the single brightest point in the whole frame, with nothing competing. Right now the red flash between the fingers and the white line both pull focus; keep them, but hold them below the eye. And the thread's hottest stretch should land at the snout, so A's heat and B's spiral both deliver the reader to that one glint. One headline, not three."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全会一致です。三つの修正もすべて採用します。Aさんの熱のグラデーションを仕様に入れ、Bさんの時計回りの渦と開口部の縁の渦輪で一つの流れにまとめ、Cさんの原則どおり、目の光を画面で唯一最も明るい点とし、糸の最も熱い部分がそこへ導きます。見出しは一つ。皆さん、ありがとうございました。指示書を職人に渡します。",
+        "en": "Unanimous, with all three amendments adopted. A's heat gradient goes into the spec, B's clockwise spiral and vortex ring at the lip make it one flow, and C's rule holds: the eye's glint is the single brightest point, with the thread's hottest stretch delivering us there. One headline. Thank you all; the brief goes to the craftsman now."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い卵形の虚空を、時計回りの渦糸を引く小さな淡いフックの輪が囲み、左上には暗い四角の切り欠きがある。中心近くから一本のガラスの糸が時計回りに外へ渦巻き、最初は細く灰色で、やがて太く光るオレンジになり、伸びた気泡を散らしながら、卵の右下の開口部にある大きな半透明のオレンジ色の羊膜へと降りていく。羊膜の中では子牛の淡い鼻先が薄くなった壁を押し、その横に鋭い白い光を宿す暗く艶やかな目がひとつある。付け根が琥珀色で先が黒い二本の太いガラスのケインの脚がクリーム色の蹄へと伸び、それを二本の巻いた赤い指が握っている。開口部の周りにはかすかな渦巻く煙の輪があり、右下には小さなフックと芽をのせた薄暗い黄土色の稜線が横たわる。",
+        "en": "Done. A black egg-shaped void ringed by small pale hooks trailing clockwise spiral threads, with a dark square notch at its upper left. From near its centre a single glass thread winds clockwise outward, thin and grey at first, then thick and glowing orange, dotted with stretched bubbles, down into a large translucent orange sac at the egg's lower-right opening. Inside the sac a calf's pale snout presses against the thinned wall beside one dark glossy eye with a sharp white glint, while two thick glass-cane legs, amber at the root and black near the ends, push out to cream hooves held by two curled red fingers. A faint coiled smoke ring circles the opening, and a dim ochre ridge with small hooks and a sprout lies below to the right."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "糸はまさに望んでいた通りです。闇から本当に引き出された引き糸で、芯では灰色に冷え、縁で光り、気泡も引いた方向に伸びている。脚はやっと質量を持ちましたが、少し柔らかくおもちゃっぽくなりましたね。それに袋の中で糸が折れ曲がる熱いところが、まだ目より明るく光っています。",
+        "en": "The thread is exactly what I wanted: a real stringer pulled out of the dark, grey and cold in the core, glowing at the lip, the bubbles stretched along the pull. The legs finally have mass, though they've gone a bit soft and toy-like, and the hot kink of thread inside the sac still outshines the eye."
+      },
+      "titleProposal": {
+        "ja": "冷えた芯から熱く引かれて",
+        "en": "Drawn Hot from the Cold Core"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "螺旋は正しい。時計回りで、卵自身の渦に巻き取られていて、渦核では冷たく、出口に向かって加速しながら熱くなる。初めて空洞に読める流れができました。でも渦輪は薄すぎて数に入らないし、鼻先で流線が分かれているようには見えないので、欲しかった淀み点がない。それにAさんと同じで、袋の中の糸の折れ曲がりが目より明るく光っています。",
+        "en": "The spiral is right: clockwise, wound by the egg's own swirl, cold in the core and accelerating hot toward the exit. For once the void has a flow you can read. But the vortex ring is too faint to count, and I don't see the streamlines splitting at the snout, so the stagnation point I wanted is missing. And I agree with A, the kink of thread inside the sac outshines the eye."
+      },
+      "titleProposal": {
+        "ja": "渦は顔を返す",
+        "en": "The Drain Gives Back a Face"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "リードは救われました。初めて虚空が物語のために働いていて、あの糸が読者を冷たい核から誕生の場所までまっすぐ引っぱっていく。でも私の唯一のルールは破られた。糸の折れ曲がりが見出しで、目はキャプションになってしまったし、顔も漫画に寄っている。次こそあの光を勝たせないと。",
+        "en": "The lede is rescued: for the first time the void works for the story, and that thread drags any reader from the cold core straight down to the birth. But my one rule broke, the kink of thread is the headline and the eye is a caption, and the face drifts toward cartoon, so next time the glint has to win."
+      },
+      "titleProposal": {
+        "ja": "闇から糸をたどって",
+        "en": "Follow the Thread Out of the Dark"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん三人とも、この世代の成果は糸であり、顔はまだその場所を勝ち取れていないという点で一致しました。そこで、どちらも糸を名指すAさんとCさんの案を組み合わせます。第18世代のタイトルは「糸をたどれ、冷えた芯から熱く引かれて」です。ガラス工芸家、流体力学者、ジャーナリストの皆さん、ありがとうございました。",
+        "en": "All three of you agreed the thread is what this generation achieved, while the face still has to earn its place. So I'll combine A's and C's proposals, which both name the thread. Generation 18 is titled \"Follow the Thread, Drawn Hot from the Cold Core.\" Thank you, Glass Artist, Fluid Dynamicist and Journalist."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "子牛の顔が現れる：縁にとどまる大きくなったガラスの羊膜、熱のグラデーションを持つ太いケインの脚、黒い芯から鼻先へ時計回りに渦巻く気泡入りの糸、開口部の縁の渦輪、そして画面で唯一最も明るい点となる濡れた片目。",
+      "en": "The calf's face breaks through: a bigger glass sac at the rim, thick heat-graded cane legs, a clockwise bubble-filled thread spiralling from the black core to the snout, a vortex ring at the lip, and one wet eye as the single brightest point."
+    },
+    "keep": {
+      "ja": "黒い卵の虚空、時計回りの渦糸を持つ淡いフックの輪、暗い四角の切り欠き、蹄を握る二本の赤い指、赤い閃光、淡い白線、五つのフックと芽をのせた黄土色の稜線。羊膜は細い右下の縁にとどめる。",
+      "en": "Black egg void, ring of pale hooks with clockwise spiral threads, dark square notch, two red fingers gripping the hooves, red flash, faint white line, ochre ridge with five hooks and sprout. The sac stays at the narrow lower-right rim."
+    },
+    "change": {
+      "ja": "羊膜を1.5倍（画面幅の約6分の1）に。脚はガラスのケインで、付け根は羊膜の幅の3分の1以上、熱い琥珀色からクリーム色の蹄の手前で不透明な暗色へ冷える。琥珀の筋は、芯から出口へ時計回りに続く一本の糸に置き換え、芯では灰色で細く、羊膜近くでは太く熱いオレンジ、最も熱い部分は鼻先に届き、伸びた気泡を含む。開口部の縁に虚空側へ巻き返す渦輪をひとつ。薄く淡くなった羊膜の壁を押す鼻先と、ハイライトが画面で最も明るい点となる暗いムリーニの目。流線と近くのフックは鼻先の周りで分かれ、出口のフックはそちらへ曲がる。赤い閃光と白線は目より暗く抑える。",
+      "en": "Sac 1.5x larger (about 1/6 canvas width). Legs as glass cane, at least 1/3 sac width at root, hot amber cooling to opaque dark before cream hooves. Amber streak replaced by a continuous clockwise thread from the core to the exit, grey and thin in the core, thick hot orange near the sac with its hottest stretch at the snout, carrying stretched seed bubbles. One vortex ring at the lip curling back toward the void. Snout pressing through a thinned, paler sac wall; a dark murrine eye whose highlight is the brightest point in the frame. Streamlines and nearby hooks part around the snout; exit hooks bend toward it. Red flash and white line held dimmer than the eye."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve the current image; do not repaint it. PRESERVE exactly: the black egg-shaped void and its position, the ring of small pale hooks with their clockwise spiral threads, the dark square notch top-left, the two curled red fingers gripping the hooves, the faint white line entering from the right, the dim ochre ridge with five small hooks and the sprout. SAC: keep it at the egg's narrow lower-right opening, but enlarge it 1.5x to about 1/6 of canvas width; translucent glowing orange glass. SNOUT AND EYE: a calf's nose pushes from inside against the sac wall, facing outward between the hooves; where it presses, the wall stretches thin and glows paler, a rounded bright bulge. Beside it one dark glossy eye (a black-brown glass bead) with a single small, sharp white highlight. This highlight must be the brightest pixel cluster in the whole frame; dim the red flash and white line so they stay clearly below it. LEGS: rebuild both (one straight, one bent) as thick drawn glass cane, at least 1/3 of the sac's width at the root and never thinner than half that at the hooves. Colour gradient along each leg: hot glowing amber at the root, cooling to opaque near-black before the pale cream hoof caps. THREAD: replace the faint amber streak with one continuous drawn thread that starts deep in the black core and spirals CLOCKWISE (same sense as the hook threads) outward across the void, about 1.5 turns, ending at the sac. Width and heat increase along it: thin and grey in the core, thick glowing orange near the sac, hottest where it meets the snout. Embed small seed bubbles stretched into ellipses along the thread direction, longer where it moves faster (near the exit). FLOW: one curling vortex ring at the lip of the opening, rolling back toward the void, soft translucent grey-amber. Spiral streamlines and the nearest hooks visibly split and bend around the snout; hooks near the exit lean toward it."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "羊膜を1.5倍にし、押し出す鼻先の上で壁が薄く淡く膨らむようにした。暗いムリーニの目を加え、そのハイライトを唯一の純白の点とした（他はすべて236以下に抑えた）。脚は熱のグラデーション、光沢の筋、内部のねじれた糸を持つ太いガラスのケインとして作り直した。琥珀の筋は、黒い芯から羊膜へ時計回りに1.5回転する一本の連続した糸になり、灰色から熱いオレンジへ変わり、伸びた気泡を含む。開口部の縁に巻いた渦輪を加え、流線の場は鼻先の周りで分かれ、出口のフックは鼻先へ傾き、赤い閃光と白線は暗くした。",
+      "en": "Enlarged the sac 1.5x with a wall that bulges thin and pale over a pressing snout, added a dark murrine eye whose glint is now the only pure-white cluster (everything else is held at or below 236), and rebuilt the legs as thick glass cane with heat-graded emission, a gloss streak and a twisted inner thread. The amber streak became one continuous clockwise thread spiralling 1.5 turns from the black core into the sac, grey to hot orange, with stretched seed bubbles; a coiled vortex ring was added at the lip, the string field now parts round the snout, the exit hooks lean toward it, and the flash and white line were dimmed."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "The code is 62378 bytes; the limit is 60000."
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い卵形の虚空を、時計回りの渦糸を引く小さな淡いフックの輪が囲み、左上には暗い四角の切り欠きがある。中心近くから一本のガラスの糸が時計回りに外へ渦巻き、最初は細く灰色で、やがて太く光るオレンジになり、伸びた気泡を散らしながら、卵の右下の開口部にある大きな半透明のオレンジ色の羊膜へと降りていく。羊膜の中では子牛の淡い鼻先が薄くなった壁を押し、その横に鋭い白い光を宿す暗く艶やかな目がひとつある。付け根が琥珀色で先が黒い二本の太いガラスのケインの脚がクリーム色の蹄へと伸び、それを二本の巻いた赤い指が握っている。開口部の周りにはかすかな渦巻く煙の輪があり、右下には小さなフックと芽をのせた薄暗い黄土色の稜線が横たわる。",
+    "en": "A black egg-shaped void ringed by small pale hooks trailing clockwise spiral threads, with a dark square notch at its upper left. From near its centre a single glass thread winds clockwise outward, thin and grey at first, then thick and glowing orange, dotted with stretched bubbles, down into a large translucent orange sac at the egg's lower-right opening. Inside the sac a calf's pale snout presses against the thinned wall beside one dark glossy eye with a sharp white glint, while two thick glass-cane legs, amber at the root and black near the ends, push out to cream hooves held by two curled red fingers. A faint coiled smoke ring circles the opening, and a dim ochre ridge with small hooks and a sprout lies below to the right."
+  },
+  "minutes": {
+    "ja": "ガラス工芸家A、流体力学者B、ジャーナリストCは、熱いガラス種、排水渦、埋もれた見出しを見た。Cは羊膜を中央へ移したかったが、Bは中心は飲み込む吸い込み口だと拒み、後流に物語を運ばせることに。Bは滴にちぎれる糸を望んだが、Aはガラスは先に固まると言い、伸びた気泡を提案、Bは譲った。Cは顔を求め、Bは鼻先で流れが分かれるならと同意。残したもの：卵、フックの輪、切り欠き、赤い指、白線、黄土の稜線、芽、縁の羊膜。変えたもの：羊膜1.5倍、熱のグラデーションを持つ太いケインの脚、芯から羊膜へ時計回りに伸びる気泡入りの糸、渦輪、鼻先と光る目。結果：糸は成功したが、羊膜内の熱い折れ曲がりが目より目立ち、顔は漫画的、渦輪は淡く、流れの分岐はない。全会一致。題名「糸をたどれ、冷えた芯から熱く引かれて」。",
+    "en": "Glass artist A, fluid dynamicist B and journalist C saw a hot gather, a drain vortex and a buried lede. C wanted the sac moved to centre; B refused, the centre is the sink that swallows, so a wake should carry the story. B wanted a thread beading into droplets; A said glass freezes first and offered stretched bubbles; B conceded. C demanded a face; B agreed if the flow split at the snout. Kept: egg, hook ring, notch, red fingers, white line, ochre ridge, sprout, sac at the rim. Changed: sac 1.5x, thick heat-graded cane legs, clockwise bubbled thread from core to sac, vortex ring, snout and glinting eye. Result: the thread works, but a hot kink in the sac outshines the eye, the face looks cartoonish, the ring is faint, no flow split. Unanimous. Title: \"Follow the Thread, Drawn Hot from the Cold Core\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

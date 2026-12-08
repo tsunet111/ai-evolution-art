@@ -1,0 +1,401 @@
+{
+  "generation": 22,
+  "createdAt": "2026-12-08T00:28:41.944Z",
+  "seed": 2224599271,
+  "imageHash": "d40fb294ce907966f00b0119f7d7839e10883780e9335c0aa12b28917a8437f4",
+  "title": {
+    "ja": "闇より明るく生まれて、最初のひと声は訳されぬまま",
+    "en": "Born Brighter Than the Dark, the First Bleat Left Untranslated"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "会計士",
+        "en": "Accountant"
+      },
+      "specialty": {
+        "ja": "生物資産会計（IAS第41号）",
+        "en": "Biological asset accounting, IAS 41"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "色彩学者",
+        "en": "Color Scientist"
+      },
+      "specialty": {
+        "ja": "低輝度（薄明視）の測色学",
+        "en": "Colorimetry of low-luminance (mesopic) vision"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "翻訳家",
+        "en": "Translator"
+      },
+      "specialty": {
+        "ja": "日本語オノマトペの文芸翻訳",
+        "en": "Literary translation of Japanese onomatopoeia"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。会計士さん、色彩学者さん、そして翻訳家さんです。前回の評議会は、へその緒が自ら切れるに任せ、袋を切開して、子牛がその切開口から最初の息をつけるようにしました。今日は、この作品を第22世代へどう進化させるかを決めます。まずは自己紹介と、この絵に何が見えるかを聞かせてください。",
+        "en": "Welcome, everyone: our Accountant, our Color Scientist, and our Translator. Last time, the council cut the sac open so the calf could take its first breath through the incision, letting the cord snap by itself. Today we decide how this work evolves into Generation 22. First, please introduce yourselves and tell us what you see."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "家畜をIAS第41号、生物資産の基準で評価しています。その基準に照らすと、この子牛はまだ誰の帳簿にも載っていません。まだ膜の中にいるので、独立した資産として認識できないんです。一方で帳簿のバランスは崩れています。フックの渦は空っぽの中心を回っているし、切れたへその緒の端は照合されないままぶら下がっている。使われていない牽引器も、何も生まずに貸借対照表に載ったままです。子牛を資産として認識しましょう。子牛は完全に外へ出て黒い地面に立ち、牽引器は償却して、文字どおり消えていく。そう提案します。",
+        "en": "I value livestock under IAS 41, biological assets. Under that standard this calf is not yet on anyone's books. It is still in the sac, so it is not recognised as a separate asset. Meanwhile the ledger is lopsided: one spiral of hooks circles an empty middle, the cord's broken end hangs unreconciled, and an unused calf jack sits on the balance sheet earning nothing. I propose we recognise the calf: it steps fully out onto black, and the jack is written off, physically fading away."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は暗さの縁、目が錐体から桿体へ切り替わるあたりで色を測っています。この絵はほぼ全体が薄明視の領域にあって、フックやジャッキはほとんど灰色です。こういう暗さだと赤から先に見えなくなる。それでも色相として残っているのは渦巻きの赤と羊膜嚢の琥珀くらいで、どちらも子牛より暖かい色をしています。会計士さん、子牛の誕生は輝度の出来事として計上したらどうでしょう。子牛を明所視の光まで引き上げて、本物の暖かい茶色とクリーム色の鼻先にする。逆にジャッキは色覚の閾値より下に沈めて、桿体の灰色に溶かして消してしまいましょう。",
+        "en": "I measure colour at the edge of darkness, where the eye switches from cones to rods. Almost everything here sits in mesopic range: the hooks and the jack are near-grey, so red loses first. Only the spiral's red and the sac's amber still read as hue, and they're warmer than the calf itself. Accountant, I'd book the calf's arrival as a luminance event. Raise the calf into photopic light with true warm browns and a cream muzzle, and let the jack fall below the threshold of colour vision until it reads as rod-grey and vanishes."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "日本語のオノマトペ、ほかの言語には聞こえない音の言葉を訳しています。私にはあの螺旋が原文で、子牛はまだ訳されていない訳文に見えます。へその緒が切れて、意味が隙間を渡れなかった。会計士さん、色彩学者さん、子牛を外へ出すのは賛成です。でも翻訳は原文を運ばなきゃいけない。子牛の額に、赤い螺旋と同じ向きに巻くつむじを入れて、最初の「モー」を淡い波紋にして、闇を渡って空っぽの中心まで届かせたいんです。",
+        "en": "I translate Japanese onomatopoeia, words for sounds no other language hears. To me the spiral is a source text and the calf is the translation that hasn't been made yet. The cord broke and the meaning never crossed the gap. Accountant, Color Scientist, I'm fine with letting the calf step out, but a translation has to carry the original. Give the calf a hair whorl on its forehead that turns the same way as the red spiral, and let its first bleat cross the black as a faint ripple toward the empty centre."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "子牛が外に出て、ジャッキが消えていくことには皆さん賛成ですね。では本題です。視線はどこへ向かうのか。色彩学者さん、あなたは子牛を画面でいちばん明るく温かいものにしたい。一方、翻訳家さんは、かすかな鳴き声の波紋で視線を渦の中心へ引き戻したい。あの暗さの中で、かすかな波紋はそもそも見えるのでしょうか。それとも、あなたの明るさが勝ってしまいますか。",
+        "en": "You all agree the calf steps out and the jack fades. Now the real question: where does the eye go? Color Scientist, you'd make the calf the brightest, warmest thing on the canvas. The Translator wants a faint bleat-ripple pulling us back to the spiral's centre. In that darkness, would a faint ripple even be seen, or does your brightness win?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "目を二つに分ければ、両方とも勝てますよ。子牛は中心窩が受け持つ。暖かくて明るい、錐体の視覚です。翻訳家さんの波紋のほうは桿体に合わせて、桿体の感度がいちばん高い507ナノメートルあたりの、ごく淡い青緑にする。プルキンエ現象ですね。まっすぐ見るとほとんど消えてしまうのに、子牛を見ていると視野の端にふっと浮かんで、輪が灰の中心へ流れていく。翻訳家さん、額のつむじは暖かい茶色のままで。暗闇を渡るあいだに、鳴き声だけが波長を変えるんです。",
+        "en": "Both can win if we split the eye in two. The calf takes the fovea: warm, bright, cone vision. The Translator's ripple should be pitched for the rods instead, a very faint blue-green near 507 nanometres, where rods are most sensitive. That's the Purkinje shift. Look straight at it and it nearly vanishes. Look at the calf and it surfaces at the edge of vision, rings flowing toward the ash centre. Translator, your whorl stays warm brown on the forehead. Only the bleat changes wavelength as it crosses the dark."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "翻訳家さん、色彩学者さんはあなたの鳴き声の波長を変えてしまいました。目の端でしか捉えられない青緑の波紋です。それはまだ忠実な翻訳でしょうか、それとも何かが失われましたか。そして具体的に教えてください。波紋はどこまで届くべきでしょう。灰色の点まで届くのか、手前で止まるのか。",
+        "en": "Translator, the Color Scientist just changed your bleat's wavelength: a blue-green ripple you can only catch from the corner of your eye. Is that still a faithful translation, or has something been lost? And tell us concretely: how far should the ripple travel, all the way to the ash dot, or stop short?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "むしろ忠実だと思います。オノマトペの翻訳では音の高さじゃなく、音の感じ方を訳すんです。生まれたての子牛の最初の声って、横から半分だけ聞こえるものでしょう。だからあの桿体向けの青は、いい訳です。ただし、届かせちゃいけない。どんな翻訳にも渡りきれない余りが残ります。輪は子牛の口から始まって、昇るほど広く薄くなり、最後の一輪は赤い外側のループの内側で消える。内側の渦には触れない。灰の点は訳されないまま残す。その隙間こそが誠実なところなんです。",
+        "en": "Faithful, actually. In onomatopoeia we translate how a sound is felt, not its pitch, and a newborn's first bleat is something you catch sideways, half-heard. So the rod-blue is a good rendering. But it must stop short. Every translation leaves a remainder that can't cross. Let the rings start at the calf's mouth, widen and thin as they climb, and let the last one die just inside the outer red loop, never touching the inner coil. The ash dot stays untranslated. That gap is the honest part."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "会計士さん、あなたは帳簿の釣り合いを求めましたが、翻訳家さんはあえて「残余」を残す案を出しました。波紋は中心の手前で消え、灰色の点は訳されないまま。その未精算の残高を受け入れられますか。それと、まだ宙に浮いているもの、切れたへその緒の端や、子牛が出たあとの空の袋は、帳簿上どう扱いますか。",
+        "en": "Accountant, you wanted the ledger balanced, and the Translator just proposed a deliberate remainder: rings that die before the centre, the ash dot left untranslated. Can you live with an unreconciled balance? And what happens on your books to the things still hanging: the broken cord end, the empty sac once the calf has left it?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "翻訳家さん、注記で開示するなら受け入れられます。正直な帳簿は、残高を合計の中に隠さずに注記で示すものです。だから灰の点は残して、最後の輪はそこに届かずに止める。空になった膜は処分ですね。子牛が出ていったので、しぼんで平らにつぶれ、黒の中へ暗く沈んでいく。その価値は子牛に移ったわけです。切れたへその緒は減損であって、償却ではありません。損失が見えるように、色あせた灰色のまま垂らしておきましょう。色彩学者さん、膜の琥珀色が子牛の茶色へ流れ込むようにできませんか。価値が移っていくのが目で見えるように。",
+        "en": "I can live with it, Translator, if it's disclosed. An honest ledger shows its remainder in a note, not hidden in a total. So the ash dot stays, and the last ring stops short of it. The empty sac is a disposal: the calf has left it, so it deflates, collapses flat and dims toward the black. Its value has moved to the calf. The broken cord is impaired, not written off. Keep it hanging, faded grey, as a visible loss. Color Scientist, could the sac's amber drain into the calf's browns, so we see the value transfer?"
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "もう少しでまとまりそうです。色彩学者さん、会計士さんへの答えをお願いします。しぼんでいく袋の琥珀色が子牛へ流れ込んでいく様子は、目に見える形にできますか。それと、まだ誰も決めていない点があります。外に出た子牛は、画面のどこに、どんな姿勢でいるのか。横たわっているのか、よろめきながら立ち上がるのか、立っているのか。描けるよう具体的にお願いします。",
+        "en": "We're close. Color Scientist, answer the Accountant: can the amber visibly drain from the collapsing sac into the calf? And one thing no one has pinned down: where exactly does the calf stand once it's out, and in what pose? Lying, wobbling up, standing? Be concrete so we can draw it."
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "できますよ、会計士さん。色相は固定して、彩度だけを動かせばいいんです。ぺしゃんこになった羊膜嚢は、遠い側の縁は灰色、子牛にいちばん近い口のところで琥珀色、というグラデーションにする。その同じ琥珀を、同じ色相角のまま子牛の背中に沿った暖かいリムライトにすれば、一つの色が移ったと目が読み取ってくれます。姿勢は半分立ち上がったところ。子牛は後ろから立つので、お尻が上がって、前膝はまだ藁についたまま、頭は持ち上げている。場所は羊膜嚢のすぐ左、渦巻きの下の垂直軸の上。口を開けさせて、翻訳家さんの輪がまっすぐ上へ昇っていくようにしましょう。",
+        "en": "Yes, Accountant, if we hold the hue fixed and move only the chroma. The flattened sac fades from grey at its far edge to amber at the lip nearest the calf. That same amber, at the same hue angle, becomes a warm rim light along the calf's back, so the eye reads it as one colour that has moved. Pose: half risen. Calves rise hind end first, so hindquarters up, front knees still on the straw, head lifted. Place it just left of the sac on the vertical axis below the spiral, mouth open, so the Translator's rings rise straight up."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めくくり、案をまとめます。残すもの：卵、鉤、青い糸と切り欠き、灰の点はそのままの赤い渦、そして目に見える損失として灰色に褪せた、切れたへその緒。変えるもの：子牛が外に出ます。後ろ脚から半分立ち上がり、膝は藁の上、頭を上げて口を開け、袋のすぐ左、縦軸の上に。明るく温かい茶色で、額には渦と同じ向きのつむじ、背中には琥珀色の縁取りの光。袋は平たくしぼみ、遠い端は灰色、子牛側の縁は琥珀色に。口からかすかな青緑の輪が立ち上り、外側の赤いループの内側で消えます。ジャッキは桿体の灰色へと褪せて消えます。皆さん、この案を受け入れますか、それとも修正しますか。",
+        "en": "Let me close the discussion with a draft. Keep: the egg, hooks, blue thread and notch, the red spiral with its ash dot untouched, and the broken cord, faded grey as a visible loss. Change: the calf steps out, half risen, hind end up, knees on the straw, head lifted, mouth open, just left of the sac on the vertical axis, in bright warm browns with a forehead whorl turning like the spiral and an amber rim light on its back. The sac collapses flat, grey at its far edge, amber at the lip. Faint blue-green rings rise from the mouth and die inside the outer red loop. The jack fades to rod-grey and vanishes. Do you each accept, or amend?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。これで帳尻が合いました。膜の琥珀色は縁から借方に落とされて、同じ色相のまま子牛の背中に貸方として計上される。牽引器は全額償却、へその緒は減損した灰色のまま帳簿に残り、灰の点は開示された残高です。一つだけ、色彩学者さんにお願いがあります。背中の縁取りの光は、かつての膜の縁より明るくしないでください。価値は移すだけで、何もないところから生み出してはいけませんから。",
+        "en": "I accept. The entries now tie out: the sac's amber is debited from the lip and credited to the calf's back at the same hue, the jack is fully written off, the cord stays booked at an impaired grey, and the ash dot is the disclosed remainder. My only caution, Color Scientist, is to keep the rim light no brighter than the sac's lip once was, so value transfers and nothing is created from thin air."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。会計士さん、了解です。リムライトの彩度は羊膜嚢の口と同じにして、それ以上は上げません。だから何もないところから価値は生まれない。子牛の明るさは、琥珀を足して出すんじゃなく、毛並みそのものの明度から出します。職人さんに一つだけお願いがあります。青緑の輪はとても暗く、黒からほんの少し浮くくらいにして、彩度も低く、線も細くしてください。正面から見てはっきり読めるほど明るいと、中心窩が子牛から引き離されて、横から半分だけ聞こえる鳴き声ではなくなってしまいます。",
+        "en": "I accept. Accountant, agreed. The rim light's chroma will match the lip's and go no further, so nothing is minted. The calf's brightness comes from the lightness of its own coat, not from extra amber. One note for the craftsman: keep the blue-green rings very dim, barely above the black, desaturated and thin. If they're bright enough to read clearly head-on, they'll pull the fovea away from the calf, and the sideways half-heard bleat is lost."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。つむじが原文を運び、輪が音を運び、灰の点は誰にも訳せない訳注として残る。条件ではなく、職人さんへのお願いをひとつだけ。つむじは読み取れて初めて翻訳になります。小さくていいので、はっきり渦を巻かせて、少し濃い茶色で、赤い螺旋と同じ向きに回してください。子牛から中心へ目を移した人が、二つが韻を踏んでいると感じられるように。",
+        "en": "I accept. The whorl carries the original, the rings carry the sound, and the ash dot stays as the translator's note nobody can render. One small thing for the craftsman, not a condition: the whorl only works as a translation if it's legible. Make it small but clearly spiralled, in a slightly darker brown, turning clockwise like the red spiral, so anyone who looks up from the calf to the centre feels the two rhyme."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致で決定しました。子牛は袋から出て、渦の下で半分立ち上がります。額のつむじは赤い渦と韻を踏みます。袋はしぼみ、その琥珀色は子牛の背へ移ります。横から半ば聞こえるような最初の鳴き声は青緑の輪となって立ち上り、中心の手前で消え、灰の点は訳されないまま残ります。へその緒は灰色の損失として残り、ジャッキは消えていきます。三つの修正もすべて採用します。縁取りの光は袋の縁より明るくしないこと、輪は黒からかろうじて浮かぶ程度にすること、つむじは小さくても読み取れるようにすることです。",
+        "en": "The council has decided, unanimously. The calf steps out of the sac, half risen beneath the spiral, its forehead whorl rhyming with the red coil. The sac collapses, and its amber passes to the calf's back. A faint, sideways-heard bleat rises in blue-green rings that die before the centre, leaving the ash dot untranslated. The cord stays as a grey loss, and the jack fades away. Your three amendments are adopted: the rim light no brighter than the lip, the rings barely above black, and the whorl small but legible."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い地に、淡い鉤とかすかな時計回りの糸に囲まれた暗い卵があり、その中に赤い二重の渦と中心の小さな灰色の点がある。青い糸が上を弧を描いて縫い閉じた四角い切り欠きへ入り、右側の縦軸には灰色に褪せた切れたへその緒がまっすぐ垂れている。渦の下、同じ縦軸上で、明るい茶色の子牛が半分立ち上がっている。腰はまっすぐな後脚で高く、前膝はまだ地面につき、クリーム色の鼻先の頭を上げて口を開け、額には小さな濃いつむじがある。口からほとんど見えない青緑の弧が列をなして立ち上り、渦のいちばん下のループのすぐ内側で消える。その右、画面の下端には空になった袋が平たく皺のよった皮として横たわり、子牛に近い縁は琥珀色、遠い端は灰色である。",
+        "en": "Done. On a black ground, a dark egg ringed by pale hooks and faint clockwise threads holds a red double spiral with a tiny grey ash dot at its centre; a blue thread arcs over the top into a stitched square notch, and a faded grey broken cord hangs straight down the right-hand vertical. Below the spiral, on that same vertical, a light-brown calf is half risen, rump high on straight hind legs, front knees still on the ground, its cream-muzzled head lifted and mouth open, a small dark whorl on its forehead. From its mouth a column of barely visible blue-green arcs rises and fades just inside the spiral's lowest loop. To its right, low along the bottom edge, lies the emptied sac as a flat crumpled skin, amber at the lip nearest the calf and grey at the far end."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "子牛がやっと資産として認識されました。光の中に立っていて、膜は端で平たく使い切った皮になり、牽引器は消えた。これで帳簿は締まります。正直に言うと、子牛は膜がかつて持っていたどんな明るさよりも明るく出てきたので、価値は移ったというより一部は新たに生まれてしまいました。それでも灰の点は、注記の中で手つかずのまま残っています。",
+        "en": "The calf is finally recognised. It stands in the light, the sac is a flat, spent skin at the edge, and the jack is gone, so the books close. I'll say honestly that the calf came out brighter than anything the sac ever held, so some value was created rather than transferred. Still, the ash dot sits in its note, undisturbed."
+      },
+      "titleProposal": {
+        "ja": "出生時に認識、残りは注記にて",
+        "en": "Recognised at Birth, Remainder in the Notes"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "半分はうまくいきました。子牛は完全に錐体の視覚の側へ渡りましたが、会計士さんの言う通り行き過ぎです。昼間のような平板な黄褐色で、羊膜嚢の細い切れ端とつながる暖かい琥珀がありません。輪も、桿体に合わせた青緑ではなく、ただの灰色になってしまった。ただ、灰の点の手前で止まってはいます。いま目が行く場所は一つだけ。それが正直な結果です。生まれてきた闇よりも明るく照らされた、生まれたての子牛。",
+        "en": "Half of it worked. The calf has fully crossed into cone vision, and the Accountant is right: it overshot, a flat daylight tan with no warm amber link to the sac's sliver. The rings came out a neutral grey, not rod-tuned blue-green, though they do stop short of the ash dot. The eye now goes to one place only. That is the honest result: a newborn lit brighter than the dark it came from."
+      },
+      "titleProposal": {
+        "ja": "闇より明るく生まれて",
+        "en": "Born Brighter Than the Dark"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "つむじは届きました。額の小さな渦が本当に赤い螺旋と韻を踏んでいて、輪も手前で止まっているから、訳されない余りが誠実に残っています。ただ子牛は「同化翻訳」になってしまった。明るくて見慣れた絵本の動物に均されて、生まれてきた闇の異質さを少し残してほしかったんですが。",
+        "en": "The whorl landed: a tiny spiral on the brow that really does rhyme with the red coil, and the rings stop short, so the remainder is honest. But the calf is a domesticating translation, smoothed into a bright, familiar picture-book animal, when I'd hoped it would keep some of the strangeness of the dark it came from."
+      },
+      "titleProposal": {
+        "ja": "最初のひと声、訳されぬまま",
+        "en": "The First Bleat, Left Untranslated"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方とも同じ二つのことを見ていました。生まれ出た闇よりも明るく照らされた子牛と、中心に正直に残された残余です。そこで、色彩学者さんの題と翻訳家さんの題をつなげます。これは会計士さんの「注記」も含んでいます。第22世代の題は「闇より明るく生まれて、最初のひと声は訳されぬまま」です。皆さん、ありがとうございました。",
+        "en": "All three of you saw the same two things: a calf lit brighter than the dark it came from, and a remainder left honestly at the centre. So I'll join the Color Scientist's title with the Translator's, which also holds the Accountant's note. Generation 22 is titled \"Born Brighter Than the Dark, the First Bleat Left Untranslated\". Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "子牛が計上される。しぼんだ袋を出て渦の下で半分立ち上がり、最初の鳴き声は桿体の青い輪となって立ち上るが、訳されない灰の中心の手前で止まる。ジャッキは償却される。",
+      "en": "The calf is recognised: it leaves the collapsed sac, half risen under the spiral, and its first bleat rises as rod-blue rings that stop short of the untranslated ash centre; the jack is written off."
+    },
+    "keep": {
+      "ja": "淡い鉤とかすかな糸に囲まれた卵。青い糸と縫い閉じた切り欠き。灰の点に触れない赤い二重の渦。縦軸。切れたへその緒は吊るしたまま、目に見える減損として灰色に褪せさせる。",
+      "en": "Egg ringed by pale hooks and faint threads; blue thread and stitched notch; red double spiral with ash dot untouched; vertical axis; broken cord kept hanging, faded grey as a visible impairment."
+    },
+    "change": {
+      "ja": "子牛は袋の外へ。半分立ち上がり（腰を上げ、前膝をつき、頭を上げ、口を開ける）、袋のすぐ左の縦軸上に。より明るく温かい茶色、クリーム色の鼻先、赤い渦と同じ向きに巻く小さくても読み取れる濃い茶色の額のつむじ、袋の縁より明るくない琥珀色の縁取りの光。袋は平たくしぼんで暗く、遠い端は灰色、縁は琥珀色。口からごく暗く細く彩度の低い青緑の輪が立ち上り、外側の赤いループのすぐ内側で消える。子牛用ジャッキは消える。",
+      "en": "Calf out of the sac, half risen (hind end up, front knees down, head lifted, mouth open), just left of the sac on the vertical axis, in brighter warm browns with cream muzzle, a small, legible, darker-brown forehead whorl turning the same way as the red spiral, and an amber rim light no brighter than the sac lip. Sac deflated flat and dim, grey far edge to amber lip. Very dim, thin, desaturated blue-green rings rise from the mouth and die just inside the outer red loop. Calf jack fades away."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 21; do not redraw from scratch. PRESERVE exactly: black ground, dark egg with its ring of pale hooks and faint clockwise threads, the blue thread arcing into the stitched square notch, the red double spiral and its tiny grey ash dot at the centre (untouched, nothing may touch it), the vertical axis. Keep the broken cord hanging where it is, but desaturate its whole length toward dull grey-pink/grey: an impaired, visible loss.\n\nSAC: the calf has left it. Deflate the sac into a flattened, crumpled skin lying low at the bottom, dimmer overall. Hold its hue constant and vary only chroma: grey at the far (right) edge, amber at the torn lip nearest the calf.\n\nCALF: move it out, just left of the sac, centred on the vertical axis below the spiral. Pose half risen, as calves rise: hindquarters raised, hind legs straight, front knees still folded on the ground, head lifted, mouth slightly open. Coat in clearly brighter, lighter warm browns than now (photopic, the brightest form on the canvas), cream muzzle, cream hooves. On its forehead a small but clearly legible hair whorl in slightly darker brown, spiralling in the same rotational direction as the red spiral. Along its back a thin amber rim light matching the sac lip's hue and chroma, never brighter than that lip.\n\nBLEAT: from the calf's mouth, 5-7 concentric arcs rise straight up, widening and thinning as they climb; colour desaturated blue-green (~507 nm, e.g. #3f6f66 at low opacity), barely above black, thin strokes, so they read only in peripheral vision. The last ring dies just inside the outer red loop and must never reach the inner coil or the ash dot.\n\nJACK: remove the calf jack, or fade it to near-invisible neutral grey."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "袋の中の子牛と子牛用ジャッキを取り除き、縦軸上に半分立ち上がった子牛（後脚はまっすぐ、前膝は地面に、頭を上げ口を開ける）を描いた。明るく温かい茶色にクリーム色の鼻先と蹄、赤い渦と同じ時計回りの濃い茶色の額のつむじ、袋の縁と同じ色の琥珀色の縁取りの光を背に添えた。袋は右下に平たくしぼんだ皺のある皮となり、遠い端の灰色から裂けた縁の琥珀色へと彩度だけが変わる。口から#3f6f66のかすかな輪が六つ立ち上り、渦の外側ループの下端のすぐ内側で消える。吊るされたへその緒の螺旋は全長にわたって灰がかったピンク／灰色へ褪せさせた。",
+      "en": "Replaced the calf-in-the-sac and the calf jack with a half-risen calf drawn on the vertical axis (hind legs straight, front knees on the ground, head lifted, mouth open) in light warm browns with cream muzzle and hooves, a darker clockwise forehead whorl and an amber rim light along the back in the sac lip's colour. The sac is now a flat crumpled skin at the bottom right whose chroma runs from grey at the far edge to amber at the torn lip; six faint #3f6f66 rings rise from the mouth and stop just inside the spiral's lower outer loop; the hanging cord's helix is desaturated to grey-pink/grey along its whole length."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い地に、淡い鉤とかすかな時計回りの糸に囲まれた暗い卵があり、その中に赤い二重の渦と中心の小さな灰色の点がある。青い糸が上を弧を描いて縫い閉じた四角い切り欠きへ入り、右側の縦軸には灰色に褪せた切れたへその緒がまっすぐ垂れている。渦の下、同じ縦軸上で、明るい茶色の子牛が半分立ち上がっている。腰はまっすぐな後脚で高く、前膝はまだ地面につき、クリーム色の鼻先の頭を上げて口を開け、額には小さな濃いつむじがある。口からほとんど見えない青緑の弧が列をなして立ち上り、渦のいちばん下のループのすぐ内側で消える。その右、画面の下端には空になった袋が平たく皺のよった皮として横たわり、子牛に近い縁は琥珀色、遠い端は灰色である。",
+    "en": "On a black ground, a dark egg ringed by pale hooks and faint clockwise threads holds a red double spiral with a tiny grey ash dot at its centre; a blue thread arcs over the top into a stitched square notch, and a faded grey broken cord hangs straight down the right-hand vertical. Below the spiral, on that same vertical, a light-brown calf is half risen, rump high on straight hind legs, front knees still on the ground, its cream-muzzled head lifted and mouth open, a small dark whorl on its forehead. From its mouth a column of barely visible blue-green arcs rises and fades just inside the spiral's lowest loop. To its right, low along the bottom edge, lies the emptied sac as a flat crumpled skin, amber at the lip nearest the calf and grey at the far end."
+  },
+  "minutes": {
+    "ja": "会計士A（IAS41家畜）、色彩学者B（薄明視）、翻訳家C（擬音語）。Aは胎内の子牛は未計上とし、認識とジャッキ償却を提案。Bは子牛を錐体の光へ。Cは子牛を渦の未訳の訳文と見て、同じ向きのつむじと鳴き声を求めた。対立は明るい子牛とかすかな波紋。Bは視線を二分し、輪を桿体向けの青緑に。Cは輪を中心手前で止め、灰の点を訳さず残すと主張。Aはそれを注記された残余として受け入れ、全会一致。残す：卵、鉤、青い切り欠き、赤い渦、灰の点、縦軸、灰色の損失としてのへその緒。変更：子牛は外で半ば立ち、額につむじ。袋は平たく縁は琥珀色。輪が立ち上り、ジャッキは消去。結果：全員、子牛が明るすぎる絵本風の茶色になり、輪も灰色になったと評した。題「闇より明るく生まれて、最初のひと声は訳されぬまま」。",
+    "en": "Members: Accountant A (IAS 41 livestock), Color Scientist B (mesopic vision), Translator C (Japanese onomatopoeia). A: an unborn calf is off the books; recognise it, write off the jack. B: lift the calf into cone light. C: the calf is the untranslated spiral; give it a matching whorl and a bleat. Conflict: B's bright calf vs C's faint ripple; B split the eye, rings in rod blue-green, seen sideways. C made them stop short: the ash dot stays untranslated. A accepted the remainder as a disclosed note. Unanimous. Kept: egg, hooks, blue notch, red spiral, ash dot, axis; cord kept as grey loss. Changed: calf out, half risen, forehead whorl; sac flat, amber at lip; rings rise; jack gone. Result: all said the calf overshot, a bright picture-book tan; rings came out grey. Title: \"Born Brighter Than the Dark, the First Bleat Left Untranslated\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

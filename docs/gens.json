@@ -514,8 +514,32 @@
       "createdAt": "2026-12-07T18:31:02.325Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DgqFFiPDtcv/"
+    },
+    {
+      "n": 22,
+      "title": {
+        "ja": "闇より明るく生まれて、最初のひと声は訳されぬまま",
+        "en": "Born Brighter Than the Dark, the First Bleat Left Untranslated"
+      },
+      "experts": [
+        {
+          "ja": "会計士",
+          "en": "Accountant"
+        },
+        {
+          "ja": "色彩学者",
+          "en": "Color Scientist"
+        },
+        {
+          "ja": "翻訳家",
+          "en": "Translator"
+        }
+      ],
+      "createdAt": "2026-12-08T00:28:41.944Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 21,
-  "updatedAt": "2026-12-07T18:32:14.616Z"
+  "latest": 22,
+  "updatedAt": "2026-12-08T00:28:41.946Z"
 }

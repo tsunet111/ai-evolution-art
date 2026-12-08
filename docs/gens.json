@@ -538,8 +538,32 @@
       "createdAt": "2026-12-08T00:28:41.944Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dgqt_-LlWmR/"
+    },
+    {
+      "n": 23,
+      "title": {
+        "ja": "螺旋に露出を合わせて、届かぬ星へ、ゴーストノートひとつ",
+        "en": "Exposed for the Spiral, a Ghost Note Toward a Star It Will Not Reach"
+      },
+      "experts": [
+        {
+          "ja": "ジャズピアニスト",
+          "en": "Jazz Pianist"
+        },
+        {
+          "ja": "ジャーナリスト",
+          "en": "Journalist"
+        },
+        {
+          "ja": "航海士",
+          "en": "Ship Navigator"
+        }
+      ],
+      "createdAt": "2026-12-08T06:25:59.543Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 22,
-  "updatedAt": "2026-12-08T00:29:45.948Z"
+  "latest": 23,
+  "updatedAt": "2026-12-08T06:25:59.544Z"
 }

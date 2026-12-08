@@ -1,0 +1,405 @@
+{
+  "generation": 23,
+  "createdAt": "2026-12-08T06:25:59.543Z",
+  "seed": 1608804549,
+  "imageHash": "b792ab0bef48e1b9f438076f1ca8f42a0f313c53fc5a33682a7791b7ea29be4d",
+  "title": {
+    "ja": "螺旋に露出を合わせて、届かぬ星へ、ゴーストノートひとつ",
+    "en": "Exposed for the Spiral, a Ghost Note Toward a Star It Will Not Reach"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "ジャズピアニスト",
+        "en": "Jazz Pianist"
+      },
+      "specialty": {
+        "ja": "ポストバップのバラード伴奏とヴォイシング",
+        "en": "Post-bop ballad comping and voicings"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "ジャーナリスト",
+        "en": "Journalist"
+      },
+      "specialty": {
+        "ja": "紛争地の報道写真とキャプション",
+        "en": "Conflict-zone photojournalism and captions"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "航海士",
+        "en": "Ship Navigator"
+      },
+      "specialty": {
+        "ja": "天測航法と推測航法",
+        "en": "Celestial navigation and dead reckoning"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそ、ジャズピアニストさん、ジャーナリストさん、航海士さん。前回の評議会は子牛を卵の外へ出し、半ば立ち上がって渦へ向かって鳴く姿にしましたが、全員が「明るすぎる、絵本のような薄茶色になった」と認めました。今日はこれを第23世代へどう進化させるかを決めます。まずは自己紹介と、この絵に何が見えるかを聞かせてください。",
+        "en": "Welcome, everyone: our Jazz Pianist, our Journalist, and our Ship Navigator. Last time, the council brought the calf out of the egg, half risen and bleating up toward the spiral, though all agreed it came out too bright, a picture-book tan. Today we decide how this grows into Generation 23. First, please introduce yourselves and tell us what you see."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "バラード専門のピアニストで、他人のメロディの下で和音を支える伴奏が本業です。見えるのは、螺旋は暗いサステインの美しいソロなのに、子牛がブラスのメジャートライアドみたいにフォルテで、場違いな音域から入ってきている。伴奏すべきところでメロディを弾いてしまっているんです。子牛を闇に沈めて、背中と鼻先だけに縁の光を残す、ルートを抜いたヴォイシングのように。それと鳴き声の弧は均等な輪じゃなく、間隔をずらしてスウィングさせたいですね。",
+        "en": "I'm a ballad pianist; I live in comping, the chords under someone else's line. What I see: the spiral is a beautiful solo, all dark sustain, and then the calf enters like a brass section hitting a major triad, fortissimo, wrong register. It's playing the melody when it should be comping. I'd drop it into the dark, voice it in shadow with only rim light along the back and muzzle, like a rootless voicing with the root left out. And those bleat arcs should swing, uneven spacing, not evenly metered rings."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "紛争地で写真を撮り、キャプションを書いています。私の第一原則は、被写体ではなく目撃者が物語だということ。今の子牛は、誰も認めないフラッシュで照らされた演出写真です。ピアニストに賛成で、フラッシュを消し、自然光だけ、つまり赤い螺旋の光が顔と濡れた背中に落ちる程度にしたい。でもひとつ足りない目撃者がいる、母親です。描かずに痕跡だけ、画面の端の影か蹄の跡で。生まれたばかりの子が独りきりでは、それはキャプションであって物語ではありません。",
+        "en": "I shoot and caption in conflict zones. My first rule: the subject is never the story, the witness is. Right now the calf is a staged press photo, lit by a flash nobody admits to. I agree with our pianist: kill the flash and keep only the available light, the glow of that red spiral on its face and wet back. But I'd add the missing witness: the mother. Not drawn, only her evidence, a shadow or hoofprints at the frame's edge. A newborn alone is a caption, not a story."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "天測と推測航法で船を導いています。私にはこれが海図に見えます。渦は大渦、フックは暗礁の列、子牛は位置の定まらない船です。鼻先は上を向いているのに、測る星がない。赤い渦の光だけに落とすのは賛成ですし、母親の蹄の跡は航跡、つまり針路になります。その跡は画面の外へ続かせて、渦の縁の上に子牛が測れるかすかな星をひとつ置きたい。大渦に向かって鳴くのは航海じゃなく、溺れることですから。",
+        "en": "I navigate by stars and dead reckoning. I read this as a chart: the spiral is a whirlpool, the hooks a reef line, the calf a vessel with no fix. Its muzzle points up, but at nothing; there's no star to take a sight on. I agree with dimming it to red spiral-light, and the mother's hoofprints are a track line, a heading. I'd make them lead off the frame, and give the calf one faint star above the spiral's rim to fix on. Bleating into a whirlpool is drowning, not navigating."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも、子牛を渦の光だけに沈めることでは一致しているようですね。そこは共通の土台にしましょう。ただ航海士さんは、子牛が位置を定めるための星を一つ加えたいとおっしゃる。ピアニストさん、子牛はメロディを弾くべきではないと言いましたね。新しい星は渦の旋律を奪う二人目のソリストですか、それとも曲がずっと解決を待っていた音ですか？",
+        "en": "All three of you want the calf dimmed to spiral-light, so let's take that as common ground. But our navigator wants to add a star for the calf to fix on. Pianist, you said the calf shouldn't play the melody. Is a new star a second soloist stealing the spiral's line, or the note the whole tune has been waiting to resolve to?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "バラードでは、早すぎるトニックへの解決は曲を殺します。明るい星はまさにそれ、2小節目で終止和音を弾くようなものです。でも航海士の星はソリストではなく、基準音なんですよね。だから解決させないまま置きたい。灰の点より小さい冷たい一点を、鼻先が向く方向から少しだけずらして、宙吊りのsus4のように。子牛はそこに手を伸ばして、紙一重で届かない。そしてジャーナリストの蹄の跡はウォーキングベースにする。一定の歩みで、画面の外へ出ていき、全体の下でリズムを刻むんです。",
+        "en": "In a ballad, resolving to the tonic too early kills the tune. A bright star would be exactly that: the final chord played in bar two. But a navigator's star is a reference pitch, not a soloist. So give it to us unresolved: one cold pinpoint, smaller than the ash dot, placed just off where the muzzle points, a suspended fourth hanging there. The calf reaches for it and misses by a hair. And the journalist's hoofprints become the walking bass: steady, leaving the frame, keeping time under everything."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ジャーナリストさん、二つ確認させてください。鼻先のすぐ脇に置く星は、正直な証拠ですか、それともあなたが警告した「演出」そのものですか？ そして母親の蹄の跡。航海士さんは画面の外へ続かせたいと言います。母親は去ったのか、それともまだ外にいるのか。私たちはどんなキャプションを書くことになるのでしょう？",
+        "en": "Journalist, two things land on your desk. A star placed just off the muzzle: honest evidence, or exactly the kind of staging you warned against? And your mother's hoofprints: our navigator wants them leading off the frame. Did she walk away, or is she still out there? Which caption are we writing?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "鼻先に合わせて置いた星なら演出で、私は却下します。でもピアニストの案なら通せます。星は本来あるべき場所にあって、子牛がそれを少しだけ外す。現実はレンズのために並んでくれませんから。母親については、私たちには分からない。良いキャプションは見た以上のことを書きません。だから蹄の跡は画面の外へ続くけれど、最後のひとつはまだ濡れていて、じわっと黒く染みていく途中にする。数分前に去ったのか、すぐ枠の外にいるのか。決めるのは見る人です。",
+        "en": "A star placed for the muzzle is staging; I'd reject that frame. But the pianist's version passes my desk if the star stays where a star would be anyway, and the calf simply misses it. Reality doesn't line up for the lens. On the mother: we don't know, and a good caption never claims more than it saw. So the prints lead off the frame, but the last one is half-filled with fresh wet, still darkening. She left minutes ago, or she's just beyond the edge. The viewer has to decide."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "航海士さん、星の位置はあなたに委ねます。ただしジャーナリストさんの条件付きで。子牛がたまたま向いている所ではなく、星が本当にあるべき所に。では位置を決めてください。この海図のどこに星を置き、蹄の跡はどの端から出ていくのか。そして星を捉え損ねる子牛は、それでも航海していると言えますか、それともまだ溺れているのでしょうか？",
+        "en": "Navigator, the star is now yours to place, but on the journalist's terms: where a star would truly be, not where the calf happens to point. So give us a fix. Where exactly on this chart does it sit, and which edge do the hoofprints cross? And does a calf that misses its star still count as navigating, or is it still drowning?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "北極星は誰のためにも動きません。だから子午線の上、つまり右側の縦軸、切れた臍帯がぶら下がっている真上、フックの外側で上の縁近くに置きます。子牛の鼻先は左上の渦を向いているので、本物の角度ぶん外れる。それでいいんです。航海士は星に当てるんじゃなくて、星と水平線の間の角度を測る。その角度が位置になる。外れても基準があれば、それは航海です。蹄の跡は下の縁を右へ、羊膜の横を通って、右の縁から出ていきます。",
+        "en": "A pole star doesn't move for anyone, so it sits on the meridian: the right-hand vertical, directly above where the broken cord hangs, near the top edge outside the hooks. The calf's muzzle points up-left at the spiral, so it misses by a real angle. Good. Navigators never hit the star; we measure the gap between it and the horizon, and that angle is the fix. A calf with a reference it misses is navigating. The hoofprints run right along the bottom, past the sac, and cross the right edge."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ピアニストさん、お二人の間にずれがあります。あなたは星を鼻先のすぐ脇に置き、紙一重で外すことを望みました。航海士さんは右の垂直線のはるか上に置き、大きな角度で外すと言う。その距離でもあなたの「サスフォー」は成り立ちますか？ ついでに鳴き声の弧も決めてください。具体的に、どうスウィングさせますか？",
+        "en": "Pianist, there's a gap between you two. You wanted the star just off the muzzle, missed by a hair; the navigator puts it far up the right-hand vertical, missed by a wide angle. Can your suspended fourth live at that distance? And settle your bleat arcs while you're here: how should they swing, concretely?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "「紙一重」は譲ります。サスペンションは解決音のすぐ隣にある必要はない。ワイドなヴォイシングなら、sus音が2オクターブ上にあるほうが緊張は強くなるんです。だから航海士の星、右の縦線の高いところでいい。彼が測るその角度が、私の解決しない音程です。それから鳴き声。今はクリックに合わせた四分音符そのもの。三連のノリにしたい。弧を二つ寄せて、長い間を空けて、また二つ、そのたびに少しずつ薄く。最後の弧はレイドバックして、遅れて、ほとんど弾かれないくらいに。",
+        "en": "I'll concede the hair. A suspension doesn't need to sit next to its resolution; in a wide voicing the sus note can be two octaves up and the tension is actually stronger. So the navigator's star, high on the right vertical, works, and the gap he measures is my unresolved interval. Now the bleat: right now it's quarter notes on a click track. Make it triplet feel: a pair of arcs close together, then a long gap, then a pair again, slightly fainter each time, the last arc laid back, late, almost not played."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づきました。星は右の垂直線の高い位置に、蹄の跡は右端へ抜け、最後の一つはまだ濡れている。鳴き声の弧はスウィングする二つ組。残るリスクは一つです。前回の子牛は明るすぎて絵本の薄茶色になりました。ジャーナリストさん、露出のルールをください。子牛はどこまで暗く、渦の赤い光は正確にどこに当たるのですか？",
+        "en": "We're close: star high on the right vertical, hoofprints running off the right edge with the last one still wet, bleat arcs in swung pairs. One risk remains. Last council's calf overshot into picture-book tan. Journalist, give us your exposure rule: how dark is the calf, and where exactly does the red spiral-light touch it?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "夜の撮影での私のルールは、唯一の光源に露出を合わせ、他はなりゆきに任せること。だから子牛の体はほぼ地面の黒まで落とす。後ろの鉤を遮っているから、そこにいると分かる程度のシルエットです。螺旋は左上にあるので、赤い光が当たるのはそちらを向いた面だけ。鼻先から額の上に細い縁、持ち上げた首の前の線、高く上がった尻の稜線。目には赤い光がひとつだけ映る。茶色はどこにも残さない。毛の色が読めたら、それは露出オーバーです。",
+        "en": "My rule at night: expose for the only light source, let everything else fall where it falls. So the calf's body drops nearly to the ground's black, a silhouette you find only because it blocks the hooks behind it. The spiral sits above and to the left, so its red lands only on surfaces facing it: a thin rim along the top of the muzzle and forehead, the leading edge of the raised neck, the crest of the high rump. The eye catches one red glint. No tan anywhere. If you can read its coat colour, we've overexposed."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を閉じ、決定案を出します。残すもの：卵、鉤、青い切り欠き、灰の点を持つ赤い渦、灰色の臍帯、羊膜、そして鼻先を渦へ向けて上げた子牛の姿勢。変えるもの：子牛をほぼ黒まで沈め、上向きの縁にだけ渦の赤い光を当てる。鳴き声の弧をスウィングする二つ組にし、徐々に薄くする。右の垂直線の高い位置に小さく冷たい星を一つ置き、子牛は大きな角度でそれを外す。そして母親の蹄の跡を、下端に沿って羊膜の脇を通り右端の外へ続かせ、最後の一つはまだ濡れている。お一人ずつ、承認か修正をお願いします。",
+        "en": "Let me close the discussion with a draft. Keep: the egg, hooks, blue notch, red spiral with its ash dot, the grey cord, the sac, and the calf's pose with its muzzle raised toward the spiral. Change: drop the calf to near-black, lit only by red spiral-light on its upward-facing edges; respace the bleat arcs in swung, fading pairs; add one tiny cold star high on the right vertical, missed by a wide angle; and add the mother's hoofprints along the bottom, past the sac, off the right edge, the last one still wet. Please accept or amend, each of you."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "修正を一小節だけ。星は螺旋の中心にある灰の点より明るくしないこと。点より目立てば星が新しいメロディになって、螺旋が伴奏に回ってしまう。茶色い子牛がやった失敗と同じです。冷たく、小さく、二度目に聴いて気づくくらいのピアニッシモの高音で。それと最後の一組の、最後の弧はほとんど存在しないゴーストノートに。それなら賛成です。子牛がやっと伴奏に回れる。",
+        "en": "Amend, one bar only. The star must be no brighter than the ash dot at the spiral's centre. If it outshines the dot, it becomes the new melody and the spiral turns into accompaniment, which is the same mistake the tan calf made. Cold, tiny, a pianissimo upper note you notice on the second listen. And the last arc of the final pair should barely exist, a ghost note. With that, I'm in: the calf finally comps."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "承認します。ただ記録のために一点訂正を。星をピアニストの言う上限に抑えることにも賛成です。蹄の跡は飾りではなく母親のものでなければならない。大人の大きさで、子牛の足よりも深く、走りではなく歩きの間隔で。誰も逃げてはいない。光は同じ赤い減衰光だけで、端に着く前に消えかけ、最後の濡れた跡だけがかすかに光る。良いキャプションのように、二度目に気づく証拠です。それで掲載しましょう。",
+        "en": "I accept, with one correction for the record, and I back the pianist's limit on the star. The hoofprints must be the mother's, not decoration: adult-sized, deeper than the calf's own feet would make, and spaced as a walk, not a run. Nobody fled. They should be lit by nothing but that same red falloff, so they fade before they reach the edge and only the wet last print catches a glint. Evidence you notice second, like a good caption. With that, publish."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。お二人の修正も受け入れます。暗い星のほうがむしろ本当らしい。薄明に測るのはかすかな星で、照明弾じゃありませんから。変更ではなく職人さんの航海日誌への一行として、星は臍帯と同じ縦線上、フックの輪の外側にぴったり置いてください。そうすれば縦軸が子午線になって、鼻先との大きな角度が正直なものになる。航跡は右へ、星は北に留まり、子牛は初めて位置を得る。もう溺れてはいません。下手でも航海している。どんな初航海もそうです。",
+        "en": "I accept, and I take both amendments. A dimmer star is truer anyway: you shoot a faint star at twilight, not a flare. One thing for the craftsman's log, not a change: put the star exactly on the cord's vertical, above the hook ring, so the axis becomes a meridian and the wide angle to the muzzle is honest. Track line runs right, star holds north, calf has its first fix. Not drowning anymore. Navigating, badly, like every first passage."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致です。三つの修正もすべて取り入れました。子牛は闇に沈み、渦の赤い光だけに照らされる。鳴き声は薄れていく二つ組でスウィングし、最後はゴーストノートで終わる。灰の点より明るくない星が臍帯の子午線上で北を示し、子牛は正直な角度でそれを外す。母親の歩く蹄の跡は右端の外へ続き、最後の一つはまだ濡れている。皆さん、ありがとうございました。ここからは職人に託します。",
+        "en": "The council is unanimous, with all three amendments taken in. The calf sinks into the dark and is lit only by the spiral's red. Its bleat swings in fading pairs, ending on a ghost note. A star no brighter than the ash dot holds north on the cord's meridian, and the calf misses it by an honest angle. The mother's walking prints lead off the right edge, the last one still wet. Thank you all. The craftsman takes it from here."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い地に、淡い鉤とかすかな糸でできた暗い卵が、中心に灰色の点を持つ赤い二重渦を囲む。青い糸が縫われた四角い切り欠きへ弧を描き、右には褪せた灰色の切れた臍帯が垂れている。その下で、尻を高く上げ鼻先を渦へ向けて半ば立ち上がった子牛は、今ではほとんど見えない黒い影絵になっている。鼻先、額、首、背にだけ細い赤い縁光があり、目に赤い光が一点ある。口からは青緑のかすかな弧が不揃いな二つ組で昇る。はるか上、臍帯の線上には、気づかれないほど小さな冷たい星がある。下端では大きな偶蹄の足跡が一列に右へ歩き、しわの寄った琥珀と灰色の羊膜の脇を通って画面の外へ出ていく。足跡は進むほど薄れ、最後の跡だけが濡れて一点の光を宿す。",
+        "en": "Done. On a black ground, a dark egg of pale hooks and faint threads surrounds a red double spiral with a grey ash dot at its core; a blue thread arcs to a stitched square notch and a faded grey broken cord hangs on the right. Below, a half-risen calf, rump high and muzzle raised toward the spiral, is now an almost invisible black silhouette edged by a thin red rim along its muzzle, brow, neck and back, with one red glint in its eye, and faint blue-green arcs rise from its mouth in uneven pairs. High above, on the cord's line, a tiny cold star sits unnoticed, and along the bottom a row of large cloven hoofprints walks right past the crumpled amber-grey sac and out of the frame, fading as it goes, the last print wet with a single glint."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "やっと子牛が伴奏に回りました。螺旋の旋律の下で、聴こえるより感じる左手のヴォイシングみたいにいる。星も静かで、二度目に聴いてやっと見つけた、まさに狙いどおりです。正直に言えば、スウィングさせた鳴き声は休符の中にほとんど消えてしまったし、蹄の跡はウォーキングベースというより赤い輪の列に見える。でも曲はどこにも解決しないまま。それこそがバラードです。",
+        "en": "Finally the calf comps: it sits under the spiral's line like a left-hand voicing you feel more than hear, and the star is so quiet I found it on the second listen, exactly right. Honestly, the swung bleat almost vanished into the rests, and the hoofprints read more like a row of red rings than a walking bass, but the tune now resolves nowhere, and that is the ballad."
+      },
+      "titleProposal": {
+        "ja": "届かぬ星へ、ゴーストノートひとつ",
+        "en": "A Ghost Note Toward a Star It Will Not Reach"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "露出はようやく正直になりました。フラッシュは消え、子牛はシルエットになって、螺旋の光が届くところだけが赤い。この一枚なら入稿します。ただピアニストの言う通り、蹄の跡は証拠として弱い。母親の歩みではなく、下の端で切れた赤い輪に見える。だから写真が言えないことを、まだキャプションが背負っています。",
+        "en": "The exposure is finally honest: the flash is gone, the calf is a silhouette with red only where the spiral could reach it, and I'd file this frame. But I agree with the pianist that the prints fail as evidence. They read as red rings cropped by the bottom edge, not a mother's walk, so the caption still has to carry the claim the picture can't."
+      },
+      "titleProposal": {
+        "ja": "螺旋に露出を合わせて、母の足跡はまだ裏づけなく",
+        "en": "Exposed for the Spiral, Her Tracks Still Unconfirmed"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "海図としてやっと成り立ちました。星はあるべき子午線上にあって、本物の薄明の天測みたいに探さないと見つからないほどかすか。子牛は航海灯だけが見える暗い船体です。蹄の跡が航跡になっていないのは同感で、輪にしか見えない。それは次の当直で直す推測航法の誤差としておきましょう。",
+        "en": "As a chart it finally holds: the star sits on the meridian where it should, so faint I had to sweep for it like a real twilight sight, and the calf is a dark hull with only its running lights showing. I agree the prints fail as a track line, they read as rings, so call that a dead-reckoning error to correct next watch."
+      },
+      "titleProposal": {
+        "ja": "渦の下の暗い船体、最初の天測は正直な角度で外れて",
+        "en": "A Dark Hull Under the Spiral, Its First Fix Missed by an Honest Angle"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "うまくいった点では三人とも一致しました。子牛はようやく渦の光だけで露出され、星はそれが捉え損ねる静かな基準点になった。そこでジャーナリストさんの前半とピアニストさんの言葉をつなぎます。第23世代の題名は「螺旋に露出を合わせて、届かぬ星へ、ゴーストノートひとつ」です。航海士さんの「正直な角度」は、その届かない星の中に生きています。評議会の皆さん、ありがとうございました。",
+        "en": "All three of you agreed on what worked: the calf is finally exposed only for the spiral, and the star is a quiet reference it misses. So I join the journalist's opening with the pianist's line. Our title for Generation 23 is \"Exposed for the Spiral, a Ghost Note Toward a Star It Will Not Reach.\" The navigator's honest angle lives in that missed star. Thank you, council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "子牛はメロディを弾くのをやめる。ほぼ黒に沈み、赤い渦の光だけで縁取られ、スウィングして薄れる鳴き声を、捉え損ねるかすかな北極星へ向ける。見えない母親の歩く蹄の跡は画面の外へ続く。",
+      "en": "The calf stops playing the melody: sunk to near-black and rim-lit only by the red spiral, it bleats in swung, fading pairs toward a faint pole star it misses, while the unseen mother's walking prints lead off the frame."
+    },
+    "keep": {
+      "ja": "淡い鉤と時計回りの糸を持つ暗い卵、青い糸と縫い目の四角い切り欠き、灰の点を持つ赤い二重渦、右の垂直線の褪せた灰色の切れた臍帯、下端の平らな空の羊膜、鼻先を左上の渦へ上げた半ば立ち上がる子牛の姿勢と額のつむじ。",
+      "en": "Dark egg with pale hooks and clockwise threads; blue thread and stitched square notch; red double spiral with grey ash dot; faded grey broken cord on the right vertical; flat emptied sac along the bottom; calf's half-risen pose with muzzle raised up-left toward the spiral, forehead whorl."
+    },
+    "change": {
+      "ja": "子牛はほぼ黒い影絵に。渦に面した縁だけに細い赤い縁光、目に赤い光が一点。薄茶色はなし。鳴き声の弧はスウィングする二つ組に並べ直し、薄れていき、最後の弧はゴーストノート。灰の点より明るくない冷たい点の星を一つ、臍帯の垂直線上、鉤の輪の上に置く。母親の大人の蹄の跡を歩幅で、下端に沿って羊膜の脇を右へ、右端の外まで。赤い光の減衰とともに薄れ、最後の濡れた跡だけが光を一点拾う。",
+      "en": "Calf darkened to a near-black silhouette with thin red rim light only on spiral-facing edges and a red eye glint; no tan. Bleat arcs re-spaced as swung pairs, fading, last arc a ghost note. One cold pinpoint star, no brighter than the ash dot, exactly on the cord's vertical above the hook ring. The mother's adult hoofprints, spaced as a walk, run right along the bottom past the sac and off the right edge, fading in the red falloff; only the last, wet print catches a glint."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 22; do not redraw it. PRESERVE exactly: black ground, dark egg with pale hooks and faint clockwise threads, blue thread arcing into the stitched square notch, red double spiral with its tiny grey ash dot, faded grey broken cord on the right-hand vertical, flat crumpled sac along the bottom right, and the calf's pose and outline (half risen, rump high, front knees down, muzzle raised up-left toward the spiral, forehead whorl).\n\nCALF: expose only for the red spiral. Fill the body near-black (barely above the ground, e.g. #0b0807), readable mainly because it occludes the hooks behind it. No tan or cream anywhere, including muzzle and hooves. Add a thin red rim light (spiral red, low opacity, 1-3px, soft) only on surfaces facing up-left: top of muzzle and forehead, leading edge of the raised neck, crest of the high rump. One small red glint in the eye. Whorl may survive as a faint dark-red trace.\n\nBLEAT ARCS: replace the evenly spaced column with swung rhythm: two arcs close together, a long gap, two more arcs fainter; the very last arc late (extra gap) and nearly invisible, a ghost note. Keep the column rising from the mouth and fading below the spiral's lowest loop.\n\nSTAR: one cold blue-white pinpoint, smaller than and no brighter than the ash dot, exactly on the cord's vertical x, above the outer hook ring, near the top edge. Noticed on second look only. Do not aim it at the muzzle.\n\nHOOFPRINTS: the unseen mother's track. Adult-sized cloven prints (larger than the calf's hooves), evenly spaced as a walk, running right along the bottom past the sac and off the right edge. Lit only by red falloff, so they fade toward the edge; the last print, at the edge, is half-filled with dark wet, with a single tiny glint. Nothing else new."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "子牛の形をマスクとして描き、ほぼ黒（#0b0807）で塗りつぶした。体の上部で外側が渦に面した縁にだけ細い赤い縁光を計算して加え、目に赤い光を一点置き、つむじはかすかな暗い赤の跡として残した。鳴き声の弧は、スウィングする二つ組と遅れて来るゴーストノートに並べ直した。臍帯の垂直線上、上端近くに、灰の点より明るくない冷たい点の星を加えた。下端には大人の偶蹄の足跡を歩幅で並べ、赤い光の減衰とともに薄れて右端の外へ続くようにした。最後の跡は半分が暗い水で満ち、小さな光を一点だけ拾う。",
+      "en": "The calf's shapes are now laid down as a mask and filled near-black (#0b0807), with a thin red rim computed only on edges whose outside faces the spiral on the upper body, one red eye glint and the whorl kept as a faint dark-red trace; the bleat arcs were re-timed into swung pairs ending in a late ghost note. Added a cold pinpoint star on the cord's vertical near the top, no brighter than the ash, and a walking track of adult cloven prints along the bottom that fades in the red falloff and runs off the right edge, its last print half-filled with dark water and one tiny glint."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い地に、淡い鉤とかすかな糸でできた暗い卵が、中心に灰色の点を持つ赤い二重渦を囲む。青い糸が縫われた四角い切り欠きへ弧を描き、右には褪せた灰色の切れた臍帯が垂れている。その下で、尻を高く上げ鼻先を渦へ向けて半ば立ち上がった子牛は、今ではほとんど見えない黒い影絵になっている。鼻先、額、首、背にだけ細い赤い縁光があり、目に赤い光が一点ある。口からは青緑のかすかな弧が不揃いな二つ組で昇る。はるか上、臍帯の線上には、気づかれないほど小さな冷たい星がある。下端では大きな偶蹄の足跡が一列に右へ歩き、しわの寄った琥珀と灰色の羊膜の脇を通って画面の外へ出ていく。足跡は進むほど薄れ、最後の跡だけが濡れて一点の光を宿す。",
+    "en": "On a black ground, a dark egg of pale hooks and faint threads surrounds a red double spiral with a grey ash dot at its core; a blue thread arcs to a stitched square notch and a faded grey broken cord hangs on the right. Below, a half-risen calf, rump high and muzzle raised toward the spiral, is now an almost invisible black silhouette edged by a thin red rim along its muzzle, brow, neck and back, with one red glint in its eye, and faint blue-green arcs rise from its mouth in uneven pairs. High above, on the cord's line, a tiny cold star sits unnoticed, and along the bottom a row of large cloven hoofprints walks right past the crumpled amber-grey sac and out of the frame, fading as it goes, the last print wet with a single glint."
+  },
+  "minutes": {
+    "ja": "委員：ジャズピアニストA（バラードの伴奏）、ジャーナリストB（紛争地の写真）、航海士C（天測航法）。三人とも薄茶の子牛をフラッシュを浴びたソリストと見なし、渦の光へ沈めることで一致。Bは見えない母親の証拠として蹄の跡を、Cは位置を定める星を提案。対立：Aは星を鼻先のすぐ脇に望んだが、Bは演出だと退け、Cは臍帯の子午線上に置き大きな角度で外すとした。Aは「離れたサスフォー」として受け入れた。修正：星は灰の点より暗く、蹄跡は大人の歩幅。全会一致。残す：卵、鉤、切り欠き、渦、灰の点、臍帯、羊膜、子牛の姿勢。変更：子牛はほぼ黒で赤い縁光、鳴き声の弧はスウィングして薄れる二つ組、臍帯の線上にかすかな星、右端へ抜ける蹄跡と濡れた最後の一つ。結果：露出と星は好評、蹄跡は全員が「赤い輪」にしか見えず足跡として失敗と評した。題名「螺旋に露出を合わせて、届かぬ星へ、ゴーストノートひとつ」。",
+    "en": "Members: Jazz Pianist A (ballad comping), Journalist B (conflict photography), Ship Navigator C (celestial navigation). All three called the tan calf a flash-lit soloist and agreed to sink it. B added the unseen mother as evidence: hoofprints. C wanted a star to fix on. Conflict: A first wanted it a hair off the muzzle; B called that staging; C put it on the cord's meridian, missed by a wide angle. A accepted: a wide sus note. Amendments: star no brighter than the ash dot; prints adult, walking. Unanimous. Kept: egg, hooks, notch, spiral, ash dot, cord, sac, calf pose. Changed: calf near-black with red rim light; bleat arcs in swung fading pairs; faint star on the cord's line; prints off the right edge, last one wet. Result: exposure and star praised; all said the prints read as red rings, not a track. Title: \"Exposed for the Spiral, a Ghost Note Toward a Star It Will Not Reach\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

@@ -1,0 +1,396 @@
+{
+  "generation": 24,
+  "createdAt": "2026-12-08T12:27:58.029Z",
+  "seed": 1733979962,
+  "imageHash": "c36a9c618d9b1132ba7294acc8ad2e9777f63e23492317fae947106286eb1a34",
+  "title": {
+    "ja": "徐冷スケジュール：寝床はまだ温かく、足跡はもう冷たい",
+    "en": "Annealing Schedule: Her Bed Still Warm, Her Steps Already Cold"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "ガラス工芸家",
+        "en": "Glass Artist"
+      },
+      "specialty": {
+        "ja": "バーナーワークと徐冷",
+        "en": "Lampworked borosilicate and annealing"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "広告クリエイティブディレクター",
+        "en": "Advertising Creative Director"
+      },
+      "specialty": {
+        "ja": "印刷広告とビジュアル階層",
+        "en": "Print campaigns and visual hierarchy"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "葬儀ディレクター",
+        "en": "Funeral Director"
+      },
+      "specialty": {
+        "ja": "ご遺族の対面と弔いの儀礼",
+        "en": "Family viewings and bereavement rituals"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。ガラス工芸家の方、広告クリエイティブディレクターの方、そして葬儀ディレクターの方です。前回の評議会では、子牛を赤い縁取りの黒に沈め、紐の線上に届かない淡い星を置き、成牛の蹄跡を画面の外へ歩かせました。ただ、その蹄跡は赤い輪にしか見えなかったそうです。今日は、これを第24世代へどう進化させるかを決めます。まずは自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Glass Artist, our Advertising Creative Director, and our Funeral Director. Last time, the council sank the calf into near-black with a red rim, set a faint unreachable star on the cord's line, and walked adult hoofprints out of frame, though those prints read as red rings. Today we decide how this becomes Generation 24. Please introduce yourselves."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "バーナーワーク、ホウケイ酸ガラスで、徐冷にこだわっている者です。これは冷えていく炉に見えますね。赤い螺旋はまだ光るケインですが、仔牛は急に冷えすぎて、内側に光のない平たい切り絵になっている。あれでは割れます。蹄の跡が赤い輪に見えるのは奥行きがないからです。本物の跡は押し込まれた窪み、型なんですよ。一つ一つを暗い凹みにして、下の縁だけ照らし、そこに少し赤が溜まるようにして、遠ざかるほど小さくする。仔牛の体の中にもかすかな残り火を入れたいですね。",
+        "en": "Lampworker, borosilicate, obsessed with annealing. I read this as a furnace cooling. The red spiral is a cane still glowing, but the calf has gone cold too fast: a flat dark cutout, no inner light, it would crack. And those hoofprints are just red rings because they have no depth. A real print is a pressed cavity, like a mould. I'd make each print a dark recess with a lit lower lip where a little red pools, shrinking as it leaves, and give the calf a faint ember inside its body."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "印刷広告のアートディレクターです。視線誘導と「3秒で伝わるか」が仕事です。今は視線が螺旋から赤く縁取られた鼻先へ行って、そこで止まってしまう。足跡こそが物語、去っていった母親なのに、誰も見ない下端の余白に置かれて、レイアウトミスみたいに切れている。Aさんのくぼみにする案で読みは直ると思います。でも私はさらに、足跡を下端から持ち上げて斜めの誘導線にしたい。大きな足跡を4つか5つ、子牛の後ろから右へ歩かせて、目が彼女を追って画面の外へ出ていくようにするんです。",
+        "en": "Print campaign art director: I live by eye paths and the three-second read. Here the eye goes spiral, then the red-rimmed muzzle, and stops dead. The prints are the story, the mother who left, but they sit in the bottom-edge gutter where nobody looks, cropped like a layout error. A's cavities would fix the read, yes. But I'd also move the track up off the edge into a diagonal leading line: four or five big prints stepping from behind the calf toward the right, so the eye travels out of frame after her."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "葬儀ディレクターです。ご遺族との対面の場を整え、残された方々に寄り添うのが仕事です。私には、通夜にひとりで立ち尽くす遺された仔牛が見えます。かつて誰かがいた螺旋に向かって鳴いている。Bさん、私たちの世界では、出棺のあと参列者を急かして外へ送り出すことはしません。まず目を留まらせるべきです。足跡より先に、仔牛のそばの地面に窪みを押し付けたい。母親が横たわっていた形で、Aさんの言う残り火のように、まだかすかに温かい。足跡はそこから始まるべきです。彼女がどこから立ち上がったのか分かるように。",
+        "en": "Funeral director; I arrange viewings and sit with the families left behind. I see a bereaved calf standing alone at a wake, calling to a spiral where someone used to be. B, in my trade we never rush mourners out the door after the procession; the eye should linger first. Before any track, I'd press a hollow into the ground beside the calf, the shape where the mother lay, still faintly warm, like A's ember. The prints should begin there, so we know where she rose from."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、Cさんがあなたに真っ向から反論しました。まず留まり、それから去る、と。あなたの斜めの線は視線を画面の外へ送り、Cさんのくぼみは子牛の傍らに視線を留めます。導線は「横たわっていた場所」から始められますか？それとも、そのくぼみは3秒で伝わる構図を壊してしまいますか？",
+        "en": "B, C just pushed back on you directly: linger first, then leave. Your diagonal sends the eye out of frame; C's hollow holds it beside the calf. Can a leading line start at a resting place, or does that hollow kill your three-second read?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "Cさん、それは最高のレイアウト装置、アンカーですよ。強い広告は必ず視線をまず休ませて、それから解き放つ。だから賛成です。子牛の横のくぼみが最初のコマで、暗く押された楕円にAさんのかすかな余熱が残っている。そこから足跡が出ていく。最初は間隔が詰まっていて深く、右端へ斜めに上がっていくにつれて小さく浅くなる。留まって、それから去る。条件はひとつだけ、くぼみは子牛の赤い縁取りより控えめにすること。あれは間（ま）であって、見出しじゃないので。",
+        "en": "C, you've just given me the best layout device there is: an anchor. Every strong print ad starts the eye at a resting point and then releases it. So, yes: the hollow beside the calf is frame one, a dark pressed oval with A's faint ember warmth in it. Then the prints leave it, close and deep at first, getting smaller and shallower as they climb diagonally to the right edge. Linger, then leave. My only condition is that the hollow stays quieter than the calf's red rim. It's the pause, not the headline."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、あなたの「残り火」が二度借りられました。あなたは子牛の体内に、BさんとCさんはくぼみに置いています。熱を扱う専門家として、温もりは本当はどこにあるべきでしょう？両方か、片方か、それとも一方からもう一方へ冷めていくのか。そしてBさんの条件どおり、くぼみを赤い縁取りより控えめにできますか？",
+        "en": "A, your ember has now been borrowed twice: you put it inside the calf, B and C put it in the hollow. As someone who manages heat, where should the warmth actually live? Both, one, or is it cooling from one into the other? And can the hollow stay quieter than the rim, as B insists?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "熱は二か所に同時には居ません。移動するんです。徐冷炉でも、厚い部分の熱は触れているものへ逃げていく。だから窪みが熱源、母親の最後のぬくもりで、しかも冷めつつある。中心は鈍い濃いオレンジ、縁に向かって灰色に褪せて、仔牛の赤い縁取りより明るくはしない。ええ、Bさん、静かなままです。仔牛には窪みに接した脇腹にだけ、伝わったかすかな温みを。そして蹄の跡は一歩ごとに冷たくなる。最初はかろうじて温かく、最後は真っ黒に。",
+        "en": "Heat never lives in two places at once; it moves. In the annealer, warmth leaves the thick piece into whatever it touches. So the hollow is the source, the mother's last heat, and it should be cooling: a dull deep-orange core fading to grey at its rim, never as bright as the calf's red line. Yes, B, it stays quieter. The calf only gets a faint conducted glow on the flank touching the hollow. And the prints step out progressively colder: the first barely warm, the last fully black."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、計画はあなたのくぼみから育っています。橙から灰へ冷めていき、蹄跡は冷たくなって最後は真っ黒に。寄り添ってきたご遺族の経験から見て、その終わり方は悲しみに正直ですか、それとも決定的すぎますか？それに、体の形のくぼみは、彼女が起き上がった場所ではなく墓に見えてしまう恐れはありませんか？",
+        "en": "C, the plan now grows from your hollow: cooling from orange to grey, prints going colder until the last is fully black. From the families you sit with: is that ending true to grief, or too final? And does a body-shaped hollow risk reading as a grave rather than a place she rose from?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "お墓に見える危険は本当にあります。お墓は掘るもので、縁がまっすぐで角が鋭い。誰かが起き上がった跡は押されたもので、柔らかい腎臓形の楕円に、折った脚のくぼみ、そして彼女が体を押し上げた前の縁が擦れて崩れている。その擦れ跡が、彼女は自分の足で去ったのだとご遺族に伝えるんです。冷たさについては、Aさんの冷めていく流れは正直です。温もりは最初に消える。でも私の経験では、痕跡は熱より長く残ります。だから最後の足跡は真っ黒でいい。ただし足跡として読めるまま、地面に消してしまわないでください。",
+        "en": "The grave risk is real. A grave is dug: straight edges, sharp lip. A place someone rose from is pressed: a soft kidney-shaped oval, folded-leg dents, and a scuffed, torn front edge where she pushed herself up. That scuff tells families she left on her own feet. As for the cold, A's cooling is honest; warmth goes first. But in my experience the trace outlasts the heat. So the last print can be fully black, yet still readable as a print, never erased into the ground."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づいてきました。Bさん、視線の専門家として二つの残り課題を。Cさんの求めるように、真っ黒な最後の蹄跡を黒い地の上でどう読めるようにしますか？そして下端に並ぶ赤い輪の古い列と琥珀色の膜は、消しますか、残しますか？",
+        "en": "We seem close. B, two loose ends for your eye: how does a fully black last print stay readable on a black ground, as C demands? And what happens to the old row of red rings along the bottom edge and the amber sac: removed, or kept?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "黒の上の黒は印刷ではよくある課題で、塗りじゃなくエッジで解決します。右端近くの地面をかすかなチャコールの光沢まで持ち上げて、足跡それぞれにAさんの言っていた「光る下唇」をつける。下り側の縁に髪の毛ほどの冷たいグレーの線です。最後の足跡は中が真っ黒でも、そのグレーの縁で形が読める。古い赤い輪っかは切りましょう。メッセージが競合するし、新しい足跡の列がその役を引き継ぐ。琥珀色の羊膜は残して、少し暗くしてくぼみの横に。彼女がここで産んだという証拠です。見出しじゃなく、補足コピーとして。",
+        "en": "Black on black is a classic print problem; you solve it with the edge, not the fill. Lift the ground near the right edge to a faint charcoal sheen, and give each print A's lit lower lip: a hairline of cool grey on its downhill rim. The last print is pure black inside, but that grey lip draws it. As for the old red rings: cut them. They're a competing message, and the new track replaces them. The amber sac stays, dimmed, next to the hollow. It's the proof she gave birth here: supporting copy, not the headline."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "はっきりと意見がまとまってきました。子牛の傍らに、押し付けられて冷めていくくぼみと擦れた前縁。子牛の脇腹にはかすかに伝わる温もり。そこから斜めに去っていく蹄跡は次第に冷え、最後の一つは黒いまま灰色の縁で描かれる。古い赤い輪は消し、膜は暗くして残す。これで確認しましょう。",
+        "en": "I hear real convergence: a pressed, cooling hollow beside the calf with a scuffed front edge, a faint conducted glow on the calf's flank, a diagonal track leaving it and growing colder, the last print black but drawn by a grey lip, old red rings cut, sac kept dimmed. Let's confirm it."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "原案です。残すもの：鉤と糸の卵、赤い螺旋、灰の点、青い糸と切り欠き、切れた紐、淡い星、赤い縁取りと目の光と鳴き声の弧を持つほぼ黒の子牛、そして暗くした琥珀色の膜。変えるもの：子牛の傍らに柔らかな腎臓形のくぼみを押し付け、折った脚の跡と擦れた前縁をつける。くすんだ橙から灰へ冷めていき、赤い縁取りより控えめに。くぼみに触れる子牛の脇腹にはかすかな伝導の温もり。そこから4〜5個の蹄跡が右へ斜めに上り、それぞれ灰色の下縁を持つ暗い窪みで、次第に小さく冷たくなり、最後は黒くても読める。右端付近の地にかすかな炭色の艶。古い赤い輪は消す。賛成か修正か、お聞かせください。",
+        "en": "Here is my draft. Keep: the egg of hooks and threads, red spiral, ash dot, blue thread and notch, broken cord, faint star, the near-black calf with its red rim, eye glint and bleat arcs, and the amber sac, dimmed. Change: press a soft kidney-shaped hollow beside the calf, with folded-leg dents and a scuffed front edge, cooling from dull orange to grey, quieter than the rim; a faint conducted glow on the calf's flank touching it; from it, four or five prints climb diagonally right, each a dark recess with a grey lower lip, smaller and colder, the last black but readable; faint charcoal sheen near the right edge; cut the old red rings. Please accept or amend."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。条件ではなく、職人としての一言だけ。冷え方は連続したグラデーションでなければいけません、炉から出したガラスのように。最初の蹄跡の底には窪みの鈍いオレンジがわずかに残り、次は茶色いぬくもりだけ、それから灰色、最後に黒。温度が急に飛ぶと、またバラバラの物に見えてしまう。一つの熱が歩き去っていくように見せたいんです。",
+        "en": "I accept. One craftsman's note, not a condition: the cooling has to be a continuous gradient, like a piece leaving the glory hole. The first print's floor should keep a trace of the hollow's dull orange, the next only a brown warmth, then grey, then black. No sudden jumps in temperature, or the eye will read separate objects again instead of one body of heat walking away."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。Aさんのグラデーションも支持します。温度が途切れずに下がっていくことは、視線が途切れずに流れることでもあるので、私の仕事も果たしてくれる。結果で一つだけ見たいのは配置です。足跡の列がはっきり下端から持ち上がっていて、最後の一つは画面の内側か、右端にちょうど触れるくらい。また下の余白で切れていたら駄目です。下端に沿った一列に見えたら、前回と同じ失敗の繰り返しですから。",
+        "en": "I accept, and I back A's gradient: one continuous temperature ramp is also one continuous eye path, so it does my job too. The only thing I'll watch on the result is placement. The track must clearly rise off the bottom edge, with the last print well inside the frame or just kissing the right edge, not cropped in the gutter again. If it reads as a row along the bottom, we've repeated last time's mistake."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。擦れた前の縁こそ私が大事にしている意味なので、必ず足跡の向きと揃えてください。窪みの崩れた縁が最初の足跡の方を向いていて、彼女がまさにここから立ち上がり歩き出したと分かるように。古い赤い輪を消すことにもBさんに同意します。私たちの仕事では、次のご家族が来る前に前の設えを片付けます。ひとつの式場に葬列が二つあっては、参列者が迷うだけです。",
+        "en": "I accept. The scuffed front edge carries the meaning I care about, so please make sure it faces the direction of the track: the torn lip of the hollow should point where the first print lands, so she clearly rose and walked from this spot. And I agree with B on the old red rings. In my trade we clear away the previous arrangement before the next family arrives. Two processions on one floor only confuse the mourners."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全員一致です。原案は三つの修正を加えて可決されました。冷めていく様子はくぼみから最後の蹄跡まで一続きのグラデーションにすること。蹄跡ははっきりと下端から上っていき、最後の一つは画面内か右端にかすかに触れる位置に。くぼみの擦れた前縁は最初の蹄跡の方向を向くこと。古い赤い輪は消します。皆さん、ありがとうございました。",
+        "en": "Unanimous. The draft passes with three amendments: the cooling runs as one continuous gradient from hollow to last print; the track clearly rises off the bottom edge, its last print inside the frame or just touching the right edge; and the hollow's scuffed front edge faces where the first print lands. The old red rings go. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い場の中、淡い鉤の輪が、中心に灰の点を持つ赤い二重螺旋を囲む。青い糸が縫われた切り欠きへ弧を描き、切れた灰色の紐が垂直線上に垂れ、その下に赤いリムライトを受けたほぼ黒の子牛が口を上げ、かすかな青緑の鳴き声の弧を放つ。子牛の後脚の傍らで地面は柔らかな腎臓形のくぼみに押し下げられ、その底はまだくすんだ温かな橙から灰へと移り、折った脚の跡と裂けた前縁がある。その縁から五つの偶蹄の蹄跡が右上へ上り、ひとつごとに小さく冷たくなって、橙茶からかすかな炭色の艶の上に読める黒い跡へ至る。暗くした琥珀灰色のしわの寄った膜が、くぼみのすぐ傍らの足元に横たわる。",
+        "en": "Done. A dark field holds a ring of pale hooks around a red double spiral with a grey ash dot at its core; a blue thread arcs to a stitched notch, and a broken grey cord hangs on the vertical above a near-black calf, rim-lit in red, mouth raised with faint blue-green bleat arcs. Beside the calf's hind legs the ground is pressed into a soft kidney-shaped hollow, its floor still a dull warm orange fading to grey, with dents of folded legs and a torn front edge. From that edge five cloven hoofprints climb toward the upper right, each smaller and colder than the last, from orange-brown to a black print read against a faint charcoal sheen; a dimmed crumpled amber-grey sac lies at the foot just beside the hollow."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "徐冷はうまくいきました。窪みはマーバーに置いたばかりのガラスのように光っていて、熱が一歩ずつ抜けて一番上の跡は冷え切っている。ただ蹄跡は右端をほぼ真上に登っていて、歩みというより梯子、押し込んだ窪みというより小さなビーズに見えます。それでも初めて、ぬくもりが一つの体として去っていくのが読めますね。",
+        "en": "The anneal works: the hollow glows like glass just set down on the marver, and the heat drains step by step until the top print is cold. But the prints climb almost straight up the right edge, more ladder than walk, and they sit like small beads rather than pressed cavities; still, for the first time the warmth reads as one body leaving."
+      },
+      "titleProposal": {
+        "ja": "立ち上がった母のための徐冷スケジュール",
+        "en": "Annealing Schedule for a Mother Who Stood Up"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "アンカーは決まりました。あの温かいくぼみが螺旋の次に目に入って、Cさんの望み通り視線を留めている。でも足跡は私の注文通りになっていない。右端に押し付けられた縦一列で、壁を登るコーヒー豆の列みたいに見える。だから視線は彼女を追って外へ出ずに、上へ行って止まってしまう。",
+        "en": "The anchor lands: that warm hollow is now the second thing you see after the spiral, and it holds the eye exactly as C wanted. But the track failed my brief: it's a vertical column jammed against the right edge, reading like a row of coffee beans climbing a wall, so the eye goes up and stops instead of following her out."
+      },
+      "titleProposal": {
+        "ja": "彼女の寝ていた場所はまだ温かく、足跡は壁を登りながら冷えていく",
+        "en": "Where She Lay Is Still Warm; Her Steps Go Cold Up the Wall"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "あの窪みは、ご遺族がよく話すものそのものです。誰かがいなくなった後の、まだ温かい寝床の片側。その中に仔牛が立っているのは胸が痛みます。ただAさんとBさんに同意します。足跡が数珠のように縦に昇っていて、自分の足で歩き去ったというより、持ち上げられて連れ去られたように見えてしまう。",
+        "en": "The hollow is exactly what families describe: the warm side of the bed after someone has gone, and the calf standing right in it is heartbreaking. But I agree with A and B: the prints climb like a column of beads, so she reads as lifted away rather than walking off on her own feet."
+      },
+      "titleProposal": {
+        "ja": "寝床はまだ温かく、足跡はもう冷たい",
+        "en": "Her Bed Still Warm, Her Steps Already Cold"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも同じ点を評価しました。温かいくぼみと、蹄跡を上るにつれて抜けていく熱です。BさんとCさんの題はほぼ同じで、Aさんの「徐冷スケジュール」はその仕組みを言い当てています。そこで組み合わせます。第24世代の題は「徐冷スケジュール：寝床はまだ温かく、足跡はもう冷たい」です。皆さん、ありがとうございました。",
+        "en": "All three of you praised the same thing: the warm hollow and the heat draining up the track. B and C proposed nearly the same title, and A's 'annealing schedule' names how it was made. So I'm combining them. Generation 24 is titled: \"Annealing Schedule: Her Bed Still Warm, Her Steps Already Cold\". Thank you, council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "母牛の存在を、彼女が横たわっていた場所で示す。子牛の傍らに押し付けられ冷めていくくぼみ、そこから蹄跡が温かさから黒へと一続きに変化しながら斜めに画面の外へ上っていく。",
+      "en": "The mother is made present by where she lay: a pressed, cooling hollow beside the calf, from which her prints rise diagonally out of the frame in one continuous gradient from warm to black."
+    },
+    "keep": {
+      "ja": "淡い鉤と糸の卵、赤い二重螺旋、灰の点、青い糸と縫われた切り欠き、切れた灰色の紐、紐の線上の淡い星、赤いリムライトと目の光と対の鳴き声の弧を持つ同じ姿勢のほぼ黒の子牛。琥珀灰色の膜は暗くしてくぼみの傍らに。",
+      "en": "Egg of pale hooks and threads, red double spiral, ash dot, blue thread and stitched notch, broken grey cord, faint star on the cord's line, near-black calf in its pose with red rim light, eye glint and paired bleat arcs; the amber-grey sac, dimmed, beside the hollow."
+    },
+    "change": {
+      "ja": "子牛の傍らに柔らかな腎臓形のくぼみを加える。折った脚の跡と、蹄跡の方向を向いた擦れて裂けた前縁。くすんだ橙の芯が灰へ冷め、赤い縁取りより控えめに。隣接する子牛の脇腹にかすかな伝導の温もり。4〜5個の押し付けられた蹄跡が下端から右へ斜めに上り、それぞれ冷たい灰色の下縁を持ち、橙・茶・灰・黒と一続きのグラデーションで小さく冷たくなる。最後は黒くても読め、画面内か右端にかすかに触れる位置。右端付近にかすかな炭色の艶。古い赤い輪は消す。",
+      "en": "Add a soft kidney-shaped hollow beside the calf with folded-leg dents and a scuffed torn front edge facing the track, dull orange core cooling to grey, quieter than the rim; faint conducted glow on the calf's adjoining flank; four or five pressed prints climbing diagonally right off the bottom edge, each with a cool-grey lower lip, shrinking and cooling in one continuous gradient (orange, brown, grey, black), the last black but readable, inside the frame or just touching the right edge; faint charcoal sheen near the right edge; remove the old red rings."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve the current image; do not redraw it. PRESERVE exactly: the egg of pale hooks and faint threads, red double spiral with grey ash dot, blue thread arcing to the stitched square notch, faded broken grey cord, the tiny faint star on the cord's line, and the near-black calf (same pose, same position) with its thin red rim light, red eye glint and blue-green bleat arcs. Keep the crumpled amber-grey sac but dim it to about 60% and place it just beside the new hollow. REMOVE the row of red rings along the bottom edge entirely. ADD A HOLLOW: on the ground immediately beside the calf's legs (right side, toward the track), a soft kidney-shaped pressed oval roughly the size of a lying adult cow's body section, about 1.3x the calf's torso width. Inside: two or three folded-leg dents. Its front edge (the right/upper-right side, facing the track) is scuffed and torn: broken, irregular lip. Fill: dull deep-orange core fading smoothly to grey at the rim; overall luminance clearly below the calf's red rim. The calf's flank and lower legs nearest the hollow get a very faint warm conducted glow. ADD A TRACK: four or five large cloven hoofprints (two-lobed, walking stride, alternating slightly) leaving the torn edge and climbing diagonally up-right, clearly off the bottom edge (first print around 88% height, last around 70% height), the last fully inside the frame or just touching the right edge, never cropped at the bottom. Each print is a pressed recess: dark interior plus a hairline cool-grey lit lower (downhill) lip. Size and depth decrease along the track. Floor colour follows ONE continuous gradient from the hollow: first print keeps a trace of dull orange, then brown, then grey, last pure black but outlined by its grey lip. Lift the ground near the right edge to a faint charcoal sheen so the black print reads."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "子牛の後脚の傍らに腎臓形の押し付けられたくぼみ（折った脚の跡二つ、擦れて裂けた前縁、灰へ冷めていくくすんだ橙の芯）を加え、子牛の近い脇腹と脚にかすかな伝導の温もりを与えた。第23世代の赤い輪を消し、裂けた縁から右上へ上る五つの偶蹄の蹄跡に置き換えた。それぞれ冷たい灰色の細い下縁を持つ窪みで、橙・茶・灰・黒と小さく冷たくなり、右端近くに新たに加えたかすかな炭色の艶の上で最後の黒が読める。膜は60%に暗くし、くぼみのすぐ傍らへ移した。",
+      "en": "Added a kidney-shaped pressed hollow beside the calf's hind legs (two folded-leg dents, a scuffed torn front lip, dull orange core cooling to grey) and a faint conducted warmth on the calf's near flank and legs. Replaced Gen 23's red rings with five cloven prints climbing up and right from the torn edge, each a recess with a hairline cool-grey lower lip, shrinking and cooling from orange through brown and grey to black against a new faint charcoal sheen near the right edge; the sac is dimmed to 60% and moved just beside the hollow."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い場の中、淡い鉤の輪が、中心に灰の点を持つ赤い二重螺旋を囲む。青い糸が縫われた切り欠きへ弧を描き、切れた灰色の紐が垂直線上に垂れ、その下に赤いリムライトを受けたほぼ黒の子牛が口を上げ、かすかな青緑の鳴き声の弧を放つ。子牛の後脚の傍らで地面は柔らかな腎臓形のくぼみに押し下げられ、その底はまだくすんだ温かな橙から灰へと移り、折った脚の跡と裂けた前縁がある。その縁から五つの偶蹄の蹄跡が右上へ上り、ひとつごとに小さく冷たくなって、橙茶からかすかな炭色の艶の上に読める黒い跡へ至る。暗くした琥珀灰色のしわの寄った膜が、くぼみのすぐ傍らの足元に横たわる。",
+    "en": "A dark field holds a ring of pale hooks around a red double spiral with a grey ash dot at its core; a blue thread arcs to a stitched notch, and a broken grey cord hangs on the vertical above a near-black calf, rim-lit in red, mouth raised with faint blue-green bleat arcs. Beside the calf's hind legs the ground is pressed into a soft kidney-shaped hollow, its floor still a dull warm orange fading to grey, with dents of folded legs and a torn front edge. From that edge five cloven hoofprints climb toward the upper right, each smaller and colder than the last, from orange-brown to a black print read against a faint charcoal sheen; a dimmed crumpled amber-grey sac lies at the foot just beside the hollow."
+  },
+  "minutes": {
+    "ja": "ガラス工芸家A（徐冷）は冷めゆく炉を見た。子牛は平板な切り絵、赤い輪の蹄跡には深さがない。広告CDのB（視覚階層）は蹄跡が下端に埋もれていると指摘し、画面外へ導く斜めの線を求めた。葬儀ディレクターC（遺族の儀礼）は反論した。弔問者はまず留まる。母が横たわった場所にくぼみを。Bはそれを「起点」として採用、ただし子牛の赤い縁より控えめに。A：熱は移る。くぼみから蹄跡へ、橙から黒へ一続きに冷える。C：掘るのでなく押し付けた形、裂けた前縁は蹄跡の方へ。全員一致。残す：卵、螺旋、灰の点、切り欠き、紐、星、赤い縁の子牛、膜（暗く）。変更：子牛の傍らの温かいくぼみ、冷えていく蹄跡五つ、赤い輪は削除。結果：くぼみは全員が称賛。だが蹄跡は右端を数珠のように縦に登り、歩みに見えないと全員が指摘。題「徐冷スケジュール：寝床はまだ温かく、足跡はもう冷たい」。",
+    "en": "Glass Artist A (annealing) saw a cooling furnace: the calf a flat cutout, the red-ring prints depthless. Creative Director B (visual hierarchy) said the track hid in the bottom gutter; he wanted a diagonal leading line out of frame. Funeral Director C (bereavement) objected: mourners linger first, so press a hollow where the mother lay. B took it as the anchor, if quieter than the calf's rim. A: heat moves, so the hollow cools into the prints, orange to black in one gradient. C: pressed, not dug, torn edge facing the track. Unanimous. Kept: egg, spiral, ash dot, notch, cord, star, rim-lit calf, sac (dimmed). Changed: warm hollow by the calf, five cooling prints, red rings removed. Result: all praised the hollow; all said the prints climbed the right edge like a column of beads, not a walk. Title: \"Annealing Schedule: Her Bed Still Warm, Her Steps Already Cold\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

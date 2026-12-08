@@ -562,8 +562,32 @@
       "createdAt": "2026-12-08T06:25:59.543Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DgrW5o8Fw5U/"
+    },
+    {
+      "n": 24,
+      "title": {
+        "ja": "徐冷スケジュール：寝床はまだ温かく、足跡はもう冷たい",
+        "en": "Annealing Schedule: Her Bed Still Warm, Her Steps Already Cold"
+      },
+      "experts": [
+        {
+          "ja": "ガラス工芸家",
+          "en": "Glass Artist"
+        },
+        {
+          "ja": "広告クリエイティブディレクター",
+          "en": "Advertising Creative Director"
+        },
+        {
+          "ja": "葬儀ディレクター",
+          "en": "Funeral Director"
+        }
+      ],
+      "createdAt": "2026-12-08T12:27:58.029Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 23,
-  "updatedAt": "2026-12-08T06:27:08.878Z"
+  "latest": 24,
+  "updatedAt": "2026-12-08T12:27:58.029Z"
 }

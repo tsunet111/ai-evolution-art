@@ -1,0 +1,405 @@
+{
+  "generation": 25,
+  "createdAt": "2026-12-08T18:27:20.573Z",
+  "seed": 1578543728,
+  "imageHash": "198a53dc917128dceeaf00839cac2fec28ced1c4d108a20346c2287e0775b947",
+  "title": {
+    "ja": "露の時計：最初の一時間、あと一歩届かず",
+    "en": "Dew Clock: The First Hour, One Stride Short"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "助産師",
+        "en": "Midwife"
+      },
+      "specialty": {
+        "ja": "自宅出産と産後最初の一時間",
+        "en": "Home births and the first postpartum hour"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "電子音楽家",
+        "en": "Electronic Musician"
+      },
+      "specialty": {
+        "ja": "モジュラー・シーケンスとグルーヴ",
+        "en": "Modular sequencing, groove and swing"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "植物学者",
+        "en": "Botanist"
+      },
+      "specialty": {
+        "ja": "草食哺乳類による種子散布",
+        "en": "Seed dispersal by grazing mammals"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。助産師さん、電子音楽家さん、植物学者さんです。前回の評議会は、子牛のそばに母親が横たわっていた、まだ温かいくぼみを押し付け、そこから冷えていく五つの蹄の跡を伸ばしました。ただ、歩みというより数珠の列に見えたそうです。今日は、これを第25世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Midwife, our Electronic Musician, and our Botanist. Last time, the council pressed a still-warm hollow where the mother lay beside the calf and sent five cooling hoofprints away from it, though they read as a column of beads, not a walk. Today we decide how this grows into Generation 25. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "自宅出産の助産師です。産後の最初の一時間こそが私の仕事の核心です。この絵を見て心配になりました。生まれたばかりの子が上を向いて鳴いていて、寝床はまだ温かいのに、母親の足跡は一列にきれいに並んで去っていく。本来その一時間、母親はそばにいて子を舐め、子は立ち上がって乳を探すのが仕事です。だから子牛に応えさせたい。窪みから子牛自身の最初の足跡を出してあげて。小さくて、開き気味で、転んだ膝の跡もあって、母の足跡をよろよろ追いかける。母の足跡も、子がついて行ける本当の歩みに曲げてほしいんです。",
+        "en": "I'm a home-birth midwife; the hour after delivery is my whole craft. What I see alarms me: a newborn calling upward, the bed still warm, and the mother's prints leaving in a tidy column. In that first hour the mother stays and licks; the baby's job is to stand and find the teat. So let the calf answer. Give it its own first steps out of the hollow: tiny, splayed, knee-dents where it fell, wobbling after her prints. The mother's track should finally bend into a real walk it can follow."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "モジュラーシンセでステップシーケンスとグルーヴを組んでいます。あの五つの足跡は完全にクオンタイズされていますね。全部グリッドの上で、ベロシティも同じ、パンはど真ん中。あれはメトロノームで、体じゃない。歩くってスウィングなんです。左右がステレオの中で入れ替わって、歩幅は少しずつ遅れて、アクセントもばらつく。助産師さん、賛成です。子牛を、母親の安定した二拍子に重なる二つ目の声として入れましょう。子牛の足はグリッドから外れたゴーストノートで、膝をついたところでつまずいて休符になる。まだ位相が揃っていない二つのリズムです。",
+        "en": "I program step sequencers and groove for modular synths. Those five prints are hard-quantized: every note on the grid, the same velocity, panned dead centre. That's a metronome, not a body. A walk swings. Left and right alternate across the stereo field, the stride drifts late, and the accents fall unevenly. Midwife, I'm with you: let the calf come in as a second voice against her steady duple. Its steps are off-grid, ghost notes, a stumble and a rest where its knees hit. Two rhythms that haven't locked in phase yet."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私は草食動物が蹄や糞で種子を運ぶ仕組みを研究しています。気になるのは、この足跡が何もない上に浮いていることです。草地も土もない。本物の寝床なら草が一方向に倒れていて、その倒伏した草がゆっくり起き上がる具合で、母親がいつ立ち上がったかが分かるんです。だから地面に生きた芝を与えましょう。くぼみは寝た草、足跡は黒く傷んだ草、茎は彼女が歩いた方向に曲がっている。助産師さん、子牛のよろめく足取りは茎を横に払うはずで、音楽家さんの言う、彼女より乱れたスウィングになりますよ。",
+        "en": "I study how grazing animals carry seeds in their hooves and dung. My problem is that these prints sit on nothing: no sward, no soil. A real bed leaves grass flattened in one direction, and that lodged grass, slowly springing back, tells you how long ago she rose. So give the ground a living turf. Let the hollow be laid grass, the prints bruised dark, and stalks bent the way she walked. Midwife, your calf's wobbling steps would brush the stems sideways, a messier swing than hers, as our musician wants."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも足取りに命を吹き込みたいようですが、その方法は違いますね。助産師さん、具体的にお願いします。子牛はくぼみのそばで上を向いて鳴いたままですか、それとも離れますか？何歩で、どこへ向かいますか？そして植物学者さんの草は、生まれたばかりの子牛を助けますか、それとも埋もれさせますか？",
+        "en": "All three of you want the walk to come alive, but in different ways. Midwife, be concrete: is the calf still standing by the hollow calling upward, or does it leave? How many steps, and where do they lead? And does the Botanist's grass help your newborn, or bury it?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "子牛は今の場所に立ったまま、鳴き続けます。立ったばかりの新生児は去れない、試せるだけです。だから窪みの破れた縁から母の最初の足跡に向かって、小さな足跡を四つ。開き気味で不揃い、一か所は膝をついた跡があって、途中で止まる。その隙間こそがこの絵です。植物学者さん、草には賛成。でも短く濡れていて、お産で寝かされた草にして、子牛の蹴爪より高くしないで。音楽家さん、母の足跡は左右に振って、積み重ならずに曲がって離れていくように。",
+        "en": "The calf stays exactly where it is, calling. A newborn that has just stood cannot leave; it can only try. So four tiny prints from the hollow's torn edge toward her first print, splayed and uneven, one pair of knee-dents where it went down, and they stop short. That gap is the picture. Botanist, yes to grass, but keep it short and wet, laid flat by the birth, never above the calf's fetlocks. And musician, swing her prints left and right so they bend away, not stack."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "助産師さんは「隙間」を求めています。子牛の四歩は母の最初の足跡の手前で止まる。音楽家さん、その隙間は休符として成り立ちますか、それとも第二の声を殺してしまいますか？そしてスイングを数字で教えてください。左右にどれだけ振れ、足跡の間隔はどれだけずれますか？",
+        "en": "The Midwife wants a gap: the calf's four steps stop short of her first print. Musician, does a gap like that work as a rest, or does it kill your second voice? And give us the swing in numbers: how far left and right, how much drift between her prints?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "隙間があっても声は死にません。休符こそ拍を一番強く感じる場所です。長さは彼女の歩幅ちょうど一歩分にしてください。子牛の来なかった五歩目が彼女のダウンビートの位置に落ちて、それが沈黙の中で聞こえる。数字で言うと、彼女の足跡は線の左右に約22ピクセルずつ交互に振って、歩幅は58パーセントのスウィング、長・短、長・短です。一歩ごとに約6度ずつ向きを変えて、線を曲げていく。植物学者さん、足跡と足跡のあいだの裏拍は、あなたの曲がった茎に担ってもらえますね。",
+        "en": "A gap doesn't kill the voice. A rest is where you feel the beat hardest. Make it exactly one of her strides long, so the calf's missing fifth step falls where her downbeat should be and you hear it in the silence. Numbers: her prints alternate about 22 pixels left and right of the line, with stride lengths at 58 percent swing, long-short, long-short. Each step turns about 6 degrees so the line bends. Botanist, your bent stalks can carry the off-beats between prints."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "植物学者さん、助産師さんは草を短く、濡れて、寝かされた状態に、子牛の球節より低く抑えたいそうです。それでも時間の経過を見せられますか？この暗い画面のどこで芝が途切れるのか、そして曲がっていく足跡の間で茎がどちらへ傾くのか教えてください。音楽家さんの裏拍を担えますか？",
+        "en": "Botanist, the Midwife limits your grass to short, wet, and laid flat, below the calf's fetlocks. Can you live with that and still show time passing? Tell us where the turf ends on this dark field, and which way the stalks lean between the bending prints. Do they carry the musician's off-beats?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "短くて濡れた草で構いません。露は時計になりますから。くぼみの中の草は完全に寝て暗く、古い足跡の下では半分起き上がり、一番新しい足跡はまだ潰れたまま、払い落とされた露が粒になっている。芝は画面下の低い帯だけ、くぼみから手のひら一つ分ほど上でぼろぼろの縁になって黒に溶ける。フックまでは届かせません。彼女の足跡の間では、茎が進行方向に少し遅れて傾く。そう、音楽家さんの裏拍です。子牛の膝の跡の周りでは、茎があちこちへ外向きに広がります。",
+        "en": "Short and wet suits me; dew is a clock. Inside the hollow the blades lie fully flat and dark, under her oldest prints they're half risen, and her newest print is still crushed, beaded with dew knocked off. Turf only in a low band along the bottom, a ragged edge fading into the black about a hand above the hollow, never reaching the hooks. Between her prints the stalks lean forward along her path, a little late, yes, the musician's off-beats. Around the calf's knee-dents they splay outward, every which way."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づいてきました。残る点は二つです。前回、母の足跡は温かいオレンジから黒へ冷えていきました。草と露が加わっても、その冷え方は残しますか？そして曲がっていく足跡はどこで終わりますか？右端の外へ出ますか、それとも画面の中に留まりますか？助産師さん、子牛の立場から決めてください。そのあとで他のお二人の異論を聞きます。",
+        "en": "We're close. Two things are open. Last time her prints went from warm orange to black. Does that cooling stay now that we have grass and dew? And where does her bending track end: off the right edge, or still inside the frame? Midwife, you decide for the calf's sake, then the others can object."
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "冷えていく表現は残しましょう、でも控えめに。温もりは窪みと最初の足跡だけ。その先は植物学者さんの露が時計の役をして、後の足跡は冷たく、濡れて、暗く。そして母牛は画面の中に留まります。産んだばかりの牛は世界の外へ歩き去ったりしない。草を食みに、あるいは後産を出しに、少し離れるだけです。音楽家さんのスウィングに沿って足跡を曲げて、最後の一歩は右端の近く、子牛の方へ向き直った形に。立ち止まって振り返ったように。",
+        "en": "Keep the cooling, but let it say less. Warmth only in the hollow and her first print; after that the Botanist's dew does the clocking, so the later prints are cool, wet, dark. And she stays inside the frame. A cow who has just calved does not walk off the world; she goes a little way to graze or pass the afterbirth. Bend her track along the musician's swing so the last print sits near the right edge, turned back toward the calf, as if she paused and looked round."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "音楽家さん、助産師さんは最後の足跡を子牛の方へ振り返らせたいそうです。立ち止まって振り返る形です。それはあなたの一定の6度の曲がりと長短のスイングに合いますか、それともグルーヴを壊しますか？賛成か反対か、手短にお願いします。そのあと、決定がまとまったか確認します。",
+        "en": "Musician, the Midwife's last print turns back toward the calf, a pause and a look round. Does that fit your steady 6-degree bend and long-short swing, or does it break the groove? Agree or object, briefly. Then I'll check that we have a decision."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。グルーヴは壊れません。小節の終わりのフィルです。最後の一歩の手前までは一定の6度で曲げて、最後の足跡だけ短く着地させて、子牛の方へ約40度ぐっと振り返らせる。ターンアラウンドの前に短い音を置くのは、フレーズを次の声に渡すときの定石なんです。それに、彼女の最後の足跡と子牛の来なかった五歩目が、隙間を挟んで向き合うことになる。コール・アンド・レスポンスです。二つのリズムがやっと噛み合おうとしている。この決定に乗ります。",
+        "en": "Agree. It doesn't break the groove, it's the fill at the end of the bar. Keep the steady 6 degrees up to the last stride, then let that final print land short and turn hard, about 40 degrees back toward the calf. A short note before a turnaround is exactly how a phrase hands over to the next voice. And her last print and the calf's missing fifth step now face each other across the gap. That's call and response, the two rhythms finally trying to lock. I'm with the decision."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方、ありがとうございました。決定案です。残すもの：フック、渦巻き、灰の点、糸と刻み目、紐、立って上へ鳴く子牛、温かいくぼみ、薄暗くした膜。変えるもの：画面下に短く濡れた芝を敷く。母の足跡をスイングさせて曲がる歩みにし、画面の中で終わらせ、最後の足跡は振り返らせる。そして一歩分手前で止まる、子牛のよろめく四歩を加える。お一人ずつ、承認か修正をお願いします。",
+        "en": "Thank you, all three. Here is my draft. Keep: the hooks, spiral, ash dot, thread and notch, cord, the calf standing and calling upward, the warm hollow, the dimmed sac. Change: lay short wet turf along the bottom; swing the mother's prints into a bending walk that ends inside the frame, her last print turned back; add the calf's four faltering steps that stop one stride short. Each of you, please accept or amend."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "受け入れます、ただ一つだけ必ず書き込んでほしい修正があります。子牛の足跡には、膝をついた跡を一組入れること。その周りは植物学者さんの草が四方に乱れて。そうしないと『よろめく足取り』が、ただの小さな整った足跡四つになってしまう。それと、温もりは窪みと母の最初の足跡だけ、残りは露で冷えている、と明記してください。音楽家さんの40度の振り返りは喜んで採ります。",
+        "en": "Accept, with one amendment I need written in. The calf's steps must include one pair of knee-dents where it went down, with the Botanist's grass splayed around them; without that, 'faltering' becomes four neat little prints. And say plainly that warmth stays only in the hollow and her first print, the rest cooled by dew. The musician's 40-degree turn I gladly take."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "助産師さんの膝の跡を入れた上で、賛成です。ただ、私からも一つ修正を文字で残させてください。でないと職人さんがまたクオンタイズしてしまう。母親の足跡は道筋の左右に約22ピクセルずつ交互に振って、歩幅は58パーセントのスウィングで長・短。それから一定の6度ずつの曲がりで、最後の足跡は短く、約40度振り返る。子牛の隙間は彼女の歩幅ちょうど一歩分。この数字がないと、また数珠の列に戻ってしまいます。",
+        "en": "Accept, with the Midwife's knee-dents, and one amendment of mine that has to go in writing or the craftsman will quantize it again. The mother's prints alternate about 22 pixels left and right of the path, with stride lengths at 58 percent swing, long-short. Then a steady 6-degree bend, and a short last print turned about 40 degrees back. The calf's gap is exactly one of her strides. Without those numbers we'll get the column of beads again."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。お二人の修正も含めて。ただ、私のも一つ書いておかないと、芝が緑の絨毯になってしまいます。草が時計です。くぼみの中は完全に倒れて暗く、古い足跡の周りは半分起き上がり、一番新しい足跡ではまだ潰れて露の粒がついている。足跡の間の茎は進行方向に傾き、子牛の膝の跡の周りではばらばらに広がる。芝は低い帯にとどめ、くぼみの手のひら一つ分上でぼろぼろの縁になって黒に溶ける。フックには届かせない。色は鮮やかな緑ではなく、くすんだ濡れた色で。",
+        "en": "Accept, with both amendments, and one of mine in writing or the turf becomes green carpet. The grass is the clock: fully lodged and dark inside the hollow, half risen around her older prints, still crushed and dew-beaded at her newest. Between her prints the stalks lean forward along her path; around the calf's knee-dents they splay every which way. The turf stays a low band, ragged edge fading into black a hand above the hollow, never reaching the hooks. Muted, wet colour, not bright green."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。全会一致で決定です。三つの修正もすべて明記します。草が周りに乱れた子牛の膝のへこみ、音楽家さんの歩幅の数値、そして落ち着いた濡れた色の時計としての草です。第25世代では、子牛はその場に立って鳴き続けます。母の足跡はスイングして曲がり、振り返ります。子牛のよろめく足取りは、母の一歩手前で止まります。では職人に渡します。",
+        "en": "Thank you. The decision is unanimous, with all three amendments in writing: the calf's knee-dents with the grass splayed around them, the musician's stride numbers, and the grass as a muted, wet clock. Generation 25 keeps the calf calling where it stands. The mother's track now swings, bends, and turns back, and the calf's faltering steps stop one stride short of hers. I'm handing it to the craftsman."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い画面。黒い円盤を囲む淡いフックの輪、中心に灰色の灰の点をもつ赤い二重渦巻き、縫い目の刻みへ続く青い糸と切れた灰色の紐。下には、赤い縁光に縁取られたほぼ黒の子牛が口を上げて立ち、青緑のかすかな弧が立ちのぼる。その脇に母が横たわっていた温かな橙色の腎臓形のくぼみがある。画面の底には、薄暗く濡れて倒れた草の低い帯が続き、くぼみから偶蹄の足跡が曲がりながら少し登っていく。最初の一つは橙色、あとは冷たく暗く露に濡れ、右端近くで子牛の方へ振り返った足跡で終わる。子牛自身の小さな四つの足跡と二つの膝の跡は、母の足跡の手前で止まっている。",
+        "en": "Done. A dark field: a ring of pale hooks around a black disc, a red double spiral with a grey ash dot at its centre, a blue thread to a stitched notch and a broken grey cord. Below, a near-black calf rim-lit in red stands with its mouth raised, faint blue-green arcs rising from it, beside a warm orange kidney-shaped hollow where its mother lay. Along the bottom runs a low band of dim, wet, flattened grass; from the hollow a curving line of cloven hoofprints, the first one orange and the rest cool and dark with dew, climbs a little and ends near the right edge in a print turned back toward the calf, while the calf's own four tiny prints and two knee marks stop short of hers."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "正直に言うと、望んだものの半分です。濡れた草と、左右に振れる露で暗くなった足跡は本物で、産後最初の一時間を感じます。でも母の歩みはまだ右隅に押し込められていて、子牛自身の足跡や膝の跡は探さないと見つからない。肝心の二つの間の隙間が、まだほとんど伝わってきません。",
+        "en": "Honestly, half of what I hoped. The wet grass and the dew-dark prints swinging left and right are real, and I can feel the first hour in them. But her walk is still cramped into the right corner, and I have to search to find the calf's own steps and knee-dents, so the gap between them, the whole point, barely registers yet."
+      },
+      "titleProposal": {
+        "ja": "最初の一時間：あと一歩届かない",
+        "en": "The First Hour: One Stride Short"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "スウィングはやっと出ました。左右に振れて、もうメトロノームじゃない。でも隅に押し込まれて、二小節のループが同じところでつっかえているみたいだし、子牛のゴーストノートはミックスが低すぎて、そのあいだの休符が聞こえません。グルーヴはある。でもフレーズはまだ呼吸していない。",
+        "en": "The swing is finally there, left-right, no longer a metronome, but it's crammed into the corner like a two-bar loop stuttering on itself, and the calf's ghost notes are mixed so low I can't hear the rest between them. The groove exists; the phrase doesn't breathe yet."
+      },
+      "titleProposal": {
+        "ja": "ゴーストノート、母のダウンビートに一歩届かず",
+        "en": "Ghost Notes, One Stride Short of Her Downbeat"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "芝は根付きました。低く濡れた暗い草地で、上の縁はぼろぼろに黒へ溶け、一番新しい足跡には露の粒がある。時計は植わったんです。ただ、草はどこも同じ短い刈り株に見えて、どの方向にも倒れていない。だからまだ時を語れず、彼女の傾きも運べない。足取りもまだ隅に縮こまっています。",
+        "en": "The turf took: a low, wet, dark sward with a ragged top that dissolves into the black, and dew beading on her newest print, so the clock is planted. But the grass reads as uniform stubble, not lodged in any direction, so it can't yet tell time or carry her lean, and the walk is still huddled in the corner."
+      },
+      "titleProposal": {
+        "ja": "露の時計：振り返る蹄と、届かない一歩",
+        "en": "Dew Clock: Her Turning Hoof, His Unfinished Step"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの案すべてに「一歩届かない」が入っていて、濡れた芝と露がうまくいったという点でも皆さん一致しました。そこで、植物学者さんの時計と助産師さんの一時間を、共通の言葉とつなげます。第25世代は「露の時計：最初の一時間、あと一歩届かず」です。皆さんの批判も記録に残します。歩みはまだ隅に固まっていて、隙間はほとんど伝わっていません。ありがとうございました。",
+        "en": "All three titles share \"one stride short\", and all three of you agreed the wet turf and the dew took hold. So I'll join the Botanist's clock with the Midwife's hour and the shared phrase. Generation 25 is \"Dew Clock: The First Hour, One Stride Short.\" Your criticism stays on record too: the walk is still huddled in the corner, and the gap barely reads. Thank you, all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "出産後の最初の一時間。母の足跡はスイングして曲がる歩みとなり、画面の中に留まって子牛の方へ振り返る。膝のへこみを伴う子牛のよろめく四歩は、母の一歩手前で止まる。低く濡れて倒れた芝が、露と草の起き上がり具合で経過した時間を記す。",
+      "en": "The first hour after birth: the mother's track becomes a swung, bending walk that stays in the frame and turns back toward the calf. The calf's four faltering steps, with knee-dents, stop one stride short of hers. Low, wet, lodged turf records elapsed time through dew and how far the grass has sprung back."
+    },
+    "keep": {
+      "ja": "淡いフックの輪、灰の点を抱く赤い二重渦巻き、青い糸と縫い目の刻み、切れた灰色の紐、星。その場に立ち、口を上げ、青緑の鳴き声の弧を放つ、縁が赤く光るほぼ黒の子牛。脚のへこみと裂けた前縁をもつ温かい腎臓形のくぼみ。薄暗くした琥珀灰色の膜。",
+      "en": "The ring of pale hooks, red double spiral with grey ash dot, blue thread and stitched notch, broken grey cord, star; the near-black rim-lit calf in place, mouth raised, blue-green bleat arcs; the warm kidney-shaped hollow with leg dents and torn front edge; the dimmed amber-grey sac."
+    },
+    "change": {
+      "ja": "画面下だけに、落ち着いた色の濡れて倒れた芝の低い帯。母の足跡は左右交互に、長短のスイングと6度の曲がりで進み、画面内に留まり、最後は短く着地して子牛の方へ40度振り返る。温かさはくぼみと最初の足跡だけに残し、それ以降は冷たく、露が時間を刻む。子牛には、膝のへこみ一対を含む、開いた不揃いな四つの足跡を加え、母のちょうど一歩手前で止める。",
+      "en": "A low band of muted, wet, lodged turf along the bottom only. The mother's prints alternate left and right with a long-short swing and a 6° bend, stay in frame, and end with a short last print turned 40° back toward the calf. Warmth remains only in the hollow and her first print; the rest are cool and dew-timed. The calf gets four splayed, uneven prints with one pair of knee-dents, stopping exactly one stride short of hers."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "PRESERVE exactly: the ring of pale hooks, red double spiral with grey ash dot, blue thread to the stitched notch, broken grey cord, faint star, the near-black red-rim-lit calf in its current position (mouth raised, blue-green bleat arcs), the warm kidney-shaped hollow (leg dents, torn front edge), and the dimmed amber-grey sac. Do not add new objects elsewhere.\n\nTURF: a low band along the bottom edge only. Its ragged top edge fades into black about a hand-width above the hollow and never reaches the hooks. Blades are short, never taller than the calf's fetlocks. Use muted, wet, dark olive-grey with faint dew specular points, NOT bright green. Grass is a clock: inside the hollow, fully flat and dark; around the mother's older prints, half risen; at her newest print, still crushed and beaded with knocked-off dew. Between her prints the stalks lean forward along her path direction. Around the calf's knee-dents they splay in every direction.\n\nMOTHER'S TRACK (replace the vertical column of beads): about 6 cloven prints starting at the hollow's torn edge. They alternate about 22 px left and right of a centreline. Strides follow a long-short swing at 58%, and each step turns the heading about 6 degrees, so the path visibly curves; it must stay inside the frame. The final print is shorter and lands near the right edge, rotated about 40 degrees back toward the calf. Only the hollow and her FIRST print stay warm orange; every later print is cool, wet, dark, read by dew sheen.\n\nCALF'S STEPS: four tiny, splayed, uneven prints from the hollow's torn edge toward her first print, with one pair of knee-dents where it fell. They stop exactly one of her stride lengths short, leaving a visible empty gap where a fifth step would be, facing her turned-back last print."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "画面下に、濡れて倒れた暗いオリーブグレーの芝の低い帯を加えた。芝は時計として働き、くぼみの中では平たく、古い足跡のまわりでは半ば起き上がり、最新の足跡では押し潰されて露の粒をまとい、歩みに沿って前へ傾き、膝のへこみのまわりでは四方に広がる。まっすぐ登る足跡を、左右22pxずつ交互に、58%の長短スイングで一歩ごとに6度曲がる六つの偶蹄の足跡に置き換え、最後は短く、子牛の方へ40度振り返る。温かいのは最初の一つだけ。子牛の小さく開いた四つの足跡と一対の膝のへこみを加え、母の最初の足跡の一歩手前で止めた。",
+      "en": "Added a low band of wet, lodged, dark olive-grey turf along the bottom whose blades act as a clock (flat in the hollow, half risen round her older prints, crushed and dew-beaded at her newest, leaning along her path, splayed round the knee-dents). Replaced the straight climbing track with six cloven prints alternating 22 px left and right, swung long-short at 58% and bending 6° a step, ending in a short print turned 40° back toward the calf; only the first stays warm. Added the calf's four tiny splayed prints and a pair of knee-dents, stopping one of her long strides short of her first print."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い画面。黒い円盤を囲む淡いフックの輪、中心に灰色の灰の点をもつ赤い二重渦巻き、縫い目の刻みへ続く青い糸と切れた灰色の紐。下には、赤い縁光に縁取られたほぼ黒の子牛が口を上げて立ち、青緑のかすかな弧が立ちのぼる。その脇に母が横たわっていた温かな橙色の腎臓形のくぼみがある。画面の底には、薄暗く濡れて倒れた草の低い帯が続き、くぼみから偶蹄の足跡が曲がりながら少し登っていく。最初の一つは橙色、あとは冷たく暗く露に濡れ、右端近くで子牛の方へ振り返った足跡で終わる。子牛自身の小さな四つの足跡と二つの膝の跡は、母の足跡の手前で止まっている。",
+    "en": "A dark field: a ring of pale hooks around a black disc, a red double spiral with a grey ash dot at its centre, a blue thread to a stitched notch and a broken grey cord. Below, a near-black calf rim-lit in red stands with its mouth raised, faint blue-green arcs rising from it, beside a warm orange kidney-shaped hollow where its mother lay. Along the bottom runs a low band of dim, wet, flattened grass; from the hollow a curving line of cloven hoofprints, the first one orange and the rest cool and dark with dew, climbs a little and ends near the right edge in a print turned back toward the calf, while the calf's own four tiny prints and two knee marks stop short of hers."
+  },
+  "minutes": {
+    "ja": "助産師A（産後の最初の一時間）は、新生児は後を追えず、試みることしかできないと述べた。子牛はその場で鳴き続け、膝をついた跡を伴うよろめく四歩が母に届かず止まる形を求めた。電子音楽家B（グルーヴ）は母の足跡をメトロノームと評し、左右58%のスイング、6度の曲がり、40度振り返る最後の足跡、そして一歩分の隙間を休符として求めた。植物学者C（種子散布）は足跡が何もない地面にあると指摘し、露の時計として濡れて倒れた芝を提案した。Aは草を短く寝たものに限った。母の足跡が画面の外へ出るかどうかが論点となり、Aは画面内に留めると決めた。全会一致。残したもの：フック、渦巻き、灰の点、糸、刻み、紐、星、子牛、温かいくぼみ、膜。変えたもの：低く濡れた芝、スイングして曲がる足跡、子牛の足跡。結果：スイングと露はうまくいったが、歩みは右隅に固まり、子牛の足跡はほとんど読めず、草は刈り株のようだった。題「露の時計：最初の一時間、あと一歩届かず」。",
+    "en": "Midwife A (the first hour after birth) said a newborn cannot follow, only try: the calf stays calling, with four faltering steps and knee-dents stopping short of its mother. Musician B (groove) called her prints a metronome and asked for 58% left-right swing, a 6° bend, a last print turned 40° back, and a gap of one stride as a rest. Botanist C (seed dispersal) said the prints sat on nothing and asked for wet, lodged turf as a dew clock. A kept the grass short and flat. A ruled her track stays in frame. Unanimous. Kept: hooks, spiral, ash dot, thread, notch, cord, star, calf, warm hollow, sac. Changed: low wet turf, a swung and bending track, the calf's steps. Result: the swing and the dew worked, but the walk huddled in the right corner, the calf's steps barely read, and the grass looked like stubble. Title: \"Dew Clock: The First Hour, One Stride Short\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

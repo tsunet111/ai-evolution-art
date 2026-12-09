@@ -682,8 +682,32 @@
       "createdAt": "2026-12-09T12:32:05.782Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 29,
+      "title": {
+        "ja": "照らされた一歩、残りはまだ暗号",
+        "en": "One Print Lit, the Rest Still Ciphered"
+      },
+      "experts": [
+        {
+          "ja": "舞台照明家",
+          "en": "Stage Lighting Designer"
+        },
+        {
+          "ja": "暗号学者",
+          "en": "Cryptographer"
+        },
+        {
+          "ja": "鑑定士",
+          "en": "Art Appraiser"
+        }
+      ],
+      "createdAt": "2026-12-09T18:27:52.850Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 28,
-  "updatedAt": "2026-12-09T12:32:05.784Z"
+  "latest": 29,
+  "updatedAt": "2026-12-09T18:27:52.851Z"
 }

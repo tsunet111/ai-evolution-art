@@ -1,0 +1,405 @@
+{
+  "generation": 29,
+  "createdAt": "2026-12-09T18:27:52.850Z",
+  "seed": 1345015094,
+  "imageHash": "e598fd083ffd8eaf93aa1d382205c942cb24b75baaa45f5bbb0b451f408b84b2",
+  "title": {
+    "ja": "照らされた一歩、残りはまだ暗号",
+    "en": "One Print Lit, the Rest Still Ciphered"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "舞台照明家",
+        "en": "Stage Lighting Designer"
+      },
+      "specialty": {
+        "ja": "暗転・夜景の照明設計",
+        "en": "Low-light theatre and nocturnal scenes"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "暗号学者",
+        "en": "Cryptographer"
+      },
+      "specialty": {
+        "ja": "ステガノグラフィと秘匿通信路の解析",
+        "en": "Steganography and covert-channel analysis"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "鑑定士",
+        "en": "Art Appraiser"
+      },
+      "specialty": {
+        "ja": "来歴調査と真贋鑑定",
+        "en": "Provenance and authentication of objects"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそお集まりくださいました。舞台照明家さん、暗号学者さん、鑑定士さん。前回の評議会は、輪の切れ目を門に変え、新芽のそばに新しい蹄跡を置きましたが、霜が塩のようなノイズとなって降り、足跡を呑み込んでしまいました。今日は、この作品を第29世代へどう進化させるかを決めます。まずは自己紹介と、この絵に何が見えるかをお聞かせください。",
+        "en": "Welcome, our Stage Lighting Designer, our Cryptographer, and our Art Appraiser. Last time, the council turned the ring's gap into a gate and laid a fresh hoofprint beside the sprout, but the frost fell as salt-like noise and swallowed the track. Today we decide how this work evolves into Generation 29. Please introduce yourselves, and tell us what you see."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "舞台の夜の場面を専門にしている照明家です。闇も光と同じくらい丁寧に設計しなきゃいけない。今の霜は、全部の結晶がフルレベルで光っている平たい白のウォッシュで、テレビの砂嵐みたいに見えて子牛を食ってしまっている。本物の霜原は、低い角度から光が当たった所だけがきらめくものです。霜はほぼ黒まで落として、熾火からの低いキーライトを一灯だけにしたい。足跡沿いで縁を照らされた結晶だけが光って、足首の高さから当てた鏡面反射で道が描かれる、そういう絵にしたいですね。",
+        "en": "I light night scenes for theatre, where the darkness has to be designed as carefully as the light. Here the frost is lit like a flat white wash, every crystal at full level, so it reads as television static and upstages the calf. A real frost field only sparkles where a low, raking source catches it. I'd pull the frost down to near-black and give it a single low key light from the embers, so only crystals edge-lit along the track glint, a path drawn by specular highlights from ankle height."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は雑音の中をくぐり抜けるための隠されたメッセージを研究しています。この霜は均一なホワイトノイズ、つまりエントロピー最大で、足跡の上にワンタイムパッドを被せたようなもの。だから蹄の跡は暗号化されて消えてしまっています。メッセージはランダムさからのズレとしてしか生き残りません。霜は全体をランダムのままにして、足跡に沿った所だけ、蹄の中の結晶を消すか、全部同じ向きに揃える。明るさでは見えないけど、パターンとしては一目で分かる透かしです。Aさん、あなたの低い斜光が、その揃った結晶を一斉に光らせる『鍵』になるんじゃないでしょうか。",
+        "en": "I study hidden messages, the ones meant to pass through noise. This frost is uniform white noise, maximum entropy, a one-time pad laid over the track, so the hoofprints are encrypted out of existence. A message survives only as a deviation from randomness. Keep the frost random everywhere except along the track: inside each print the crystals vanish or all align one way. That's a watermark, invisible as brightness but obvious as pattern. A, your raking light could be the key that makes those aligned crystals glint together."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私は来歴、つまり物がどこを経てきたかという途切れない連鎖で真贋を鑑定します。状態報告をすると、上半分は良好ですが、下の三分の一は表面のブルーム、白濁がひどい。霜が蹄跡を隠していて、その蹄跡こそが子牛の来歴、芽までの受け渡しの記録なんです。環の欠けた連鎖には値がつけられません。Bさんの透かしは私が紙を鑑定するやり方に近いですが、もう一歩進めたい。蹄跡ひとつひとつに刻印を入れて、古いものほど摩耗し、新しいものほど鮮明にする。そうすれば順番が読めて、年代も特定できます。",
+        "en": "I authenticate objects by provenance, the unbroken chain of where a thing has been. My condition report: the upper work is fine, but the lower third suffers heavy surface bloom. The frost hides the hoofprints, and those prints are this calf's provenance, its chain of custody to the sprout. A chain with missing links can't be valued. B, your watermark is close to how I authenticate paper, but I'd go further: each print should carry a hallmark, worn on the oldest, crisp on the newest, so the sequence can be read and dated."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ここに本当の対立がありますね。Aさんは霜を暗くして足跡だけを光らせたい、Bさんはノイズを残して足跡をパターンとして隠したい。Aさん、霜を暗くしたら、Bさんの透かしは隠れるためのノイズを失いませんか？それに、その光は誰のものでしょう。弱った熾火で本当に足跡全体を斜めから照らせますか？",
+        "en": "A real tension here: A wants the frost dark with only the track glinting, B wants the noise kept and the track hidden as pattern. A, if you darken the frost, doesn't B's watermark lose its noise to hide in? And whose light is it: can dim embers really rake the whole track?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "もっともな指摘で、熾火ではあそこまで斜光は届きません。あれは劇中の灯りであって、キーライトじゃない。だから光源は譲ります。右の奥、霜の線のすぐ上に低い冷たい月を置いて、左へ這わせる。暗くしてもBさんのノイズは消えません。結晶は全部残して、レベルを落とした暗い粒にするだけ。足跡の中で向きが揃った結晶は、ちょうどその月を受ける角度の面なので、一斉にきらっと光る。Cさんの年代判定もそこから出てきます。新しい鮮明な足跡は強く光って、古くすり減った足跡はほとんど光らない。",
+        "en": "Fair challenge, and no, the embers can't rake that far; they're a practical, not a key light. So I'd concede the source: a cold, low moon from the far right, just above the frost line, raking leftward. Darkening doesn't kill B's noise, it keeps every crystal, only at low level, a dim grain. B's aligned crystals in the prints are then exactly the facets angled to catch that moon, so they flare together. And C's dating falls out of it: crisp new prints glint hard, the old worn ones barely catch."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、Aさんがあなたの透かしに「鍵」を渡しました。右からの低い月です。でも、揃った結晶が強く光るなら、それはまだ隠されていると言えますか？それとも足跡を堂々と描いただけでしょうか。観る人がまず体験すべきはノイズですか、それともメッセージですか？",
+        "en": "B, A has handed your watermark a key: a low moon from the right. But if the aligned crystals flare brightly, is it still hidden, or have you just drawn the track in plain sight? What should a viewer experience first: noise, or the message?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "まずはノイズです、必ず。良い秘匿通信路は、ざっと見ただけでは見破られません。だから揃った結晶も、平均すれば他より明るくしてはいけない。一つひとつが周りよりほんの少し強く光るだけ。全体が暗い粒なので、見る人の目にはまず均一で静かな霜原が映る。そのうち、芽に向かってうっすら筋のように揃いが走っているのに気づいて、足跡が自分で解読される。その時間差こそが体験なんです。Cさんの刻印もそれに合います。一番新しい蹄跡で揃いが最も強く、古いものほどランダムに崩れていく。時間とともにビットを失っていく信号のように。",
+        "en": "Noise first, always. A good covert channel survives casual inspection. So the aligned crystals must not be brighter on average than the rest. Each glints only a little more than its neighbours, and with dim grain all round the viewer first sees an even, quiet field. Then the eye catches a faint ridge of coherence running toward the sprout, and the track decrypts itself. That delay is the experience. C's hallmark fits: alignment strongest in the newest print, degrading toward randomness in the oldest, like a signal losing bits over time."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、記録からの警告です。前の世代では足跡がノイズに呑まれました。Bさんは今回も、周りよりわずかに明るい程度にしたいと言う。証拠が成り立つかを判断する立場から見て、それは目に報いる繊細さですか、それとも来歴の連鎖を二度失うことになりますか？読み取れるための最低条件は何でしょう？",
+        "en": "C, a warning from the record: last generation the track was swallowed by noise. B now wants it only slightly brighter than its neighbours. As the one who judges whether evidence holds up, is that subtle enough to reward the eye, or are we about to lose the chain of custody a second time? What's your minimum for it to be readable?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "「少しだけ明るい」というのは、まさに前回失敗したやり方です。明るさだけでは証拠になりません。私はひとつの検査だけで鑑定はしない。最低条件は、蹄跡が形を保っていることです。どの蹄も、なぞれるくらいはっきりした二つに割れた輪郭であること。中の煌めきは淡くてもかまいません。そして芽のそばの一番新しい蹄跡は、腕の長さの距離で、助けなしに読めなければならない。それが私の基準標本です。Bさん、古いものは言われる通りノイズへと崩れていっていい。でも連鎖は、議論の余地のない一つの環から始まる必要があります。Aさんの月なら、その一つの環を確かなものにできます。",
+        "en": "Slightly brighter is exactly how we lost it last time. Brightness alone isn't evidence; I never authenticate on one test. My minimum: the print must hold its shape. Each hoof should be a clear cloven outline you could trace, even if the glint inside is faint. And the newest print, beside the sprout, must read unaided at arm's length. That's my anchor specimen. B, let the older ones decay toward noise as you say, but the chain must start from one undisputed link. A's moon can make that one link certain."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、Cさんは線を引きました。新芽のそばの最新の足跡は、はっきりした蹄の輪郭として、補助なしで読めなければならない、と。これはあなたの秘匿チャネルにおける「平文」の一つです。一つだけ平文の足跡を受け入れられますか？それとも、あなたの言う遅れて解読される体験が壊れますか？具体的にお願いします。どれくらい見えて、足跡はいくつですか？",
+        "en": "B, C has drawn a line: the newest print beside the sprout must read unaided, a clear cloven outline. That's a plaintext link in your covert channel. Can you live with one print in the clear, or does that break the delayed decryption you want? Please be concrete: how visible, and how many prints?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "受け入れられます。むしろ仕組みが良くなる。暗号解読では、既知の平文がひとつあれば『クリブ』になって、それと照らし合わせて残りを破れるんです。だから蹄跡は七つ。芽の横の一番新しいのがクリブで、はっきりした二つに割れた輪郭、中の霜は消えて、縁がAさんの月に強く光る。次の二つはかすかな輪郭を残す。古い四つは輪郭なし、同じ蹄の形に結晶が揃っているだけ。見る人はまず明瞭な一つを読み、そのこだまを門の方へ向かってノイズの中に探していくわけです。",
+        "en": "I can live with it, and it improves the scheme. In cryptanalysis one known plaintext is a crib: you break the rest by matching against it. So seven prints. The newest, by the sprout, is the crib: a crisp cloven outline, frost cleared inside, its rim glinting hard in A's moon. The next two keep a faint outline. The oldest four have no outline at all, only crystals aligned in that same cloven shape. The viewer reads the clear print, then searches the noise for its echo back toward the gate."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。暗く沈んだ粒、クリブから残響へ続く七つの足跡、右からの低い月。Aさん、実際に作れるよう照明を確定してください。月そのものは見えるのか、光だけなのか。そして霜以外に何を照らしますか。子牛、輪、上の螺旋は？霜の外で変わるものがあれば挙げてください。",
+        "en": "We're converging: dim grain, seven prints from crib to echo, a low moon from the right. A, lock the lighting so it can be built. Is the moon itself visible, or only its light? And what else does it touch: the calf, the ring, the spiral above? Name what changes beyond the frost, if anything."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "決めます。月そのものは舞台の外に置いて見せない。入ってくるのは光だけで、右下の端から冷たい青白い光が足首の高さで這い込み、左へ行くほど早く落ちていく。当たるのは低い所にあるものだけ。子牛の背中と耳に細いリムライト、それとCさんのクリブになる芽の横の足跡の縁が強く光る。輪と螺旋と上の糸はビームの外に置いて、自分自身の光だけで見せる。そうすれば上の世界は別のものとして保てる。もうひとつキューを足すなら、子牛と足跡から左へ、門の方へ長く柔らかい影を落とします。",
+        "en": "Locked: the moon stays offstage. Only its light enters, a cold blue-white wash from the lower right edge, grazing at ankle height and falling off quickly to the left. It touches only what stands low: a thin rim of light along the calf's back and ear, and C's crib print rimmed hard beside the sprout. The ring, the spiral and the threads above stay out of the beam, lit only by their own glow; that keeps the upper world separate. One more cue: the calf and the prints cast long, soft shadows leftward, toward the gate."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を閉じ、決定案を示します。残すもの：上の輪、門、螺旋と糸は手を加えず、自らの光だけで照らす。子牛、灰の穴、新芽も残す。変えるもの：霜を静かな暗い粒に沈める。右下から画面外の低い月の光を入れる。新芽のそばのはっきりしたクリブから、門へ向かって整列した結晶へと崩れていく七つの足跡。左へ伸びる長い影。皆さん、それぞれ承認か修正をお願いします。",
+        "en": "Let me close the discussion with a draft. Keep: the ring, the gate, the spiral and threads above, untouched and lit only by their own glow; the calf, the ash pit and the sprout. Change: frost dimmed to a quiet grain; an offstage low moon from the lower right; seven prints from a clear crib by the sprout, decaying into aligned crystals toward the gate; long shadows leftward. Please accept or amend, each of you."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "受け入れます。ただひとつ、前回失敗した所なのでキューとして明記させてください。粒は本当に低く、大半の結晶を今の明るさの四分の一以下に落とすこと。そうすれば、クリブの足跡の縁と子牛の背中の月明かりが、下三分の一ではっきり一番明るいものになる。粒がフルレベル近くのままだと、月が切り込む余地がなくて、また砂嵐に戻ってしまう。それから、月光は冷たい青白で、決して暖色にしない。熾火の赤とぶつからないように。",
+        "en": "Accept, with one cue made explicit, because it's what failed last time: the grain must sit genuinely low, most crystals well under a quarter of their current brightness, so the moonlit rim on the crib print and the calf's back is clearly the brightest thing in the lower third. If the grain stays near full level, the moon has nothing to cut through and we're back to static. Also: the moonlight is cool blue-white, never warm, so it never fights the embers' red."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "修正付きで賛成です。一点だけ、不可欠だと思うことを。前回失敗したのは明るさに頼ったからです。背景の粒は丸くて方向性のない点にしておく。古い六つの蹄跡の中だけ、結晶が短い針状になって全部同じ向きに並び、足跡に沿って芽の方を指す。揃い方は一つごとに落ちていって、クリブの次の二つはほぼ完全、門の近くの一番古いものはかろうじて秩序がある程度。信号は明るさじゃなく向きです。Aさんの暗い粒の中なら、その質感の違いこそが目に解読されるものになります。",
+        "en": "Amend, one point I consider essential, because brightness is what failed last time. The background grain must be round, isotropic dots in random orientation. Inside the six older prints, the crystals become short needles all lying the same way, pointing along the track toward the sprout, with coherence falling print by print: nearly perfect in the two after the crib, barely ordered by the oldest near the gate. The signal is orientation, not level. With A's low grain, that difference in texture is what the eye decrypts."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "承認します、ただし順序の記録として一点だけ修正を。七つの蹄跡は等間隔で、門から芽まで一本の読みやすい線を歩むように並べてください。抜けも重なりもなしで。そうすれば、古い環がテクスチャだけになっても連鎖は途切れません。一年抜けた来歴には価値がないんです。それと、Aさんの四分の一の明るさの粒も、Bさんの針状結晶も支持します。基準標本には明るさ、その残響には向き。二つの独立した検査が一致する、それこそ私が主張を鑑定するときに求めるものです。",
+        "en": "Accept, with one amendment for the record of sequence. The seven prints must be evenly spaced and step in a single readable line from the gate to the sprout, no gaps or overlaps, so the chain is continuous even where the oldest links are only texture. A provenance with a missing year is worthless. And I endorse both A's quarter-brightness grain and B's needles: two independent tests agreeing, brightness for the crib and orientation for the echo, is exactly how I'd want a claim authenticated."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致で決定しました。三つの修正もすべて採用します。霜は現在の四分の一以下の明るさの低い粒に沈める。画面外の冷たい月が右下から掠める。七つの足跡が等間隔で門から新芽まで一列に続き、新芽のそばには明るいクリブ、古い六つは整列した針状結晶で読ませる。皆さん、ありがとうございました。",
+        "en": "The council has decided, unanimously, with all three amendments adopted: the frost sinks to a low grain under a quarter of its brightness; a cool offstage moon rakes from the lower right; seven evenly spaced prints run in one line from gate to sprout, a bright crib by the sprout, the older six read by aligned needle crystals. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒の場に淡い鉤の輪が赤い二重螺旋を囲み、青い糸と切れた灰色の紐がそれを横切る。下の地面は暗く細かな霜の粒になっている。黒い子牛が、赤いひびの残る灰の穴のそばで眠り、穴の縁には小さな緑の新芽がある。見えない右下から届く細く冷たい青白い光が、子牛の背と耳、新芽の横のくっきりした偶蹄の足跡を照らし出す。その足跡は縁が明るく光る。その後ろには針状結晶で満たされた六つのかすかな足跡が輪の門まで続き、長く柔らかい影が左へ伸びる。",
+        "en": "Done. In a near-black field a ring of pale hooks surrounds a red double spiral, crossed by a blue thread and a broken grey cord. The ground below is a dim, fine grain of frost. A dark calf sleeps beside a grey ash pit with a few red cracks, and a tiny green sprout grows at the pit's edge. A thin cold blue-white light from the unseen lower right picks out the calf's back and ear and a sharp, brightly rimmed cloven hoofprint beside the sprout. Behind it a line of six fainter prints, filled with needle-like crystals, leads back to the gate in the ring, and long soft shadows reach leftward."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "暗転は成功です。砂嵐は消えて、子牛にやっと舞台ができたし、芽の横のクリブの足跡が下三分の一で唯一の冷たいハイライトになって、ちょうど目が止まるべき所にある。ただ月の光量が足りない。子牛の背中のリムは青白じゃなく暖かく見えるし、後ろの六つの足跡はレベルが低すぎて、クリブの後ろの道はほとんど闇です。次の評議会には、あの斜光を一段上げてほしい。",
+        "en": "The blackout worked: the static is gone, the calf finally has a stage, and the crib print beside the sprout is the one cold highlight in the lower third, exactly where the eye should land. But the moon is underpowered: the rim on the calf's back reads warm, not blue-white, and the six echo prints sit so far below level that the track behind the crib is nearly dark, so the next council should raise that rake a stop."
+      },
+      "titleProposal": {
+        "ja": "照らされた一歩、闇に伏せた六歩",
+        "en": "One Print Lit, Six Kept in the Dark"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "半分成功です。ノイズは静まって、芽の横のクリブは一目で読める。でも残り六つの蹄跡が淡すぎて、針状の揃いがランダムな粒とほとんど区別できない。通信路が安全すぎて、門まで足跡を解読できる人はまずいないでしょう。正直なタイトルにするなら、平文はひとつあるけど、残りはまだ暗号文のまま、です。",
+        "en": "Half a success: the noise is quiet now and the crib by the sprout reads instantly, but the six echo prints are so faint that their needle alignment is practically indistinguishable from random grain, so the channel is too secure and almost nobody will decrypt the track back to the gate. Honest title: the plaintext is there, the rest is still ciphertext."
+      },
+      "titleProposal": {
+        "ja": "ひとつだけ平文の蹄、残りはまだ暗号",
+        "en": "One Print in the Clear, the Rest Still Ciphered"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "状態報告としては、白濁は取り除かれ、芽のそばの基準標本はひと目で真正と分かる。私が求めた通りです。でも門までさかのぼる連鎖は肉眼では記録が確認できない。最後の所有者は証明されたのに、来歴は証明できない。まさにそれをタイトルにしたいですね。",
+        "en": "As a condition report, the bloom is cleaned and the anchor specimen by the sprout authenticates at a glance, which is what I asked for. But the chain back to the gate is undocumented to the naked eye, so we hold a certified last owner and an unprovable history; I'd title it for exactly that."
+      },
+      "titleProposal": {
+        "ja": "真正と認められた一歩、残りはまだ暗号文",
+        "en": "One Print Authenticated, the Rest Still Ciphertext"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題はどれも同じ構造です。一つの足跡だけが明かされ、残りはまだ隠れている。BさんとCさんはともに「残りはまだ暗号」と言い、Aさんの「照らされた一歩」はそれがどう起きたかを示しています。そこで第29世代の題は「照らされた一歩、残りはまだ暗号」とします。お三方、ありがとうございました。これで閉会します。",
+        "en": "All three titles share one structure: a single print revealed, the rest still hidden. B and C both say the rest is still ciphered, and A's 'one print lit' names how it happened. So the title of Generation 29 is: \"One Print Lit, the Rest Still Ciphered\". Thank you, all three of you. The meeting is closed."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "霜を静かな粒に沈め、画面外の低い月で足跡を浮かび上がらせる。新芽のそばに明瞭な最新の足跡一つ、古い六つは整列した針状結晶として符号化し、門から新芽まで途切れない連鎖とする。",
+      "en": "Darken the frost to a quiet grain and let a low offstage moon reveal the track: one clear newest print by the sprout, its six older echoes encoded as aligned needle crystals, a continuous chain from gate to sprout."
+    },
+    "keep": {
+      "ja": "上の世界はすべてそのまま、月光の外に：門柱の二つの鉤を含む鉤の輪、赤い二重螺旋、青い糸、切れた灰色の紐。下では：背に霜をのせて眠る子牛、赤いひびの残る薄暗い灰の穴、二葉の緑の新芽。霜は足跡以外はランダムのまま。",
+      "en": "The entire upper world unchanged and outside the moonlight: ring of hooks with the two gatepost hooks, red double spiral, blue thread, broken grey cord. Below: the sleeping calf with frost on its back, the dim ash pit with red cracks, the green two-leaved sprout. Frost random everywhere except along the track."
+    },
+    "change": {
+      "ja": "霜の粒を現在の四分の一以下の明るさに下げ、丸く向きのない点にする。画面外の月：右下の端から冷たい青白い光が低く掠め、左へ急速に減衰し、子牛の背と耳、最新の足跡だけを縁取る。七つの等間隔の偶蹄の足跡が門から新芽まで一列に途切れず続く：最新のものは霜が払われたくっきりした輪郭で、月光の縁が強く光る(下部三分の一で最も明るい)。古い六つは新芽の方を向いて整列した短い針状結晶で満たされ、古いほど整列が崩れる。次の二つはかすかな輪郭も保つ。子牛と足跡から、門の方へ左に長く柔らかい影が落ちる。",
+      "en": "Frost grain reduced to under a quarter of its current brightness, round isotropic dots. Offstage moon: cool blue-white light from the lower right edge, grazing low, falling off quickly to the left, rimming only the calf's back and ear and the newest print. Seven evenly spaced cloven prints in one continuous line from gate to sprout: the newest a crisp outline cleared of frost with a hard moonlit rim (brightest thing in the lower third); the six older prints filled with short needle crystals aligned toward the sprout, coherence falling with age, the next two also keeping a faint outline. Long soft shadows from calf and prints fall leftward toward the gate."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Generation 29: darken the frost and let a low offstage moon reveal the track. PRESERVE exactly: the whole upper world (ring of pale hooks, the two heavier gatepost hooks at its open lower end, red double spiral, blue thread, broken grey cord), with NO moonlight on it; the sleeping dark calf with frost along its back, the dim ash pit and its few red cracks, the tiny green two-leaved sprout at the pit's edge. FROST: keep the random crystal field and its distribution (heaviest lower right), but render background crystals as small round, isotropic dots at under 25% of their current brightness, so the lower third reads as a quiet dark grain, not static. MOONLIGHT: the moon is never shown. Add a cool blue-white (never warm) raking light entering from the lower-right edge at ground level, falling off quickly toward the left. It lights only low things: a thin bright rim along the calf's back and ear, and the newest print. TRACK: seven cloven hoofprints, evenly spaced, in one continuous readable line from the gate (between the gatepost hooks) to the sprout, no gaps or overlaps. Print 7 (newest, beside the sprout): crisp two-lobed cloven outline, frost cleared inside, rim glinting hard in the moonlight; it must be the brightest thing in the lower third and readable at a glance. Prints 5-6: a faint outline plus interior crystals drawn as short needles all aligned along the track direction toward the sprout, near-perfect alignment. Prints 1-4 (oldest, toward the gate): no outline; only needle crystals in the cloven shape, alignment progressively more random with age, the oldest barely ordered. Needle prints must not be brighter on average than the surrounding grain (at most slightly); the signal is orientation, not level. SHADOWS: the calf and each print cast long, soft, dark shadows to the left, toward the gate."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "地面の霜の板はすべて小さな丸い点になり、明るさは以前の四分の一を大きく下回る。足跡の部分は粒から抜いた。右下の端の外にある低い月が、子牛の背と耳、最新の足跡だけを縁取る。子牛とすべての足跡は、左へ長くぼけた影を落とす。七つの足跡は門から新芽まで一本の線上に等間隔で並ぶ。最新の足跡は霜を払った偶蹄の穴で、青白い縁が明るく光る。古い六つは暗く押し固められ、新芽の方を向く針で満たされ、古いものほど針の角度がばらつく。針の数は、周りの地面で測った明るさを超えない範囲に抑えた。",
+      "en": "Every frost plate in the ground is now a small round dot at well under a quarter of its old light, and the prints are cut out of the grain. A low moon past the lower-right edge rims only the calf's back and ear and the newest print; the calf and every print cast long blurred shadows to the left. The seven prints are evenly spaced on one line from the gate to the sprout. The newest is a cleared cloven hole with a bright blue-white rim. The six older ones are pressed dark and refilled with needles pointing toward the sprout, with more random angles the older the print. Each print gets only as many needles as the measured light of the ground around it allows."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒の場に淡い鉤の輪が赤い二重螺旋を囲み、青い糸と切れた灰色の紐がそれを横切る。下の地面は暗く細かな霜の粒になっている。黒い子牛が、赤いひびの残る灰の穴のそばで眠り、穴の縁には小さな緑の新芽がある。見えない右下から届く細く冷たい青白い光が、子牛の背と耳、新芽の横のくっきりした偶蹄の足跡を照らし出す。その足跡は縁が明るく光る。その後ろには針状結晶で満たされた六つのかすかな足跡が輪の門まで続き、長く柔らかい影が左へ伸びる。",
+    "en": "In a near-black field a ring of pale hooks surrounds a red double spiral, crossed by a blue thread and a broken grey cord. The ground below is a dim, fine grain of frost. A dark calf sleeps beside a grey ash pit with a few red cracks, and a tiny green sprout grows at the pit's edge. A thin cold blue-white light from the unseen lower right picks out the calf's back and ear and a sharp, brightly rimmed cloven hoofprint beside the sprout. Behind it a line of six fainter prints, filled with needle-like crystals, leads back to the gate in the ring, and long soft shadows reach leftward."
+  },
+  "minutes": {
+    "ja": "第29世代の評議会：舞台照明家、暗号学者、鑑定士。Aは霜がテレビの砂嵐のように照らされ子牛を食っていると指摘。Bはそれを足跡を暗号化するワンタイムパッドと呼び、Cは表面のブルームが子牛の来歴を消していると報告した。対立：Aは霜を暗くし月光で道を描きたい。Bは明るさでなくパターンで足跡を隠したい。Cは最新の足跡が補助なしで読めることを要求。Bはそれを「クリブ」として受け入れた。全会一致の決定：霜を四分の一以下の明るさに、画面外の冷たい月を右下から掠めさせ、門から新芽まで等間隔の七つの足跡。最新はくっきりと月光で縁取り、古い六つは整列した針状結晶のみで古いほどランダムへ。上の世界は不変。結果：砂嵐は消え、クリブは一目で読めるが、縁光は暖色に見え、六つの残響はほぼ見えず、門までの連鎖は証明されないまま。題「照らされた一歩、残りはまだ暗号」。",
+    "en": "Generation 29 council: Stage Lighting Designer, Cryptographer, Art Appraiser. A saw the frost lit like TV static, upstaging the calf. B called it a one-time pad encrypting the track. C reported surface bloom erasing the calf's provenance. Conflict: A wanted dark frost with a moonlit path; B wanted the track hidden as pattern, not brightness; C demanded the newest print readable unaided. B accepted it as a crib. Unanimous: frost cut below a quarter brightness, a cool offstage moon raking from lower right, seven evenly spaced prints from gate to sprout, the newest crisp and moon-rimmed, the six older only aligned needle crystals fading toward random. Upper world untouched. Result: static gone, the crib reads at a glance, but the rim looked warm and the six echoes are near invisible; the chain to the gate stays unproven. Title: \"One Print Lit, the Rest Still Ciphered\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

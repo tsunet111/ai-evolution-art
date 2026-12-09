@@ -680,8 +680,8 @@
         }
       ],
       "createdAt": "2026-12-09T12:32:05.782Z",
-      "posted": false,
-      "permalink": null
+      "posted": true,
+      "permalink": "https://www.instagram.com/p/DgvOVYjoH1S/"
     },
     {
       "n": 29,
@@ -704,10 +704,10 @@
         }
       ],
       "createdAt": "2026-12-09T18:27:52.850Z",
-      "posted": false,
-      "permalink": null
+      "posted": true,
+      "permalink": "https://www.instagram.com/p/DgvOYU1ILwv/"
     }
   ],
   "latest": 29,
-  "updatedAt": "2026-12-09T18:27:52.851Z"
+  "updatedAt": "2026-12-09T18:29:38.886Z"
 }

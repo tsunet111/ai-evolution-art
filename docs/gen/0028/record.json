@@ -433,5 +433,17 @@
     "mode": "scheduled-task",
     "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
   },
-  "instagram": null
+  "instagram": {
+    "mediaId": "18132238153894691",
+    "permalink": "https://www.instagram.com/p/DgvOVYjoH1S/",
+    "commentIds": [
+      "18361109857280085",
+      "18082886117741636"
+    ],
+    "postedAt": "2026-12-09T18:29:14.910Z"
+  },
+  "discordPost": {
+    "postedAt": "2026-12-09T18:29:40.217Z",
+    "threadId": null
+  }
 }

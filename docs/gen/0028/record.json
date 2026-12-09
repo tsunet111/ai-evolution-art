@@ -1,0 +1,437 @@
+{
+  "generation": 28,
+  "createdAt": "2026-12-09T12:32:05.782Z",
+  "seed": 4227588642,
+  "imageHash": "7c380fc02b7f01900b19d2d45c65deeb30c7926fd197d8710796b3c1da5666f0",
+  "title": {
+    "ja": "霜は塩となって降りた、誰何なき接近",
+    "en": "The Frost Came Down as Salt, the Unchallenged Approach"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "結晶学者",
+        "en": "Crystallographer"
+      },
+      "specialty": {
+        "ja": "氷の核形成と霜の成長",
+        "en": "ice nucleation and frost growth"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "林業家",
+        "en": "Forester"
+      },
+      "specialty": {
+        "ja": "火災生態と焼け跡の更新",
+        "en": "Fire ecology and post-burn regeneration"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "軍事戦略家",
+        "en": "Military Strategist"
+      },
+      "specialty": {
+        "ja": "夜間野営と灯火管制",
+        "en": "Night bivouac and light discipline"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそお集まりくださいました。結晶学者さん、林業家さん、そして軍事戦略家さん。前回の評議会は、仔牛の傍らに埋み火の窪みを据え、三つの息を与えましたが、息は硬い真珠のようになり、蹄跡は這う甲虫のように見えてしまいました。今日は、これを第28世代へどう進化させるかを決めます。まずはお一人ずつ自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Crystallographer, our Forester, and our Military Strategist. Last time the council sank the calf beside a pit of banked embers and gave it three breaths, though the puffs came out as hard pearls and the hoofprints like crawling beetles. Today we decide how this grows into Generation 28. Please introduce yourselves first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "氷の核形成と成長を研究しています。フックの輪は見事な一次元格子で、周期は一定、欠陥はあの黒い四角ひとつだけ。あれはそのままでいいと思います。気になるのは息です。あの真珠は球体、つまり構造も温度もない。夜明けの息は冷たい空気に触れて昇華凝結するものです。水蒸気を炉の温かい範囲の外の草地へ流して、そこに霜の結晶を育てたい。草の先に六回対称の羽のような板状結晶、冷たい土手に向かって厚くなり、埋み火のまわりだけ溶けて輪のように地肌が出ている、そんな姿です。",
+        "en": "I study how ice nucleates and grows. The hook ring is a fine one-dimensional lattice, period steady, with one point defect, that black square, and I'd leave it alone. My trouble is the breath. Those pearls are spheres, which means no structure, no temperature. Real breath at dawn meets cold air and deposits. I'd let the vapour drift onto the turf beyond the hearth's warm radius and grow hoarfrost there: six-fold feathery plates on the grass tips, thickening toward the cold bank, with a bare, melted ring around the embers."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "林業家です。専門は火災生態、焼けた後に何が生えてくるか。フックの一つ一つの後ろに伸びてる黒い筋、あれは卓越風で傾いた林分に見えます。同じ世代がみんな同じ方向に曲がってる。ただ、炉には燃料の物語がない。何も燃えてないのに火がある。Aさんの霜の案はいいし、私の分野とも合います。冷気は斜面を下って窪地に溜まるので、霜は均一じゃなく土手の裾に一番厚く付くべきです。で、Aさんの言う融けた輪の内側には、どんな火の後にも最初に来るもの、焦げた切り株を数本と、緑の芽を一本置きたい。",
+        "en": "Forester, fire ecology and what regrows after a burn. Those dark strokes trailing behind every hook read to me as a stand leaning in prevailing wind, a whole cohort bent one way. The hearth, though, has no fuel story: nothing burned to make it. I like A's hoarfrost, and it fits my trade: cold air drains downhill and pools in hollows, so frost should be heaviest at the foot of the bank, not evenly spread. Inside A's bare melted ring I'd put the first thing after any fire: a few charred stubs and one green sprout."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "軍事戦略家で、専門は夜間の野営と灯火管制です。これは無防備な野営地に見えますね。フックの輪は杭を並べた防御線ですが、下が開いていて、その切れ目が子牛のほうを向いている。埋み火は土手から丸見えの光の目印ですし、七つの蹄跡は眠っている子牛のすぐ上で止まる接近路です。Aさんの霜は私にも好都合です。霜の上ほど足跡を追いやすい地面はありません。蹄跡は虫みたいな形をやめて、白い霜をくっきり踏み抜いた黒い穴にしましょう。そうすれば、接近してきた跡が霜の上にはっきり残ります。",
+        "en": "Military strategist, night bivouac and light discipline. I read this as an exposed camp. The ring of hooks is a perimeter of stakes, but it's open at the bottom, and the breach faces the calf. The embers are a light signature visible from the bank, and those seven prints are an approach line ending right above the sleeper. A's frost helps me: hoarfrost is the best ground for tracking. Let the hoofprints become dark holes punched clean through white frost, not beetles. That way the approach is written plainly in the frost."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん霜には賛成ですが、霜に求めるものが違いますね。林業家さん、Cさんはこれを脅かされた野営地と読み、接近の線が眠る仔牛の真上で終わっていると言います。あなたの緑の芽は再生を語っています。芽と忍び寄る者が、あの融けた輪の中に共存できますか。それとも、どちらかを外すべきでしょうか。",
+        "en": "All three of you have agreed on frost, but you want different things from it. Forester, C reads this as a camp under threat, with an approach line ending over the sleeper. Your green sprout says recovery. Can a sprout and a stalker share that bare ring, or does one of them have to go?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "共存しますよ、いつも。それこそ私の仕事の悩みそのものです。焼け跡に最初に出た芽は遠くから草食獣を呼び寄せて、林が戻るかどうかはシカの食害次第で決まる。でもCさん、足跡を見てください。偶蹄で、子牛と同じ種類です。狼じゃない、戻ってくる母親か群れです。だから両方残しましょう。融けた輪の中に芽を一本、そしてCさんの霜を突き抜けた足跡、その最後の一つを芽のすぐ脇に。踏まれるのか、食われるのか、見逃されるのか分からない近さで。",
+        "en": "They share it every time; that's the whole problem of my trade. After a burn, the first sprout draws browsers from miles, and deer pressure decides whether a stand comes back. But C, look at the prints: cloven, the same kind as the calf. That's not a wolf, that's the dam returning, or the herd. So keep both. One sprout in the bare ring, and C's punched-through prints, the last one landing right beside it, close enough that we can't tell if it will be stepped on, grazed or spared."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "戦略家さん、Bさんはあなたの脅威を取り去りました。偶蹄の跡だから、敵ではなく母牛か群れだと。それを受け入れますか。もし接近が味方のものなら、あの防衛線の切れ目は今、何を意味するのでしょう。最後の蹄跡は本当に芽の横に落とすべきですか。",
+        "en": "Strategist, B has just taken your threat away: cloven prints, so it's the mother or the herd, not an enemy. Do you accept that? And if the approach is friendly, what does the breach in the perimeter mean now, and should the last print really land beside the sprout?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "半分は受け入れます。私の仕事では、偶蹄の足跡は名乗りにすぎません。誰何に答えるまで、夜の接近はすべて正体不明です。それに母親こそ、中に入ることを許された唯一の訪問者です。だから切れ目は、わざと開けた門ということになる。切れ目の両側の最後のフックを門柱に見えるようにして、足跡がその間を通るようにしましょう。最後の蹄跡は芽のすぐ横でいいです。ただ、まだ霜が張り直していない新しい跡にしてください。そうすれば、ついさっきついた跡だとはわかるけれど、誰がつけたのかはわからない。",
+        "en": "I accept it halfway. In my trade a cloven print is only a claim; until someone answers the challenge, every approach at night is unidentified. And the mother is the one visitor who's allowed in, so the breach becomes a gate, a deliberate one. The last two hooks either side of the gap should read as gateposts, and the track should pass through between them. Yes, put the last print beside the sprout, but leave it fresh, with no frost regrown in it. That way we know it was made just now and don't know who made it."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "結晶学者さん、二つ問いかけがあります。あなたは鉤の格子に手を加えないことを望みましたが、Cさんはそこに門柱を刻みたいと言っています。また、Cさんの言う霜の再成長していない新しい蹄跡は、成長時間についての主張です。それは物理的に読み取れますか。それから、Bさんは霜が土手の麓に溜まると言い、あなたは土手に向かって厚くなると言いました。どちらでしょう。",
+        "en": "Crystallographer, two challenges for you. You wanted the hook lattice left alone, and C now wants gateposts cut into it. And C's fresh print with no frost regrown is a claim about growth time: is that physically readable? Also, B says the frost pools at the foot of the bank, while you had it thickening toward the bank. Which is it?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "Bさんの言う通りです、認めます。霜は冷気が淀むところで一番大きく育つので、厚い板状結晶は土手の裾に置くべきです。門について、Cさん、隙間は欠陥じゃなくて表面です。格子は端で緩和するので、両端のフック二つを太くしても周期は崩れません。それに、霜の再成長は読めます。霜は何時間もかけて育つ。だから足跡全体に勾配をつけたい。最初の足跡は小さな新しい針状結晶で柔らかく覆われ、後になるほど地肌が出て、最後の一つは縁に割れた結晶が残るくっきりした黒。時間を結晶の大きさで書くんです。",
+        "en": "B is right, I concede: frost grows largest where cold air sits still, so the heaviest plates go at the foot of the bank. On the gate, C, a gap isn't a defect, it's a surface. Lattices relax at their edges, so the two end hooks can be heavier without breaking the period. And yes, regrowth is readable: hoar grows over hours. So grade the whole track. The first prints are softened by small new needles, each later one barer, and the last is crisp black with broken plates at its rim. Time written in crystal size."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "土手の麓に溜まる霜、融けた輪、芽、門柱、時間を刻む蹄跡。ずいぶん揃いました。前回は細部が甲虫や真珠になってしまいました。林業家さん、あの三つの白い真珠は今度どうなりますか。散らからないよう、何を削り、何を簡素にすべきでしょう。",
+        "en": "We have frost pooled at the bank, a melted ring, a sprout, gateposts, and a graded track. Last time small details turned into beetles and pearls. Forester, what happens to the three white pearls now, and what should we cut or simplify so this doesn't become clutter?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "過密な林分の間伐と同じで、主木を残して後は切る。白い玉は全部なくします。息の本当の痕跡はAさんがもう出してくれた、水蒸気が凍りつくこと。だから子牛の鼻先と風下の芝にうっすら霧氷を付けるだけで、浮かんだ形は一切いらない。私の焦げた切り株も切ります。芽は一本、双葉だけで十分。それとAさん、足跡は質感と深さだけで時間差を出して、跳ねた泥も、脚に見える縁もなし。印は少なく、一つ一つに重みを。",
+        "en": "Thin it like an overstocked stand: keep the leaders, cut the rest. The pearls go entirely. A already gave us the breath's real trace: vapour freezing out, so let one faint rime fringe the calf's muzzle and the turf just downwind, no floating shapes at all. I'll cut my own charred stubs too; one sprout is enough, two seed leaves, nothing more. And the track, A, grade it with texture and depth only, no thrown mud, no rims that read as legs. Fewer marks, each one carrying weight."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "戦略家さん、あの真珠は仔牛が死んで見えないように置かれたものでした。それが消えれば、息をしている証は鼻先の霧氷の縁だけです。それで足りますか。また、あなたは埋み火を光の痕跡と呼びました。今の明るさのままか、灯火管制で落とすべきか。それと、Bさんの「縁なし」は、Aさんの最後の蹄跡の砕けた結晶と食い違っています。",
+        "en": "Strategist, the pearls were put there so the calf wouldn't read as dead. With them gone, only a rime fringe says it's breathing. Is that enough? And you called the embers a light signature: do they stay as bright, or does light discipline dim them? Also note B's 'no rims' clashes with A's broken plates on the last print."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "霜の縁取りだけでは足りません。歩哨が生死を確かめるときは、霜が積もらない場所を見ます。だから子牛の背中や耳にも、外に置かれた物と同じように薄く霜を降ろして、鼻先の前の芝にだけ、息で溶け続けている小さな黒い濡れた跡を残しましょう。死んだ体なら一様に霜で覆われますから。埋み火は、ええ、落とします。顎の下に赤いひびを少し残して、あとは暗い灰にする。最後の蹄跡はAさんに賛成ですが、平らにしてください。割れた霜の板は、盛り上がった縁ではなく、霜の上に外へ散らばった淡いかけらにする。",
+        "en": "A rime fringe alone isn't enough. A sentry checks a body by where the frost won't settle. So frost the calf's back and ears lightly, the way frost settles on anything left out, but keep a small dark wet patch on the turf in front of the muzzle, where the breath keeps melting it. A dead body frosts over evenly. Yes, dim the embers: keep a few red cracks under the chin and let the rest of the pit go dark ash. On the last print I side with A, but keep it flat. Make the broken plates pale chips scattered outward on the frost, not a raised rim."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "もうすぐまとまりそうです。結晶学者さん、一つ物理的な引っかかりがあります。仔牛は炉のすぐ傍ら、あなたの融けた輪の内側にいますが、Cさんはその背と耳に霜を置きたいと言います。埋み火を落とした今、両方は成り立ちますか。決着をつけ、最後の蹄跡の平らな淡い欠片を受け入れるかどうかも教えてください。",
+        "en": "We are close. One physical snag, Crystallographer: the calf lies right at the hearth, inside your bare melted ring, yet C wants frost on its back and ears. With the embers now dimmed, can both be true? Settle it, and tell us whether you accept the flat pale chips for the last print."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "両方とも成り立ちます。霜は気温で決まるんじゃなくて、その面が何を向いているかで決まるんです。夜空に向いた面は熱を放射して、火のそばでも氷点下まで冷える。だから空を向いた背中の上側と耳の先には霜をつけて、埋み火に向いた脇腹は霜なしの暗いままにする。埋み火を暗くするなら、溶けた輪は炉の縁と、Cさんの言う鼻先の濡れた跡まで縮みます。平らな破片、賛成です。数は少なく、光らせず、踏み出した方向に扇状に散らしてください。",
+        "en": "Both are true, because frost doesn't follow air temperature, it follows what a surface sees. Anything facing the open sky radiates heat away and drops below freezing, even next to a fire. So frost the upper back and ear tips, the parts that face the sky, and leave the flank toward the embers bare and dark. With the embers dimmed, the melted ring shrinks to the pit's lip and C's wet patch at the muzzle. Yes, I accept flat chips. Keep them few and dull, fanned out in the direction of the step."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございます。よくまとまりました。草案です。残すもの：黒い四角を含む鉤の輪、赤い渦、青い糸、灰色の紐、眠る仔牛、炉の窪み、夜明けの線のある土手、七つの蹄跡。変えるもの：芝に霜を置き、土手の麓で最も厚く。真珠は削除。埋み火は暗く。仔牛には空を向く側にだけ霜を置き、鼻先には濡れた黒い跡。芽を一本。門柱の鉤。蹄跡は霜を穿ち、古さで段階をつける。受け入れるか、修正をお願いします。",
+        "en": "Thank you, that converged well. Here is my draft. Keep: the hook ring with its black square, the red spiral, blue thread, grey cord, the sleeping calf, the hearth pit, the bank with its dawn line, and the seven-print track. Change: hoarfrost on the turf, heaviest at the foot of the bank; the pearls cut; embers dimmed; a sky-side frost on the calf with a wet dark patch at its muzzle; one sprout; gatepost hooks; and the prints punched through the frost, graded by age. Please accept or amend."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です、ただし一つだけ欠かせない修正を。霜は白く塗りつぶしたり灰色の霧にしたりせず、結晶として描いてください。近くで見れば草の先に六回対称の羽のような板状結晶が見えて、土手の裾で一番大きく、炉に近づくほど細かくなり、炉の縁には小さな霜のない輪がある。そうしないと、ただの白いしみになってしまいます。それから、草案から抜けていた最後の足跡の平らで淡い破片も、少しだけ、踏み出した方向に扇状に残してください。",
+        "en": "I accept, with one essential amendment. The frost has to be drawn as crystals, not a white wash or a grey fog. Up close it should be visible six-fold feathery plates on the grass tips, largest at the foot of the bank and finer toward the hearth, with a small bare ring at the pit's lip. Otherwise it will be just a pale smear. And please keep the last print's few flat pale chips fanned out in the direction of the step, which the draft left out."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です、Aさんの修正も含めて。私の修正は位置です。他の場所に生えた芽はただの雑草ですから。芽は必ず炉の縁の融けた輪の内側、発芽できるくらい暖かい唯一の場所に立てる。小さく、緑の双葉二枚、画面で唯一の緑。そして最後の新しい足跡はそのすぐ脇に、踏まれそうなほど近く。その組み合わせがないと、芽と足跡が別々の話になってしまう。",
+        "en": "I accept, and A's amendment too. Mine is placement, because a seedling anywhere else is just a weed. The sprout must stand inside that bare ring at the pit's lip, the one patch warm enough to germinate, small, two green seed leaves, the only green in the image. And the last fresh print lands right beside it, near enough to threaten it. Without that pairing the sprout and the track tell two separate stories."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。ただ、ひとつ欠かせない修正があります。「門柱のフック」だけでは飾りにすぎません。門は、そこを通る者がいて初めて意味を持ちます。切れ目の両側にある太い端のフック二本は、開口部をはさんで向かい合わせてください。そして足跡の列が、芽へ下りていく途中でその間をはっきり通り抜けるようにしてほしい。この位置関係がなければ、切れ目はただの防御線の穴にしか見えません。Aさんの結晶とBさんの組み合わせにも賛成です。それと、鼻先の濡れた跡は霜の中でいちばん暗い場所にしておいてください。子牛が生きていると伝えるのはあの跡ですから。",
+        "en": "I accept, with one amendment I consider essential. 'Gatepost hooks' on their own are decoration. A gate only means something if traffic uses it. The two heavier end hooks either side of the gap must face each other across the opening, and the track's line has to visibly run between them on its way down to the sprout. If that alignment is missing, the breach just looks like a hole in the perimeter. I also back A's crystals and B's pairing. And keep the muzzle's wet patch the darkest spot in the frost, because that patch is what tells us the calf is alive."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全会一致で決定です。三つの修正もすべて取り入れます。霜は本物の結晶として描くこと、芽は融けた輪の中で最後の蹄跡と対にすること、門柱は互いに向き合い、蹄跡がその間を通ること。鼻先の濡れた跡は霜の中で最も暗い点のままにします。皆さん、ありがとうございました。",
+        "en": "The decision is unanimous, with all three amendments taken in: the frost drawn as real crystals, the sprout paired with the last print inside the bare ring, and the gateposts facing each other with the track running between them. The muzzle's wet patch stays the darkest spot in the frost. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い画面で、淡い鉤の輪が赤い二重渦を囲み、青い糸と切れた灰色の紐が垂れている。輪の開いた下端の二つの鉤は太く、門柱のように向かい合う。下の地面は淡い青の細かな霜の結晶に覆われ、右下で最も濃い。暗い仔牛が、顎の下に数本の赤い亀裂だけが残る暗い灰の窪みの傍らで眠り、背には霜。霜を横切る暗い偶蹄の跡が、窪みの縁の小さな緑の双葉の芽へと続く。",
+        "en": "Done. A dark field in which a ring of pale hooks surrounds a red double spiral, with a blue thread and a broken grey cord hanging from it. The two hooks at the ring's open lower end are heavier and turn toward each other like gateposts. Below, the ground is covered in fine pale-blue frost crystals, heaviest at the lower right. A dark calf sleeps beside a dim ash pit where a few red cracks still glow under its chin, frost along its back; a line of dark cloven hoofprints crosses the frost toward a tiny green two-leaved sprout at the pit's edge."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "正直に言うと、結晶にはなりませんでした。ばらばらの白い粒で、こぼれた塩か砂嵐のノイズのようです。六回対称の板もなく、大きさの勾配もなく、霜を踏み抜いた足跡もノイズに埋もれてしまった。仔牛の背に沿った細い銀色の霜の線だけは本物の昇華凝結で、あれは嬉しいです。",
+        "en": "Honestly, it didn't become crystals. It's random white grain, like spilled salt or snow static: no six-fold plates, no size gradient, and the punched prints are lost in the noise. Only the thin silver rime along the calf's back is true deposition, and I'm glad of it."
+      },
+      "titleProposal": {
+        "ja": "霜は塩となって降りた",
+        "en": "The Frost Came Down as Salt"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "期待の半分です。芽はちゃんとある、灰の縁に緑の点が一つ、画面で唯一の生きた色。でも霜が厚く撒きすぎた種みたいに見えて足跡を飲み込んでしまい、芽の上にあるはずの脅威が消えている。Aさんと同じで、子牛の背の霧氷は残したい。あそこは本物です。",
+        "en": "Half of what I hoped. The sprout is there, a speck of green at the ash's lip, the only living colour, but the frost reads like seed broadcast too thick and swallows the track, so the threat that should stand over the seedling is gone. Like A, I'd keep the rime on the calf's back; that part is honest."
+      },
+      "titleProposal": {
+        "ja": "灰の縁の双葉",
+        "en": "Seed Leaves at the Ash's Lip"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "灯火管制はうまくいきました。埋み火は数本のひびまで落ちて、野営地がようやく暗くなった。でも、ほかは偵察の材料として役に立ちません。霜がざらつきすぎて迷彩になってしまい、足跡が読めない。太くしたフックも足跡から離れすぎていて、門として機能していません。あの土手を下りてきた何者かは、誰にも見られずに入ってきたことになります。",
+        "en": "The light discipline worked: the embers are down to a few cracks and the camp finally goes dark. But the rest failed as intelligence. The frost is so noisy it acts as camouflage, the track can't be read, and the heavier hooks are too far from the track to work as a gate. Whatever came down that bank came in unseen."
+      },
+      "titleProposal": {
+        "ja": "誰何なき接近",
+        "en": "The Unchallenged Approach"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん三人とも同じものを見ました。霜は塩のように降り、蹄跡を呑み込み、土手を下りてきた何者かは誰何されずに辿り着いた。AさんとCさんの案を合わせます。第28世代の題は「霜は塩となって降りた、誰何なき接近」です。皆さん、ありがとうございました。",
+        "en": "All three of you saw the same thing: the frost fell like salt, and it swallowed the track, so whatever came down the bank arrived unchallenged. I combine A's and C's proposals. Generation 28 is titled \"The Frost Came Down as Salt, the Unchallenged Approach\". Thank you, council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "野営地に霜が降りる。土手の麓に溜まる結晶の霜、息の真珠は生きている証の濡れた跡に替わり、埋み火は暗く、炉の縁に芽が一本。接近の蹄跡は霜を穿ち、結晶の大きさで時間を刻み、二本の門柱の鉤の間を抜けて芽の傍らに落ちる。",
+      "en": "Hoarfrost settles over the camp: crystal frost pooled at the foot of the bank, the breath pearls replaced by a living wet patch, embers dimmed, one sprout at the hearth's lip, and the approach track punched through the frost, aged by crystal size, passing between two gatepost hooks to land beside the sprout."
+    },
+    "keep": {
+      "ja": "一定周期で暗い筋を引く淡い鉤の輪と黒い四角の欠陥。赤い二重渦。青い糸と切れた灰色の紐。芝に伏せる暗い仔牛。炉の窪み。冷たい夜明けの線を持つ暗い土手。七つの偶蹄の跡。",
+      "en": "The ring of pale hooks with its steady period, trailing dark strokes and black square defect; the red double spiral; the blue thread and broken grey cord; the dark calf bedded in the turf; the hearth pit; the dark bank with its faint cold dawn line; the track of seven cloven prints."
+    },
+    "change": {
+      "ja": "霜は草先の六方の羽状板晶として見えるように描き、土手の麓で最大、炉に向かって細かく、窪みの縁に小さな裸の輪。息の真珠は削除し、鼻先と風下の芝にかすかな霧氷、鼻先の前に霜の中で最も暗い濡れた跡。埋み火は顎の下の数本の赤い亀裂のみ、残りは暗い灰。仔牛の空を向く背と耳の先に薄い霜、埋み火側の脇腹は裸。裸の輪の中に双葉の小さな芽を一本、画面唯一の緑。輪の切れ目の両端の鉤をわずかに重くし、向き合う門柱に。蹄跡は霜を穿つ暗い穴、泥も盛り上がった縁もなし、古いものは霜の針で柔らかく、新しいほど鋭く。跡は門柱の間を通り、最後の鋭い跡は芽のすぐ傍らに落ち、歩みの方向へくすんだ平らな淡い欠片を数片扇状に散らす。",
+      "en": "Hoarfrost drawn as visible six-fold feathery plates on grass tips, largest at the foot of the bank, finer toward the hearth, with a small bare ring at the pit's lip. Breath pearls removed; faint rime on the muzzle and downwind turf, and a dark wet patch before the muzzle, the darkest spot in the frost. Embers dimmed to a few red cracks under the chin; rest dark ash. Light frost on the calf's sky-facing back and ear tips, flank toward the embers bare. One small sprout with two green seed leaves inside the bare ring, the only green in the image. The two end hooks at the ring's gap made slightly heavier, facing each other as gateposts. Prints become dark holes punched through frost, no mud or raised rims, graded by age from needle-softened to crisp; the track runs between the gateposts and the last crisp print lands right beside the sprout, with a few dull flat pale chips fanned in the step's direction."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 27; do not redraw it. PRESERVE exactly: the ring of pale hooks with its period, dark trailing strokes and black square; the red double spiral; blue thread; broken grey cord; the dark calf silhouette; the hearth pit; the dark bank with its faint cold dawn line. FROST: cover the turf (bottom band and bank) with hoarfrost drawn as actual crystals, not a white wash or fog: tiny six-fold feathery plates / dendrites sitting on grass-tip points, pale blue-white, low opacity. Size and density largest at the foot of the bank (cold pool, lower right), shrinking and thinning toward the hearth, absent in a small bare dark ring hugging the pit's lip. BREATH: delete the three white puffs. Add a faint rime fringe of fine crystals on the muzzle and on the turf just downwind, plus a small dark wet unfrosted patch in front of the muzzle, the darkest spot in the frost. EMBERS: dim; keep only a few red-orange cracks under the chin, the rest of the pit matte dark grey ash. CALF: light frost crystals along the sky-facing upper back and ear tips only; flank facing the embers stays bare and dark. SPROUT: one small seedling, two green seed leaves, inside the bare ring at the pit's lip; the only green in the image. GATE: make the two end hooks at the ring's open gap slightly heavier and turned to face each other across the gap, without changing spacing. TRACK: keep seven cloven prints but route the line so it visibly passes between the two gatepost hooks and ends beside the sprout. Each print is a dark hole punched cleanly through the frost: no thrown mud, no raised rims, nothing leg-like. Grade by age: earliest prints softened by small new frost needles growing inside, each later one barer, the last crisp black, right beside the sprout, with 3-5 dull flat pale chips fanned out in the direction of the step."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "草先に六方の羽状板晶の霜を描いた。土手の麓（右下）の冷気溜まりで最大・最密、炉に向かって細かく、窪みの縁には霜のない輪を残した。息を消して鼻先の霧氷、縁の霧氷の房とほぼ黒い濡れ跡に替え、灰床は顎下の数本の亀裂まで暗くした。仔牛の背と耳先に霜、裸の輪に双葉の緑の芽を一本置き、輪の両端の鉤を重くして向かい合わせた。七つの蹄跡は地平からその鉤の間を通って芽まで引き直し、霜を穿つ穴として、針の生えた柔らかいものから鋭い黒へと年齢で描き分け、最後の跡の前に平たい欠片を四つ散らした。",
+      "en": "Added hoarfrost as six-fold feathered plates on the grass-blade tips: largest and densest in a cold pool at the bank's foot (lower right), finer toward the hearth, absent in a bare ring at the pit's lip. The breaths were replaced by rime on the muzzle, a rime fringe and a near-black wet patch at the lip, and the ash bed was dimmed to a few cracks under the chin. Frost was put on the calf's back and ear tip, one green two-leaf sprout in the bare ring, and the two end hooks of the ring were made heavier and turned to face each other. The seven prints were rerouted from the horizon between those hooks to the sprout, as holes in the frost graded from needle-filled and soft to crisp black, with four flat chips flung ahead of the last."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い画面で、淡い鉤の輪が赤い二重渦を囲み、青い糸と切れた灰色の紐が垂れている。輪の開いた下端の二つの鉤は太く、門柱のように向かい合う。下の地面は淡い青の細かな霜の結晶に覆われ、右下で最も濃い。暗い仔牛が、顎の下に数本の赤い亀裂だけが残る暗い灰の窪みの傍らで眠り、背には霜。霜を横切る暗い偶蹄の跡が、窪みの縁の小さな緑の双葉の芽へと続く。",
+    "en": "A dark field in which a ring of pale hooks surrounds a red double spiral, with a blue thread and a broken grey cord hanging from it. The two hooks at the ring's open lower end are heavier and turn toward each other like gateposts. Below, the ground is covered in fine pale-blue frost crystals, heaviest at the lower right. A dark calf sleeps beside a dim ash pit where a few red cracks still glow under its chin, frost along its back; a line of dark cloven hoofprints crosses the frost toward a tiny green two-leaved sprout at the pit's edge."
+  },
+  "minutes": {
+    "ja": "第28世代評議会：結晶学者（霜の成長）、林業家（火災生態）、軍事戦略家（灯火管制）。Aは息の真珠を構造のない球と呼び、息は霜として降りるべきだとした。Bは冷気の溜まる土手の麓に霜を厚くし、融けた輪に芽を置いた。Cは無防備な野営地と読み、輪の切れ目を突破口、蹄跡を接近路とした。対立は、再生としての芽と脅威としての蹄跡。Bは偶蹄だから母牛だと言い、Cは足跡は主張にすぎないと応じた。切れ目は門となり、最後の新しい蹄跡は芽の傍らに落とし、跡は結晶の大きさで時間を刻むことに。真珠は削除、埋み火は暗く、生の証として鼻先に濡れた跡、仔牛の霜は空を向く側のみ。全会一致。結果：仔牛の背の霧氷と暗い野営地は成功したが、霜は塩のようなノイズとなって蹄跡を呑み込み、門も跡から外れた。題「霜は塩となって降りた、誰何なき接近」。",
+    "en": "Generation 28 council: Crystallographer (frost growth), Forester (fire ecology), Military Strategist (light discipline). A called the breath pearls structureless: breath should freeze out as hoarfrost. B pooled the frost at the bank's foot and put a sprout in the bare ring. C read an exposed camp: the ring's gap a breach, the prints an approach. Conflict: sprout as recovery vs track as threat. B said cloven prints mean the mother; C said a print is only a claim. So the gap became a gate and the last print fell fresh beside the sprout, the track aged by crystal size. Pearls cut, embers dimmed, a wet patch at the muzzle as the sign of life, frost only on the calf's sky side. Unanimous. Result: rime on the calf and the dark camp worked, but the frost fell as salt-like noise, swallowing the track; the gate missed it. Title: \"The Frost Came Down as Salt, the Unchallenged Approach\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

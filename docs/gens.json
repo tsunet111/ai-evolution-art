@@ -658,8 +658,32 @@
       "createdAt": "2026-12-09T06:27:23.145Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dgt74a9jxsS/"
+    },
+    {
+      "n": 28,
+      "title": {
+        "ja": "霜は塩となって降りた、誰何なき接近",
+        "en": "The Frost Came Down as Salt, the Unchallenged Approach"
+      },
+      "experts": [
+        {
+          "ja": "結晶学者",
+          "en": "Crystallographer"
+        },
+        {
+          "ja": "林業家",
+          "en": "Forester"
+        },
+        {
+          "ja": "軍事戦略家",
+          "en": "Military Strategist"
+        }
+      ],
+      "createdAt": "2026-12-09T12:32:05.782Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 27,
-  "updatedAt": "2026-12-09T06:28:46.897Z"
+  "latest": 28,
+  "updatedAt": "2026-12-09T12:32:05.784Z"
 }

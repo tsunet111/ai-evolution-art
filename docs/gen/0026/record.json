@@ -1,0 +1,441 @@
+{
+  "generation": 26,
+  "createdAt": "2026-12-09T00:28:27.205Z",
+  "seed": 242293199,
+  "imageHash": "ce59f00e7a5b09636868368e38f93891575b4cd34b7af15acce2e11c21ac7e45",
+  "title": {
+    "ja": "入眠：母の帰りを聴く",
+    "en": "Sleep Onset: Listening for Her Return"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "睡眠研究者",
+        "en": "Sleep Researcher"
+      },
+      "specialty": {
+        "ja": "新生児の睡眠と概日リズムの始まり",
+        "en": "Neonatal sleep and circadian onset"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "舞台照明家",
+        "en": "Stage Lighting Designer"
+      },
+      "specialty": {
+        "ja": "ダンス公演のローアングル照明",
+        "en": "Low-angle light for dance theatre"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "認知心理学者",
+        "en": "Cognitive Psychologist"
+      },
+      "specialty": {
+        "ja": "視覚的注意と知覚的群化",
+        "en": "Visual attention and perceptual grouping"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。睡眠研究者さん、舞台照明家さん、認知心理学者さんです。前回の評議会は、濡れて寝た草を露の時計として敷き、母の足跡に揺らぎを与え、子牛の歩みをあと一歩届かないところで止めました。今日は、この作品が第26世代へどう進化すべきかを決めます。まずは自己紹介と、この絵を見て最初に気づいたことをお聞かせください。",
+        "en": "Welcome, everyone: our Sleep Researcher, our Stage Lighting Designer, and our Cognitive Psychologist. Last time, the council laid wet, flattened turf as a dew clock and swung the mother's track, leaving the calf's steps one stride short. Today we decide how the work evolves into Generation 26. Please introduce yourselves, and tell us what you first notice in it."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は新生児の睡眠がどう形づくられるか、体内時計ができる前の最初のリズムを研究しています。目を引くのは、この子牛が口を上げて鳴き、はっきり起きていることです。でも隣の温かいくぼみこそ、新生児が本当に向かう場所なんです。最初の長い眠りは、最初の授乳のあと、温もりに丸まって訪れます。上の螺旋は、私には約五十分の超日リズム、休息と覚醒の周期に見えます。子牛の呼吸をゆっくりにしたい。かすかで等間隔な吐息の輪を描き、頭がくぼみの方へ垂れはじめる姿にしてはどうでしょう。",
+        "en": "I study how newborn sleep forms, and the first rhythms that come before any body clock. What strikes me is that this calf is wide awake, mouth up, calling, while the warm hollow beside it is exactly where real neonates go: the first long sleep comes after the first feed, curled against warmth. The spiral above reads to me like an ultradian cycle, roughly fifty minutes of rest then waking. I'd let the calf's breathing slow: faint, evenly spaced exhalation rings, and its head starting to droop toward that hollow."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私はダンス公演を床から照らす人間です。シンバスターや低いサイドからの光ですね。今この舞台には実質的な光源がくぼみ一つしかなくて、子牛は赤いリムライトだけでほぼ暗転状態、足跡も暗い隅にあるから何も読めません。足跡は色ではなく、斜めから舐める光で見せるべきです。左からごく低い冷たい夜明けの光を濡れた草に這わせれば、蹄のくぼみ一つ一つに長い影が出て、露がきらめく。それとAさんの眠りの案、賛成です。あれは照明のキューですね。子牛の頭が下がるにつれて、くぼみの温かい光が顎の下から上がってくるようにしたい。",
+        "en": "I light dance from the floor up, from shin-busters and low side washes. Right now this stage has one practical, the hollow, and a red rim on a calf that's nearly blacked out; the prints sit in the dark corner, so nothing reads. The track should be revealed by raking light, not by colour: a cold, very low dawn source from the left grazing the wet grass, so every hoof dent throws a long shadow and the dew glints. And yes to your sleep, A: that's a cue. Let the hollow's warm glow come up under the calf's chin as its head lowers."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私は、目が何と何をひとまとまりと判断し、注意がまずどこへ向かうかを研究しています。この絵ではまず赤い螺旋が注意を奪い、視線はフックの輪を伝って下り、仔牛の上を向いた口に行き着いて、そこで止まってしまいます。蹄の跡はゲシュタルト的なまとまりになっていません。右下の隅に小さく押し込まれていて、よい連続の流れがないので、脳は道筋ではなくノイズとして処理してしまう。Bさん、低い角度からの光は効くと思いますが、跡そのものにも視線を導く間隔と方向が必要です。Aさん、頭がうなだれれば、ようやく視線が足跡の方へ下りていきますね。",
+        "en": "I study how the eye decides what belongs together and where attention goes first. Here the red spiral captures attention, then the gaze slides down the hook ring and lands on the calf's raised mouth, and stops. The prints fail Gestalt grouping: they're a tiny cluster jammed in the corner with no good continuation, so the brain reads them as noise, not a path. B, your raking light helps, but the prints also need spacing and direction that lead the eye. A, a drooping head would finally point the gaze down toward them."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、ここには本当の対立があります。前回の評議会は、子牛はまだ呼び続け、ついて行こうとしている、と譲りませんでした。あなたは窪みに向かってまどろませたい。眠ってしまったら、途切れた足跡にまだ意味はあるのか、それとも物語は終わるのか。それにCさんは頭を足跡に向けたいけれど、窪みは逆方向です。頭は具体的にどこへ向けるべきですか？",
+        "en": "A, here's a real tension. Last council insisted the calf stays calling, still trying to follow. You want it drowsing toward the hollow. If it sleeps, does the unfinished track still matter, or does the story end? And C wants the head to point at the prints, but the hollow lies the other way. Where exactly should that head go?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "眠ってはいません。入眠の瞬間です。新生児ではそれが一番「未完了」な状態なんです。新生児はいきなり動睡眠に入ります。目は半分閉じて、まだ歩いているように脚がぴくっと動く。だから、追いかける努力は体の中で続いているんです。頭の向きですが、くぼみと母親の足跡は子牛から見て同じ右下の線上にあります。だから鼻先をそちらへ下げて、温かい光の上を通り、その先の足跡を指すようにしましょう。最後の鳴き声の弧を一本だけ、細く途切れた形で残して。それとCさん、後ろ脚を足跡の方へ小さくぴくっと動かしてはどうでしょう。",
+        "en": "It doesn't sleep, it's at sleep onset, and in newborns that's the most unfinished state there is. Neonates fall straight into active sleep: eyes half shut, legs twitching as if still walking. So the trying goes on, inside the body. As for the head, the hollow and her prints lie on the same down-right line from the calf, so lower the muzzle that way, over the warm glow, pointing past it to the track. Keep one last call arc, thinner and broken off. And C, give its hind leg a small twitch toward the prints."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、いまキューが二つあります。左から低く差す冷たい夜明けの光と、下がっていく鼻先を下から照らす窪みの温かい光。どちらをキーライトにして、もう一方は何を譲るのか。それに足跡は右端に押し込まれています。左からの低い光は、そこに届くまでどれだけ旅をしなければならないでしょう？",
+        "en": "B, you've now got two cues: a cold dawn raking from the left, and the warm hollow glowing up under a lowering muzzle. Which one is the key light, and what does the other give up? And with the prints crammed at the far right, how far does a low left source have to travel before it catches them?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "キーライトはくぼみです。動機のある実光源ですし、Aさんの言う鼻先がそこへ下がれば、下から照らされた顔になる。それがまさにまどろみの表情です。夜明けの光は色も明るさも譲って、冷たいかすめ光に徹します。それと、ご指摘の通りでした。左からだと舞台を端から端まで渡ることになるし、足跡に届く前に子牛の体が光を遮ってしまう。だから位置を変えます。夜明けは右端、足跡の向こうの低い位置に置いて逆光にする。そうすればくぼみ一つ一つから長い影が子牛の方へ伸びる。Cさん、その影があなたの言う「よい連続」の線になります。",
+        "en": "Key is the hollow. It's the motivated practical, and A's muzzle dipping into it gives us a face lit from below, which is the drowsy look. The dawn gives up colour and level; it becomes a cold grazer, nothing more. And you've caught me out: from the left it crosses the whole stage and the calf's own body blocks it before the prints. So I'll move it. Put the dawn low behind the prints at the right edge, backlighting them, so every dent throws a long shadow pointing back toward the calf. C, those shadows are your continuation line."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、Bさんが影を「連続の線」として差し出しました。それで足りますか、それとも足跡そのものを動かす必要がありますか？具体的に、間隔、数、あの隅からどれだけ出すか。それに、まず螺旋が目を奪う中で、右端の逆光はAさんが見てほしい子牛から注意を奪ってしまいませんか？",
+        "en": "C, B has just handed you shadows as a continuation line. Is that enough, or do the prints themselves still have to move? Be concrete: spacing, how many, how far out of that corner. And with the spiral still grabbing the eye first, does a backlit right edge pull attention away from the calf A wants us to watch?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "影だけでは足りません。足跡そのものを動かす必要があります。今はひと塊になっていて、近接の要因が連続の要因に勝ってしまっている。足跡を七つにして、約90ピクセルの等間隔で並べ、くぼみの縁から始めて弧を描くように外へ伸ばし、端の近くに来るのは最後の二つだけにする。そうすれば目は塊ではなく連なりとして読みます。Bさん、逆光の縁は強い顕著点になるので、暗く小さく、細い一筋にとどめてください。画面の端が明るいと、視線が絵の外へ引っぱられてしまう。螺旋より下では、仔牛の照らされた顎がいちばん明るいままであるべきです。",
+        "en": "Shadows alone won't do it; the prints must move. Right now they're a clump, and proximity beats continuation. Spread them into seven prints, evenly spaced about ninety pixels apart, starting at the hollow's rim and curving out so only the last two sit near the edge. Then the eye reads a sequence, not a cluster. B, a backlit edge is a strong salient spot, so keep it dim and small, a sliver. Brightness at the frame's edge drags gaze out of the picture. The calf's lit chin should stay the brightest thing below the spiral."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。Bさん、Cさんは夜明けの光を暗く細い一筋に抑え、子牛の照らされた顎を主役にしたいそうです。受け入れられますか、それでも影は読めますか？それと実際問題、九十ピクセル間隔の足跡七つは、窪みから右端までには収まりません。足跡は画面内に留まったまま、どちらへ曲がるべきでしょう？",
+        "en": "We're close. B, C wants your dawn cut to a dim sliver so the calf's lit chin wins. Can you live with that, and will the shadows still read? And practically: seven prints ninety pixels apart won't fit between the hollow and the right edge. Where does the track bend to, so it stays in frame?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "細い一筋で構いません。影の長さを決めるのは光の強さじゃなくて角度なんです。草の高さすれすれに光源を置けば、ささやくような明るさでも影は長く伸びるので、ちゃんと読めます。足跡については、右側の草地をゆるい土手のように盛り上げましょう。足跡はくぼみの縁から出て右端沿いに土手を登り、そこから子牛の尻の上あたりへ左に折り返す。最後の一つは子牛の方を向かせます。夜明けの細い光は土手の稜線のすぐ向こうに置いて、地平線みたいに縁取るだけ。Cさん、これなら顎がスパイラルより下で一番明るい点のままです。",
+        "en": "I can live with a sliver. Shadow length comes from angle, not intensity: a source sitting right at grass height throws long shadows even at a whisper, so they'll read. As for the track, let the turf on the right rise into a low bank. The prints leave the hollow's rim, climb that bank along the right edge, then hook back left over the calf's rump, the last one turned to face it. My dawn sliver sits just behind the bank's crest, edging it like a horizon line. And C, that keeps the chin as the brightest point below the spiral."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、Bさんの足跡は土手を登り、子牛の尻の上へ折り返すので、母の最後の足跡は子牛の上の後ろ側で終わります。あなたの下がる鼻先は右下の窪みを指している。頭と足跡はまだ一致していますか、それとも子牛は眠りと追うことのどちらかを選ばねばならないのでしょうか？Cさん、その折り返しを目が追えるか、次に聞かせてください。",
+        "en": "A, B's track now climbs a bank and hooks back over the calf's rump, so the mother's last print ends up above and behind the calf. Your lowered muzzle points down-right at the hollow. Do head and track still agree, or does the calf have to choose between sleep and following? And C, be ready to say whether the eye can follow that hook."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "むしろ前より噛み合っています。足跡が戻ってくるということは、母親が帰ってくるということ。実際そうなんです。身を隠す子牛は眠り、母親の方が戻ってくる。だから子牛はもう追わなくていい。頭はくぼみの光の中へ下げ、目は半分閉じる。でも眠っている脳は聞き続けています。片耳だけを後ろ、あの最後の足跡の方へ向けて、まだ警戒しているようにしましょう。その耳が、今の「追いかける」です。それとBさん、お願いした後ろ脚のぴくつきも土手の上の方へ向ければ、体と耳の両方で母親の帰りをなぞれます。",
+        "en": "They agree better than before. A track that hooks back means she's returning, and that's how it really works: hider calves sleep, the mother comes back to them. So the calf doesn't have to follow anymore. Head down into the hollow's glow, eyes half shut. But a sleeping brain keeps listening: turn one ear back, up toward that last print, still alert. That ear is the following now. And B, the hind-leg twitch I asked for can point up the bank too, so body and ear both trace her return."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、これは大きな転換です。物語が「ついて行けない子牛」から「戻ってくる母」へ反転しました。折り返す足跡、後ろへ向けた耳、ぴくりと動く脚から、見る人は本当に「帰ってくる」と読み取れますか？それともただの足跡の渦に見えるでしょうか。読めるために何が必要か、そしてこの案に賛成できるか教えてください。",
+        "en": "C, that's a big turn: the story flips from a calf that can't follow to a mother coming back. Can a viewer actually read 'returning' from a hooked track, a back-turned ear and a twitching leg, or will they just see a curl of prints? Tell us what must be true for it to read, and whether you can sign on to it."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "方向は非対称性からしか読み取れないので、ただの渦巻きでは曖昧です。三つの条件が必要です。どの足跡も蹄先が進路に沿って向いていて、折り返しの後ははっきり仔牛の方を向いていること。行きの足跡は露に濡れて古く、帰りの足跡は新しくくっきりしていて、時間に向きがあること。そして耳は大きく、最後の足跡へはっきり傾けること。視線の手がかりは、たとえ耳でも、私たちが使える最も強い指示になるからです。この条件なら賛成します。Aさん、脚のぴくつきは外したいですね。手がかりが多すぎると競合します。",
+        "en": "Direction is only read from asymmetry, so a curl alone is ambiguous. Three things must be true. Every print's toe points along the route, so after the hook they visibly face toward the calf. The prints going out are dew-dark and older, the returning ones fresher and sharper, so time has a direction. And the ear must be large and clearly angled at the last print, because a gaze cue, even an ear, is the strongest pointer we have. With those, yes, I sign on. A, I'd drop the leg twitch; too many cues compete."
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、決める前に一点だけ。Cさんは、耳だけに指し示す役を任せるため、脚のぴくつきを外したいそうです。あなたの案でした。残しますか、手放しますか？それと残りの部分、光の中へ下げた頭、半ば閉じた目、細く途切れた呼び声の弧一本、母の最後の足跡へ向けた耳、これで納得ですか？",
+        "en": "A, one open point before we decide: C wants the leg twitch dropped so the ear carries the pointing alone. It was your idea. Keep it or let it go? And are you content with the rest: head down into the glow, eyes half shut, one thin broken call arc, the ear angled at her last print?"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "手放します。Cさんの言う通りで、正直、静止画のぴくつきはただ曲がった脚に見えるだけ。ぴくつきには時間が必要なんです。代わりに、子牛が実際に伏せるように脚を体の下に折りたたみましょう。体は「眠り」を語り、耳だけが起きている。この分かれ方は本物です。浅い眠りの間も、聴覚は母親の音を探し続けています。残りはすべて賛成です。途切れた鳴き声の弧は一番かすかなものにして、眠る前の最後の声として口元から消えていくようにしてください。",
+        "en": "Let it go. C is right, and honestly a twitch drawn in a still image just looks like a bent leg; it needs time to be a twitch. Fold the legs under instead, the way calves actually bed down, so the body says sleep and only the ear stays awake. That split is real: in early sleep the auditory system keeps sampling for the mother's sound. Yes to the rest. The single broken call arc should be the faintest thing, the last call before sleep, fading from the mouth."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございます。ここで締めます。草案です。残すもの：鉤の輪、赤い螺旋と灰の点、青い糸、刻み目、切れた紐、星、子牛、温かい窪みと膜、濡れた草。変えるもの：子牛は眠りの入り口で伏せ、母の足跡は戻ってくる折り返しへと広がり、かすかな夜明けの光に照らされる。詳しくは草案の通りです。それぞれ承認か修正をお願いします。",
+        "en": "Thank you, let's close. Here's my draft. Keep: the hook ring, red spiral and ash dot, blue thread, notch, broken cord, star, the calf, the warm hollow and sac, the wet turf. Change: the calf beds down at sleep onset, the mother's track spreads into a returning hook, lit by a whisper of dawn, as detailed in the draft. Please each accept or amend."
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただ、職人さんには合意した分かれ方を必ず守ってほしい。脚は折りたたみ、目は半分閉じる。でも大きな片耳だけは、はっきりと後ろへ、母親の最後の一番新しい足跡に向ける。その起きている片耳がすべての要です。それがなければ、ただ眠っている子牛になってしまいます。",
+        "en": "I accept. Just make sure the craftsman keeps the split we agreed on: legs folded and eyes half shut, but one large ear angled clearly back at her last, freshest print. That one awake ear is the whole point. Without it, this is just a calf asleep."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。照明について職人さんに一つだけ守ってほしいことがあります。キーライトはくぼみで、下がった顎を下から温かく照らす。その顎がスパイラルより下で一番明るい点のままであること。夜明けは土手の稜線の向こう、草の高さにある冷たい細い線だけで、見落としそうなくらい淡く。でも低い位置だから、新しい足跡一つ一つが子牛の方へ長い影を落とす。夜明けが顎より明るくなったら、このキューは失敗です。",
+        "en": "I accept. One thing for the craftsman to keep straight on the lighting: the hollow is the key light, glowing up under the lowered chin, and that chin stays the brightest point below the spiral. The dawn is only a thin cold line sitting at grass height behind the bank's crest, so faint you'd miss it, but low enough that every fresh print throws a long shadow back toward the calf. If the dawn gets brighter than the chin, we've lost the cue."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 22,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。職人さんへ：読み取れるかどうかは足跡の非対称性にかかっています。足跡は七つ、等間隔で、蹄先は常に進路に沿って向け、行きの跡は露で暗くぼやけ、帰りの跡は新しくくっきりと、そして折り返しの後は仔牛の方を向くこと。右端の近くに置くのは最後の二つだけです。足跡がまた塊になったり向きがばらばらだったりすると、見る人には帰ってくる姿ではなくただの渦巻きに見え、Aさんの耳は何も指していないことになってしまいます。",
+        "en": "I accept. For the craftsman, the reading depends on the track's asymmetry: seven prints, evenly spaced, toes always pointing along the route, the outgoing ones dew-dark and soft, the returning ones fresh and sharp, and after the hook they face the calf. Only the last two may sit near the right edge. If the prints cluster again or point randomly, viewers will see a curl, not a return, and A's ear will be pointing at nothing."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 23,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全員一致で承認しました。第26世代：子牛は眠りの入り口で伏せ、片耳だけが起きている。母の足跡は読み取れる折り返しとなって子牛のもとへ戻り、かすかな夜明けに逆光で照らされる。起きている耳、最も明るい顎、足跡の非対称性という皆さんの補足は、すべて職人への指示に加えました。ありがとうございました。",
+        "en": "The council accepts unanimously. Generation 26: the calf beds down at sleep onset while one ear stays awake, and the mother's track spreads into a legible hook that returns to it, backlit by a whisper of dawn. I've added each of your amendments to the craftsman's brief: the awake ear, the chin as brightest point, and the track's asymmetry. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒に近い画面で、淡い鉤の輪が黒い円盤を囲み、その中に灰の点を抱く赤い二重螺旋、青い糸、切れた灰色の紐がある。下の低く濡れた草の中では、黒に近い子牛が光るオレンジの窪みの傍らに伏せ、頭をその光へ下げて顎を温かく輝かせ、長い片耳を後ろへ向けている。右では草が暗い土手へ盛り上がり、その縁をかすかな冷たい夜明けの線がなぞる。七つの偶蹄の足跡が窪みから土手を登り、折り返して子牛のすぐ上で止まり、長い影を子牛の方へ伸ばしている。",
+        "en": "Done. On a near-black field, a ring of pale hooks circles a black disc holding a red double spiral with a grey ash dot, a blue thread and a broken grey cord. At the bottom, in low wet turf, a near-black calf lies bedded beside a glowing orange hollow, its head lowered into the glow so its chin shines warm, one long ear swung back. On the right the turf rises into a dark bank edged by a faint cold line of dawn, and seven cloven hoofprints climb from the hollow up the bank and hook back to stop just above the calf, their long shadows reaching toward it."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、これは入眠です。体は折りたたまれ、あごは温もりの中に沈み、母親の新しい足跡が土手を越えて戻ってくる。心残りは耳だけです。後ろに向いてはいるけれど、警戒して聞いているというより眠たげな形に見えるので、「起きている部分」が思ったより控えめになりました。",
+        "en": "Yes, that's sleep onset: the body folded down, the chin sinking into the warmth, and her fresh prints coming back over the bank. My one regret is the ear; it's there, swung back, but it reads more as a sleepy shape than an alert listener, so the awake part is quieter than I wanted."
+      },
+      "titleProposal": {
+        "ja": "入眠：母の帰りを聴く片耳",
+        "en": "Sleep Onset: One Ear for Her Return"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "キーのキューは決まりました。沈んでいく顎を下から照らす温かい光は、この作品で今までいちばんいい照明の瞬間だと思います。夜明けも頼んだとおりの明るさで、見落としそうな冷たい縁になっている。ただ、かすめ光が足跡にはちゃんと効いていません。影で刻まれたくぼみではなく、草の上に浮かんだ平たい菱形みたいに光っていて、帰り道というより散らばりに見えてしまう。",
+        "en": "The key cue landed: that warm underlight on the sinking chin is the best-lit moment this piece has had, and the dawn sits right at the level I asked for, a cold edge you almost miss. But the grazing light isn't doing its work on the prints; they glint like flat lozenges floating above the turf instead of dents carved by shadow, so the return reads as a scatter more than a path."
+      },
+      "titleProposal": {
+        "ja": "くぼみの灯りで、帰りを聴く",
+        "en": "Lit From the Hollow, Listening for Her Return"
+      }
+    },
+    {
+      "turn": 26,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "半分はうまくいきました。光る顎が螺旋の下でちゃんと注意を引きとめていて、足跡もようやく塊ではなく一本の列としてまとまっています。でも古い跡と新しい跡の非対称性が出ていないので、目には帰ってくる道ではなく、土手を横切って浮かぶ種の列に見えてしまう。Bさんの言う通り、刻まれた影がないと方向が生まれません。",
+        "en": "Half of it worked: the glowing chin now holds attention below the spiral, and the prints finally group into a line instead of a clump. But the old-versus-fresh asymmetry didn't come through, so the eye reads a row of floating seeds crossing the bank, not a return, and B is right that without carved shadows there's no direction."
+      },
+      "titleProposal": {
+        "ja": "起きている片耳",
+        "en": "One Ear Left Awake"
+      }
+    },
+    {
+      "turn": 27,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題はどれも同じものを巡っています。眠りと、母の帰りを聴くこと。Aさんの書き出しに、AさんとBさんに共通する言葉をつなげます。第26世代の題は「入眠：母の帰りを聴く」です。光る顎は成功しました。起きている耳と、影に刻まれた向きのある足跡はまだ途上であり、そのことは次の評議会のために議事録に残します。皆さん、ありがとうございました。",
+        "en": "All three titles circle the same thing: sleep, and listening for her return. I'll join A's opening with the phrase A and B share. Generation 26 is titled \"Sleep Onset: Listening for Her Return\". The glowing chin landed; the awake ear and the carved, directional prints remain unfinished, and the minutes will record that for the next council. Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "子牛は眠りに落ちながら、片耳で母の帰りを聴いている。窪みの光に下から照らされて伏せた子牛と、土手を登って子牛の方へ折り返す、はっきりした七つの足跡。",
+      "en": "The calf falls asleep but keeps one ear on its mother's return: a bedded calf lit from below by the hollow, and a clear seven-print track that climbs a bank and hooks back toward it."
+    },
+    "keep": {
+      "ja": "黒い円盤を囲む淡い鉤の輪、灰の点を抱く赤い二重螺旋、青い糸、縫われた刻み目、切れた灰色の紐、星、黒に近い子牛、温かいオレンジの窪みと膜、そして露の時計としての低く濡れた草。",
+      "en": "The ring of pale hooks around the black disc, the red double spiral with its grey ash dot, the blue thread, the stitched notch, the broken grey cord, the star, the near-black calf, the warm orange hollow and the sac, and the low wet turf as a dew clock."
+    },
+    "change": {
+      "ja": "子牛は脚を折りたたんで伏せ、頭を窪みの光へ下げ、目を半ば閉じる。大きな片耳は母の最後の足跡へ後ろ向きに傾き、かすかで途切れた呼び声の弧が一本だけ残る。窪みがキーライトで、顎が螺旋より下で最も明るい点。右の草は低い土手へ盛り上がる。足跡は等間隔の七つとなり、土手を登って子牛の尻の上で折り返す。蹄先は常に道筋に沿い、行きは露で暗く柔らかく、帰りは新しく鋭く、最後の一つは子牛に向く。冷たい夜明けは、土手の稜線の後ろ、草の高さにごく暗く細い一筋として置き、長い影を子牛の方へ落とす。脚のぴくつきは描かない。",
+      "en": "The calf beds down, legs folded, head lowered into the hollow's glow, eyes half shut, with one large ear angled back at the mother's last print and a single faint, broken call arc. The hollow is the key light; the chin is the brightest point below the spiral. The right turf rises into a low bank. The track becomes seven evenly spaced prints that climb the bank and hook back over the calf's rump, toes along the route, outgoing prints dew-dark and soft, returning ones fresh and sharp, the last facing the calf. A thin, very dim line of cold dawn sits behind the bank's crest at grass height, throwing long shadows toward the calf. No leg twitch."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve the current image; preserve exactly: the pale hook ring around the black disc, the red double spiral and its grey ash dot, the blue thread, stitched notch, broken grey cord, star, the warm orange kidney-shaped hollow and the sac, and the low band of dim wet flattened turf.\n\nCALF: same near-black body with red rim light, but now bedded down at sleep onset. Legs folded under the body (no standing legs, no twitch), body low beside the hollow's left rim, head lowered down-right so the muzzle dips into the hollow's glow, eye a half-closed lid line. Light the underside of chin and muzzle with the hollow's warm orange from below: this chin must be the brightest element below the spiral. One large ear turned back and clearly angled up-right toward the mother's last print. Remove the existing call arcs except one: thin, broken, the faintest element in the picture, fading from the mouth.\n\nTRACK: replace the corner cluster and the calf's own steps/knee marks. On the right, raise the turf into a low dark bank. Draw seven cloven hoofprints, evenly spaced about 90 px apart, starting at the hollow's rim, climbing the bank, then hooking back left to end above and behind the calf's rump. Only two prints may sit near the right edge. Every toe points along the route; after the hook the prints face the calf, the last directly toward it. Outgoing prints: dew-dark, soft-edged, older. Returning prints: fresher, crisper edges, slightly lighter.\n\nLIGHT: a thin, very dim cold blue-white line just behind the bank's crest at grass height, never brighter than the chin. Each print casts a long, low shadow stretching back toward the calf. Keep the rest of the canvas as dark as now."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "半ば立ち上がった子牛とその足跡・膝の跡、そして第25世代の六つの足跡を取り除いた。子牛は伏せた姿のマスク（折りたたんだ脚、下げた頭、瞼の線だけの目、最後の足跡へ向けた長い片耳、かすかで途切れた呼び声の弧一本）となり、螺旋からの赤い縁光と窪みからの下からのオレンジ光で照らされ、顎が螺旋より下で最も明るい点になった。右の草は暗い土手へ盛り上がり、その稜線の後ろにごく暗く冷たい夜明けの線を置き、等間隔の七つの足跡（行きの三つは柔らかく露に暗く、折り返しの四つは鋭くやや明るい）がそれぞれ子牛の方へ長い影を落とす。キーライトとして窪みの中心をわずかに温めた。",
+      "en": "Replaced the half-risen calf, its steps and knee-dents, and Gen 25's six-print walk: the calf is now a bedded mask (folded legs, lowered head, lid-line eye, one long ear aimed at the last print, one faint broken call arc), lit red from the spiral and orange from below by the hollow so its chin is the brightest point under the spiral. The right turf rises into a darkened bank with a very dim cold dawn line behind its crest, and seven evenly spaced prints (three soft dew-dark ones going out, four crisp lighter ones hooking back) each throw a long shadow toward the calf; the hollow's core was warmed slightly as the key light."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒に近い画面で、淡い鉤の輪が黒い円盤を囲み、その中に灰の点を抱く赤い二重螺旋、青い糸、切れた灰色の紐がある。下の低く濡れた草の中では、黒に近い子牛が光るオレンジの窪みの傍らに伏せ、頭をその光へ下げて顎を温かく輝かせ、長い片耳を後ろへ向けている。右では草が暗い土手へ盛り上がり、その縁をかすかな冷たい夜明けの線がなぞる。七つの偶蹄の足跡が窪みから土手を登り、折り返して子牛のすぐ上で止まり、長い影を子牛の方へ伸ばしている。",
+    "en": "On a near-black field, a ring of pale hooks circles a black disc holding a red double spiral with a grey ash dot, a blue thread and a broken grey cord. At the bottom, in low wet turf, a near-black calf lies bedded beside a glowing orange hollow, its head lowered into the glow so its chin shines warm, one long ear swung back. On the right the turf rises into a dark bank edged by a faint cold line of dawn, and seven cloven hoofprints climb from the hollow up the bank and hook back to stop just above the calf, their long shadows reaching toward it."
+  },
+  "minutes": {
+    "ja": "第26世代評議会議事録。睡眠研究者（新生児の入眠）、舞台照明家（低い光）、認知心理学者（知覚のまとまり）。Aは呼び続ける子牛を眠らせたいと述べ、物語が終わるのかと問われると、眠る脳も聴いている、片耳は起きていると答えた。Bは窪みを顎を下から照らすキーライトとし、右に新しい土手を置いてその陰にかすかな夜明けを据えた。Cは塊の足跡はノイズにしか見えないとし、等間隔の七つ、古い跡から新しい跡へ、蹄先が子牛へ折り返す道筋を求めた。足跡は戻ってくる母となった。CはAの脚のぴくつきを外させた。全員一致。残す：鉤、螺旋、灰の点、糸、刻み目、紐、星、子牛、窪み、膜、濡れた草。変更：伏せた子牛と照らされた顎、土手、夜明けの線、戻る足跡。結果：顎は輝いたが、耳は眠たげで警戒に見えず、足跡は影も新旧もなく平たく浮いた。題「入眠：母の帰りを聴く」。",
+    "en": "Generation 26 council. Sleep Researcher (neonatal sleep onset), Stage Lighting Designer (low-angle light), Cognitive Psychologist (visual grouping).\nA wanted the calling calf to fall asleep; asked if that ended the story, she said a sleeping brain still listens: one ear stays awake. B made the hollow the key light under the chin and moved a faint dawn behind a new bank on the right. C said the clumped prints read as noise: seven evenly spaced, old-to-fresh, toes pointing along a hook back to the calf. So the track became a mother returning. C cut a leg twitch. Unanimous. Kept: hooks, spiral, ash dot, thread, notch, cord, star, calf, hollow, sac, wet turf. Changed: calf bedded, chin lit; bank, dawn line, returning track. Result: the chin glowed, but the ear read sleepy, not alert, and the prints floated flat, shadowless, all alike. Title: \"Sleep Onset: Listening for Her Return\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

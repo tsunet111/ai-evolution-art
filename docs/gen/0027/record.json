@@ -1,0 +1,419 @@
+{
+  "generation": 27,
+  "createdAt": "2026-12-09T06:27:23.145Z",
+  "seed": 2825956624,
+  "imageHash": "38a289f38dacd24d55734677735dc2d799e751f4f58f4f5a5a2b5777100788db",
+  "title": {
+    "ja": "埋み火、三つの息",
+    "en": "Banked Fire, Three Breaths"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "宮大工",
+        "en": "Temple Carpenter"
+      },
+      "specialty": {
+        "ja": "社寺の継手・仕口と木取り",
+        "en": "Shrine joinery and timber reading"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "法医学者",
+        "en": "Forensic Pathologist"
+      },
+      "specialty": {
+        "ja": "痕跡・創傷の経過時間鑑定",
+        "en": "Forensic impression and wound-age analysis"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "料理人",
+        "en": "Chef"
+      },
+      "specialty": {
+        "ja": "備長炭の炭火焼き",
+        "en": "Binchotan charcoal grilling"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "宮大工さん、法医学者さん、料理人さん、ようこそお集まりいただきました。前回の評議会は、光る窪みにあごを照らされて眠る子牛と、そこへ戻ってくる母の七つの蹄の跡を描くことに決めました。今日は、この作品を第27世代へどう進化させるかを決めます。まずは皆さん、簡単に自己紹介をお願いします。",
+        "en": "Welcome, our Temple Carpenter, our Forensic Pathologist, and our Chef. Last time, the council laid the calf to sleep with its chin lit by the glowing hollow, while seven hoofprints traced a mother returning toward it. Today we decide how this work evolves into Generation 27. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "釘を使わない社寺の継手・仕口を刻んでいます。この絵を見ると、鉤の輪は軒先に並ぶ垂木の木口のように見えます。間隔が揃っていて、ちゃんと納まっている。でも蹄の跡は別です。誰かが落とした硬貨みたいに、芝の上に乗っているだけです。どこにも押し込まれていない。ほぞ穴には底と壁があって、鑿が入った跡が見えるものです。そこで提案ですが、跡を一つ残らず地面に彫り込んでください。光の当たる壁と影になる壁、それに底をつける。一番新しい跡は一番深く鋭く、一番古い跡は湿った芝でなまった感じにしたいですね。",
+        "en": "I cut joints for shrines, the kind that hold without nails. When I look at this, the ring of hooks reads to me like rafter ends under an eave. They are evenly spaced and properly seated. The hoofprints are a different matter. They sit on top of the turf like coins someone dropped there. Nothing was pressed in. A mortise has a floor and walls, and you can see where the chisel bit. My proposal is to cut every print into the ground, with a lit wall, a shadowed wall and a floor. The freshest print should be the deepest and the sharpest, and the oldest should be softened by the wet turf."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は痕跡や傷が「いつ付いたか」を鑑定するのが仕事です。大工さんに賛成です。この足跡には重さが乗っていない。だから誰も踏んでいないように見えるんです。本物の足跡には荷重が刻まれます。蹄の先がいちばん深く沈み、縁に泥が押し上がり、古くなるほど水が染み込む。歩様も加えたいですね。近づくにつれて歩幅が伸びていく。急いでいるんです。気になるのは子牛のほうです。この暗さでは、眠っているのか死んでいるのか私には判別できません。生きている証をひとつ。冷たい夜明けの空気に、かすかな吐息の白い筋を。",
+        "en": "I date impressions and wounds for a living. I agree with our carpenter: these prints carry no weight, so nobody made them. A real print records load. The toes press deepest, mud squeezes up at the rim, and water seeps in as it ages. I'd add a gait. Her stride should lengthen as she nears, because she is hurrying. My worry is the calf. At this darkness I cannot tell sleep from death. Give it one sign of life, a faint breath plume curling into the cold dawn air."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "備長炭で焼いているので、一晩中、火の具合を色で読んでいます。あの窪みは電気コンロみたいに、のっぺりしたオレンジ一色で光っている。生きた炭はああはならないんです。白い灰の膜をかぶっていて、そのひび割れから赤が息をするように明るくなったり暗くなったりする。窪みを本物の熾火の床にして、子牛の顎はその吐く息で温まっている、というふうにしたい。法医学者さんの吐息の湯気にも賛成です。湯気は空気が冷たいときにしか見えませんから。炭の上に細く立ちのぼらせて、温もりと命を一本の柱にしましょう。",
+        "en": "I grill over binchotan, so I read heat by its colour all night. That hollow is lit like an electric hob, one flat orange. Live coals don't look like that. They wear a white ash skin, and red breathes through the cracks, brightening and dimming. I'd make the hollow a true ember bed, with the calf's chin warm on its exhale. And I back our pathologist on the breath plume, because steam only shows when the air is cold. Let it rise thin over the coals, so warmth and life share one column."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも、表面だけだったところに重みと命を求めていますね。ただ、ぶつかる点もあります。宮大工さん、料理人さんは眠る子牛のそばの窪みを生きた炭火にしたいそうです。母の蹄が踏み込む地面に火があっていいのか、それともこの場所の意味が変わってしまうのか、どうお考えですか。",
+        "en": "All three of you want weight and life where there was only surface. But there's a tension. Carpenter, the Chef would turn the hollow into live coals beside a sleeping calf. Does a fire belong in ground the mother's hooves are pressing into, or does it change what this place is?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、火はあっていいと思います。ただし埋め火に限ります。古いお堂では囲炉裏が床に切り込んであって、夜のあいだは炭を灰に埋めておく。これを埋み火と言います。料理人さんの言う白い灰の膜はまさにそれなので、炎さえ見えなければ賛成です。炭の赤は割れ目から呼吸するように覗かせてください。ただ、その炭床も、蹄の跡と同じように地面に据わっていないといけません。切った縁と底があって、湿った芝に対して乾いた灰がある。白い息にも賛成ですが、細く、まっすぐ立ち昇らせてほしい。風がないということは、安らかな夜だということですから。",
+        "en": "Yes, fire belongs here, but only banked fire. In an old hall, the hearth is let into the floor and the coals are buried under ash for the night. We call that uzumibi. The Chef's white ash skin is exactly that, so I'd accept it as long as no flame shows. Let the coals breathe red through the cracks. But the ember bed has to sit in the ground the same way the hoofprints should: a cut rim, a floor, dry ash against the wet turf. And on the breath plume, I agree, but keep it thin and keep it rising straight. Still air means a safe night."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "法医学者さん、宮大工さんは息をまっすぐ立ちのぼらせたい、静かで安全な夜として。あなたは夜明けの方へ渦を巻くように描いていました。どちらが生きていると読めますか。それから、母が急いでいるなら、宮大工さんの言う通り一番新しい跡が一番深いのか、それとも走る蹄は違う押し方をするのでしょうか。",
+        "en": "Pathologist, the Carpenter wants the breath rising straight, a still and safe night. You had it curling toward the dawn. Which reads as alive to you? And if the mother is hurrying, should her freshest print be the deepest, as he says, or does a running hoof press differently?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "曲線にはこだわりません。まっすぐでもいい。ただ、炭の上に一本の柱が立つと、それは煙に見えます。息が生きて見えるのは、リズムがあるときだけです。三つか四つ、途切れた小さな息の塊にして、上に行くほど薄くする。眠っているときのゆっくりした脈のように。蹄のほうですが、急いでいる牛は均等には踏みません。つま先から突っ込むんです。だから一番新しい足跡は前が一番深く、二つの蹄が開いて、泥が少し後ろに跳ねている。踵は浅いまま。足跡から速さを読むなら、そこです。",
+        "en": "I'll yield on the curl. Straight is fine, but a steady column over coals reads as smoke. Breath reads as alive only when it comes in rhythm. Make it three or four separate puffs, each fainter as it rises, like a slow sleeping pulse. On the hoof, a hurrying cow doesn't press evenly. She drives in at the toe. So the freshest print should be deepest at the front, with its two claws splayed apart and a little mud thrown backward. The heel stays shallow. That's how you read speed in a print."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "料理人さん、法医学者さんは炭の上の一本の柱は煙に見えると言って、息を切れ切れのひと吹きにしたいそうです。あなたは温もりと息を一本の柱にしたかった。子牛がくすぶっているように見せずに、炭火と息が同じリズムを刻むことはできますか。それに、あごに対して炭はどれくらいの明るさにすべきでしょう。",
+        "en": "Chef, the Pathologist warns that a steady column over coals reads as smoke, so he wants separate puffs. You wanted warmth and breath in one column. Can the ember bed and the breath share a rhythm without the calf looking like it's smouldering? And how bright should those coals be against the chin?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "おっしゃる通りです。一本の柱は引っ込めます。焼き場では、煙は灰色で低く溜まる。吐息の湯気は白くて、出どころから離れていく。だから湯気は炭の上からではなく鼻先から出して、三つ、上にいくほど薄く。炭も同じリズムで、埋み火の灰の下で、息を吸い込むたびにひびの赤が明るくなる。一番明るいひびは顎のすぐそばに置いて、顎はそれより暗く保つ。温もりは借りものであって、顎が火元になってはいけません。",
+        "en": "He's right, and I give up my one column. At the grill, smoke is grey and it hangs low. Steam from breath is white and it parts from the source. So the puffs should start at the muzzle, not over the coals, three of them, each fainter and higher. And the coals share that rhythm. Under uzumibi ash, the red cracks brighten as the air draws in. So the brightest crack should sit nearest the chin, and the chin must stay dimmer than it. Warmth is borrowed, never the source."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "炉と息についてはまとまってきました。宮大工さん、蹄の跡を決めましょう。あなたは壁と底を刻み、古いものほど柔らかくしたい。法医学者さんはつま先に力がかかり、爪が開き、歩幅が伸びていく跡を求めています。この二つは一本の足跡にまとまりますか。それと、これだけ加えるなら、何か削るべきものはありますか。",
+        "en": "We're close on the hearth and the breath. Carpenter, let's settle the prints. You want each one cut with walls and a floor, oldest softened; the Pathologist wants toe-driven, splayed claws and a lengthening stride. Do those sit together in one track? And with so much added, is there anything you'd take away?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "ちゃんと両立します。斜めに刻んだほぞ穴は、片側が深くて反対側が浅い。鑿は力がかかる方へ食い込みますから。だから跡は一つずつ、底を爪先に向かって下げて刻み、夜明け側の壁に光を、奥の壁に影を置く。歩幅は法医学者さんの言う通り伸ばしていって、最後の跡を一番深く、一番開いたものにしてください。取り除くものですが、子牛のすぐ上で白く光っている小さな巻いたもの、あれを見てください。あれは二つ目の明かりで、顎の光とけんかしています。それから右下の隅にある茶色の切れ端も外したい。いいお堂に囲炉裏は一つで十分です。",
+        "en": "They sit together fine. A mortise cut at an angle is deep at one end and shallow at the other, because the chisel drives in where the force goes. So cut each print with its floor sloping down toward the toe, the dawn-side wall lit and the far wall in shadow. Lengthen the stride as the Pathologist says, and make the last print the deepest and the most splayed. For what to take away, look at that small white curl glowing just above the calf. It is a second light, and it fights the chin. I'd also take out the brown scrap in the bottom-right corner. A good hall has one hearth."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "法医学者さん、宮大工さんは子牛の上の白い渦と、右下の茶色い切れ端を取り除き、下の光を炉ひとつにしたいそうです。賛成ですか、それとも残すべき証拠がありますか。手短にお願いします。そろそろ決定に近づいていると思います。",
+        "en": "Pathologist, the Carpenter would cut the white curl above the calf and the brown scrap in the corner, so the hearth is the only light below. Do you agree, or is either of them evidence you'd want kept? A short answer, and then I think we're near a decision."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "両方とも消しましょう。現場では何でも記録しますが、証拠を汚すものは残しません。あの白い渦は、ちょうど吐息が昇る場所にある。鼻先に白いものが二つあったら、どちらが息なのか誰にも読めません。右下の茶色い切れ端は何も語っていない。だから、下の光は囲炉裏だけ、白は息だけ、母の記録は足跡だけ。ひとつの事実に、証人はひとりです。",
+        "en": "Cut both. At a scene I log everything, but I don't keep what contaminates the evidence. That white curl sits right where the breath puffs will rise. Two white marks near the muzzle and nobody can read which one is breath. The brown scrap tells us nothing. So the hearth is the only light below, the breath is the only white, and the prints are the only record of her. One witness per fact."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。決定案です。フックの輪、渦巻き、灰の点、糸、紐、あごを照らされて伏せる子牛、暗い土手と夜明けの線は残します。変えるのは、窪みを白い灰に埋もれた炭床にし、割れ目から赤が息づくこと。鼻先から三つの薄れていく息。芝に刻み込まれ歩幅が伸びていく七つの蹄跡。白い渦と隅の切れ端は取り除きます。承認か修正か、お願いします。",
+        "en": "Thank you all. Here is the draft. Keep the ring of hooks, spiral, ash dot, thread, cord, calf bedded with its chin lit, the dark bank and dawn line. Change: the hollow becomes a banked ember bed under white ash, red breathing through cracks; three fading breath puffs from the muzzle; seven prints cut into the turf with a lengthening stride; remove the white curl and corner scrap. Accept or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成ですが、一つ修正をお願いします。「芝に刻む」だけでは職人さん任せになりすぎます。跡は一つずつ、底を爪先側に向かって下げて、爪は開かせる。夜明け側の壁に光、奥の壁に影。跡は進むほど深くして、一番新しいものを一番深く、古いものは湿った芝でなまらせる。炭床も同じように、縁を切って地面に沈めてください。そうしないと、前回の蹄跡と同じように火が浮いてしまいます。",
+        "en": "I accept, with one amendment. \"Cut into the turf\" leaves too much to the craftsman. Each print needs its floor sloping down to a toe-driven front, with the claws splayed, the dawn-side wall lit and the far wall shadowed. The prints should get deeper as they go, so the newest is the deepest and the oldest is softened by wet turf. The ember bed has to be sunk the same way, with a cut rim. If it isn't, the fire will float just as the prints did last time."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。大工さんの修正案も全面的に支持します。私の修正は吐息についてです。生きている証は、すべてそこにかかっていますから。三つの息は炭の上ではなく、鼻先から出ること。灰色ではなく白で、間にははっきり暗い隙間を空け、上に行くほど高く、薄く。つながってしまったら、それは燻っている遺体の煙に見えます。それから料理人さんの決まりも守ってください。いちばん明るい割れ目は顎のすぐそばに置き、顎はそれより暗く。",
+        "en": "I accept, and I back the Carpenter's amendment in full. Mine concerns the breath, because the whole sign of life depends on it. The three puffs must start at the muzzle, not over the coals. They should be white, not grey, with clear dark gaps between them, each one higher and fainter. If they merge, I'm looking at smoke from a smouldering body. And keep the Chef's rule: the brightest crack sits nearest the chin, and the chin stays dimmer than it."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "お二人の修正はどちらも受け入れます。ただ、その二つがぶつかるので、私からも一つ修正を。法医学者さんは白は吐息だけと言い、私は白い灰を頼みました。でも埋み火の灰は、夜には白く見えないんです。下から照らされた、くすんだ温かい灰色で、乾いた粘土に近い色。だから灰はつや消しの灰色にして、ひびのところだけ赤みを帯びさせ、どの湯気よりも暗くする。そうすれば輪の下で澄んだ白は吐息だけになって、灰が舞い上がっていると見間違えることもありません。",
+        "en": "I accept both amendments, with one of my own, because the two of them collide. The Pathologist says the breath must be the only white, and I asked for white ash. Real banked ash isn't white at night. It's a dull warm grey, lit from beneath and almost the colour of dry clay. So the ash should be matte grey, tinged red at the cracks, and darker than any puff. Then the breath is the only clean white below the ring, and nobody mistakes it for ash rising."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全員一致で、三つの修正もすべて採用します。窪みは地に沈めた埋み火の炉とし、つや消しの灰色の灰の割れ目から赤が息づきます。子牛の鼻先から、暗い間をあけた三つの白い息が立ちのぼります。七つの蹄跡は芝に刻まれ、つま先に力がかかり、近づくほど深くなります。白い渦と隅の切れ端は取り除きます。皆さん、ありがとうございました。",
+        "en": "Unanimous, with all three amendments adopted. The hollow becomes a sunken banked hearth under matte grey ash, red breathing through the cracks. Three white breath puffs, separated by dark gaps, rise from the calf's muzzle. Seven prints are cut into the turf, toe-driven and deepening as she nears. The white curl and the corner scrap go. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒い地に、淡いフックの輪が赤い二重渦を囲み、そこから青い糸と切れた灰色の紐が垂れている。その下では暗い子牛が濡れた芝に伏せて眠っている。かたわらには灰色の灰を敷いた浅い炉があり、細い割れ目があごのすぐ下で最も明るく赤と橙に光る。鼻先からは小さな白い息が三つ、上へ上へと連なって立ちのぼる。右手の暗い土手には冷たくかすかな夜明けの線が走り、七つの蹄跡がそれを登って折り返す。跡は深く、間隔は広くなっていき、最後の一つは子牛のすぐ上で止まる。",
+        "en": "Done. On a near-black field a ring of pale hooks circles a red double spiral, with a blue thread and a broken grey cord hanging down from it. Below, a dark calf sleeps bedded in wet turf beside a shallow pit of grey ash, whose thin cracks glow red and orange brightest just under its chin. Three small white breath puffs rise one above another from its muzzle. To the right, a dark bank carries a faint cold line of dawn, and a track of seven cloven hoofprints climbs it and hooks back, getting deeper and further apart until the last stops just above the calf."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "囲炉裏はちゃんと据わりました。灰は灰色で地面に沈んでいて、顎の下で割れ目が赤く息をしている。そこは満足です。蹄の跡もやっと重みが出ましたが、跳ねた泥が脚に見えて、地面の刻みというより土手を這い下りる甲虫のようです。白い息も、息というより丸い玉に見えますね。",
+        "en": "The hearth is set properly now. The ash is grey and sits down in the ground, and the cracks breathe red under the chin, so that part I'm satisfied with. The prints have weight at last, but the thrown mud reads as legs, and they look like beetles crawling down the bank rather than cuts in the ground. The breath puffs read as round beads rather than breath."
+      },
+      "titleProposal": {
+        "ja": "埋み火：近づく重み",
+        "en": "Banked Fire: Her Weight Draws Near"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "半分は成功です。囲炉裏はちゃんと証言しています。赤い割れ目が顎の下に集まっていて、子牛は生きていると判定できます。ただ、息は流れのない硬い真珠が三つになってしまった。それに大工さんの言う通り、跳ねた泥のせいで母の足跡が虫に見えます。証拠は揃っているのに、ラベルを貼り間違えている。",
+        "en": "Half of it worked. The hearth now testifies: the red cracks pool under the chin, and I'd sign off on the calf as alive. But the breath came out as three hard pearls with no drift, and I agree with the Carpenter that the thrown mud has turned her prints into insects. The evidence is there, but it's been mislabelled."
+      },
+      "titleProposal": {
+        "ja": "生活反応：三つの息、七つの足跡",
+        "en": "Vital Reaction: Three Breaths, Seven Steps"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "灰の床は狙い通りです。つや消しの灰色で、顎の下だけひびが赤く目を覚ましている。夜のために埋めた火鉢そのものです。でも吐息は皿に並べた真珠が三粒、ちぎれる縁のない湯気になってしまった。足跡が刻み跡から這う甲虫になったというのも同感です。",
+        "en": "The ash bed is what I hoped for: matte grey, and the cracks wake red only under the chin, like a brazier banked for the night. But the breath came out as three plated pearls, steam with no edge to tear, and I agree the prints went from cuts to crawling beetles."
+      },
+      "titleProposal": {
+        "ja": "埋み火、三つの息",
+        "en": "Banked Fire, Three Breaths"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも、埋み火の炉はうまくいったと認めました。題のうち二つがそこから始まり、法医学者さんの「三つの息」は料理人さんの題にも入っています。そこで、皆さんが一致した部分をつないだ題にします。「埋み火、三つの息」。宮大工さん、法医学者さん、料理人さん、ありがとうございました。これで閉会します。",
+        "en": "All three of you agreed the banked hearth worked, and two of your titles open with it. The Pathologist's 'three breaths' appears in the Chef's title too. So the title joins the parts you agree on: \"Banked Fire, Three Breaths\". Thank you, Carpenter, Pathologist and Chef. The meeting is closed."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "眠る子牛に生の証を、母に重みを。地に沈めた埋み火の炉、鼻先から律動する三つの白い息、急いで戻るほど深く歩幅の伸びる、芝に刻まれた七つの蹄跡。",
+      "en": "The sleeping calf gains proof of life and the mother gains weight: a sunken banked ember hearth, three rhythmic white breath puffs from the muzzle, and seven hoofprints cut into the turf, deepening and lengthening as she hurries back."
+    },
+    "keep": {
+      "ja": "淡いフックの輪、赤い二重渦と灰色の点を抱く黒い円盤、青い糸と切れた灰色の紐。低く濡れた芝に伏せ、頭を下げ、あごを温かく照らされ、片耳を後ろへ倒した子牛。右手の暗い土手と冷たくかすかな夜明けの線。土手を登り、折り返して子牛のすぐ上で止まる七つの蹄跡。",
+      "en": "The ring of pale hooks, the black disc with the red double spiral and grey ash dot, the blue thread and broken grey cord; the calf bedded in low wet turf, head lowered, chin lit warm, one ear back; the dark right bank with its faint cold dawn line; seven hoofprints climbing the bank and hooking back to stop just above the calf."
+    },
+    "change": {
+      "ja": "1) 平板なオレンジの窪みを、縁と底を刻んで地に沈めた埋み火の炭床にする。灰は乾いた土のようなつや消しの温かい灰色で、割れ目に赤がにじみ、炎は見せない。最も明るい割れ目はあごの近く、あごはそれより暗く。2) 鼻先から白い息が三つ、はっきりした暗い間をあけてまっすぐ立ちのぼり、上ほど薄くなる。輪より下で純白なのは息だけ。3) 蹄跡はほぞ穴のように刻む。底はつま先へ深く傾き、爪が開き、夜明け側の壁は明るく奥の壁は影、泥を少し後ろにはね上げる。新しい跡へ向かって歩幅は伸び、深さは増し、最新の跡が最も深く爪が開く。古い跡は濡れた芝で柔らかく。4) 子牛の上の小さな白い渦と右下隅の茶色い切れ端を取り除く。",
+      "en": "1) The flat orange hollow becomes a banked ember bed (uzumibi) sunk into the ground with a cut rim and floor: matte warm-grey ash like dry clay, tinged red at the cracks, no flame; the brightest crack nearest the chin, the chin dimmer than it. 2) Three separate white breath puffs rise straight from the muzzle with clear dark gaps, each higher and fainter; they are the only clean white below the ring. 3) Each print is cut like a mortise: floor sloping deeper to a toe-driven front, claws splayed, dawn-side wall lit, far wall shadowed, a little mud thrown back; stride lengthens and depth increases toward the newest print, which is deepest and most splayed; older prints softened by wet turf. 4) Remove the small white curl above the calf and the brown scrap in the bottom-right corner."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 26; do not redraw from scratch. PRESERVE exactly: the ring of pale hooks, black disc, red double spiral, grey ash dot, blue thread, broken grey cord, near-black field, low wet turf, the bedded calf (pose, lowered head, warm-lit chin, ear swung back), the dark right bank and its faint cold dawn line, and the seven-print path climbing the bank and hooking back to stop just above the calf.\n\nREMOVE: the small glowing white curl above the calf, and the brown scrap in the bottom-right corner.\n\nHEARTH: replace the flat orange hollow with a sunken banked ember bed. Give it a visible cut rim (lit lip on the dawn side, shadowed inner wall opposite) and a recessed floor. Fill it with matte warm-grey ash (dry-clay tone, never white), broken by thin irregular cracks glowing deep red to orange. No flame. The brightest crack lies nearest the calf's chin; the chin's warm light must stay dimmer than that crack. Dry ash meets wet dark turf with a crisp edge.\n\nBREATH: three separate puffs rising straight up from the calf's muzzle (not from the coals), soft clean white, with clear dark gaps between them; each successive puff higher, slightly larger and fainter. They are the only pure white below the ring.\n\nPRINTS: render each of the seven cloven prints as a depression cut into the turf, not a flat shape: two splayed claws, floor sloping deeper toward the toe, dawn-side (upper right) wall lit, far wall in shadow, a small crescent of mud thrown backward behind the heel. Along the path from oldest to newest: spacing increases (lengthening stride), depth, contrast and claw splay increase. Oldest prints softened, blurred and partly filled with dull wet sheen; the newest, just above the calf, is the deepest and sharpest. Keep their long shadows reaching toward the calf."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "平板なオレンジの窪みを、地に沈めた埋み火の炭床に変えた。夜明け側が明るい切り立った縁、つや消しの温かい灰色の灰、ノイズで描いた深紅から橙に光る割れ目からなり、最も明るい割れ目を子牛のあごの下に置き、あごの光はそれより暗く抑えた。鼻先から柔らかな白い息が三つ、まっすぐ立ちのぼる。七つの蹄跡は一歩ごとに歩幅が13%ずつ伸びるよう置き直し、それぞれをほぞ穴のように刻んだ。つま先ほど深く、爪が開き、夜明け側の壁が明るく、泥が後ろにはね上がる。異端の白い渦と茶色い膜の切れ端は取り除いた。",
+      "en": "The flat orange hollow became a sunken banked ember bed: a cut rim lit on the dawn side, matte warm-grey ash and noise-drawn cracks glowing deep red to orange, with the brightest crack placed under the calf's chin and the chin's light cut back below it. Three soft white breath puffs now rise straight up from the muzzle. The seven prints are resampled so each stride is 13% longer than the one before, and each is cut like a mortise with a deepening toe, splayed claws, a lit dawn wall and thrown-back mud. The dissenter's white curl and the brown sac scrap are removed."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒い地に、淡いフックの輪が赤い二重渦を囲み、そこから青い糸と切れた灰色の紐が垂れている。その下では暗い子牛が濡れた芝に伏せて眠っている。かたわらには灰色の灰を敷いた浅い炉があり、細い割れ目があごのすぐ下で最も明るく赤と橙に光る。鼻先からは小さな白い息が三つ、上へ上へと連なって立ちのぼる。右手の暗い土手には冷たくかすかな夜明けの線が走り、七つの蹄跡がそれを登って折り返す。跡は深く、間隔は広くなっていき、最後の一つは子牛のすぐ上で止まる。",
+    "en": "On a near-black field a ring of pale hooks circles a red double spiral, with a blue thread and a broken grey cord hanging down from it. Below, a dark calf sleeps bedded in wet turf beside a shallow pit of grey ash, whose thin cracks glow red and orange brightest just under its chin. Three small white breath puffs rise one above another from its muzzle. To the right, a dark bank carries a faint cold line of dawn, and a track of seven cloven hoofprints climbs it and hooks back, getting deeper and further apart until the last stops just above the calf."
+  },
+  "minutes": {
+    "ja": "第27世代の評議会。宮大工（継手）、法医学者（痕跡と受傷時期）、料理人（備長炭）。宮大工は、蹄跡が芝に落ちた硬貨のようだと言い、ほぞ穴のように刻むことを求めた。法医学者は荷重と歩様を求め、つま先に力がかかり爪が開き歩幅が伸びる跡にすること、また暗い子牛が死体にも見えるので生の証を求めた。料理人は窪みを電気コンロのようだと評し、埋み火の炭床にすることを提案。対立点：炭の上の一本の息は煙に見えるため、鼻先から三つに分かれた息に。白い灰は息と競うため、灰はつや消しの灰色に。白い渦と隅の切れ端は削除。全員一致。残したもの：フック、渦巻き、糸、紐、子牛、土手、夜明け、足跡の道。結果：沈んだ炉は成功し、赤い割れ目があごの下に集まったが、息は硬い真珠になり、はね上げた泥で蹄跡は這う甲虫に見えた。題「埋み火、三つの息」。",
+    "en": "Generation 27 council: Temple Carpenter (joinery), Forensic Pathologist (impressions, wound age), Chef (binchotan). A said the prints sat on the turf like dropped coins; cut them like mortises. B wanted load and gait: toe-driven, splayed, stride lengthening; and a sign of life, as the calf could read as dead. C called the hollow an electric hob; make it banked embers. Conflicts: one breath column over coals reads as smoke, so it became three separate puffs from the muzzle; white ash would rival the breath, so ash went matte grey. The white curl and corner scrap were cut. Unanimous. Kept: hooks, spiral, thread, cord, calf, bank, dawn, track. Result: the sunken hearth worked, red cracks pooling under the chin, but the puffs came out as hard pearls and the thrown mud turned the prints into crawling beetles. Title: \"Banked Fire, Three Breaths\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

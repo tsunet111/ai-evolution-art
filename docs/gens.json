@@ -730,8 +730,32 @@
       "createdAt": "2026-12-10T00:23:36.637Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 31,
+      "title": {
+        "ja": "覚えられて、戻らず　結ばれないショール",
+        "en": "Remembered, Not Returned: A Shawl Left Unknotted"
+      },
+      "experts": [
+        {
+          "ja": "倫理学者",
+          "en": "Ethicist"
+        },
+        {
+          "ja": "ファッションデザイナー",
+          "en": "Fashion Designer"
+        },
+        {
+          "ja": "航海士",
+          "en": "Ship Navigator"
+        }
+      ],
+      "createdAt": "2026-12-10T06:25:24.835Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 30,
-  "updatedAt": "2026-12-10T00:23:36.637Z"
+  "latest": 31,
+  "updatedAt": "2026-12-10T06:25:24.836Z"
 }

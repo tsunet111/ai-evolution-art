@@ -1,0 +1,387 @@
+{
+  "generation": 31,
+  "createdAt": "2026-12-10T06:25:24.835Z",
+  "seed": 2583720686,
+  "imageHash": "7536ee6c70b7f7e0ef716cbb1d9df17ad3a8c149efce25178e887568a676a9e9",
+  "title": {
+    "ja": "覚えられて、戻らず　結ばれないショール",
+    "en": "Remembered, Not Returned: A Shawl Left Unknotted"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "倫理学者",
+        "en": "Ethicist"
+      },
+      "specialty": {
+        "ja": "依存とケアの倫理",
+        "en": "Care ethics of dependency"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "ファッションデザイナー",
+        "en": "Fashion Designer"
+      },
+      "specialty": {
+        "ja": "オートクチュールの仕立てとシルエット",
+        "en": "Couture tailoring and garment silhouette"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "航海士",
+        "en": "Ship Navigator"
+      },
+      "specialty": {
+        "ja": "天測航法と推測航法",
+        "en": "Celestial and dead-reckoning navigation"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。倫理学者さん、ファッションデザイナーさん、航海士さん。前回の評議会は、七つの蹄跡に消えゆく灯明の残り火を灯し、最後の一歩を月光で縁取り、螺旋を少し暗くすると決めました。ただ、残り火はほとんど見えない結果になりました。今日は、これを第31世代へどう進化させるかを決めます。まず自己紹介と、最初に目に留まったものを聞かせてください。",
+        "en": "Welcome, everyone: our Ethicist, our Fashion Designer, and our Ship Navigator. Last time, the council gave the seven hoofprints vigil embers that decay toward a moonlit final step, and dimmed the spiral, though the embers came out nearly invisible. Today we decide how this grows into Generation 31. Please introduce yourselves, and tell us what you see first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "専門はケアの倫理です。誰も見ていないとき、弱い者に誰が責任を持つのか、という問いですね。まず目に入るのは仔牛です。熱い灰の穴のそばで、ひとりきりで眠っている。そして七つの足跡は仔牛から離れて芽の方へ歩いていく。歩いた者は去ってしまい、仔牛を照らす光は見えないどこかから来ています。灯明の残り火をちゃんと見えるようにして、その温もりを仔牛の方へ向け直したい。仔牛の脇腹を照らすのが、名もない光ではなく、見守る者たちの灯りになるように。",
+        "en": "I work in care ethics: who is responsible for the vulnerable when no one is watching. What I see first is the calf, asleep and alone at the edge of a hot ash pit, while seven steps walk away from it toward a sprout. The walker left, and the calf's only light comes from somewhere we cannot see. I'd like the vigil embers to be visible, and to turn their warmth back toward the calf, so its flank is lit by those who keep watch, not by an unnamed source."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "オートクチュールの仕立て屋で、シルエットを裁つのが仕事です。最初に目に入るのは裾ですね。あのフックの輪はほどかれたコルセットのハトメの列で、七つの足跡は芽の方へ垂れ下がった紐の端に見えます。子牛はその衣装の完全に外側で、何も纏っていない。倫理学者さんの言う通り温もりが要りますが、私の仕事では温もりとは裏地のことです。残り火をもっと明るくして、その光の細い糸を足跡から足跡へと渡し、最後は子牛の背中にショールのように掛けてほしい。見守る灯そのものから縫い上げたショールとして。",
+        "en": "Couture tailor, I cut silhouettes. What I see first is a hem: that ring of hooks is a row of corset eyelets, unlaced, and the seven prints are the loose lacing trailing off the garment toward the sprout. The calf lies outside the dress entirely, uncovered. I agree with our Ethicist that it needs warmth, but in my trade warmth is a lining. Let the embers brighten, and let a fine thread of their glow run from print to print and drape over the calf's back like a shawl stitched from the vigil itself."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "天測航法と推測航法が専門の航海士です。私にはあの七つの足跡が海図に引いた航跡に見えます。等間隔、針路一定で、月光に縁取られた七つ目だけが本当の位置確定、それまではすべて推測です。赤い渦は、あの環が船を寄せつけないために築かれた大渦でしょう。デザイナーさんの糸はいいと思いますが、私の世界ではそれは針路線で、どの針路にも帰りの反方位が要る。残り火を航海灯のように灯して、最後の確定点から眠る子牛へ、かすかな帰路の線を一本引きたいです。",
+        "en": "Celestial and dead-reckoning navigator. To me those seven prints are a plotted track: even spacing, a fixed heading, and the moon-rimmed seventh is the only true fix. Everything before it is guesswork. The red spiral is a whirlpool the ring was built to keep ships out of. I like our Fashion Designer's thread, but in my trade it's a course line, and every course needs a reciprocal bearing home. Let the embers burn like running lights, and draw one faint return line from that last fix back to the sleeping calf."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも、灯明の温もりを子牛に届けたいという点は同じですが、形が違いますね。子牛に掛けるショールか、子牛を指し示す帰りの航路線か。倫理学者さん、本当のケアはどちらでしょう？ショールは子牛を慰めるのか、それとも去った歩き手に縛りつけるのか。そして、帰り道を指すだけの線で足りるでしょうか？",
+        "en": "All three of you want the vigil's warmth to reach the calf, but in different forms: a shawl laid over it, or a course line pointing back to it. Ethicist, which is actual care? Does a shawl comfort the calf, or tie it to the walker who left? And would a line that only points home be enough?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "ケアの倫理では、ケアは受け取られて初めて完成します。家を指すだけの線は、ただの意図です。航海士さんも、実際に走らなかった針路では誰も帰ってこないと認めるでしょう。肩掛けの方が本当のケアに近い。でもデザイナーさん、それを足跡に縫い付けてはいけません。去った者に留められた衣は、首輪になってしまう。だから二つを合わせましょう。Cさんの帰りの線を月明かりの最後の一歩から仔牛まで引き、そこでBさんの肩掛けにほどけて、結ばずに背中にふわりと掛かるように。仔牛が起き上がっても、それを持っていけるように。",
+        "en": "In care ethics, care is completed only when it is received. A line that merely points home is an intention, and the navigator would agree a bearing never sailed brings no one back. The shawl is closer to real care, but our Fashion Designer must not stitch it to the prints: a garment fastened to the walker is a leash. So combine them. Let C's return line run from the moonlit fix back to the calf, and there loosen into B's shawl, lying free across its back, not knotted, so the calf could rise and keep it."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ファッションデザイナーさん、倫理学者さんはあなたの縫い目をほどいてしまいました。蹄跡から蹄跡へ糸を渡すのではなく、ほどけて自由なショールになる線だけにしたい、と。何にも留められていないショールを受け入れられますか？具体的には、子牛の上にどう掛かり、残り火はどのくらい明るくすべきでしょう？前回はほとんど消えてしまいましたから。",
+        "en": "Fashion Designer, the Ethicist has just unpicked your seam: she wants no thread from print to print, only a line that loosens into a free shawl. Can you accept a shawl that isn't fastened to anything? And concretely: how should it lie on the calf, and how bright should the embers be, given last time they nearly vanished?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、受け入れます。何にも留めないドレープはクチュールで一番難しく、一番誠実な仕事です。航海士さんの帰りの線が子牛の肩に届いたところでほどけ、一本の糸がバイアスに裁った緩い織りに広がって、残り火色の糸が背骨を越えて垂れ、後ろの地面にたまる。端は切りっぱなしで、裾上げも結び目もなし。残り火は奇をてらわず、どれも子牛のそばの赤い亀裂の少なくとも半分の明るさで、減衰はゆるやかに。少し離れて見ても六つ全部が読めるように。",
+        "en": "Yes, I accept. An unfastened drape is the hardest thing in couture, and the most honest. Let the navigator's return line arrive at the calf's shoulder and fray there, its single thread opening into a loose bias-cut weave of ember-coloured strands that falls over the spine and pools on the ground behind, with the edges left raw, no hem, no knot. For the embers, nothing exotic: every one should glow at least half as bright as the calf's red cracks, decaying gently, so the eye reads all six from a step back."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "航海士さん、あなたの航路線がいまやこの案の背骨になり、その終わりはショールへとほつれていきます。それでも信頼できる方位線でしょうか、それとも溶けてしまう線は意味を失いますか？月光の定点から子牛の肩までの正確な道筋と色、そして残り火をデザイナーさんの提案ほど明るく灯すべきか、教えてください。",
+        "en": "Navigator, your course line is now the backbone of the design, and it ends by fraying into a shawl. Is that still a bearing you'd trust, or does a line that dissolves lose its meaning? Tell us its exact route from the moonlit fix to the calf's shoulder, its colour, and whether the embers should burn as brightly as the Designer proposes."
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "信頼できます。針路線は必ず着岸で終わるもので、横付けしたら海図の線はもやい綱に替わる。航路は曲げない一本の航程線で、月光の七つ目から西南西へ、芽の左を抜けて子牛の肩に着く。鉛筆で引いた航跡のような短い破線です。色は確定点を出るときは冷たい青白い月光、最後の三分の一で残り火の赤に温まっていく。測った位置が温もりに変わるのが見えるように。残り火はデザイナーさんの言う通り、亀裂の半分の明るさで、減衰は緩やかに。見えない航海灯は、ないより悪いですから。",
+        "en": "I trust it. A course line always ends at landfall; once you're alongside, the plot gives way to rope. Route: a straight rhumb line, no curve, from the moonlit seventh print west-southwest across the sprout's left, short dashes like a pencilled track, landing on the calf's shoulder. Colour: it leaves the fix in that cold blue-white moonlight and warms to ember red over its last third, so you see the reading turn into warmth. Embers: yes, half the cracks' brightness, gentle decay. Running lights you can't see are worse than none."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "合意に近づいています。残り火を明るくし、月の青から残り火の赤へ移る破線を引き、結ばれないゆるやかなショールへほつれさせる。倫理学者さん、決める前にひとつ確認を。これで場面が慰めに寄りすぎませんか？子牛はまだ燃える穴の傍らに横たわり、歩き手は去ったままです。何か居心地の悪さを残すべきでしょうか、それともケアがそれを解消するのでしょうか？",
+        "en": "We're close to agreement: brighter embers, a dashed line from moon-blue to ember-red, fraying into a loose, unknotted shawl. Ethicist, one test before we settle: does this make the scene too consoling? The calf still lies beside a burning pit and the walker is still gone. Should anything stay uncomfortable, or does the care resolve it?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "すべてを解決するケアは嘘です。本物のケアは、いつも不完全なものです。だから航海士さんの針路も、デザイナーさんの裁ち切りの布も受け入れます。ただし二つの限度をつけたい。肩掛けはBさんの言うとおり背中を覆って後ろに溜まる。でも仔牛の顔と前脚、穴に一番近い側は覆わず、赤いひび割れの光だけに照らされたままにする。そして穴の火は少しも弱めないこと。歩いた者の姿も戻らない。あの線は、誰かが覚えていたことの証であって、誰かが帰ってきた証ではない。その隔たりは見えたままにしておくべきです。",
+        "en": "Care that resolves everything is a lie; real care is always partial. So I accept the navigator's route and the designer's raw-edged drape, but with two limits. The shawl covers the spine and pools behind, as B said, yet the calf's face and forelegs, the side nearest the pit, stay bare and lit only by those red cracks. And the pit must not dim at all. No figure of the walker returns. The line proves someone remembered; it does not prove anyone came back. That gap should stay visible."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございます。私が受け取った案をまとめます。残すもの：輪、門、青い糸、赤い螺旋、月光に縁取られた七つ目を含む七つの蹄跡、新芽、霜の草原、子牛、そして明るさを一切落とさない灰の穴。変えるもの：六つの残り火を明るくし、七つ目の蹄跡から子牛の肩へまっすぐな破線を引いて、ゆるく縁の切りっぱなしのショールへほつれさせる。子牛の顔は覆わず、歩き手は戻さない。受け入れるか、修正をお願いします。",
+        "en": "Thank you. Here is the draft as I heard it. Keep everything: the ring, gate, blue thread, red spiral, the seven prints with the moonlit seventh, the sprout, the frosted meadow, the calf, and the ash pit at full brightness. Change: brighten the six embers, a dashed straight line from the seventh print to the calf's shoulder, fraying into a loose, raw-edged shawl, the calf's face left bare, and no walker. Please accept or amend."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。職人さんのために、すでに合意した点をはっきりさせておくだけです。残り火は穴のひび割れの半分ほどの明るさで、ゆるやかに減衰させること。線は冷たい月の青白さから、最後の三分の一で残り火の赤に変わること。そして覆わない側には前脚も含めて、仔牛の顔と前半身が火の方を向いたまま、むき出しであること。ケアは与えられ、隔たりは残る。",
+        "en": "I accept. For the craftsman, I'd only make explicit what we already agreed: the embers at about half the brightness of the pit's cracks with gentle decay, the line cold moon-blue turning ember-red over its last third, and the bare side including the forelegs, so the calf's face and front stay turned toward the fire, uncovered. Care given, gap kept."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "喜んで賛成します。倫理学者さんの「前脚を出したまま」は、この設計で一番いい裁ち方です。何かを露わにしたままの服は、すべてを覆う服よりずっと心を動かします。職人さんへ一つだけ、変更ではなく注記を。ショールは布に見えなければいけないので、糸は子牛の背の曲線に沿い、重みをもって垂れること、煙のように浮かないこと。そしてその赤は穴の火より一段冷たくして、子牛のそばで一番明るいのは火のままにしてください。",
+        "en": "I accept, gladly. The Ethicist's bare forelegs are the best cut in this design: a garment that leaves something exposed is always more moving than one that covers everything. One note for the craftsman, not a change: the shawl must read as cloth, so the strands should follow the curve of the calf's back and hang with weight, not float like smoke, and its red should stay a shade cooler than the pit so the fire remains the brightest thing near the calf."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。変更ではなく職人さんへの確認を一つ。線は肩まで真っ直ぐ、等間隔の破線で、海図に引いた航跡に見えるように。ほどけるのは子牛に触れてからです。途中で曲がったりほつれたりすれば方位ではなく、ただの飾りになる。倫理学者さんの言う隔たりにも同意します。帰路を引いた航跡は、船が帰り着いた証ではない。月光の七つ目は、海図で一番冷たく、一番確かな印のままにしてください。",
+        "en": "I accept. One clarification for the craftsman, not a change: the line must be straight and evenly dashed all the way to the shoulder, so it reads as a plotted track, and only fray once it touches the calf. If it wanders or frays early, it stops being a bearing and becomes decoration. And I agree with the Ethicist's gap: a track drawn home is not a ship arrived. The moonlit seventh print stays the coldest, clearest mark on the chart."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。評議会は全員一致で案を承認しました。三つの補足を加えます。ショールは本物の布のように重みをもって垂れ、穴よりわずかに冷たい赤にすること。線はまっすぐ均等な破線で、子牛に触れてから初めてほつれること。子牛の顔と前脚は覆わず、火の方を向いたままにすること。ケアは届け、隔たりは残す。これから職人への指示書を書きます。",
+        "en": "Thank you all. The council accepts the draft unanimously, with three clarifications folded in: the shawl hangs with weight like real cloth and stays a shade cooler than the pit; the line is straight and evenly dashed and frays only once it touches the calf; and the calf's face and forelegs stay bare, turned toward the fire. Care given, gap kept. I'll now write the brief for the craftsman."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い鉤の螺旋と赤い二重螺旋の下、霜の地面を七つの割れた蹄跡が横切る。六つには小さく光る残り火が宿り、輪に近いものほどかすかで、七つ目は緑の新芽の傍らで冷たい月光に縁取られたくっきりした穴である。その最後の蹄跡から、まっすぐな破線が西へ眠る子牛の肩まで伸び、着くにつれて淡い青から残り火の赤に変わる。そこで線は細い糸が交差する暗い赤のショールにほどけ、子牛の背に掛かり、尻から垂れて背後の地面にたまる。子牛の顔と前脚は覆われず、赤いひび割れが最も明るく光る灰の穴のそばにある。",
+        "en": "Done. Under the dark spiral of hooks and the red double spiral, a line of seven cloven hoofprints crosses the frosted ground; six now hold small glowing embers, faintest near the ring, and the seventh is a crisp hole rimmed in cold moonlight beside a green sprout. From that last print a straight dashed line runs west to the shoulder of the sleeping calf, turning from pale blue to ember red as it arrives. There it loosens into a dim red shawl of fine crossing strands draped over the calf's back, hanging off its rump and pooling on the ground behind, while the calf's face and forelegs stay bare beside the ash pit whose red cracks still glow brightest."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "おおむね望んだとおりです。肩掛けは本物の布として仔牛の背に掛かり、顔は火に向かってむき出しのまま。ケアは見え、隔たりも残りました。ただ、残り火と線がまだ小さすぎて、覚えていたという行為を見る人が探さなければならないのが心残りです。",
+        "en": "Mostly, yes: the shawl reads as real cloth resting on the calf's back while its face stays bare to the fire, so the care is visible and the gap is kept; my regret is that the embers and the line are still so small that a viewer must search for the act of remembering."
+      },
+      "titleProposal": {
+        "ja": "覚えられて、戻らず",
+        "en": "Remembered, Not Returned"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "ドレープは成功です。あの交差する織り目が背骨に沿い、お尻から地面へ重たく落ちてたまっているので、重みのある布として読めますし、火の方を向いた素顔はまさに合意した裁ち方です。ただ倫理学者さんの残念さには同感で、点線と残り火は濃いスーツのピンストライプのよう。近くで見れば美しいけれど、部屋の向こうからは消えてしまう。",
+        "en": "The drape works: that crosshatched weave follows the spine and falls off the rump into a heavy puddle on the ground, so it reads as cloth with weight, and the bare face toward the fire is exactly the cut we agreed. I share the Ethicist's regret, though; the dashed line and embers are pinstripes on a dark suit, beautiful up close and lost from across the room."
+      },
+      "titleProposal": {
+        "ja": "結ばれないショール",
+        "en": "A Shawl Left Unknotted"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "方位は正しい。真っ直ぐで等間隔の破線、確定点では冷たく着岸で温かい。肩掛けにもちゃんと重みがあります。ただお二人と同じで、これは大きな海図に引いた鉛筆の線です。この縮尺では航跡がほとんど消えるし、着いたのも肩より角の近くでした。誰にも読めない正しい位置は、やはり危険です。",
+        "en": "The bearing is true: straight, evenly dashed, cold at the fix and warm at landfall, and the shawl has real weight. But I agree with both of you, it's a pencil plot on a very large chart; at this scale the track nearly vanishes, and it lands closer to the horns than the shoulder. A correct fix nobody can read is still a hazard."
+      },
+      "titleProposal": {
+        "ja": "帰路の方位、帰還にあらず",
+        "en": "A Bearing Home, Not a Homecoming"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございます。三人とも、成功したのはショールであり、線は記憶を示しても誰かを連れ戻しはしない、という点で一致しています。倫理学者さんと航海士さんは同じ考えを別の言葉で出し、デザイナーさんは画面に実際に見えるものに名前をつけました。そこで二つをつなぎます。「覚えられて、戻らず　結ばれないショール」。また、残り火と線はまだ小さすぎて、離れると読み取れないことも記録に残します。",
+        "en": "Thank you. All three of you agree the shawl is the success and that the line remembers without bringing anyone back. The Ethicist and the Navigator proposed the same idea in two forms, and the Designer named the thing we can actually see. So I'll join the two: \"Remembered, Not Returned: A Shawl Left Unknotted.\" We also note for the record that the embers and the line are still too small to read from a distance."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "灯明の残り火をはっきり見えるようにし、その記憶を子牛へ返す。月光の七つ目の蹄跡から子牛の肩へ、月の青から残り火の赤へ温まるまっすぐな破線の航路線を引き、肩でほつれて結ばれないゆるやかなショールとなって背に掛かる。顔と前脚は覆わず、明るさを落とさない穴の傍らに残し、歩き手は戻らない。",
+      "en": "Make the vigil embers clearly visible and send their remembrance back to the calf: a straight dashed course line, moon-blue warming to ember-red, runs from the moonlit seventh print to the calf's shoulder and frays there into a loose, unknotted shawl over its back, while its face and forelegs stay bare beside the undimmed pit and no walker returns."
+    },
+    "keep": {
+      "ja": "鉤の輪、四角い門、青い糸、赤い二重螺旋。等間隔の七つの蹄跡と、最も冷たく最も鮮明な月光の縁取りをもつ七つ目の穴。新芽、霜の草原、眠る子牛。灰の穴と赤いひび割れは明るさを落とさず、子牛のそばで最も明るいものであり続ける。歩き手の姿は加えない。",
+      "en": "Ring of hooks, square gate, blue thread, red double spiral; the seven evenly spaced prints with the seventh as the coldest, clearest moon-rimmed hole; sprout, frosted meadow, sleeping calf; the ash pit and red cracks at full brightness, the brightest thing near the calf. No walker figure."
+    },
+    "change": {
+      "ja": "六つの残り火をひび割れの約半分の明るさにし、減衰はゆるやかに。七つ目の蹄跡から子牛の肩へまっすぐ均等な破線を引き、最後の三分の一で月の青から残り火の赤へ。肩でほつれて、重みのある、縁切りっぱなしで結び目のない残り火色のショールとなって背骨に掛かり、背後にたまる。色は穴よりわずかに冷たく。顔と前脚は覆わない。",
+      "en": "Six embers at about half the cracks' brightness with gentle decay; a straight, evenly dashed line from the seventh print to the calf's shoulder, moon-blue turning ember-red over its last third; at the shoulder it frays into a weighted, raw-edged, unknotted ember-coloured shawl over the spine, pooling behind, slightly cooler than the pit; face and forelegs uncovered."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 30; do not redraw it. Preserve exactly: the broken ring of hooks, dark square gate, thin blue thread, red double spiral (unchanged brightness), frosted meadow, green sprout, sleeping calf, and the grey ash pit with its red cracks. The pit and cracks must NOT dim; they remain the brightest thing near the calf. Add no walker or other figure.\n\n1. EMBERS: The six grey-outline hoofprints each hold an ember. Make all six clearly visible: the faintest (first, nearest the ring) at about 35-40% of the cracks' brightness, rising gently and almost linearly to about 55-60% in the sixth. Small soft orange-red cores with a tight glow; no large halos. The seventh print stays emberless: a crisp hole rimmed in cold blue-white moonlight, the coldest, clearest mark in the scene.\n\n2. COURSE LINE: From the seventh print draw one perfectly straight line, west-southwest, passing just left of the sprout, ending at the calf's shoulder (top of the body behind the head). Short, evenly spaced pencil-like dashes, thin (about 1.5-2px), faint but legible. Colour: cold blue-white matching the moon rim for the first two thirds, then warming smoothly to ember red over the last third. No curve, no wobble, no early fraying.\n\n3. SHAWL: Only where the line touches the shoulder, it frays into many fine ember-coloured strands woven loosely on the bias, draping over the calf's back along its curve, hanging with visible weight (strands follow gravity and the body contour, not smoke), and pooling on the ground behind the calf (tail side, away from the pit). Raw, uneven ends; no hem, no knot, nothing fastening it to the prints. Its red must be a shade cooler and dimmer than the pit's cracks.\n\n4. The calf's face, head and forelegs, the side toward the pit, stay uncovered and lit only by the red cracks."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "六つの蹄跡の残り火を、ひび割れの明るさの約38%から58%へ均等に上がる小さく締まった橙赤の光にし、七つ目の蹄跡は残り火のない月光の縁の穴のままにした。七つ目の蹄跡から子牛の肩へ(頭頂の後ろを通って)まっすぐ均等な破線の航路線を引き、最後の三分の一で月の青から残り火の赤へ温め、肩で子牛のマスクから読み取った背骨に沿ってバイアスに織られた残り火色の糸の暗いショールへとほつれさせた。ショールは背に掛かり、尻から垂れて、背後の地面にたまる。",
+      "en": "Raised the six print embers to a small, tight orange-red glow rising evenly from about 38% to 58% of the cracks' brightness, leaving the seventh print an emberless moon-rimmed hole. Added a straight, evenly dashed course line from the seventh print to the calf's shoulder (passing behind its poll), moon-blue warming to ember-red over its last third, which frays into a dim, raw-edged shawl of bias-woven ember strands laid along a spine scanned from the calf's mask, draping over the back, hanging off the rump and pooling on the ground behind it."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い鉤の螺旋と赤い二重螺旋の下、霜の地面を七つの割れた蹄跡が横切る。六つには小さく光る残り火が宿り、輪に近いものほどかすかで、七つ目は緑の新芽の傍らで冷たい月光に縁取られたくっきりした穴である。その最後の蹄跡から、まっすぐな破線が西へ眠る子牛の肩まで伸び、着くにつれて淡い青から残り火の赤に変わる。そこで線は細い糸が交差する暗い赤のショールにほどけ、子牛の背に掛かり、尻から垂れて背後の地面にたまる。子牛の顔と前脚は覆われず、赤いひび割れが最も明るく光る灰の穴のそばにある。",
+    "en": "Under the dark spiral of hooks and the red double spiral, a line of seven cloven hoofprints crosses the frosted ground; six now hold small glowing embers, faintest near the ring, and the seventh is a crisp hole rimmed in cold moonlight beside a green sprout. From that last print a straight dashed line runs west to the shoulder of the sleeping calf, turning from pale blue to ember red as it arrives. There it loosens into a dim red shawl of fine crossing strands draped over the calf's back, hanging off its rump and pooling on the ground behind, while the calf's face and forelegs stay bare beside the ash pit whose red cracks still glow brightest."
+  },
+  "minutes": {
+    "ja": "第31世代評議会：倫理学者（ケアの倫理）、ファッションデザイナー（オートクチュール）、航海士。Aは歩き手に置き去りにされた子牛を見、Bはほどけたコルセットの鳩目と見てショールを求め、Cは蹄跡を帰りの方位が必要な航跡と読んだ。対立点：Aは蹄跡に縫い留めたショールは引き綱だと警告し、すべてを解消するケアは嘘だと述べた。全員一致で決定：残り火を穴の半分の明るさに。七つ目の蹄跡から子牛へ、月の青から赤へ温まるまっすぐな破線を引き、結ばれないショールへほつれさせる。顔と前脚は覆わず、穴は暗くせず、歩き手は戻さない。輪、螺旋、蹄跡、新芽、子牛は維持。結果：ショールは重みある布として成立したが、残り火と線は遠目には小さすぎ、線は角の近くに着いた。題名「覚えられて、戻らず　結ばれないショール」。",
+    "en": "Generation 31 council: Ethicist (care ethics), Fashion Designer (couture), Ship Navigator. A saw a calf abandoned by the walker; B saw unlaced corset eyelets and wanted a shawl; C read the prints as a plotted track needing a bearing home. Conflict: A warned a shawl stitched to the prints is a leash, and that care resolving everything is a lie. Resolved unanimously: embers at half the pit's brightness; a straight dashed line, moon-blue warming to red, from the seventh print to the calf, fraying into an unknotted shawl; face and forelegs left bare; pit undimmed; no walker returns. Ring, spiral, prints, sprout, calf kept. Result: the shawl reads as weighted cloth, but embers and line are too small to see from afar, and the line lands near the horns. Title: \"Remembered, Not Returned: A Shawl Left Unknotted\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

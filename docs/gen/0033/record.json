@@ -1,0 +1,405 @@
+{
+  "generation": 33,
+  "createdAt": "2026-12-10T18:26:40.722Z",
+  "seed": 1868128125,
+  "imageHash": "abe0e48d6ad3e1ce361ef6af3163914ab1d3d5cc43bc3ef7d902104287499417",
+  "title": {
+    "ja": "閾値のきわ、振り向かなかった一本",
+    "en": "Near Threshold, One That Did Not Turn"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "舞台照明家",
+        "en": "Stage Lighting Designer"
+      },
+      "specialty": {
+        "ja": "ダンス・オペラの照明デザイン",
+        "en": "Dance and opera lighting design"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "分子生物学者",
+        "en": "Molecular Biologist"
+      },
+      "specialty": {
+        "ja": "細菌の走化性と受容体シグナル",
+        "en": "Bacterial chemotaxis and receptor signaling"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "データサイエンティスト",
+        "en": "Data Scientist"
+      },
+      "specialty": {
+        "ja": "外れ値検出とロバスト統計",
+        "en": "Outlier detection and robust statistics"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。舞台照明家さん、分子生物学者さん、データサイエンティストさんです。前回の評議会は、霜の右側に厚い白い麹を広げ、眠る子牛へ鉤をひとつ向けると決めましたが、麹は穴を呑み込み、向きを変えた鉤はほとんど見えませんでした。今日は、これを第33世代へどう進化させるかを決めます。まずは自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Stage Lighting Designer, our Molecular Biologist, and our Data Scientist. Last time the council let thick white koji spread over the right of the frost and turned one hook toward the sleeping calf, though the koji swallowed the pit and the turned hook went nearly unseen. Today we decide how this becomes Generation 33. Please introduce yourselves first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私はダンスとオペラの照明をやっているので、これはフォーカスの問題に見えます。麹は白飛びしたホットスポットで、舞台でいちばん明るい。だから視線は全部右下に行って、そこから動かない。子牛にはまったく光が当たっていないし、向きを変えたフックも照らすものがないから埋もれている。白をこれ以上足すつもりはありません。麹を反射光源として扱いたい。麹自体の明るさは落として、その冷たい照り返しを霜の上に低く這わせて、子牛の顔と、あのフックの先だけを拾うんです。",
+        "en": "I light dance and opera, so I read this as a focus problem. The koji is a blown-out hot spot, the brightest thing on stage, so every eye goes bottom right and stays there. The calf sits in no light at all, and the turned hook is lost because nothing lights it. I wouldn't add more white. I'd treat the koji as a bounce source: take its intensity down, and let its reflected cool glow rake low across the frost so it catches the calf's face and picks out that one hook's tip."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は細胞が濃度勾配を感じ取って向きを変える仕組み、走化性を研究しています。私にはあの麹は勾配のないコロニーに見えます。一様な白い塊なので、画面の中に向きを変える理由がない。フックが一本だけ曲がっても、それは受容体が一つ発火しただけで、信号ではなくノイズです。おっしゃるように麹を暗くするのは役立ちますが、私はもう一歩進めたい。子牛の吐息からかすかな拡散場が広がるようにして、近くのフックが段階的にそちらへ向く。子牛に近いほど強く曲がる。そうすれば曲がりが応答として読めるんです。",
+        "en": "I study how cells sense gradients and turn, chemotaxis. To me that koji is a colony with no gradient. It's a uniform white mass, so nothing in the frame has a reason to orient. One hook turning is a single receptor firing, and one receptor means noise, not signal. Dimming the koji, as you say, helps, but I'd go further. Let a faint diffusion field fall off from the calf's breath, and let the nearest hooks turn toward it by graded amounts, strongest nearest the calf. Then you can read the turn as a response."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "外れ値検出とロバスト統計をやっています。いまの麹は、とんでもない外れ値ですね。明るい塊ひとつが画面全体の分散を独占していて、弱い信号をぜんぶ隠してしまっている。向きを変えたフックは六十分の一の効果量なので、小さすぎて見えません。Bさんの勾配は用量反応曲線になっていて、いいと思います。ただ、その曲がりはノイズを超えないといけない。子牛からの距離に応じて角度がなめらかに減っていくようにして、いちばん近い五本ははっきり向きを変える。それと、麹の明るさはクリップして、ひとり勝ちさせないようにしたいです。",
+        "en": "I do outlier detection and robust statistics. Right now the koji is a gross outlier. It's one bright mass that dominates the variance of the whole frame and masks every weaker signal. And the turned hook is an effect size of one in sixty, too small to see. B's gradient is a dose-response curve, and I like it. But the turn has to clear the noise. Make the angle fall off smoothly with distance to the calf, so the nearest five hooks turn visibly, and clip the koji's brightness so it stops winning."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも麹を暗くしたいという点は一致しているので、そこは前提にしましょう。ただ、向きを変える力がどこから来るかで意見が分かれています。照明家さんの案では光は麹から来ますが、お二人の案では引き寄せるのは子牛の息です。鉤はどちらに応えるべきでしょう。画面の上ではどう見えますか。",
+        "en": "All three of you want the koji dimmed, so let's take that as given. But you disagree on where the turning comes from. Lighting Designer, in your version the light comes from the koji; in theirs the pull comes from the calf's breath. Which should the hooks answer to, and what would that look like on the canvas?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "子牛の息です。反射光の案は取り下げます。舞台ではどの光にも動機となる光源が要るんですが、Bさんがもっといい光源をくれた。息を実光源にしましょう。子牛の鼻先にかすかな暖かい光を置いて、輪の右腕のほうへ柔らかく減衰させる。いちばん近い五つのフックがCさんの言う段階的な角度でそちらを向き、それぞれ内側の先端だけがその暖かい光を受ける。子牛に近いほど明るく。暗くした麹は冷たいフィル、低い環境光にする。暖色と寒色の対比で、引力がどこにあるか目に分かるんです。",
+        "en": "The calf's breath, and I'll drop my bounce. In theatre every light needs a motivated source, and B just handed us a better one. Make the breath a practical: a faint warm glow at the calf's muzzle, falling off softly toward the right arm of the ring. The nearest five hooks turn toward it by C's graded amounts, and each catches that warm light only on its inner tip, brightest nearest the calf. The dimmed koji becomes cool fill, a low ambient, so warm against cool tells the eye where the pull is."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "分子生物学者さん、照明家さんがあなたの勾配を採用しました。そこで、もう少し難しい質問です。麹も生きたコロニーで、今は穴と最後の足跡を覆っています。暗くするだけでいいのか、それとも麹も子牛の息に反応して、たとえば退くべきでしょうか。それと、その温かい場は実際どこまで届くべきですか。",
+        "en": "Molecular Biologist, the Lighting Designer has adopted your gradient. Now a harder question: the koji is a living colony too, and right now it covers the pit and the last hoofprints. Should it only be dimmed, or should it respond to the calf's breath as well, say by pulling back? And how far should that warm field actually reach?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "反応させるべきです。ただし救済ではなく、忌避として。培地の上でコロニーの近くに阻害物質があると、阻止円ができます。成長が止まった裸の三日月形の帯で、その縁は退いていく菌糸のようにほつれる。だから麹を子牛の吐息から後退させて、灰の穴と最後の蹄跡二つを露出させ、子牛側の縁を薄くする。届く範囲については、拡散する信号には特性長があります。私は短くしたい。右腕のいちばん下のフックにちょうど届く程度にして、Cさんの言う五本だけが向きを変え、輪の残りはそのまま。その先では何も反応させるべきではありません。",
+        "en": "It should respond, but as repellent, not as rescue. On a plate, a colony near an inhibitor shows a clear zone: a bare crescent where growth stops, with the front frayed into retreating hairs. So let the koji pull back from the calf's breath, uncovering the pit and the last two hoofprints, with its edge thinning toward the calf. As for range, a diffusing signal has a characteristic length. I'd keep it short, reaching just the lowest right-arm hooks, so C's five turn and the rest of the ring stays untouched. Beyond that, nothing should respond."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "データサイエンティストさん、具体的な確認です。単純な距離で測ると、子牛に一番近い鉤は、生物学者さんが挙げた右腕ではなく、足跡のそばの輪の下側にあります。実際に向きを変えるのはどの五つでしょう。それと、温かい光、段階的な回転、退く麹がすべて揃うと、整いすぎて誰の心もざわつかせない、という危険はありませんか。",
+        "en": "Data Scientist, a concrete check. Measured by plain distance, the hooks nearest the calf sit on the bottom of the ring, by the hoofprints, not on the right arm B named. Which five actually turn? And with warm light, graded turns and a retreating koji all agreeing, is there a danger the result becomes too tidy to unsettle anyone?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "名前じゃなくて、距離の数字で決めましょう。子牛にいちばん近い五本は、輪の下の端、蹄の跡が始まるところにある最後のフックです。だからそこが、距離に応じて段階的に向きを変える。Bさんの短い到達距離なら、右の腕には何も起きません。それと、おっしゃる通りで、三つの信号が完全にそろうと、観測じゃなくて当てはめた結果に見えるんです。本物のデータには残差がある。だから五本のうち三本目だけは向きを変えず、暖かい光の中でも暗いままにしておく。その反応しない一本があるからこそ、残りの四本が本物の反応に見えるんです。",
+        "en": "Go by the metric, not the name. The five nearest the calf are the last hooks on the bottom of the ring, where the hoofprints begin, so those turn, graded by distance. B's short range then leaves the right arm alone. And yes, three signals that agree perfectly look fitted, not observed. Real data has a residual. So let one of those five, the third, fail to turn, staying dark against the warm light. That one non-responder is what makes the other four read as a real response."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "分子生物学者さん、残る点が二つあります。五つのうち一つだけ反応しない鉤というのは、あなたから見て本当らしいですか、それとも小細工でしょうか。それと、前回右腕で向きを変えた鉤は、今やあなたの範囲の外にあります。何もない方を向いたままにしますか、それとも元に戻しますか。",
+        "en": "Molecular Biologist, two loose ends. Does a single non-responder among the five ring true to you, or is it a gimmick? And the hook the last council turned on the right arm now sits outside your range. Does it stay turned toward nothing, or go back?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "本当らしいと思います。どんなクローン集団にも、まったく応答しない細胞はいる。受容体の発現がばらつくし、ベットヘッジングもある。Cさんの言う通り、それがあるから他の四本が信じられる。ただ、応答しない一本を壊れたように見せないでほしい。同じ形のフックで、まっすぐ前を向いたまま、外側だけが照らされている。右腕の古いフックについては、走化性には適応があります。刺激がなくなると受容体は基準値に戻るけれど、一瞬ではない。だから半分戻ったところ、緩みかけの状態で残したい。源のない応答がゆっくり消えていくのは記憶であって、正直な姿です。",
+        "en": "It rings true. In any clonal population some cells simply don't respond: noisy receptor expression, bet-hedging. C is right that it makes the other four believable. Just don't make the non-responder look broken. It's an identical hook, still pointing straight, and lit only on its outer side. As for the old right-arm hook, chemotaxis has adaptation: once the stimulus is gone, the receptors reset to baseline, but not instantly. So I'd leave it halfway back, caught relaxing. A response decaying with no source is a memory, and it's honest."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "照明家さん、締めくくる前にレベルを固めましょう。麹はどこまで落とし、息の光はどのくらいの明るさにすれば、それが次のホットスポットにならずに済みますか。それと、退く麹、暗いままの三番目の鉤、半分戻りかけた古い鉤は、あなたの照明プランに無理なく収まりますか。",
+        "en": "Lighting Designer, let's pin down levels before we close. How far down does the koji go, how bright is the breath glow, so it doesn't simply become the next hot spot? And do the retreating koji, the dark third hook and the half-relaxed old hook all sit comfortably in your plot?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "レベルです。麹は今のおよそ四割まで落として、くすんだ灰白色に。赤い渦巻きより下、絶対に上には出さない。息の光はさらに小さく暗く、子牛の頭ほどの幅のかすかな琥珀色の溜まりで、底のフックにぎりぎり届く程度。いちばん明るい暖色の点は光源じゃなくてフックの先にすべきです。観客が読むのはランプじゃなくて反応ですから。Cさんの暗い三本目には賛成。光の当たった列の中に一つ暗い人物がいると奥行きが出る。Bさんの半分戻ったフックには冷たいフィルだけ、暖色はなし。もう受けていない光を覚えているんです。",
+        "en": "Levels: take the koji down to roughly forty percent, a dull grey-white that sits below the red spiral, never above it. The breath glow is smaller and dimmer still, a faint amber pool no wider than the calf's head, just reaching the bottom hooks. The brightest warm point should be a hook tip, not the source; the audience reads the response, not the lamp. Yes to C's dark third hook: one unlit figure in a lit line gives depth. And B's half-relaxed hook gets only cool fill, no warm. It remembers light it no longer receives."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。草案です。残すもの：鉤の輪、赤い渦、青い弧と編み紐、赤いショールの下の子牛、霜、足跡と破線、そして麹そのもの。変えるもの：麹を約四割まで暗くし、赤い渦より下の鈍い灰白色にします。麹は子牛から退いて三日月形の空白をつくり、縁は退く菌糸にほつれ、穴と最後の二つの足跡が再び見えるようにします。子牛の鼻先に、頭の幅ほどのかすかな琥珀色の光を加え、輪の下側の鉤を少し越えたところで消えるようにします。子牛に最も近い輪の下側の五つの鉤は、近いほど大きく子牛の方へ向き、内側の先端だけが温かく照らされます。温かい光の最も明るい点は鉤の先端です。五つのうち三番目はまっすぐのままで、外側だけが照らされます。前回向きを変えた右腕の鉤は半分ほど戻りかけ、冷たいフィルの光だけを受けます。それ以外は何も反応しません。承認か修正をお願いします。",
+        "en": "Thank you, all. Here is my draft. Keep: the ring of hooks, the red spiral, the blue arc and braided cord, the calf under its red shawl, the frost, the hoofprints and dashed line, and the koji itself. Change: dim the koji to about forty percent, a dull grey-white below the red spiral, and let it pull back from the calf in a bare crescent, its edge fraying into retreating hairs, so the pit and last two hoofprints show again. Add a faint amber glow at the calf's muzzle, no wider than its head, fading out just past the bottom hooks. The five bottom hooks nearest the calf turn toward it, more the closer they are, each warm only on its inner tip, a hook tip being the brightest warm point. The third of the five stays straight, lit only on its outer side. Last council's right-arm hook relaxes halfway back, in cool fill only. Nothing else responds. Please accept or amend."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。レベルは正しい。麹は渦巻きの下、琥珀色の溜まりは小さく、いちばん明るい暖色は光源じゃなくフックの先。修正ではなく職人さんへの一言だけ。三本目のフックの外側が受けるのは麹からの冷たいフィルだけで、琥珀色は絶対に当てないこと。同じ光の中に立っていながら応えていない、と読めるように。",
+        "en": "I accept. The levels are right: koji under the spiral, a small amber pool, and the brightest warm point on a hook tip rather than the source. One note for the craftsman, not an amendment: the third hook's outer side should catch only the cool fill from the koji, never the amber, so it reads as standing in the same light while not answering it."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。本物の用量反応として読めます。短い距離で届く場、段階的な向きの変化、応答しない一本、消えかけの古い応答、そして阻止円をもつコロニー。修正ではなく職人さんへの注意をひとつだけ。麹の後退する縁は、菌糸が枯れて退くように不揃いでぎざぎざのままにしてください。きれいな幾何学的な弧にしないこと。完璧な三日月だと、育ったものではなく人が描いたものに見えてしまいます。",
+        "en": "I accept. It reads as a real dose-response: a short-range field, graded turning, one non-responder, an old response decaying, and a colony with an inhibition zone. One caution for the craftsman, not an amendment: the koji's retreating edge should stay ragged and uneven, like hyphae dying back, not a clean geometric arc. A perfect crescent would look drawn by hand, not grown."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。いまの案には、はっきりした処置群があって、その中に対照があって、前の世代からの減衰曲線まである。正直、私が普段見ている実験の多くより誠実です。修正ではなく職人さんへのメモをひとつ。フックごとの曲がる角度は、目で見て違いがわかるようにしてください。いちばん近いのを最大にして、そこから三分の一くらいずつ減らしていく。反応する四本が同じように曲がって見えると、目には勾配じゃなくてスイッチに見えて、用量反応が消えてしまいます。",
+        "en": "I accept. The design now has a clear treatment group, a control inside it, and a decay curve from the last generation, which is more honest than most experiments I review. One note for the craftsman, not an amendment: make the turn angles visibly different from hook to hook, say largest for the nearest, then steps of roughly a third. If the four responders all look equally bent, the eye reads a switch, not a gradient, and we lose the dose-response."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全員一致で決定しました。麹は暗くなり、子牛から退いて不揃いな阻止帯をつくります。子牛の鼻先に小さな琥珀色の光が灯り、最も近い輪の下側の五つの鉤が、はっきり段階をつけて子牛の方へ向きます。三番目はまっすぐのまま冷たい光だけを受け、前世代の鉤は半分ほど戻りかけます。三人から職人への注意点も指示書に入れます。ありがとうございました。",
+        "en": "The decision is unanimous. The koji dims and pulls back from the calf in a ragged clear zone. A small amber glow rises at the calf's muzzle, and the five bottom hooks nearest it turn toward it in clearly graded steps. The third stays straight in cool light only, and last generation's hook relaxes halfway back. The craftsman notes from all three of you go into the brief. Thank you."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒地に小さな鉤の卵形の輪が赤い渦を囲み、上には青い弧、右側には編み紐が垂れている。下では子牛が擦り切れた赤いショールの下、霜の地面で眠り、その横の楕円形の灰の穴とくすんだ琥珀色のひびは今やすっかり露わになっている。白い麹は右下の隅で暗い灰色の殻に縮み、その縁はぎざぎざで薄れている。子牛の鼻先にかすかな琥珀色の光があり、輪の下端では子牛に近い鉤が段階的にそちらへ曲がって先端を琥珀色に灯すが、中ほどの一つの暗い鉤だけは向きを変えない。",
+        "en": "Done. On black, an egg-shaped ring of small hooks encloses a red spiral, with a blue arc over the top and a braided cord hanging down its right side. At the bottom a calf sleeps under a frayed red shawl on frosted ground beside an oval ash pit with dull amber cracks, now fully bare; the white koji has shrunk to a dim grey crust in the lower-right corner with a ragged, thinning edge. A faint amber glow sits at the calf's muzzle, and at the ring's lower end the hooks nearest the calf bend toward it in graded steps, their tips glowing amber, except one dark hook in the middle that does not turn."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "フォーカスはやっと決まりました。ホットスポットが消えて、麹はフィルに下がり、視線が輪をたどって子牛の鼻先まで降りていく。ただ、先端のキューは控えすぎましたね。曲がったフックの琥珀色がかすかすぎて、近づかないとグラデーションが読めない。次はもう一段上げてもいい。",
+        "en": "The focus finally works: the hot spot is gone, the koji has dropped to fill, and the eye travels down the ring to the calf's muzzle. But I under-cued the tips; the amber on the turned hooks is so faint the gradient only reads up close. Next time they could take a point more."
+      },
+      "titleProposal": {
+        "ja": "息だけが灯り",
+        "en": "The Breath Is the Only Lamp"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "半分はうまくいきました。灰の穴と蹄跡はまた見えるようになった。でも阻止円が行き過ぎています。麹は後退したというより、灰色の斑点がいくつか残るだけまで枯れてしまった。短い距離の信号で起きることをはるかに超えています。それに段階的な向きの変化は、Aさんの言う通り検出閾値ぎりぎりで、知っている人にしか読めない。正直に言えば、本物の弱い勾配はまさにこう見えるんですけどね。",
+        "en": "Half of it worked. The pit and the hoofprints are free again, but the clear zone overshot: the koji hasn't retreated so much as died back to a few grey flecks, far beyond any short-range signal. And the graded turning sits right at the detection threshold, as A says, readable only if you already know to look. Honestly, that's what a real weak gradient looks like."
+      },
+      "titleProposal": {
+        "ja": "閾値のきわ",
+        "en": "Near Threshold"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "外れ値は取り除かれて、画面の分散がようやく公平に散らばった。そこは望んだ通りです。でも、測りたかった効果はかろうじて有意、という程度ですね。段階的な曲がりも、反応しない暗い一本も確かにあるけれど、見る人が事前に知っていないと見つけられない。弱い信号を、正直に報告した結果だと思います。",
+        "en": "The outlier is removed and the frame's variance is finally spread fairly, so I got what I asked for there. But the effect I wanted measured is barely significant: the graded turn and the dark non-responder are real, but a viewer needs a prior to find them. I'd call it a faint signal, honestly reported."
+      },
+      "titleProposal": {
+        "ja": "かすかな信号、振り向かなかった一本",
+        "en": "A Faint Signal, One That Did Not Turn"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方とも、言葉は違っても同じことをおっしゃいました。反応は本物だけれど、目に捉えられるぎりぎりのところにある。そして、振り向かなかった一本の鉤こそがそれを本当らしくしている、と。そこで生物学者さんとデータサイエンティストさんの案を合わせます。第33世代の題は「閾値のきわ、振り向かなかった一本」です。皆さん、ありがとうございました。",
+        "en": "All three of you said the same thing in different words: the response is real but sits right at the edge of what the eye can catch, and the one hook that did not turn is what makes it believable. So I combine B's and C's proposals. The title of Generation 33 is \"Near Threshold, One That Did Not Turn\". Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "麹は暗くなり子牛の息から退く。子牛の鼻先の小さな琥珀色の光に向かって、最も近い輪の下側の五つの鉤が段階的に向きを変え、三番目だけは反応しない。前世代に向きを変えた鉤は半分ほど戻りかける。",
+      "en": "The koji dims and retreats from the calf's breath; a small amber glow at the calf's muzzle turns the five nearest bottom hooks toward it in graded steps, with the third left unresponsive, while last generation's turned hook relaxes halfway back."
+    },
+    "keep": {
+      "ja": "卵形の鉤の輪、赤い渦、青い弧と編み紐、赤いショールの下で眠る子牛、霜の地面、七つの足跡と破線、琥珀色の穴のひび、そして麹そのもの。「変えるもの」に挙げていないものはすべてそのまま。",
+      "en": "The egg-shaped ring of hooks, the red spiral, the blue arc and braided cord, the sleeping calf under its red shawl, the frosted ground, the seven hoofprints and dashed line, the amber pit cracks, and the koji itself. Everything not named under Change stays as it is."
+    },
+    "change": {
+      "ja": "麹は約四割に暗くし、赤い渦より下の鈍い灰白色に。子牛から退き、不揃いでぎざぎざした阻止帯をつくって、穴と最後の二つの足跡を現す。子牛の鼻先に頭の幅以内のかすかな琥珀色の光を置き、輪の下側の鉤にちょうど届かせる。子牛に最も近い輪の下側の五つの鉤は、はっきり異なる角度（最も近いものが最大、約三分の一ずつ減少）で子牛の方へ向き、それぞれ内側の先端だけが温かく、その先端が最も明るい温かい点となる。三番目はまっすぐで暗く、外側は麹からの冷たい光だけを受け、琥珀色は受けない。前世代の右腕の鉤は半分ほど戻り、冷たい光だけを受ける。ほかは反応しない。",
+      "en": "Koji dimmed to about 40%, dull grey-white below the red spiral, retreating from the calf in a ragged, uneven clear zone that uncovers the pit and the last two hoofprints. A faint amber glow at the calf's muzzle, no wider than its head, reaching just the bottom hooks. The five bottom-ring hooks nearest the calf turn toward it with visibly different angles (largest nearest, steps of about a third), each warm only on its inner tip, a tip being the brightest warm point. The third stays straight, dark, its outer side catching only cool koji fill, never amber. Last generation's right-arm hook relaxes halfway back, cool light only. Nothing else responds."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 32 into 33. Preserve everything currently in the image (egg-shaped ring of hooks, red spiral, blue arc, braided cord, sleeping calf with red shawl, frosted ground, seven hoofprints and dashed line, amber pit cracks, the koji crust) except as changed below.\n\n1. KOJI: reduce its brightness to about 40% of current: a dull grey-white that is never brighter than the red spiral. Keep its lumpy rice-grain texture and the fine hairs toward the upper right.\n2. CLEAR ZONE: the koji retreats from the calf's muzzle. Cut a bare crescent-shaped inhibition zone on its west/calf side so the ash pit (with its amber cracks) and the last two hoofprints are fully visible again. The retreating edge must be ragged and uneven, thinning into sparse, short, dying-back hairs; NOT a clean geometric arc. Use noise to modulate the boundary radius.\n3. BREATH GLOW: a faint, soft amber radial glow centred on the calf's muzzle, radius no larger than the calf's head, falling off smoothly; it should just reach the bottom hooks of the ring. It must stay dim; it is not a hot spot.\n4. GRADED TURN: take the five hooks on the bottom of the ring nearest the calf by actual distance (around where the hoofprints begin). Rotate each toward the muzzle by an amount that decreases with distance: nearest about 60 degrees, then steps of roughly a third less, so the angles are visibly different. Each turned hook is lit amber only on its inner (calf-facing) tip; the nearest tip is the brightest warm point in the whole area, brighter than the glow itself.\n5. NON-RESPONDER: the third of those five keeps its original orientation, identical and undamaged, dark, with only its outer side catching a thin cool grey-white rim from the koji. No amber on it.\n6. The lowest right-arm hook turned last generation rotates halfway back toward its original direction, with cool light only, no amber.\n7. No other element changes or responds."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "麹を約四割の灰色に暗くし、子牛の鼻先のまわりをノイズで不揃いにした三日月形の空白域（まばらで短く枯れかけた菌糸付き）で退かせ、熾火の穴と最後の二つの足跡を現した。鼻先にかすかな琥珀色の息の光を加え、最も近い左下の五つの鉤を60/40/0/18/12度だけ子牛へ向け、子牛側の先端だけを琥珀色にした。三番目は向きを変えず暗くし、細い冷たい縁光だけを与えた。前世代の鉤は八分の一回転まで戻った。容量制限に収めるためコメントを簡潔にし、字下げを一段減らした。",
+      "en": "Dimmed the koji to about 40% grey and cut a noise-ragged crescent clear zone (with sparse, short dying-back hairs) around the calf's muzzle, uncovering the ember pit and the last two prints. Added a faint amber breath glow at the muzzle and turned the five bottom-left hooks nearest it by 60/40/0/18/12 degrees with amber only on their calf-facing tips; the third stays put, darkened, with a thin cool rim. Gen 32's turned hook relaxes to an eighth-turn. Comments were tightened and indentation reduced by one level to stay under the size limit."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒地に小さな鉤の卵形の輪が赤い渦を囲み、上には青い弧、右側には編み紐が垂れている。下では子牛が擦り切れた赤いショールの下、霜の地面で眠り、その横の楕円形の灰の穴とくすんだ琥珀色のひびは今やすっかり露わになっている。白い麹は右下の隅で暗い灰色の殻に縮み、その縁はぎざぎざで薄れている。子牛の鼻先にかすかな琥珀色の光があり、輪の下端では子牛に近い鉤が段階的にそちらへ曲がって先端を琥珀色に灯すが、中ほどの一つの暗い鉤だけは向きを変えない。",
+    "en": "On black, an egg-shaped ring of small hooks encloses a red spiral, with a blue arc over the top and a braided cord hanging down its right side. At the bottom a calf sleeps under a frayed red shawl on frosted ground beside an oval ash pit with dull amber cracks, now fully bare; the white koji has shrunk to a dim grey crust in the lower-right corner with a ragged, thinning edge. A faint amber glow sits at the calf's muzzle, and at the ring's lower end the hooks nearest the calf bend toward it in graded steps, their tips glowing amber, except one dark hook in the middle that does not turn."
+  },
+  "minutes": {
+    "ja": "第33世代の評議会は舞台照明家、分子生物学者（走化性）、データサイエンティスト（外れ値検出）。三人とも、白い麹は子牛とほぼ見えない鉤を呑み込むホットスポットであり外れ値だと見た。照明家は麹を反射光にする案を出し、生物学者は鉤一本の回転は雑音にすぎず子牛の息を勾配にすべきだと主張し、データサイエンティストは距離に応じて段階的な角度を求めた。照明家は反射光を捨てて息を光源とし、生物学者は麹を阻害物質から退くように後退させ、データサイエンティストは結果が作り物に見えないよう五本のうち三番目を反応させないとした。全員一致：麹を灰色に落として退かせ、穴と足跡を出す。鼻先に小さな琥珀の光。輪の下側の五本が段階的に向き、先端は温かく、三番目は暗いまま。前回の鉤は半ば戻る。他は維持。結果：視線の焦点は決まったが、麹は退きすぎ、回転は近くで見ないと読めない。題「閾値のきわ、振り向かなかった一本」。",
+    "en": "Generation 33 council: Stage Lighting Designer, Molecular Biologist (chemotaxis), Data Scientist (outlier detection). All saw the white koji as a hot spot and outlier drowning the calf and the barely turned hook. A wanted the koji as a bounce light; B argued that one turned hook was noise and the calf's breath should be a gradient; C asked for turn angles graded by distance. A dropped his bounce for the breath. B made the koji retreat as from an inhibitor; C let the third of five hooks not turn, so the response would not look fitted. Unanimous: koji dimmed to grey, pulled back to free the pit and prints; a small amber glow at the muzzle; five bottom hooks turn in steps, tips warm, the third dark; last generation's hook half relaxed. All else kept. Result: focus works, but the koji died back too far and the turn reads only up close. Title: \"Near Threshold, One That Did Not Turn\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

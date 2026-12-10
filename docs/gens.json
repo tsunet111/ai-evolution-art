@@ -706,8 +706,32 @@
       "createdAt": "2026-12-09T18:27:52.850Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DgvOYU1ILwv/"
+    },
+    {
+      "n": 30,
+      "title": {
+        "ja": "七つの歩み、灯明は消えかけて",
+        "en": "Seven Steps, the Vigil Lights Nearly Out"
+      },
+      "experts": [
+        {
+          "ja": "編集者",
+          "en": "Editor"
+        },
+        {
+          "ja": "葬儀ディレクター",
+          "en": "Funeral Director"
+        },
+        {
+          "ja": "経済学者",
+          "en": "Economist"
+        }
+      ],
+      "createdAt": "2026-12-10T00:23:36.637Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 29,
-  "updatedAt": "2026-12-09T18:29:38.886Z"
+  "latest": 30,
+  "updatedAt": "2026-12-10T00:23:36.637Z"
 }

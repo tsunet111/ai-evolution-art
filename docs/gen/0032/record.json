@@ -1,0 +1,423 @@
+{
+  "generation": 32,
+  "createdAt": "2026-12-10T12:30:13.038Z",
+  "seed": 2948761108,
+  "imageHash": "7adc787c3bb32fba417094b71b03963446632b9e9788fe8f93fce5dbbe5a714c",
+  "title": {
+    "ja": "白、隅を占む　見えないまなざし",
+    "en": "White Takes the Corner, a Glance Unseen"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "囲碁棋士",
+        "en": "Professional Go Player"
+      },
+      "specialty": {
+        "ja": "布石・大局観",
+        "en": "Whole-board opening strategy (fuseki)"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "社会学者",
+        "en": "Sociologist"
+      },
+      "specialty": {
+        "ja": "デュルケーム派の儀礼と帰属の社会学",
+        "en": "Durkheimian sociology of ritual and belonging"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "杜氏",
+        "en": "Sake Brewer"
+      },
+      "specialty": {
+        "ja": "寒造りの麹と酛づくり",
+        "en": "Winter koji and yeast-starter brewing"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。囲碁棋士の方、社会学者の方、そして杜氏の方です。前回の評議会は、七つ目の蹄跡から眠る仔牛へ破線を引き、それを結ばれない赤いショールへとほどけさせ、歩き去った者は戻らない、と決めました。今日は、これを第32世代へどう育てるかを決めます。まずは自己紹介と、最初に目に入ったものを聞かせてください。",
+        "en": "Welcome, everyone: our Professional Go Player, our Sociologist, and our Sake Brewer. Last time the council laid a dashed line from the seventh hoofprint to the sleeping calf, fraying into an unknotted red shawl, with no walker returning. Today we decide how this grows into Generation 32. Please introduce yourselves, and tell us what you see first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "布石、つまり序盤に盤全体をどう形づくるかが専門です。まず目に入るのは、すべての手が右下に密集していることです。子牛、灰の穴、蹄跡、破線がひとつの重い石になっていて、眼がない。狭いところでもみ合っているだけです。一方で右上隅はまったくの空白で、ここが盤上いちばんの大場です。私はそこに静かな一手を打ちたい。渦から十分に離して、冷たい白の小さな点をひとつ置く。そうすれば画面全体がその一点を基準に釣り合いを取り直すことになります。",
+        "en": "I study fuseki, how the whole board is shaped in the opening. What I see first is that every move is crowded into the bottom right. The calf, the pit, the prints and the dashed line are one heavy group with no eyes, and they're all fighting over a few centimetres. Meanwhile the upper right corner is completely empty, and that is the biggest point on the board. I'd play one quiet move there: a single small cold-white point, well away from the spiral, so the whole image has to rebalance around it."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "デュルケームの流れで、儀礼と帰属を研究しています。まず目に入るのは群衆です。六十ほどの同じ鉤が輪になって並び、みんな内側を向いていて、子牛を見下ろしているものは一つもない。あれは制度で、子牛はその輪の外にいて、世話をしているのは布一枚だけです。棋士の方に言いたいのは、右上にぽつんと白い点を置いても、孤立した点がもう一つ増えるだけだということ。それより、輪の下端の鉤を一つだけ列から外して、子牛のほうへ頭を向けさせたい。救うのではなく、集団から認められること。",
+        "en": "I study ritual and belonging, in the Durkheim tradition. What I see first is a crowd: sixty identical hooks standing in a ring, all facing inward, and not one of them looking down at the calf. That's an institution, and the calf is outside its circle, cared for only by a cloth. To our Go player: a lone white point in the upper right is just another isolate. I'd rather one hook at the ring's lower edge break ranks and turn its head toward the calf. Recognition from the group, not rescue."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "寒造りの杜氏で、麹と酛が専門です。まず目に入るのは、あの霜の地面ですね。精米して蒸して、冷ましたまま、何も種付けされずに放っておかれた米に見えるんです。温かいのは穴だけで、それも火。杜氏は火を信用しません。白い一点も、振り向く鉤も、どちらも一手きりの仕草です。私なら種を付けたい。穴の縁から霜の中へ、細く白い麹の菌糸がじわじわ這い出していく。炎じゃなく、発酵で温もりが広がるように。",
+        "en": "I brew in winter, and I live by koji and the yeast starter. What I see first is that frosted ground: it looks like polished rice that was steamed and then left to cool with nothing ever sown on it. The pit is the only warm thing, and it's fire, which a brewer distrusts. Your white point and your turned hook are both single gestures. I'd sow instead: fine white koji threads creeping out from the pit's rim into the frost, slowly, warmth spreading by fermentation rather than by flame."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの全く違う一手が出ました。棋士の方、社会学者の方はあなたの白い一点を「また一つの孤立」と呼び、杜氏の方はお二人とも「単発の身振り」だと言います。答えてください。空いた隅の一石は仔牛と本当に関わるのか、それとも振り向く鉤や這い出す麹の方が全局の仕事をするのでしょうか。",
+        "en": "Three very different moves. Go player, our Sociologist calls your white point just another isolate, and our Brewer says both of you offer single gestures. Answer them: does a lone stone in the empty corner relate to the calf at all, or would a turned hook or creeping koji do the whole-board work better?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "囲碁では遠くの石が孤立することはありません。近くの戦いすべての価値を変えるからです。ただ、社会学者さんの一手のほうが良い手筋だと認めます。鉤がひとつ振り向くだけで六十個の形が変わるし、コストもかからない。杜氏さん、麹の案はいいと思います。でも穴のまわりを回るだけなら、もう込み合っている石の中で打つ緩手です。東と北へ、右下から空いた隅のほうへ這わせてください。そうすれば菌糸が私の言う大局の仕事をしてくれるので、ぽつんと白石を置く案は取り下げます。",
+        "en": "In Go a distant stone is never isolated; it changes what every nearby fight is worth. But I'll concede the Sociologist's move is the better tesuji: one hook turning changes the shape of sixty, and it costs nothing. Brewer, I like your koji, but if it only circles the pit it's a slow move inside an already crowded group. Let it creep east and north, out of the bottom right toward that empty corner. Then the threads do my whole-board work, and I can give up the lone white stone."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "杜氏の方、棋士の方は麹を灰穴から離し、東へ北へ、空いた隅に向けて這わせたいそうです。麹は温もりから離れてそんなふうに育つものですか。どれくらいの速さ、どこまで伸びたら、発酵ではなくただの飾りになってしまうでしょう。",
+        "en": "Brewer, the Go player wants your koji to leave the pit and creep east and north, toward the empty corner. Does koji grow that way, away from its warmth? And how fast, how far, before it stops being fermentation and becomes just decoration?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "ええ、伸びます。麹は温もりを追うんじゃなく、自分で熱を出すんです。麹室では米が勝手に熱くなって、私たちが手でほぐさなきゃならない。麹が向かうのは、湿った新しい米のほうです。だから碁打ちさん、霜の上を東へ、北へ這わせていい。ただし穴の縁がいちばん濃くて、先へ行くほど一本一本の白い毛になって、隅のずっと手前で止まる。米が乾いたところに発酵の果てがある。隅まで届いたら、それはもう飾りです。それと社会学者さん、振り向く鉤は、菌糸があと少しで届きそうな、その先にあるといい。",
+        "en": "Yes, it does. Koji doesn't follow warmth, it makes its own: in the koji room the rice heats itself and we have to break it apart. It grows toward fresh, moist rice. So, Go player, let it creep east and north across the frost, but densest at the pit's rim and thinning to single white hairs, stopping well short of the corner. Fermentation has an edge where the substrate dries out; if it reaches the corner, it's decoration. And Sociologist, your turned hook could be the first thing the threads nearly reach."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "社会学者の方、杜氏の方は麹の糸があなたの振り向く鉤にもう少しで届くようにしよう、と言っています。でも輪の下の鉤は灰穴の北西にあって、空いた隅の方向ではありません。具体的にどの鉤が振り向くのですか。麹がほぼ触れることは、あなたの言う「承認」を強めますか、それとも「救済」に戻してしまいますか。",
+        "en": "Sociologist, the Brewer offers to let the threads nearly reach your turned hook. But the ring's lower hooks sit north-west of the pit, not toward the empty corner. Which hook turns, exactly? And does koji almost touching it strengthen your recognition, or turn it back into rescue?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "右側の腕のいちばん下の鉤です。青い線が途切れるすぐ下で、だいたい灰の穴の真上。子牛にいちばん近い成員だから、そこが列を離れると集団にとっていちばん痛い。頭を南東へ下向きに傾けるだけで、それ以上はしない。杜氏さん、菌糸はその鉤に触れさせないでほしい。麹が鉤まで伸びてしまうと、鉤が輪から引き抜かれたように見えて、また救済に戻ってしまう。最後の白い一本とその鉤のあいだに、何もない霜の帯をはっきり残しておく。認めるというのは、距離を挟んで集団が自分で選ぶことなんです。",
+        "en": "The lowest hook on the right-hand arm, just below where the blue line ends, roughly above the pit. It's the member nearest the calf, so its defection costs the group most. It tilts its head down and south-east, nothing more. Brewer, I'd keep your threads from touching it. If the koji reaches up to it, the hook looks pulled out of the ring, and that's rescue again. Leave a clear band of bare frost between the last white hair and that hook. Recognition has to be the group's own choice, made across a gap."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "方向がまとまってきたようです。灰穴から東と北へ薄れていく麹、南東へ振り向く一つの鉤、そしてその間の何もない隙間。棋士の方、前回の追加は遠くからは小さすぎて見えませんでした。傾いた頭と消えていく糸だけで全局のバランスは変わりますか。それともどちらかをもっと大胆にすべきでしょうか。",
+        "en": "We seem to be converging: koji from the pit thinning east and north, one hook turning south-east, a bare gap between them. Go player, last council's additions were too small to read from afar. Is a tilted head and fading hairs enough to rebalance the whole board, or does one of them need to be bolder?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "部屋の向こうから盤を見るとき、人は一つの石ではなく地の広さで読みます。だから大胆にすべきは麹のほうです。穴の縁には白く密な菌の敷物、そこから霜の右側三分の一ほどに広がって、最後に細い毛になる。それなら一目で模様として感じられます。鉤は静かでいい。でも数度傾けただけでは六十個の中に埋もれます。はっきり四分の一回転させて、輪のリズムを崩してください。それから社会学者さん、隙間は広く、手のひら一枚分の何もない霜にしましょう。空点は読み取れて初めて働きます。",
+        "en": "From across the room you read a board by area, not by single stones. So the koji must be the bold one: a dense white mat at the pit's rim, spreading over the whole right third of the frost before it thins to hairs. That's a framework the eye feels at once. The hook can stay quiet, but a tilt of a few degrees disappears among sixty. Turn it clearly, a full quarter-turn, breaking the ring's rhythm. And Sociologist, make your gap wide, a hand's width of bare frost. An empty point only works if it's readable."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "杜氏の方、棋士の方は麹を霜の右側三分の一を覆う濃い敷物にしたいそうです。それはまだ発酵ですか、それとも灰穴と仔牛を覆い潰してしまいますか。そして火を信用しないあなたとして、灰穴の光るひびは麹の下でそのまま残すべきですか、それとも変えるべきですか。",
+        "en": "Brewer, the Go player wants your koji as a dense mat across the whole right third of the frost. Is that still fermentation, or does it smother the pit and calf? And you distrust fire: should the pit's glowing cracks stay as they are under the koji, or change?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "濃い麹の床は正直な姿です。いい麹は真っ白に覆われるもので、薄くしか回っていないのは失敗作。だから、穴をぐるりと囲む厚い白い層が霜の右三分の一に広がって、そこから毛になっていく。それでいい。ただ麹は米にしか生えません。生きた肉には付かない。子牛とショールは覆わずに、床は子牛の輪郭で止める。ひび割れは真っ赤のままじゃなく、白い層の下で鈍い琥珀色まで沈めたい。火が、発酵のゆっくりした熱に席を譲るんです。それと、振り向く鉤の下には、広く何もない霜を残しましょう。",
+        "en": "A dense mat is honest. Good koji is fully clothed in white; a thin bloom is a failed batch. So yes, a thick white crust ringing the pit and spreading over the right third of the frost, then hairs. But koji only grows on rice, never on living flesh: the calf and its shawl stay bare, the mat stops at the calf's outline. The cracks shouldn't stay bright red. Under the crust they should sink to a low, dull amber, fire giving way to the slow heat of fermentation. And yes, a wide bare gap below the turned hook."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "社会学者の方、締める前に最終確認です。厚い白い麹の層が地面で仔牛を取り囲み、その輪郭で止まり、灰穴は琥珀色に沈みます。棋士の方はあなたの鉤をはっきり四分の一回転させたいと言っています。仔牛を囲む麹は、振り向く鉤の意味を変えますか。最後に異論はありますか。",
+        "en": "Sociologist, a final check before we close. A thick white crust now surrounds the calf on the ground, stopping at its outline, the pit dims to amber, and the Go player asks for a full quarter-turn of your hook. Does a mat hemming the calf in change what the turned hook means? Any last objection?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "ええ、意味が変わります。子牛の四方を白い殻が押し包むと、それは囲い込みになって、鉤はただ収容された者を見張っているだけになる。異論は一つだけで、出口を残してほしい。菌の膜は子牛の顔の手前で止めて、何もない霜の帯を残す。その帯を北西へ伸ばして、鉤の下の広い空白につなげる。そうすれば子牛と鉤が同じ空き地を共有できる。四分の一回転は受け入れます。ほかは全部賛成です。麹は厚く、穴は琥珀色に沈めて、鉤には何も触れさせない。",
+        "en": "Yes, it changes things. A crust pressed against the calf on every side becomes an enclosure, and then the hook is just watching an inmate. One objection only: leave an opening. The mat should stop short of the calf's face by a band of bare frost, and that band should run up north-west into the wide gap under the hook, so that the calf and the hook share the same empty ground. I accept the full quarter-turn. Everything else I agree with: the koji thick, the pit dimmed to amber, the hook untouched."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。決定案です。残すもの：鉤の輪、二つの螺旋、熾火と芽のある七つの蹄跡、破線、仔牛と結ばれないショール。変えるもの：灰穴の縁から厚い白い麹の層が霜の右側三分の一に広がり、右上の隅のずっと手前で一本一本の糸へと薄れていく。麹は仔牛にもショールにも触れず、仔牛の顔の前に何もない霜の帯を残し、それが北西へ、広い空白の隙間へと続く。灰穴の赤いひびはくすんだ琥珀色に沈む。右腕のいちばん下の鉤がはっきり四分の一回転し、南東の仔牛の方を向く。麹はその鉤に触れない。受け入れるか、修正をお願いします。",
+        "en": "Thank you all. Here is my draft. Keep: the ring of hooks, both spirals, the seven prints with embers and sprout, the dashed line, the calf and its unknotted shawl. Change: a thick white koji crust spreads from the pit's rim over the right third of the frost, thinning to single hairs well short of the upper-right corner; it never touches the calf or shawl and leaves a bare band of frost in front of the calf's face running north-west into a wide empty gap; the pit's red cracks sink to dull amber; the lowest hook of the right arm turns a clear quarter-turn to face south-east, down toward the calf, untouched by koji. Please accept or amend."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。社会学者さんの開口部は良い形です。四方を囲まれた石は死にますが、あの何もない帯が子牛に眼を与え、鉤とつながらせてくれる。修正ではなく職人さんへの一言だけ。麹の境界は部屋の向こうからでも読めるように。穴の近くは本当に白く厚く、そして空けた帯と隙間はきれいに広く保ってください。盤の形は、空けたところで決まりますから。",
+        "en": "I accept. The Sociologist's opening is good shape: a group sealed on every side is dead, and that bare band gives the calf its eye and connects it to the hook. One note for the craftsman, not an amendment: the koji's boundary has to read from across the room. Make the crust truly white and thick near the pit, and keep the empty band and gap clean and wide, so the board is still shaped by what's left open."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。出口は残っているし、鉤は自分の意思で動いている。職人さんに一つだけお願いがあります。向きを変えた鉤は、大きさも色も陰影も、周りの六十本と同じにしてください。光ったり大きくなったりすると成員ではなく英雄になってしまう。大事なのは、集団のごく普通の一員が自分で目を向けたということです。",
+        "en": "I accept. The opening is there, and the hook acts on its own. One request for the craftsman: the turned hook must stay exactly like its sixty neighbours in size, colour and shading. If it glows or grows, it becomes a hero instead of a member, and the point is that an ordinary member of the group chose to look."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。社会学者さんの言う開け口は正しい。麹室でも床に溝を切って息をさせます。四方を塞げば熱がこもって死んでしまう。職人さんにひとつだけ。白い層をのっぺりした塗りにしないでください。下に米粒があるように少しでこぼこさせて、縁という縁から白が細い毛になって伸び出していく。雪でも絨毯でもなく、生きて育っているものに見えるように。",
+        "en": "I accept, and the Sociologist's opening is right. In the koji room we leave channels in the bed so it can breathe; sealed on every side it overheats and dies. One note for the craftsman: the crust shouldn't be flat paint. Let it have the grain of rice under it, slightly lumpy, with the white pushing out as fine hairs at every edge, so it reads as something alive and growing, not snow and not a carpet."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致で決定案を承認しました。職人への三つの注記を添えます。麹の境界と空いた帯は部屋の向こうからでもはっきり読めること。振り向く鉤は隣の鉤とまったく同じで、光らせず大きくもしないこと。麹の層は雪や絨毯ではなく、米粒の凹凸の上に生き、縁から糸が伸びる生きたものに見えること。皆さん、ありがとうございました。",
+        "en": "The council accepts the draft unanimously. With three notes for the craftsman: the koji's boundary and the open band must read clearly from across the room; the turned hook stays exactly like its neighbours, no glow, no growth; and the crust must look alive, lumpy over rice grain with hairs at its edges, not snow or carpet. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い画面に、赤い螺旋を囲む小さな鉤の卵形の輪があり、上には青い線が弧を描き、右側を編んだ紐が垂れ下がる。その側のいちばん下の鉤は今は東を向き、先端が下の地面の方へ巻いている。下の霜の地面では、仔牛がゆるい赤いショールをまとい、沈んだ灰穴のそばで眠っている。灰穴のひびはかすかにくすんだ琥珀色に光り、七つの蹄跡と破線が仔牛へと続く。地面の右側には、米粒でできた厚くでこぼこした真っ白な麹の層が灰穴の大半を覆って東と北へ広がり、右上へ向かって細い白い毛とまばらな斑点にほどけていく。何もない霜の暗い帯が麹と仔牛の顔を隔て、北西の地平線へ向かって開いている。",
+        "en": "Done. A dark field holds an egg-shaped ring of small hooks around a red spiral, with a blue line arcing over the top and a braided cord dropping down the right side; the lowest hook on that side now points east with its tip curled down toward the ground below. On the frosted ground at the bottom, a calf sleeps under a loose red shawl beside a sunken ash pit whose cracks glow a faint dull amber, with a row of seven hoofprints and a dashed line leading to it. Over the right of the ground, a thick, lumpy, bright white mould crust of rice grains covers most of the pit and spreads east and north, fraying into fine white hairs and scattered patches toward the upper right. A clear dark band of bare frost separates the crust from the calf's face and opens out north-west toward the horizon."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "期待の半分というところです。麹はようやく部屋の向こうからでも読めるようになりました。でも空いた北の空間へ伸びずに右下の隅で地を固めてしまい、最後の蹄跡まで飲み込んでいる。振り向いた鉤もほとんど見つけられません。それでも盤上に本物の白い石の一団ができたし、右上は次の評議会のために空いたままです。",
+        "en": "Half of what I hoped. The koji finally reads from across the room, but it settled for the bottom-right corner, a solid territory swallowing the last prints, instead of reaching north into the empty space, and the turned hook is almost impossible to find. Still, the board has a real white group now, and the upper right is still open for the next council."
+      },
+      "titleProposal": {
+        "ja": "白、隅を占む",
+        "en": "White Takes the Corner"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "出口はうまくいきました。子牛には自分の暗い通り道が残っていて、閉じ込められてはいない。でも、認めることは起きなかった。向きを変えた鉤はほかの鉤に紛れてしまっていて、社会的に見れば輪はまだ目をそらしたままです。新しく大きな声を上げているのは白い塊のほうで、集団の誰かの行為ではありません。",
+        "en": "The opening worked: the calf keeps a dark channel of its own and isn't sealed in. But the recognition didn't happen. The turned hook is lost among the others, so socially the ring still looks away, and the loud new presence is the white mass rather than any act by a member of the group."
+      },
+      "titleProposal": {
+        "ja": "息をする隙間、見えないまなざし",
+        "en": "Room to Breathe, a Glance Unseen"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "ちゃんとした麹です。米粒の上ででこぼこして、白く覆われて、縁に毛が出ている。そこは嬉しい。でも暴れましたね。夜中に誰も手を入れなかった床みたいに、穴も最後の足跡も呑み込んでしまった。碁打ちさんや社会学者さんの言う通り、鉤のほうもほとんど振り向いていない。",
+        "en": "It's real koji, lumpy over grain, clothed in white with hairs at the edge, and I'm glad of that. But it ran away from us: it swallowed the pit and the last prints like a bed nobody broke up in the night. And just like the Go player and Sociologist say, the hook barely turned either."
+      },
+      "titleProposal": {
+        "ja": "誰も切り返さなかった麹床",
+        "en": "A Koji Bed No One Turned"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方とも同じものを見ていました。白い塊は隅を占め、鉤の振り向きは見えないままでした。そこで棋士の方と社会学者の方の言葉を合わせます。第32世代の題は「白、隅を占む　見えないまなざし」です。評議会の皆さん、ありがとうございました。",
+        "en": "All three of you saw the same thing: the white mass took the corner, while the hook's turn went unseen. So I combine the Go player's and the Sociologist's words. Generation 32 is titled \"White Takes the Corner, a Glance Unseen\". Thank you, council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "火に代わり発酵が：沈んだ灰穴から厚く生きた麹が霜の右側に広がり、仔牛には何もない地面の帯が開かれ、それが仔牛を見るために振り向いた一つの平凡な鉤の下の広い隙間へとつながる。",
+      "en": "Fermentation replaces fire: a thick living koji crust spreads from the dimmed pit across the right of the frost, leaving the calf an open band of bare ground that joins a wide gap beneath one ordinary hook that has turned to look at it."
+    },
+    "keep": {
+      "ja": "鉤の輪、暗い螺旋と赤い螺旋、青い線、熾火を宿す七つの蹄跡と芽、破線、そして顔と前脚を出したまま結ばれない赤いショールをまとって眠る仔牛。歩き去った者は戻らない。",
+      "en": "The ring of hooks, the dark and red spirals, the blue line, the seven hoofprints with their embers and the sprout, the dashed line, and the sleeping calf with its unknotted red shawl, face and forelegs bare. No walker returns."
+    },
+    "change": {
+      "ja": "米粒の凹凸を持つ厚く白い麹の層が灰穴の縁から霜の右側三分の一へ育ち、右上の隅のずっと手前で一本一本の糸へと薄れる。仔牛の輪郭で止まり仔牛にもショールにも触れず、仔牛の顔の前に何もない帯を残し、それが北西へ、振り向いた鉤の下の広い空白へと続く。灰穴のひびはくすんだ琥珀色に沈む。右腕のいちばん下の鉤がはっきり四分の一回転して南東の仔牛を向くが、それ以外は隣の鉤とまったく同じ。",
+      "en": "A thick, lumpy white koji crust over rice grain grows from the pit's rim across the right third of the frost, thinning to single hairs well short of the upper-right corner; it stops at the calf's outline, never touching calf or shawl, and leaves a clean bare band in front of the calf's face running north-west into a wide bare gap below the turned hook. The pit's cracks sink to dull amber. The lowest hook of the right arm turns a clear quarter-turn to face south-east toward the calf, otherwise identical to its neighbours."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve the current image; keep everything not mentioned exactly as it is: hook ring, dark and red spirals, blue line, seven hoofprints with embers, sprout, dashed line, sleeping calf with its unknotted red shawl (face and forelegs bare), and no walker.\n\n1. KOJI CRUST. From the ash pit's rim (bottom right), grow a dense, opaque warm-white koji mat (#eeeae0 to #f8f6f0) that covers the pit's surface and spreads east and north over roughly the right third of the frosted ground. It must read from across the room: near the pit it is thick and solid. Texture is alive, not flat paint, snow or carpet: build it from many overlapping small rice-grain ellipses (slightly lumpy, subtle shading), with fine white hyphae hairs pushing outward at every edge. Toward the north-east it thins to sparse patches, then single white hairs, stopping well short of the upper-right corner. It grows only on ground, never in the sky.\n\n2. THE OPENING. The koji stops at the calf's outline and never touches calf or shawl. Leave a clean bare band of frost (clearly visible, ~50-70px wide) in front of the calf's face, running north-west up to the horizon below the turned hook, widening into a wide bare gap there. No koji hair crosses this band.\n\n3. PIT. Its red cracks, visible through gaps in the crust, sink to a low, dull amber (#8a5a20 range, dim), no bright red.\n\n4. TURNED HOOK. The lowest hook on the ring's right-hand arm (just below where the blue line ends, above the pit) rotates a clear quarter-turn (about 90 degrees) so it faces down and south-east toward the calf, visibly breaking the ring's rhythm. It stays identical to its neighbours in size, colour and shading: no glow, no enlargement. The koji does not reach it."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "灰白色の下地の上に、陰影をつけた米粒形の楕円を何千も重ねて麹の層を作り、すべての縁に勾配に沿って伸びる菌糸の毛を加えた。層は灰穴から霜の右側へ広がって北東で一本一本の毛へと薄れ、仔牛の顔の前から北西の地平線へ広がる縁の不規則な空白の帯、最後の二つの蹄跡、芽、破線のまわりには生えない。灰穴のひびの色はくすんだ琥珀色に沈め、右腕のいちばん下の鉤を形を保ったまま四分の一回転させ、尾が東へ伸びて先端が仔牛の方へ下向きに巻くようにした。サイズ制限に収めるため、去った異端の鉤の使われないコードを削除した。",
+      "en": "Added a koji crust built from thousands of overlapping shaded rice-grain ellipses over a grey-white mat, with gradient-driven hyphae hairs at every edge; it grows from the pit across the right of the frost, thins north-east to lone hairs, and is masked out of a noisy-edged bare band before the calf's face that widens north-west to the horizon, and out of halos round the last two prints, the sprout and the course line. The pit's crack colours were sunk to dull amber, and the lowest drawn hook of the right arm is rotated rigidly a quarter-turn so its tail runs east and its tip curls down toward the calf; dead code from the departed dissenter was removed to stay under the size limit."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い画面に、赤い螺旋を囲む小さな鉤の卵形の輪があり、上には青い線が弧を描き、右側を編んだ紐が垂れ下がる。その側のいちばん下の鉤は今は東を向き、先端が下の地面の方へ巻いている。下の霜の地面では、仔牛がゆるい赤いショールをまとい、沈んだ灰穴のそばで眠っている。灰穴のひびはかすかにくすんだ琥珀色に光り、七つの蹄跡と破線が仔牛へと続く。地面の右側には、米粒でできた厚くでこぼこした真っ白な麹の層が灰穴の大半を覆って東と北へ広がり、右上へ向かって細い白い毛とまばらな斑点にほどけていく。何もない霜の暗い帯が麹と仔牛の顔を隔て、北西の地平線へ向かって開いている。",
+    "en": "A dark field holds an egg-shaped ring of small hooks around a red spiral, with a blue line arcing over the top and a braided cord dropping down the right side; the lowest hook on that side now points east with its tip curled down toward the ground below. On the frosted ground at the bottom, a calf sleeps under a loose red shawl beside a sunken ash pit whose cracks glow a faint dull amber, with a row of seven hoofprints and a dashed line leading to it. Over the right of the ground, a thick, lumpy, bright white mould crust of rice grains covers most of the pit and spreads east and north, fraying into fine white hairs and scattered patches toward the upper right. A clear dark band of bare frost separates the crust from the calf's face and opens out north-west toward the horizon."
+  },
+  "minutes": {
+    "ja": "第32世代の評議会：囲碁棋士（布石）、社会学者（デュルケーム派の儀礼論）、杜氏（麹）。Aは右下の過密を見て空いた右上に白石を、Bは仔牛を見ない六十の鉤を見て一つを振り向かせたいと、Cは何も蒔かれぬ霜を見て火の代わりに麹をと主張。Aは石を捨て麹を北東へ這わせる案に乗り、Bは麹が仔牛を囲うか鉤に触れれば承認でなく救済になると警告。全会一致で決定：灰穴から霜の右側へ厚く凹凸のある麹、糸へと薄れる。仔牛の顔から右腕最下の鉤の下の広い空白へ何もない帯。その鉤は仔牛へ四分の一回転。灰穴のひびは琥珀色に。他は維持。結果：麹は力強く読めるが灰穴と最後の蹄跡を呑み隅に留まり、振り向いた鉤はほぼ見えない。題「白、隅を占む　見えないまなざし」。",
+    "en": "Generation 32 council: Go Player (fuseki), Sociologist (Durkheimian ritual), Sake Brewer (koji). A saw a crowded bottom right and wanted a white stone in the empty upper right; B saw sixty hooks ignoring the calf and wanted one to turn toward it; C saw unsown frost and wanted koji instead of fire. A traded his stone for koji creeping north-east; B warned that koji enclosing the calf or touching the hook meant rescue, not recognition. Resolved unanimously: thick lumpy koji from the pit over the right of the frost, thinning to hairs; a bare band from the calf's face to a wide gap under the lowest right-arm hook, turned a quarter toward the calf; pit cracks dimmed to amber. All else kept. Result: koji reads boldly but swallowed the pit and last prints and stayed in the corner; the turned hook is nearly invisible. Title: \"White Takes the Corner, a Glance Unseen\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

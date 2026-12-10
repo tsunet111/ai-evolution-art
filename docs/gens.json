@@ -754,8 +754,32 @@
       "createdAt": "2026-12-10T06:25:24.835Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DgwgcwIF0mX/"
+    },
+    {
+      "n": 32,
+      "title": {
+        "ja": "白、隅を占む　見えないまなざし",
+        "en": "White Takes the Corner, a Glance Unseen"
+      },
+      "experts": [
+        {
+          "ja": "囲碁棋士",
+          "en": "Professional Go Player"
+        },
+        {
+          "ja": "社会学者",
+          "en": "Sociologist"
+        },
+        {
+          "ja": "杜氏",
+          "en": "Sake Brewer"
+        }
+      ],
+      "createdAt": "2026-12-10T12:30:13.038Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 31,
-  "updatedAt": "2026-12-10T06:26:41.562Z"
+  "latest": 32,
+  "updatedAt": "2026-12-10T12:30:13.039Z"
 }

@@ -1,0 +1,405 @@
+{
+  "generation": 35,
+  "createdAt": "2026-12-11T06:25:30.609Z",
+  "seed": 2610759980,
+  "imageHash": "325ff87035df769d0641815b1b6844d3eec874b78a8a028e305beb5ddea162e9",
+  "title": {
+    "ja": "横たえた一本、灰に二葉",
+    "en": "The Line Laid Down, Two Leaves on the Ash"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "俳人",
+        "en": "Haiku Poet"
+      },
+      "specialty": {
+        "ja": "冬の季語と切れ字",
+        "en": "Winter kigo and the cutting word"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "画家",
+        "en": "Painter"
+      },
+      "specialty": {
+        "ja": "明暗法と色温度の油彩画家",
+        "en": "Oil painter of chiaroscuro and colour temperature"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "インダストリアルデザイナー",
+        "en": "Industrial Designer"
+      },
+      "specialty": {
+        "ja": "ロープ金具と荷重経路の設計",
+        "en": "Rope hardware and load-path design"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。俳人さん、画家さん、インダストリアルデザイナーさん。前回の評議会では、霜をまとったフックにたるんだ編み紐をつなぎ、子牛のまわりに解けた地面の輪と、かすかな無色の息を加えました。今日はこの作品を第35世代へどう進化させるかを決めます。まずは一言ずつ、自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Haiku Poet, our Painter, and our Industrial Designer. Last time, the council clipped a sagging braided cord onto a frost-covered hook, ringed the calf with thawed ground and gave it a faint, colourless breath. Today we decide how this work evolves into Generation 35. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "俳人です。専門は冬の季語と、切れ字ですね。この絵は、正直いろいろ言いすぎていると感じます。霜、鉤、紐、肩掛け、灰、黴、種みたいな舟の列。俳句なら季語は一つ、切れも一つです。本当の季語は隠れていて、灰の穴のそばにある小さな緑の芽、子牛の息のすぐ隣です。私はそこで切りたい。紐の垂れた端をゆるめて、解けた地面の中に横たえて、季節はあの芽ひとつに託したいんです。",
+        "en": "Haiku poet. My craft is the winter season word and the cut, the kireji. To me this image says too many things at once: frost, hook, cord, shawl, ash, mould, a line of seed-shaped boats. A haiku holds one season word and one cut. Here the true kigo is hiding: a tiny green sprout by the pit, beside the calf's breath. I would cut there. Let the cord's loose end slacken and lie inside the thawed ground, and let that one sprout carry the season."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "油彩画家です。明暗法と色温度が専門です。まず目がいくのは右側のクリーム色のカビ。画面でいちばん明るい塊で、見る人の目を仔牛から奪っています。仔牛のほうは暗い芝に沈んでしまっている。俳人さんの言う新芽は私にも大事です。あの緑は、この赤だらけの画面で唯一の補色ですから。案としては、カビにグレーズを重ねて明度を一段落とし、仔牛の脇腹に低く温かい光を一つ当てる。新芽はその光が落ちるところ、ショールのすぐ横に置きたいです。",
+        "en": "Oil painter. I work in chiaroscuro and colour temperature. My eye goes first to that cream mould on the right. It is the lightest mass in the picture, and it pulls the viewer away from the calf, which has sunk into the dark turf. The poet's sprout matters to me too: that green is the only complement to all this red. My idea is to glaze the mould down a full value, let one low, warm light fall on the calf's flank, and set the sprout where that light lands, against the shawl."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "インダストリアルデザイナーで、ロープ金具と荷重経路の設計が専門です。私はこの絵を、まだ機能していない機構として見ています。紐は霜のついたフックに留まっていますが、そこから芝までまっすぐ落ちていて、子牛から1メートルくらい離れている。あんなふうに真下に垂れていたら、荷重もかかっていないし、どこにもつながっていません。詩人さんの「緩んだ端」は私の考えとも合います。余った端を地面に沿わせて、解けた地面の輪の中まで這わせる。最後は木のトグルをひとつ、ショールの房に結びつけて終わらせたい。そうすれば、この紐にも役目を果たす端ができます。",
+        "en": "Industrial designer; I design rope hardware and the paths loads travel through it. I read this as a mechanism that doesn't work yet. The cord clips onto that frosted hook and then drops dead straight to the turf, a good metre from the calf. Hanging plumb like that, it carries no load and connects to nothing. The poet's slack end fits my thinking: run the loose tail along the ground into the thawed ring and finish it with one small wooden toggle knotted into the shawl's fringe. Then the line has an end that does a job."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "俳人さん、季語ひとつ、切れひとつ、とおっしゃいました。でも画家さんは脇腹に暖かい光を、デザイナーさんはショールに木のトグルを足したいと言っています。それはあなたの芽を生かしますか、それとも邪魔しますか？　もし余白を作るために何かを消すなら、何を消しますか？",
+        "en": "Poet, you asked for one season word and one cut. But the Painter wants to add a warm light on the flank, and the Designer a wooden toggle in the shawl. Do those additions serve your sprout, or crowd it? And if something must go to make room, what would you remove?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "画家さんの光は芽の役に立つと思います。低く、短く、冬の日の最後の陽みたいにとどめてくれるなら。でもトグルは説明になってしまう。俳句は読み手のために結び目を結ばないんです。デザイナーさん、紐の端は解けた輪に触れて、そこで止まるだけではだめですか。触れるだけで十分です。私が取り除きたいのは、芽まで続いている点線の種の舟の列です。あれは季語を指でさしているようなもの。舟を消せば、芽は暖かい光の中にひとりで立つ。それが切れです。",
+        "en": "The Painter's light serves the sprout, if it stays low and brief, like the last sun of a short winter day. The toggle, though, explains. A haiku never ties the knot for the reader. Designer, can the tail simply touch the thawed ring and stop? Touching is enough. What I would remove is that dashed row of seed-boats running to the sprout. It points at the season word like a finger. Take the boats away and the sprout stands alone in the warm light. That is the cut."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "デザイナーさん、俳人さんから直接の問いです。トグルなしで、紐の端が解けた地面の輪に触れて止まるだけでいいのか。荷重経路の視点から、触れているだけの紐でも役目を果たしますか？　それと、種の舟の列を消すことはどう思いますか？",
+        "en": "Designer, the Poet asked you directly: can the tail simply touch the thawed ring and stop, with no toggle? From a load-path view, does a line that only touches still do a job? And how do you feel about removing the row of seed-boats?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "はい、トグルは諦めます。地面に横たわっているだけのロープでも、ちゃんと仕事をしています。自分の重さと地面との摩擦でそこに留まっているんです。船乗りが余ったロープを甲板に巻いて置いておくのも、まさにそのためです。ただ、横たわっているのが目に見えないといけない。今は真下に垂れているだけで、使われていない道具に見えます。だから端はフックの根元で外へ曲げて、芝の上を緩く這わせて、ほつれた先端は解けた輪の内側ぎりぎりで止めましょう。舟の列は、取ってしまっていいです。あの破線は寸法線、つまり製図の記号です。絵の中の世界にあるべきものじゃありません。",
+        "en": "Yes, I'll give up the toggle. A rope lying on the ground still does a job, because its own weight and friction against the ground hold it there. Sailors coil spare line on deck for exactly that reason. But it has to visibly lie down. Today it hangs plumb, and that reads as an unused tool. So bend the tail out at the foot of the hook, let it run slack across the turf, and stop the frayed end just inside the thaw ring. As for the boats, cut them. That dashed line is a dimension line, a drafting mark. It doesn't belong in the world of the picture."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "画家さん、二つのことがまとまりつつあります。舟の列は消し、紐の端はたるんで解けた輪の中へ。いまや中心はあなたの暖かい光と芽です。具体的に教えてください。光はどこに、どれくらい暖かく落ちますか？　そしてトーンを落としたカビは残しますか、それとも消しますか？",
+        "en": "Painter, two things are converging: the boats go, and the cord's tail lies slack into the thaw ring. Your warm light and the sprout are now the heart of it. Be concrete: where exactly does the light fall, how warm, and does the glazed-down mould stay, or should it go too?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "光は右から低く入れます。地平線より下から、俳人さんの言う冬の最後の日差しのように。仔牛の幅を超えない横長の帯で、脇腹とショールの下の縁、それに解けた地面の中にある縄のほつれた先を温めます。色は淡い琥珀、蝋燭くらいの色温度。光らせるのではなく、色を添えるだけ。新芽はいちばん明るい一点、ショールのすぐ際に置きます。カビは残しますが、冷たいグレーがかったアンバーまでグレーズで落として、影として読めるようにする。あの暗い塊がないと、温かい光が押し返す相手がいなくなってしまうので。",
+        "en": "The light comes in low from the right, from below the ground line, like the poet's last winter sun. It's a raking strip, no wider than the calf, warming its flank, the shawl's lower edge and the cord's frayed tip in the thaw. The colour is a pale amber, close to candle temperature. It shouldn't glow; it should only tint. The sprout sits at the brightest point, right against the shawl. The mould stays, glazed down to a cool grey-umber so it reads as shadow. Without its dark mass, the warm light has nothing to push against."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "俳人さん、まとめる前にひとつ確認です。あなたは芽を灰の穴のそば、息の隣に見つけました。画家さんはそれをショールに寄せ、光のいちばん明るい所に置こうとしています。動かしても季語は生きますか、それとも意味が変わりますか？　芽はどこに立つべきでしょう？",
+        "en": "Poet, one detail before we settle. You found the sprout by the ash pit, beside the breath. The Painter now moves it against the shawl, at the brightest point of the light. Does moving it keep your season word, or change what it means? Where must it stand?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "動かすと、句が変わってしまいます。肩掛けに添えたら、芽は飾りになる、子牛への贈り物みたいに。灰の穴のふちにあれば、火が残したものの中から芽が出ている。灰と緑、それが切れなんです。だから芽はふちに、息のすぐ下にいなければいけない。画家さん、低い光を脇腹に沿わせて、最後のぬくもりが芽に触れるところで終わらせられませんか。それから、芽は小さいまま、双葉だけで。季語は、見落としそうなくらいが一番効くんです。",
+        "en": "Moving it changes the poem. Against the shawl, the sprout becomes an ornament, something given to the calf. At the rim of the ash pit, it rises out of what the fire left behind. Ash and green, that is the cut. So it must stay on the rim, just under the breath. Painter, could your raking light run along the flank and end there, its last warmth touching the sprout? And keep it tiny, two leaves. A season word works best when it is almost missed."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "画家さん、俳人さんは芽を灰の穴の縁に、二枚葉の小ささのまま残し、光の終わりがそこに触れることを望んでいます。その構図で受け入れられますか？　それと、そんなに小さな芽で、あの赤に対する緑の補色としてまだ効きますか？",
+        "en": "Painter, the Poet wants the sprout to stay on the ash-pit rim, tiny, two leaves, with your light ending there. Can your composition accept that? And will a sprout that small still be the green complement you need against all that red?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、受け入れます。俳人さんの案のほうが良くなっています。ショールに直接くっつけると、緑と赤が打ち消し合って濁るんです。あの大きさで補色を隣り合わせると喧嘩になる。灰の縁なら下地は無彩色のグレーで、グレーの上だとどんな色も際立ちます。二枚の葉で十分です。ただし画面でいちばん純粋で冷たい緑にして、他には緑を一切置かない。光は脇腹をかすめて、息の下で鼻先を横切り、ちょうど新芽のところで消える。そうすれば光に向きが生まれます。ショールの赤から新芽の緑へ。",
+        "en": "Yes, and the poet has improved it. Against the shawl, the green and red would cancel into mud; seen side by side at that size, complements fight. On the ash rim it sits on neutral grey, and a grey ground makes any colour louder. Two leaves are enough if they're the purest, coolest green in the picture, with no other green anywhere. So the light rakes along the flank, crosses the muzzle under the breath, and dies right on the sprout. That gives the light a direction, from the shawl's red to the sprout's green."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございます。着地点が見えたと思います。案です。点線でつながった種の舟の列は消します。紐の端は霜のフックの根元で折れ、芝の上をたるんで這い、ほつれた先は解けた輪のすぐ内側で止まります。トグルはなし。右から低く差す淡い琥珀色の光が、子牛の脇腹、ショールの下端、紐の先を染め、息の下で鼻面を横切って、芽の上で消えます。芽は灰の穴の縁に、二枚葉の小ささのまま、画面で唯一の緑として残します。カビは残し、冷たいグレーアンバーまでトーンを落とします。それ以外はすべて維持です。俳人さん、画家さん、デザイナーさん、この案でよいか、修正があればお願いします。",
+        "en": "Thank you; I think we have landed. Draft: remove the dashed row of seed-boats. Bend the cord's tail out at the foot of the frosted hook so it lies slack across the turf, its frayed end stopping just inside the thaw ring, no toggle. A low, pale-amber raking light from the right tints the calf's flank, the shawl's lower edge and the cord's tip, crosses the muzzle under the breath and dies on the sprout. The sprout stays on the ash-pit rim, tiny, two leaves, the only green. The mould stays, glazed down to cool grey-umber. Everything else is kept. Poet, Painter, Designer: accept or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。季語は一つ、切れも一つ。光も、赤い肩掛けから緑の芽へ、一行の句みたいに読めるようになりました。職人さん、どうか光を輝きにしないでください。芽が光りだしたら、句が壊れてしまいます。",
+        "en": "I accept. One season word, one cut, and the light now reads like a line of verse, from the red shawl to the green sprout. Craftsman, please keep the light from turning into a glow. If the sprout shines, the poem breaks."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。職人さんに明度のことで一つだけお願いがあります。仔牛の脇腹は一、二段持ち上げるだけにしてください。仔牛が灰の穴より暗いままでないと、光がスポットライトになってしまいます。新芽も光を受けるだけで、フックの霜より明るくはしないでください。",
+        "en": "I accept. One note for the craftsman, about values: lift the calf's flank only one or two steps. The calf must stay darker than the ash pit, or the light turns into a spotlight. The sprout itself should catch the light without becoming lighter than the frost on the hook."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。金具側から職人さんにひとつだけお願いがあります。前回は紐がほとんど張った状態で出てしまったので、今回は緩みを目で測れるくらいにしてください。フックの根元で端が向きを変えるところは、角にせず、ゆったり曲げること。芝の上では、甲板に置いたロープみたいに、ゆるいS字を一つか二つ描かせてください。それと、留め具からほつれた先端までは途切れずに一本でつながっていること。まっすぐに伸ばしてしまうと、また張っているように見えて、みんなで決めた「休んでいる」感じが消えてしまいます。",
+        "en": "I accept. One note for the craftsman, from the hardware side. Last time the cord came out nearly taut, so this time make the slack something you can measure. Where the tail turns at the foot of the hook, the bend should be loose, never a sharp corner. Across the turf it should lie in one or two lazy S-curves, like line flaked on a deck, and it must stay one continuous cord from the clip to the frayed tip. If it runs straight, it'll read as tension again, and the whole rest we agreed on will be lost."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全会一致です。第35世代では、種の舟の列を消し、紐の端はたるんで解けた地面の中へ横たわり、低い琥珀色の光がひとすじ、赤いショールから灰の縁の小さな緑の芽へと走ります。皆さんの注文も加えます。光らせないこと、子牛は灰の穴より暗く保つこと、芽は霜のフックより明るくしないこと、紐の端はひと続きのまま、ゆるいS字で横たわること。皆さん、ありがとうございました。",
+        "en": "Unanimous. Generation 35: the seed-boats go, the cord's tail lies down slack into the thaw, and one low amber light runs from the red shawl to a tiny green sprout on the ash rim. With your notes: no glow, the calf stays darker than the ash pit, the sprout no lighter than the hook's frost, and the tail lies in loose S-curves as one continuous cord. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒の画面に、小さな巻いたフックが卵形の暗い輪をなし、その中に赤い螺旋、上辺には細い青い弧がある。編み紐が輪の右側から左下の霜の針をまとったフックまでたるみ、そのクリップからほどけた端が霜の降りた暗い芝に落ちて、ゆるいS字を描いて横たわり、ほつれた先は擦り切れた赤いショールをまとった小さな暗い子牛のそばで止まる。子牛は灰色の楕円の灰の穴の傍らに伏し、鼻先からかすかな無色の息が立ちのぼる。その下の地面すれすれを、ほとんど気づかないほど淡い琥珀色の光の帯が走り、穴の縁の小さな二枚葉の緑の芽で消える。右下の端には、ぎざぎざのカビが冷たいグレーアンバーの影として沈んでいる。",
+        "en": "Done. On a near-black field, a dark egg-shaped ring of small curled hooks encloses a red spiral, with a thin blue arc over its top; a braided cord sags from the ring's right side down to a frost-needled hook at lower left, and from that clip its loose end falls to the dark frosted turf and lies slack in loose S-curves, its frayed tip resting near a small dark calf in a frayed red shawl. The calf lies beside a grey oval ash pit, a faint colourless breath rising from its muzzle, while a barely perceptible strip of pale amber light runs low along the ground beneath it and fades out on a tiny two-leaf green sprout at the pit's rim. At the lower right edge a ragged patch of mould sits in cool grey-umber shadow."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "舟が消えて、ようやく切れが生まれました。紐は横たわって休み、灰のふちに小さな双葉がひとりで立っている。見落としそうなくらいで、願ったとおりです。心残りは、琥珀の光が淡すぎて、肩掛けから芽まで目を運びきれていないこと。それと、芽が思っていたより息から離れていることですね。",
+        "en": "With the boats gone, the cut is finally there: the cord lies down and rests, and two small leaves stand alone on the ash rim, almost missed, as I hoped. My one regret is that the amber light is so faint it barely carries the eye from the shawl to the sprout, and the sprout sits farther from the breath than I imagined."
+      },
+      "titleProposal": {
+        "ja": "光の尽きるところ、双葉",
+        "en": "Where the Light Gives Out, Two Leaves"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "今回は明度が合っています。カビは影に引っ込んで、仔牛も灰の穴より暗いまま。ただ、琥珀色の光はショールの下の地面を温めるだけで、そこで消えてしまっている。新芽は向こう側の縁にぽつんと冷たく立っていて、赤から緑へ引くはずだった光の線は結局描かれていません。正直な絵ですが、半分しか光が届いていない。",
+        "en": "The values are right this time: the mould has stepped back into shadow and the calf stays darker than the pit. But the amber only warms the ground under the shawl and dies there. The sprout stands alone on the far rim, cold, so the line of light from red to green never gets drawn. It came out honest, but half-lit."
+      },
+      "titleProposal": {
+        "ja": "横たえた縄、灰に二葉",
+        "en": "The Line Laid Down, Two Leaves on the Ash"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "金具側から見ると、だいたいうまくいきました。紐がやっと「休んでいるロープ」に見えます。荷重のかからないまま足元でゆるいS字に溜まっていて、留め具からほつれた先までちゃんと一本でつながっている。ただ正直に言うと、横たわる前はほとんどの長さを真下に落ちているので、私が頼んだフックの根元での曲がりは、結局ちゃんとは出ませんでした。",
+        "en": "From the hardware side it mostly worked. The cord finally reads as line at rest, piled in loose S-curves at the foot with no load on it, and one continuous run from clip to frayed tip. I'll admit it still drops plumb for most of its length before it lies down, so the bend at the hook I asked for never really happened."
+      },
+      "titleProposal": {
+        "ja": "置かれた一本、灰に二葉",
+        "en": "The Line Laid Down, Two Leaves on the Ash"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "画家さんとデザイナーさんが同じ英題にたどり着き、その中心には俳人さんの双葉があります。日本語は、画家さんの「横たえた」と、前回の題に響くデザイナーさんの「一本」を合わせました。第35世代の題は「横たえた一本、灰に二葉」です。お三方、ありがとうございました。",
+        "en": "Painter and Designer arrived at the same English title, and it keeps the Poet's two leaves at its heart. For the Japanese I combine the Painter's 'laid down' with the Designer's 'one line', which echoes our last title. Generation 35 is \"The Line Laid Down, Two Leaves on the Ash\". Thank you, all three."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全会一致：点線の種の舟を消す。紐の端を芝の上にたるませて解けた輪の中へ。ショールから灰の穴の縁の二枚葉の小さな芽へ、低く淡い琥珀色の光をひとすじ。カビは冷たいグレーアンバーにトーンダウン。",
+      "en": "Unanimous: remove the dashed seed-boats; lay the cord's tail slack across the turf into the thaw ring; add one low pale-amber raking light from the shawl to a tiny two-leaf sprout on the ash-pit rim; glaze the mould down to cool grey-umber."
+    },
+    "keep": {
+      "ja": "それ以外は第34世代のまま：巻いたフックの輪、赤い螺旋と青い弧、輪から霜のフックへたるむ編み紐、赤いショールの子牛と解けた地面の輪とかすかな無色の息、灰の穴、カビ（トーンダウン）、灰の穴の縁にある芽の位置。",
+      "en": "Everything else from Generation 34: the ring of curled hooks, red spiral and blue arc, the braided cord sagging from the ring to the frosted hook, the calf in its red shawl with thaw halo and faint colourless breath, the ash pit, the mould (toned down), the sprout's place on the ash-pit rim."
+    },
+    "change": {
+      "ja": "種の舟と点線を消す。紐の端はフックの根元でゆるく曲がり、芝の上を一、二のゆるいS字で這い、ひと続きのまま解けた輪のすぐ内側でほつれて終わる。トグルなし。右からの細く低い淡い琥珀色の光が、脇腹、ショールの下端、紐の先を染め（光らせない）、息の下を横切って芽で消える。脇腹は一、二段階だけ明るく、灰の穴より暗いまま。芽は二枚葉の小ささで、唯一で最も冷たい緑、霜のフックより明るくしない。カビは一段階トーンダウンして冷たいグレーアンバーに。",
+      "en": "Remove the seed-boats and dashed line. The cord's tail bends loosely at the hook's foot and lies in one or two lazy S-curves across the turf, one continuous cord ending frayed just inside the thaw ring; no toggle. A narrow, low, pale-amber light from the right tints (never glows) the flank, the shawl's lower edge and the cord tip, crosses under the breath and dies on the sprout. Calf flank lifted only one or two value steps, still darker than the ash pit. Sprout: two tiny leaves, the only and coolest green, no lighter than the hook's frost. Mould glazed down a full value to cool grey-umber."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 34; do not redraw. Preserve exactly: the dark egg-shaped ring of curled hooks, the red spiral and blue arc, the braided cord sagging from the ring's right side to the frost-needled hook at lower left, the calf in its frayed red shawl, its darker thaw halo, the faint colourless breath, the grey ash pit, the frosted dark turf.\n\n1. REMOVE the row of seed/boat shapes and the dashed line running toward the sprout. Nothing replaces them.\n\n2. CORD TAIL: it must no longer hang plumb. From the clip on the frosted hook, let it drop and turn in a loose, rounded bend (never a sharp corner) onto the turf, then run toward the calf in one or two lazy S-curves, like line flaked on a deck, visibly slack, never straight. One continuous braided cord from clip to tip. Its frayed end stops just inside the thaw ring. No toggle or knot.\n\n3. LIGHT: one low raking light from the right, at ground level, pale amber near candle temperature. A narrow strip no wider than the calf. It tints, never glows: no bloom, halo or additive glow. It warms the calf's flank, the shawl's lower edge and the cord's frayed tip, crosses the muzzle just under the breath, and fades out exactly on the sprout. Lift the flank only one or two value steps; the calf must remain darker than the ash pit.\n\n4. SPROUT: keep it on the ash-pit rim, just under the breath. Tiny, two leaves. The purest, coolest green in the picture, and the only green anywhere. It catches the last of the light but is no lighter than the frost on the hook.\n\n5. MOULD: keep its ragged shape at lower right but glaze it down a full value to a cool grey-umber, reading as shadow, not the lightest mass.\n\nAdd no new glow or new elements."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "舟形の七つの足跡、その熾火と影、点線の道筋を消した（乱数の消費は残し、ショールの織り目は保った）。紐の端はクリップから落ちて丸く芝の上に曲がり、二つのゆるいS字（Catmull-Rom曲線）を描いて解けた輪の内側でほつれて終わる。ショールの裾から脇腹と鼻先の下を通り芽で消える、細く淡い琥珀色の色味を画素単位で加え（暗部は一、二段だけ持ち上がり、明部は温まるだけで光らない）、芽は唯一の冷たい青緑に、麹は灰の穴より暗い冷たいグレーアンバーへとトーンダウンした。",
+      "en": "Removed the seven boat-shaped prints, their embers, shadows and the dashed course line (their random draws are still spent so the shawl keeps its weave), and let the cord's loose end drop from the clip, round onto the turf and lie in two lazy Catmull-Rom S-curves that fray out inside the thaw. Added a narrow pixel-level pale-amber tint along the ground from the shawl's hem under the flank and muzzle to the sprout (darks lift a step or two, lights only warm, no glow), cooled the sprout to the only blue-green, and glazed the koji down to a dark cool grey-umber below the ash pit's value."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒の画面に、小さな巻いたフックが卵形の暗い輪をなし、その中に赤い螺旋、上辺には細い青い弧がある。編み紐が輪の右側から左下の霜の針をまとったフックまでたるみ、そのクリップからほどけた端が霜の降りた暗い芝に落ちて、ゆるいS字を描いて横たわり、ほつれた先は擦り切れた赤いショールをまとった小さな暗い子牛のそばで止まる。子牛は灰色の楕円の灰の穴の傍らに伏し、鼻先からかすかな無色の息が立ちのぼる。その下の地面すれすれを、ほとんど気づかないほど淡い琥珀色の光の帯が走り、穴の縁の小さな二枚葉の緑の芽で消える。右下の端には、ぎざぎざのカビが冷たいグレーアンバーの影として沈んでいる。",
+    "en": "On a near-black field, a dark egg-shaped ring of small curled hooks encloses a red spiral, with a thin blue arc over its top; a braided cord sags from the ring's right side down to a frost-needled hook at lower left, and from that clip its loose end falls to the dark frosted turf and lies slack in loose S-curves, its frayed tip resting near a small dark calf in a frayed red shawl. The calf lies beside a grey oval ash pit, a faint colourless breath rising from its muzzle, while a barely perceptible strip of pale amber light runs low along the ground beneath it and fades out on a tiny two-leaf green sprout at the pit's rim. At the lower right edge a ragged patch of mould sits in cool grey-umber shadow."
+  },
+  "minutes": {
+    "ja": "第35世代評議会：俳人、画家、インダストリアルデザイナー。俳人は画面が多くを語りすぎると述べ、灰の穴のそばの小さな芽を季語に選んだ。画家はまぶしいカビを沈め、低く暖かい光を求めた。デザイナーは垂直に垂れた紐を「働かない道具」と呼びトグルを提案したが、俳人が「説明しすぎ」と退け、端を地面に横たえる案に落ち着いた。俳人は点線の種の舟を削り、芽をショールではなく灰の縁に残すことを主張、画家も同意した。全会一致：舟を消去、紐はゆるいS字で解けた輪へ、ショールから芽へ淡い琥珀の光、唯一の緑として二枚葉の芽、カビはグレーアンバーに。結果：紐は休んだが曲がる前に垂直に落ち、光はショールの下で消えて芽まで届かなかった。題「横たえた一本、灰に二葉」。",
+    "en": "Generation 35 council: Haiku Poet, Painter, Industrial Designer. The Poet found too many things said at once and claimed a tiny sprout by the ash pit as the season word. The Painter wanted the glaring mould dimmed and a low warm light. The Designer called the plumb-hanging cord a dead tool and proposed a toggle; the Poet refused it as explaining, and he settled for the tail simply lying down. The Poet cut the dashed seed-boats; she also kept the sprout on the ash rim, not on the shawl, and the Painter agreed. Unanimous: boats removed, cord laid in slack S-curves into the thaw, a faint amber strip from shawl to sprout, two-leaf sprout as the only green, mould glazed to grey-umber. Result: the cord rests but still drops plumb before bending; the light dies under the shawl and never reaches the sprout. Title: \"The Line Laid Down, Two Leaves on the Ash\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

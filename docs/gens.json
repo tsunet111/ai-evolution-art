@@ -874,8 +874,32 @@
       "createdAt": "2026-12-11T12:32:06.379Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DgzvL5Rjzqo/"
+    },
+    {
+      "n": 37,
+      "title": {
+        "ja": "空いた鉤ひとつ、一つの手",
+        "en": "One Empty Hook, One Hand"
+      },
+      "experts": [
+        {
+          "ja": "暗号学者",
+          "en": "Cryptographer"
+        },
+        {
+          "ja": "倫理学者",
+          "en": "Ethicist"
+        },
+        {
+          "ja": "法医学者",
+          "en": "Forensic Pathologist"
+        }
+      ],
+      "createdAt": "2026-12-11T18:31:27.333Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 36,
-  "updatedAt": "2026-12-11T12:33:18.590Z"
+  "latest": 37,
+  "updatedAt": "2026-12-11T18:31:27.334Z"
 }

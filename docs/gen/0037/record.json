@@ -1,0 +1,423 @@
+{
+  "generation": 37,
+  "createdAt": "2026-12-11T18:31:27.333Z",
+  "seed": 3470075395,
+  "imageHash": "26410a85af8b98674d7b132bdeb7316dbb1a1a750bba4eecb08f61c4711cb510",
+  "title": {
+    "ja": "空いた鉤ひとつ、一つの手",
+    "en": "One Empty Hook, One Hand"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "暗号学者",
+        "en": "Cryptographer"
+      },
+      "specialty": {
+        "ja": "サイドチャネル・故障注入解析",
+        "en": "Side-channel and fault-injection analysis"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "倫理学者",
+        "en": "Ethicist"
+      },
+      "specialty": {
+        "ja": "動物倫理と道徳的ジレンマ",
+        "en": "Animal ethics and moral dilemmas"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "法医学者",
+        "en": "Forensic Pathologist"
+      },
+      "specialty": {
+        "ja": "索条痕・パターン損傷の鑑定",
+        "en": "Ligature and patterned-injury analysis"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそお集まりくださいました。暗号学者さん、倫理学者さん、法医学者さん。前回の評議会は、張った紐に押さえられた仔牛が五つの小さな芽へ首を伸ばす形に決めましたが、紐の張りはほとんど見えないままでした。今日は、この作品を第37世代へどう進化させるかを決めます。まずは自己紹介と、最初に目に入ったものを教えてください。",
+        "en": "Welcome, everyone: our Cryptographer, our Ethicist, and our Forensic Pathologist. Last time the council pinned the calf to a taut cord, reaching toward five tiny seedlings, though the strain and cord barely read. Today we decide how this work evolves into Generation 37. Please introduce yourselves, and tell us what you see first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "暗号学者です。専門はサイドチャネル解析、鍵を読むのではなく、消費電力やタイミングの「漏れ」からチップを破ります。まず目に入るのは、ほぼ同じ形のフックが六十個ほど並んだ輪です。完全な周期性、つまり情報量ゼロ。紐はピンと張っているのに、その張力が輪のどこにも漏れていない。本物の張力なら必ず漏れます。留め具に近いフックほど強く曲がって口を開き、輪を回るにつれて弱まっていく、電力波形のような勾配をつけたい。紐が見えなくても引っ張りが読めるように。それと左上の小さな四角い乱れ、あれは故障注入ですか、それともただのノイズですか。",
+        "en": "Cryptographer; I break chips by watching what they leak, power traces and timing, not by reading the key. What I see first is a ring of about sixty identical hooks: perfect periodicity, zero information. The cord is pulled taut, yet nothing in the ring leaks that strain. A real tension would leak. I'd make the hooks nearest the clip bend and open hardest, fading around the ring like a power trace, so the eye can read the pull without seeing the cord. And that small square glitch at upper left: is it a fault, or noise?"
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "倫理学者です。専門は動物倫理、とくに拘束と利害の衝突です。最初に目に入るのは、繋がれた子牛が届かない餌に向かって身を張っている姿と、もし届いたら食べられてしまう五本の芽です。これは本物のジレンマなのに、今の絵はそれを隠しています。暗号学者さんの「漏れるフック」は良いと思いますが、漏れた張力が伝えるのは「誰かが苦しんでいる」ということだけです。私は代償も見せたい。紐はちょうど鼻先ひとつ分手前で止まり、いちばん手前の芽はすでに半分かじられている。そうすれば、見る人はどちらの側に立つのか決めざるを得なくなります。",
+        "en": "Ethicist, I work on animal ethics, specifically restraint and conflicting interests. What I see first is a tethered calf straining toward food it cannot reach, and the five seedlings it would kill if it did. That is a real dilemma, and right now the picture hides it. I like the Cryptographer's leaking hooks, but leaked strain only tells us someone suffers. I want the cost shown too: the cord stops exactly one muzzle-length short, and the nearest seedling is already bitten in half. Then the viewer has to decide whose side they are on."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "法医学者です。遺体に残る索条痕やパターン損傷を読むのが専門です。まず目に入るのは、脇腹の下にすっと消えていく紐です。あり得ません。これだけ張った紐なら必ず溝が残ります。圧迫されて白っぽくなった溝、その縁は赤く擦りむけて、編み目の模様がそのまま皮膚に刻まれる。紐がショールに入る所にその溝を描き、霜に接している側には暗い死斑のような鬱血を溜めたい。倫理学者さんの噛みちぎられた芽には賛成ですが、本物の咬合縁を、三日月形の歯形として付けてください。",
+        "en": "Forensic pathologist; I read ligature marks and patterned injuries on bodies. What I see first is a cord that vanishes cleanly under the flank. That is impossible. A cord under this tension always leaves a groove: a pale, pressed furrow with a reddened, abraded margin, and the braid's pattern printed into it. I'd draw that furrow where the cord enters the shawl, plus dark lividity pooling on the side lying on frost. The Ethicist's bitten seedling I support, but give it a real bite edge, a crescent of tooth marks."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "倫理学者さん、ご提案の中に矛盾がありませんか。紐が鼻先一つ分届かないなら、手前の芽はどうしてもう齧られているのでしょう。それに法医学者さんは仔牛に索溝や死斑を描きたいと言っています。そこまで傷を見せると、ジレンマは鋭くなりますか、それとも観る人が選ぶ前に片方へ傾けてしまいますか。",
+        "en": "Ethicist, a tension in your own proposal: if the cord stops one muzzle-length short, how was the nearest seedling already bitten? And the Pathologist now wants grooves and lividity on the calf. Does that much visible injury sharpen your dilemma, or tip the viewer onto one side before they can choose?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "鋭いご指摘ですが、その矛盾は残したいんです。かじり跡は子牛が一度は届いたことの証拠で、紐はその後で短くされた。誰かが芽を守るために介入した、その介入こそが私たちの問うべき道徳的行為です。クリップ近くの紐にほつれた結び目、詰めた跡を描いて、短くされたことが見えるようにしたい。傷については、法医学者さんの溝は受け入れます。あれは守ることの正直な代償です。でも死斑は反対です。死にかけた、あるいは見捨てられた動物に見えてしまい、誰も天秤にかけず、ただ子牛の側につくだけになる。見せるのは代償であって、判決ではありません。",
+        "en": "Fair catch, and I'd keep it. The bite proves the calf once reached; the cord was shortened afterward. Someone intervened to protect the seedlings, and that intervention is the moral act we're judging. Leave a frayed, knotted take-up in the cord near the clip, so the shortening is visible. On injury, the Pathologist's groove I accept: it's the honest price of that protection. Lividity I refuse. It suggests a dying or abandoned animal, and then nobody weighs anything; they simply side with the calf. Show the cost, not a verdict."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "法医学者さん、倫理学者さんは索溝は受け入れましたが、死斑は拒否しました。死にかけた動物に見えて、ジレンマが終わってしまうと。医学的に正しいですか。霜の上で押さえられた生きた仔牛に、本当に死斑は出ますか。外すなら、判決を下さずに体の真実を伝えるものは何でしょう。",
+        "en": "Pathologist, the Ethicist accepts your groove but refuses lividity: she says it reads as a dying animal and ends the dilemma. Is she right medically? Would a live, pinned calf on frost really show it, and if you drop it, what else tells the body's truth without passing a verdict?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "おっしゃる通りで、私の言い間違いです。死斑は死後の所見で、生きている子牛にあのような沈着は出ません。生きた体がするのは、周りを温めることです。だから鬱血はやめて、子牛の下に霜が溶けて黒く戻った芝の輪を描き、鼻先にかすかな白い息を添えましょう。それは「生きている」とだけ言って、それ以上は言いません。それから、倫理学者さんの言う介入は日付を付けられます。溝を二つの時期にするんです。少し前方に治りかけた白っぽい古い線、その手前に新しい赤い線。二本の痕、二つの紐の長さ。短くされた事実が体に書かれます。",
+        "en": "She's right, and I misspoke. Lividity is a post-mortem sign; a living calf doesn't pool like that. What a living body does is warm its surroundings. So drop the bruise and show a dark ring of thawed turf under the calf where the frost has melted, plus a faint breath plume at the muzzle. That says alive, nothing more. And I can date her intervention: give the groove two ages, an older, healed pale line just ahead of a fresh red one. Two marks, two cord lengths, the shortening written on the body."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "暗号学者さん、話は仔牛の方へ移りました。結び目のある詰め、二本の索溝、解けた芝、白い息。どれも小さな痕跡です。あなたのフックは輪全体の大きさで張力を漏らします。紐が詰められたことで電力波形は変わりますか、例えば山が二つになるとか。そしてこの小さな手がかりのうち、どれが信号で、どれが観る人には読めない雑音でしょう。",
+        "en": "Cryptographer, the story has moved down to the calf: a knotted take-up, two grooves, thawed turf, a breath plume. All small marks. Your hooks would leak strain at the ring's scale. Does the shortening change your power trace, say two bursts instead of one? And which of these tiny clues is signal, which is noise a viewer will never read?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、二回のバーストです。そこが美しいところです。法医学者の二本の溝は、体に刻まれた波形そのもの。輪にも同じ波形を大きなスケールで刻むべきです。少しだけ曲がった古い波がうっすらあって、留め具のところで新しい鋭い波が立つ。上と下で同じ二つ山の署名。弱い信号がノイズに勝つ方法は冗長性です。何が読めるかで言えば、噛まれた芽とフックの勾配は信号。溶けた芝も、大きな暗い形なので効きます。吐く息と結び目はスマホサイズではノイズですね。同じパターンを繰り返すときだけ残せばいい。",
+        "en": "Yes, two bursts, and that's the elegant part. The Pathologist's two grooves are a trace written on the body; the ring should carry the same trace at large scale. A faint, older wave of slightly bent hooks, then a sharp fresh wave right at the clip. Same two-peak signature, top and bottom. Redundancy is how a weak signal survives noise. On what reads: the bitten seedling and the hook gradient are signal. Thawed turf works, it's a large dark shape. The breath plume and the knot are noise at phone size; only keep them if they repeat the pattern."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "倫理学者さん、暗号学者さんはあなたの結び目を雑音だと言いました。誰かが介入した証拠だったはずです。それを外しても、輪の二つの波と二本の索溝でその人間の行為は伝わりますか。それとも介入はただの模様に消えてしまいますか。結び目を守るか、代わりになるものを示してください。",
+        "en": "Ethicist, the Cryptographer just called your knot noise. It was your proof that someone intervened. If it goes, do the two waves in the ring and the two grooves carry that human act for you, or does the intervention vanish into pattern? Defend the knot, or tell us what replaces it."
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "結び目は手放します。でも、それが意味していたものは手放せません。二つの波と二本の溝が示すのは「何かが変わった」ということだけで、それなら天候でも起こり得る。倫理には選択が必要で、選択は空白を残します。だからクリップを移しましょう。以前掛かっていたフックを空のまま描く。開くように曲がり、霜の中にそこだけきれいな跡が残っている。そしてクリップは今、数個先のフックにある。これならスマホでも読める大きさで、ちょうど暗号学者さんの新しい波が始まる位置に重なる。空いた場所は「誰かの手がやった」と語ります。パターンは描写するだけですが、空白は静かに問いかけるんです。",
+        "en": "I'll let the knot go, but not what it meant. Two waves and two grooves prove that something changed; weather could do that. Ethics needs a choice, and a choice leaves a gap. So move the clip: show the empty hook where it used to hang, bent open, still frosted around a clean bare patch, and the clip now a few hooks further along. That's large enough to read, it sits right where the Cryptographer's fresh burst begins, and an empty place says someone's hand did this. Pattern describes; the vacancy accuses, gently."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。いま出ているのは、二つの波で曲がるフック、曲がって空いたフックと移された留め具、新旧二本の索溝、解けた芝、そして鼻先一つ分届かない齧られた芽です。法医学者さん、証拠を読む立場から、これは一つの筋の通った事件として成り立ちますか。何を削りますか。白い息は残しますか、外しますか。",
+        "en": "We're converging. On the table: two-wave hook strain, the empty bent hook with the clip moved along, two grooves of different ages, thawed turf, the bitten seedling one muzzle-length out of reach. Pathologist, as the one who reads evidence: does this chain hold together as a single consistent case? What would you cut, and is the breath plume in or out?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "筋は通ります。ただ一点、時系列を直したい。噛んだのは紐を短くする前ですから、噛み跡は新しい溝ではなく古い溝と同じ時期でなければいけません。噛まれた芽の断端を茶色く乾いた縁にして、治りかけの白っぽい線と同じ古さにする。そうすれば古い痕はすべて互いに一致し、新しい痕はすべて留め具のところに集まります。倫理学者さんの空いたフックは良い証拠です。霜のない裸の跡は、何かが取り去られた場所にまさに残るものですから。白い息は外しましょう。溶けた芝がもう生きていることを証明していますし、弱い所見二つより明確な所見一つの方が強いです。",
+        "en": "It holds, with one fix: the timeline. The bite happened before the shortening, so it must match the old groove, not the new one. Give the bitten stump a browned, dried edge, the same age as the pale healed line. Then every old mark agrees with every other, and every fresh one sits at the clip. The Ethicist's empty hook is good evidence: a bare unfrosted patch is exactly what something removed leaves behind. The breath plume is out. The thawed turf already proves life, and one clear sign beats two weak ones."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "暗号学者さん、締める前に一つ残っています。最初に、左上の小さな四角は故障か雑音かと問われましたね。輪が二つの波を持つ今、あれはどうすべきでしょう。残すか、消すか、信号の一部にするか。それと、残りの案にはこのまま賛成されますか。",
+        "en": "Cryptographer, one loose end before we close: you opened by asking whether that small square at the upper left is a fault or noise. Now that the ring carries a two-wave trace, what should happen to it: keep, remove, or make it part of the signal? And do you sign on to the rest as it stands?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "消しましょう。波形解析では、事象から遠く離れた説明のつかないスパイクがあると、解析者は取得データ全体を疑い始めます。今は倫理学者の空いたフックが、あの四角がほのめかしていただけの役割を果たしてくれる。新しいバーストが始まるちょうどその位置にある、意味のある空白です。意図的な異常は一つなら署名、二つならノイズ。法医学者の時系列の修正もいいですね。古い噛み跡、古い溝、古い波がすべて一致し、新しい痕跡はすべて留め具に集まる。きれいな鍵です。賛成します。吐く息はなしで。",
+        "en": "Remove it. In a trace, an unexplained spike far from the event is what makes an analyst distrust the whole capture. Now the Ethicist's empty hook does the work that square was only hinting at: it's a meaningful vacancy at the right position, where the fresh burst starts. One deliberate anomaly is a signature; two is noise. And I like the Pathologist's timing fix, because it makes the case internally consistent: old bite, old groove, old wave all agree, fresh marks all at the clip. That's a clean key. I sign on, breath plume out."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方、ありがとうございました。草案です。残すもの：フックの輪、赤い渦、青い弧、張った紐、霜の上の肩掛けの仔牛、灰の窪み、芽、カビ。変えるもの：フックに二つの張力の波、曲がって空いたフックと移された留め具、新旧二本の索溝、解けた芝、届かない位置にある昔齧られた芽、そして左上の四角を消すこと。暗号学者さん、倫理学者さん、法医学者さん、このままでよいか、修正があるか教えてください。",
+        "en": "Thank you, all three. Here is my draft. Keep: the ring, red spiral, blue arc, taut cord, the shawled calf on frost, the ash pit, seedlings and mould. Change: two waves of hook strain, an empty bent hook with the clip moved along, old and fresh grooves, thawed turf, an old-bitten seedling just out of reach, the square removed. Cryptographer, Ethicist, Pathologist: accept or amend?"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただ、職人さんが適当な波を二つ描かないように、一点だけ修正を。二つの波は位置を固定してください。かすかな古い波は空いて曲がったフック、つまり留め具の元の位置で山になり、鋭い新しい波は数フック先の留め具の今の位置で山になる。張力はそれぞれの山から輪に沿って減衰していく。そうすれば輪もフックも溝も噛み跡も、同じ二段階の出来事を符号化することになります。この位置合わせがなければ、ただの装飾です。",
+        "en": "Accept, with one amendment so the craftsman doesn't draw two random ripples. The two waves must be anchored: the faint old wave peaks at the empty bent hook, the old clip position, and the sharp fresh wave peaks at the clip's new position, a few hooks along. Strain decays around the ring from each peak. Then the ring, the hooks, the grooves and the bite all encode the same two-step event. Without that alignment, it's just decoration."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。暗号学者さんの位置合わせも支持します。あれでパターンが証言に変わる。条件ではなく職人さんへのお願いですが、かじられた一本の横で、残り四本の芽は瑞々しく無傷のまま立たせてください。あれこそ、紐を詰めたことで守られたものです。それがなければ見る人には子牛の失ったものしか見えず、誰かがそれを選んだ理由が伝わらない。四本があってこそ、鼻先と緑のあいだの隙間が本物の道徳的な距離になり、見る人はその中に立たされるんです。",
+        "en": "Accept, and I support the Cryptographer's alignment; it turns pattern into testimony. One note for the craftsman, not a condition: the other four seedlings must stand fresh and whole beside the bitten one. They are what the shortening bought. Without them the viewer sees only the calf's loss and never the reason someone chose it. With them, the gap between muzzle and green is a real moral distance, and the viewer has to stand in it."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成ですが、不可欠な修正を一つ。案は痕を並べていますが、その古さが抜けています。古さこそがこの事件のすべてです。噛まれた断端は茶色く乾いた縁にして、治りかけの白っぽい溝と同じ時期に揃えること。新しい溝は縁が赤く、編み目の模様が刻まれていて、今紐がショールに入っているちょうどその位置に描くこと。暗号学者さんの位置合わせにも、倫理学者さんの無傷の四本の芽にも賛成です。乾いた断端一つの隣に新鮮な緑が並べば、時系列が一目で読めます。",
+        "en": "Accept, with one amendment I consider essential: the draft lists the marks but drops their ages, and the ages are the whole case. The bitten stump must have a browned, dried edge matching the pale healed groove; the fresh groove, red-margined with the braid pattern printed in it, sits exactly where the cord now enters the shawl. I support the Cryptographer's anchoring and the Ethicist's four whole seedlings: fresh green beside one dried stump makes the timeline readable at a glance."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。評議会は全員一致で草案を承認し、三つの修正をすべて取り入れます。二つの張力の波は旧と新の留め具の位置を頂点にすること、残り四つの芽は無傷で瑞々しく立つこと、そしてすべての痕に年齢を持たせ、古い痕は古い痕と、新しい痕は留め具のそばで揃えること。第37世代は、輪、紐、体、緑に刻まれた二段階の出来事になります。",
+        "en": "Thank you. The council accepts unanimously, with all three amendments folded in: the two strain waves are anchored at the old and new clip positions, the four other seedlings stand whole and fresh, and every mark carries its age, old marks agreeing with old, fresh marks at the clip. Generation 37 becomes a two-step event written into ring, cord, body and green."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒の地に、わずかに傾いた卵形の巻いたフックの輪があり、赤い渦と細い青い弧を囲んでいる。左下の腕では霜をまとった小さな留め具が編み紐をつかみ、その周りのフックは引き伸ばされて仔牛の方へ傾く。三つ下には、曲がって開いた空のフックが下がり、霜に暗い隙間が空いている。張った紐は斜めに下り、ほつれた赤い肩掛けの暗い仔牛の尻へ入る。入り口には新しい赤い溝が、淡い古い線と並んでいる。仔牛は霜の中の暗く解けた芝に伏し、琥珀色に縁取られた鼻先を灰の窪みへ伸ばしている。窪みの縁には五つの緑の芽が手の届かない所に立ち、いちばん手前の一つは半分齧られて縁が茶色い。",
+        "en": "Done. On a near-black field, a slightly tilted egg-shaped ring of curled hooks surrounds a red spiral and a thin blue arc. On the lower-left arm a small frosted clip holds a braided cord; the hooks around it are pulled straight and lean toward the calf, and three hooks further down hangs an empty, bent-open hook with a dark gap in its frost. The taut cord runs diagonally down into the rump of a dark calf in a frayed red shawl. Where it enters, a fresh red furrow lies beside a pale old line. The calf lies on a dark patch of thawed turf in the frost and stretches her amber-rimmed muzzle toward a grey ash pit. Five green seedlings stand on the pit's rim just beyond her reach, and the nearest has been bitten in half, its edge browned."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "新しいバーストは読めます。留め具のまわりのフックがまっすぐ引き伸ばされて子牛の方へ傾いていて、紐を見なくても張力がやっと漏れ出している。迷子の四角も消えました。ただ、古い波はほとんどノイズに埋もれていて、噛まれた芽もスマホサイズでは小さすぎて解読できない。狙った二つ山の署名ではなく、きれいな山が一つ取れた、というところです。",
+        "en": "The fresh burst reads: the hooks around the clip are yanked straight and lean toward the calf, so the strain finally leaks without anyone seeing the cord, and the stray square is gone. But the old wave is nearly lost in the noise, and the bitten seedling is too small to decode at phone size, so we got one clean peak, not the two-peak signature I wanted."
+      },
+      "titleProposal": {
+        "ja": "二度引かれて、空いた鉤ひとつ",
+        "en": "Two Pulls, One Empty Hook"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "空白は効いています。霜で白く光る空のフックがクリップより目立っていて、介入した手がリングの上でいちばん大きな声になった。でも代償の側はまだ黙ったままです。かじられた芽も鼻先の隙間も小さすぎて天秤に載らず、見る人には拘束は見えても、それが何を守ったのかは見えない。正直に描かれた、半分のジレンマです。",
+        "en": "The vacancy works: that empty, frost-white hook is now brighter than the clip itself, so the hand that intervened is the loudest thing on the ring. But the cost side is still mute; the bitten seedling and the gap at the muzzle are too small to weigh, so the viewer sees the restraint and not what it protected. Half a dilemma, honestly told."
+      },
+      "titleProposal": {
+        "ja": "鼻先ひとつ、届かず",
+        "en": "One Muzzle-Length Short"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "所見の整合性は取れました。新しい溝が紐の入る位置にちょうどあり、その横に古い白っぽい線、茶色く乾いた断端も古い方の時期と一致しています。ただ、ルーペがないと読めない証拠です。溶けた芝も霜からほとんど区別できず、見る人には拘束は伝わっても、時系列までは読み取れないでしょう。",
+        "en": "The case is consistent now: the fresh furrow sits right at the cord's entry with the pale old line beside it, and the browned stump agrees with that older age. But it's evidence you need a hand lens for, and the thawed turf barely separates from the frost, so a viewer gets the restraint without reading the timeline."
+      },
+      "titleProposal": {
+        "ja": "二つの痕、一つの手",
+        "en": "Two Marks, One Hand"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方とも、伝わっているのは空いたフックと、留め具を動かした手だという点で一致しました。二度の引きと鼻先ひとつの隙間は確かにありますが、ほとんど見えないとのことでした。そこで暗号学者さんの「空いた鉤」と法医学者さんの「一つの手」を合わせます。第37世代の題は「空いた鉤ひとつ、一つの手」です。",
+        "en": "All three of you agreed on what reads: the empty hook, and the hand that moved the clip. The two pulls and the muzzle-length gap are true, but you all said they barely show. So I'm joining the Cryptographer's empty hook with the Pathologist's one hand. Generation 37 is titled \"One Empty Hook, One Hand\"."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全員一致：繋ぎ紐は一度詰められ、作品全体がそれを証言する。フックの輪に二つの頂点を持つ張力の波、留め具があった場所に曲がって空いたフック、仔牛に新旧二本の索溝、生きている証の解けた芝、そして鼻先が届かない所に、四つの無傷の芽と並ぶ昔齧られた一つの芽。",
+      "en": "Unanimous: the tether was shortened once, and the whole work testifies to it. Two anchored strain waves in the hook ring, an empty bent hook where the clip used to hang, an old and a fresh groove at the calf, thawed turf proving life, and one old-bitten seedling beside four whole ones, just out of the muzzle's reach."
+    },
+    "keep": {
+      "ja": "ほぼ黒の地。わずかに傾いた、巻いたフックの暗い卵形の輪。赤い渦と細い青い弧。斜めに張った編み紐。霜の芝に伏す、ほつれた赤い肩掛けの暗い仔牛と、灰の窪みへ伸ばした首、琥珀色の縁光。窪みの縁の芽。淡灰色のカビと窪みへ伸びる舌。",
+      "en": "The near-black field; the dark egg-shaped ring of curled hooks with its slight tilt; the red spiral and thin blue arc; the taut braided diagonal cord; the dark calf in its frayed red shawl on frosted turf, neck stretched toward the grey ash pit, amber rim light; the seedlings on the pit rim; the pale-grey mould and its tongue toward the pit."
+    },
+    "change": {
+      "ja": "留め具を数個先のフックへ移し、元のフックは曲がって開いたまま空け、霜のない素地を残す。フックの張力は位置の決まった二つの波：空いたフックを頂点とするかすかな古い波と、新しい留め具を頂点とする鋭い新しい波、それぞれ輪に沿って減衰する。紐が肩掛けに入る所に、淡く治った古い溝と、その先の編み目が刻まれた赤く擦れた新しい溝。仔牛の下に霜の解けた暗い輪。紐の長さで鼻先がちょうど鼻先一つ分芽に届かない。いちばん手前の芽は半分齧られ、茶色く乾いた三日月形の歯形。残り四つは瑞々しく無傷。左上の小さな四角は消す。死斑、白い息、結び目は描かない。",
+      "en": "Clip moved a few hooks along; its old hook left empty, bent open, with a bare unfrosted patch. Hook strain as two anchored waves: faint old wave peaking at the empty hook, sharp fresh wave peaking at the new clip, each decaying around the ring. At the cord's entry into the shawl, a pale healed groove just ahead of a fresh red abraded furrow printed with the braid. Dark ring of thawed turf under the calf. Cord length leaves the muzzle exactly one muzzle-length short of the seedlings; the nearest is bitten in half with a browned, dried crescent of tooth marks; the other four fresh and whole. Remove the small square at the upper left. No lividity, breath plume or knot."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 36; preserve everything not named here: near-black field, tilted egg-shaped ring of curled hooks, red spiral, thin blue arc, taut straight braided cord, dark calf in frayed red shawl on frosted turf with amber rim light, grey oval ash pit, pale-grey mould with its tongue toward the pit.\n\n1. Remove the small dark square glyph near the top-left of the ring.\n2. Clip relocation: move the frost-needled clip 3-4 hooks along the ring from its current lower-left spot. Leave the old hook empty, visibly bent open, with a small clean dark bare patch where the frost needles are absent. The cord now starts at the new clip and stays taut and straight.\n3. Hook strain as a two-peak signal: compute each hook's bend/opening as the sum of two decaying peaks along the ring. Peak A (faint, older): centred on the empty hook, amplitude ~30%, wide falloff. Peak B (sharp, fresh): centred on the new clip, amplitude 100%, narrow falloff over ~10 hooks each side. Hooks far from both stay as now. Strain must be readable at phone size.\n4. Groove at the shawl: where the cord enters the calf's flank, draw a fresh furrow (pale pressed centre, reddened abraded margins, braid pattern faintly printed). Just ahead of it, an older thin pale healed line, no red.\n5. Thawed turf: a dark, frost-free halo on the turf hugging the calf's underside, clearly larger than the body outline.\n6. Reach: the muzzle stops exactly one muzzle-length short of the nearest seedling. That seedling is bitten in half: a crescent of tooth marks with a browned, dried edge (same 'old' age as the healed groove). The other four seedlings stay vivid green, upright, whole.\n7. Do not add breath plume, bruising/lividity or knots."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "留め具を左の腕に沿って三つ上のフックへ移した。編み紐と張った末端は新しいフックから下がり、元のフックは曲がって開き、留め具のあった所だけ霜が抜けて暗く空いている。フックの張力は輪に沿った二つの山の和にした。空いたフックを中心とするかすかで幅広い山と、新しい留め具を中心とする鋭い山である。さらに、尻に編み目が刻まれた赤い溝と、その先の治った古い線を加え、霜の解けた所を暗い輪に広げ、芽を鼻先一つ分だけ届かない位置に移して手前の一つを齧られて茶色くなった姿にし、四角いほぞ穴とその縫い目を消した。",
+      "en": "Moved the clip three hooks up the left arm: the braided cord and its taut tail now hang from the new hook, while the old hook is bent open, with a dark bare patch in its rime where the clip hung. Hook strain is now the sum of two peaks along the ring, a faint wide one at the empty hook and a sharp one at the new clip. I also added a red furrow printed with the braid beside an old healed line at the rump, widened the thaw into a dark halo, moved the seedlings one muzzle-length out of reach with the nearest bitten and browned, and removed the square mortise and its stitches."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒の地に、わずかに傾いた卵形の巻いたフックの輪があり、赤い渦と細い青い弧を囲んでいる。左下の腕では霜をまとった小さな留め具が編み紐をつかみ、その周りのフックは引き伸ばされて仔牛の方へ傾く。三つ下には、曲がって開いた空のフックが下がり、霜に暗い隙間が空いている。張った紐は斜めに下り、ほつれた赤い肩掛けの暗い仔牛の尻へ入る。入り口には新しい赤い溝が、淡い古い線と並んでいる。仔牛は霜の中の暗く解けた芝に伏し、琥珀色に縁取られた鼻先を灰の窪みへ伸ばしている。窪みの縁には五つの緑の芽が手の届かない所に立ち、いちばん手前の一つは半分齧られて縁が茶色い。",
+    "en": "On a near-black field, a slightly tilted egg-shaped ring of curled hooks surrounds a red spiral and a thin blue arc. On the lower-left arm a small frosted clip holds a braided cord; the hooks around it are pulled straight and lean toward the calf, and three hooks further down hangs an empty, bent-open hook with a dark gap in its frost. The taut cord runs diagonally down into the rump of a dark calf in a frayed red shawl. Where it enters, a fresh red furrow lies beside a pale old line. The calf lies on a dark patch of thawed turf in the frost and stretches her amber-rimmed muzzle toward a grey ash pit. Five green seedlings stand on the pit's rim just beyond her reach, and the nearest has been bitten in half, its edge browned."
+  },
+  "minutes": {
+    "ja": "第37世代評議会：暗号学者（サイドチャネル解析）、倫理学者（動物の拘束）、法医学者（索痕）。暗号学者は、張った紐の張力が同じ形のフックの輪に全く漏れていないと指摘。倫理学者は代償を見せたいとし、芽は既に齧られ、今は鼻先一つ分届かない、つまり誰かが紐を詰めたという筋を提案。法医学者は紐の入る所に索溝を求めたが、死斑は「死にかけ」に見えると倫理学者に退けられ撤回。全ての痕に年齢を与えた：古い溝・古い歯形・空いて曲がったフックを頂点とする古い波、移した留め具に新しい溝と鋭い波。白い息、結び目、左上の四角は削除。全員一致。結果：空いたフックと新しい張力は読めるが、古い波、齧られた芽、鼻先の隙間はスマホでは小さすぎて見えない。題「空いた鉤ひとつ、一つの手」。",
+    "en": "Generation 37 council: Cryptographer (side channels), Ethicist (animal restraint), Forensic Pathologist (ligature marks). The Cryptographer said the taut cord leaked no strain into a ring of identical hooks. The Ethicist wanted the cost shown: a seedling already bitten, the calf now one muzzle-length short, so the cord had been shortened by someone. The Pathologist demanded a groove where the cord enters; his call for lividity was refused by the Ethicist as reading 'dying', and he conceded. Each mark got an age: old groove, old bite, old wave at an empty bent hook; fresh groove and sharp wave at the moved clip. Breath plume, knot and the stray square cut. Unanimous. Result: the empty hook and fresh strain read; the old wave, bite and muzzle gap are too small to see at phone size. Title: \"One Empty Hook, One Hand\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

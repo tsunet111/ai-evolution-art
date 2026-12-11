@@ -1,0 +1,387 @@
+{
+  "generation": 36,
+  "createdAt": "2026-12-11T12:32:06.379Z",
+  "seed": 1758586665,
+  "imageHash": "4ebe62ed6c00db09fa4ac1277bfffff144b948bde343b12097e2eb2532b99532",
+  "title": {
+    "ja": "張りつめた一本、緑へ首を伸ばす",
+    "en": "Pinned Line, Reaching for the Green"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "柔道家",
+        "en": "Judoka"
+      },
+      "specialty": {
+        "ja": "組み手と崩し",
+        "en": "Grip fighting and kuzushi"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "生態学者",
+        "en": "Ecologist"
+      },
+      "specialty": {
+        "ja": "火災生態学・焼け跡の遷移",
+        "en": "Fire ecology and post-burn succession"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "マーケター",
+        "en": "Marketer"
+      },
+      "specialty": {
+        "ja": "スクロールを止めるサムネイルと視線設計",
+        "en": "Scroll-stopping thumbnail and focal hierarchy"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。柔道家の方、生態学者の方、そしてマーケターの方です。前回の評議会は、種の舟を消し、紐をゆるい曲線で地面に横たえ、灰の縁の小さな双葉を唯一の緑にすると決めました。今日は、この作品を第36世代へどう進化させるかを決めます。まずは、お一人ずつ簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Judoka, our Ecologist, and our Marketer. Last time, the council cut the seed-boats, laid the cord down in slack curves, and made a tiny two-leaf sprout on the ash rim the only green. Today we decide how this work evolves into Generation 36. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "組み手と崩し、つまり相手のバランスを崩す技術を教えています。この絵を見ると、死んだ組み手に見えますね。紐は輪っかから出て、あの留め具から真っすぐ垂れて、あとは芝の上に寝ているだけ。誰も握っていないから、何も引かれていない。大きな輪は真っすぐ立って閉じていて、完全に釣り合っている。柔道ではそれは何も起きないということです。私の案は、仔牛の口にほつれた紐の先をくわえさせること。軽く握る程度でいい。すると卵形の輪全体が仔牛の方へ数度傾いて、バランスが崩れる。投げの直前の一瞬です。",
+        "en": "I coach grip fighting and kuzushi, breaking balance. Looking at this, I see a dead grip. The cord comes off the ring, hangs straight down from that clip, then just lies on the turf. No one is holding it, so nothing is being pulled. The great ring sits upright and closed, perfectly balanced, and in judo that means nothing can happen. My idea is to let the calf's mouth take the frayed tip, just a light grip. Then the whole egg-ring leans a few degrees toward it, off balance, the instant before a throw."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は火事の後に何が戻ってくるかを研究しています。私にはこれが焼け跡の初日に見えるんです。灰の穴は養分の噴き出し口で、その縁の芽はパイオニア植物。ただ、一本だけではまだ遷移とは呼べません。右端のカビも、隠すべき腐敗じゃない。あの芽を養う菌類のネットワークなんです。提案としては、カビから芽の根元まで、芝の下を淡い菌糸がかすかに伸びていく形にしたい。柔道家さん、子牛は縄を掴みません。草を食むんです。むしろ緑のほうへ口を伸ばすべきでは？",
+        "en": "I study what grows back after fire. To me this is a burn scar on day one. The ash pit is a nutrient pulse, and one sprout on its rim is a pioneer, but a pioneer alone isn't succession yet. The mould at the right edge isn't decay to hide. It's the fungal network that feeds that sprout. My idea: faint pale hyphae running under the turf from the mould to the sprout's root. Judoka, a calf doesn't grip cord. It grazes. Should it be reaching for the green instead?"
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私はスクロール中の指を止める画像を設計しています。これをスマホのフィードサイズに縮めると、残るのは赤い渦巻きだけです。物語の本体である子牛も灰の穴も芽も泥のように潰れて、芽なんて6ピクセルくらい。商品を棚の一番下に隠しているのと同じです。柔道家さん、その掴みは緊張感を生むので売れます。生態学者さん、かすかな菌糸はフィードでは消えますね。私の案は、渦巻きからコードを下って子牛の口へ、そして読める大きさの芽で終わる、一本のはっきりした視線の道です。",
+        "en": "I design images that have to stop a thumb mid-scroll. Shrink this to phone-feed size and only the red spiral survives. The calf, the ash pit and the sprout, which is our whole story, turn to mud, and that sprout is about six pixels. That's a product hidden on the bottom shelf. Judoka, your grip gives us tension, which sells. Ecologist, faint hyphae vanish at feed size. My idea: one clear eye path from spiral, down the cord, to the calf's mouth, ending on a sprout big enough to read."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "柔道家さん、生態学者さんから直接の問いです。子牛は紐をつかまない、草を食むものだと。口がほつれた紐の先ではなく双葉へ向かったら、それでも崩しの瞬間は生まれますか？そのとき輪を引っぱるのは、いったい何でしょう？",
+        "en": "Judoka, the Ecologist challenged you directly: a calf doesn't grip cord, it grazes. If its mouth reaches for the sprout instead of the frayed tip, do you still get your off-balance moment? What exactly would be pulling the ring?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "わかりました、生態学者さん、草を食ませましょう。それなら口はいらない。寝技では手じゃなく体で抑えるんです。仔牛にほつれた紐の端の上に寝そべらせて、押さえ込む。芽に向かって首を伸ばすと、体重が前に滑って、押さえた紐がピンと張る。もうゆるいカーブはなし。その張った線が輪を数度、地面の方へ引っ張る。それにマーケターさん、その張った紐がそのまま視線の道筋になります。渦巻き、真っすぐな線、伸ばした鼻先、そして芽。",
+        "en": "Fair, Ecologist, let it graze. Then I don't need the mouth. In groundwork you control with your body, not your hands. Let the calf lie on the frayed tail, pinning it, a hold-down. As it stretches its neck toward the sprout, its weight slides forward and drags the pinned cord taut. No more slack curves. That tight line pulls the ring a few degrees toward the ground. And Marketer, that taut cord is your eye path: spiral, straight line, calf's reaching muzzle, sprout."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "生態学者さん、柔道家さんはあなたの「草を食む子牛」を押さえ込みに変えました。これは納得できますか？それとマーケターさんは、菌糸はスマホサイズでは消える、双葉は読めるほど大きくすべきだと言います。大きくした双葉は、焼け跡一日目の先駆植物として嘘になりませんか？",
+        "en": "Ecologist, the Judoka took your grazing calf and turned it into a pin. Does that hold up for you? And the Marketer says your hyphae vanish at phone size while the sprout must grow to be read. Would a bigger sprout still be an honest pioneer on day one?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "押さえ込みは成立します。寝そべった子牛が立ち上がらずに首だけ伸ばす、焼け跡で草食動物がやるのはまさにそれです。でもマーケターさん、初日に大きな芽というのは嘘になる。パイオニアは急に大きくはならず、一斉に群れで出てくるんです。だから大きさじゃなく数で読ませましょう。灰の縁に小さな芽の群れ、その中の一本だけが少し先に本葉を出していて、ちょうど鼻先が伸びる先にある。それと、見えない菌糸は諦めます。代わりに、カビの淡い縁が穴のほうへにじり寄っていく形にしたい。",
+        "en": "The pin holds. A resting calf stretching its neck without rising is exactly how grazers feed after a burn. But Marketer, a giant sprout on day one is a lie. Pioneers don't grow big fast; they come in flushes. So make it legible by number, not size: a small cluster on the ash rim, one sprout slightly ahead with its first true leaf, right where the muzzle is reaching. And I'll trade the hidden hyphae for something visible: the mould's pale edge creeping toward the pit."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "マーケターさん、生態学者さんは大きな双葉は拒みましたが、灰の縁に小さな群れ、その中で本葉を出した一本が先頭に、さらにカビの淡い縁が穴へ這い寄る、という案を出しました。これはフィードのサイズでも伝わりますか？右側に動く要素がもう一つ増えると、あなたの一本の視線の流れと競合しませんか？",
+        "en": "Marketer, the Ecologist refuses a giant sprout but offers a cluster on the rim, one leading with a true leaf, plus the mould's pale edge creeping toward the pit. Does that survive at feed size? And does a second moving element on the right compete with your single eye path?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "群れはいけます。小さいサイズでは大きさより繰り返しのほうが読めるんです。棚にずらっと並んだ商品と同じ。ただし、他の誰も持っていない色を一つ与えてください。その緑を渦巻きより下で一番明るく鮮やかな点にして、先頭の芽の本葉に琥珀の光を当てる。這い寄るカビは、同じ方向を指すなら賛成です。その淡い縁を穴に向かう矢印にすれば、競合する売り場じゃなく同じレジへの二本目の道になる。そうすれば柔道家さんの張ったコードが見出しになります。",
+        "en": "The cluster works. Repetition reads at small size better than scale does; think of a row of facings on a shelf. But give it the one colour nobody else has. That green must be the brightest saturated spot below the spiral, with the leader's true leaf catching the amber light. The creeping mould I'd buy only if it points the same way. Make its pale edge an arrow aimed at the pit, so it's a second road to the same checkout, not a rival display. Judoka's taut cord then becomes our headline."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。柔道家さん、その「見出し」を具体的にしてください。前回は、紐が留め具から一度まっすぐ垂れてから曲がっていました。押さえ込みのもとで、紐は留め具から子牛の体まで一直線に張りますか？輪は何度傾き、輪のどこかに目に見える張りは出ますか？",
+        "en": "We're close. Judoka, make the headline concrete. Last time the cord still dropped plumb from the clip before bending. Under your pin, does the line run straight from the clip to the calf's body? How many degrees does the ring lean, and does anything in it visibly strain?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、一本の直線です。真下に垂れることもS字もなし。留め具から斜めに下りて、仔牛の脇腹の下に消える。負荷がかかっているから編み紐は細めに描く。輪は仔牛の方へ五度ほど傾く、それ以上はいらない。本物の崩しは小さいんです。張力は留め具に近いフックに出ます。握りが外れかけた指みたいに、丸まりがほどけて間隔が開く。逆に上の奥側のフックは詰まって寄り集まる。マーケターさん、これが見出しになるし、生態学者さんの先頭の芽がちょうど線の終点に来ます。",
+        "en": "Yes, one straight line. No plumb drop, no S-curves: from the clip it runs diagonally down to vanish under the calf's flank, braid drawn thinner because it's under load. The ring leans about five degrees toward the calf, no more; real kuzushi is small. The strain shows in the hooks nearest the clip: they uncurl and spread apart like fingers losing their grip, while the hooks on the far upper side bunch together. Marketer, that gives you your headline and the Ecologist's leading sprout sits right at the line's end."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めて、決定案をお示しします。残すもの：鉤の輪、赤い渦、青い弧、留め具、赤いショールの子牛、灰の穴、琥珀色の光の帯。変えるもの：子牛が紐の端を体で押さえ込み、灰の縁へ首を伸ばすことで紐が一直線に張る。輪は約五度傾く。縁には鮮やかな緑の小さな芽の群れ。カビの淡い縁は穴を指す。お一人ずつ、賛成か修正かをお願いします。",
+        "en": "Let me close here with a draft. Keep: the hook ring, red spiral, blue arc, clip, calf in its red shawl, ash pit and amber strip. Change: the calf pins the cord's tail and stretches toward the rim, pulling the cord taut in one straight line; the ring leans about five degrees; a small bright-green sprout cluster on the rim; the mould's pale edge points toward the pit. Please each accept or amend."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "受け入れます、ただし一つだけ欠かせない修正を。草案には傾きはあるけど張力が書かれていない。張力がなければ、傾きはただ歪んだ絵に見えるだけです。留め具に近いフックは丸まりがほどけて間隔が開き、上の奥側のフックは寄り集まる。張った編み紐は負荷で細く描く。それがあって初めて、ただ傾いているんじゃなく引っ張られているんだと見る人に伝わります。",
+        "en": "I accept, with one essential amendment. The draft lists the lean but not the strain, and without strain a lean just looks like a crooked drawing. The hooks nearest the clip must uncurl and spread apart, the far upper hooks bunch together, and the taut braid is drawn thinner under load. That is what tells the viewer something is being pulled, not merely tilted."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "受け入れます。ただ芽について一点修正を。草案は「明るい群れ」とだけあって、何が嘘にさせないかが書かれていません。どの芽も小さいまま、今の芽より大きくしない。縁に双葉の芽が四、五本、鼻先にいちばん近い先頭の一本だけが本葉を一枚開いていて、その葉にアンバーの光の帯の終わりが当たる。色と数で目立たせて、決して大きさでは目立たせない。そうでないと焼けたばかりの地面に芝生を描いたことになって、初日という物語がまるごと崩れます。",
+        "en": "I accept, with one amendment on the sprouts. The draft says a bright cluster but not what keeps it honest. Each seedling stays tiny, no larger than today's sprout: four or five two-leaf seedlings on the rim, and only the leader, nearest the muzzle, has opened one true leaf, and that leaf catches the end of the amber strip. Bright by colour and number, never by size. Otherwise we've drawn a lawn on a fresh burn, and the whole day-one story collapses."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "お二人の修正はどちらも受け入れます。そのうえで、欠かせないつなぎを一つ足させてください。今の子牛は暗い芝の上の暗い塊で、視線の道がちょうどそこで切れているんです。線が終わって、何もなくて、それから芽。子牛の背中と伸ばした鼻先に細い琥珀色の縁取りの光を入れて、スマホのサイズでも伸びる動きが読めて、コードの先から先頭の芽まで目を運べるようにしたい。それと、カビの淡い縁は緑より暗く。渦巻きより下で声を上げるのは緑の芽だけにしてください。",
+        "en": "I accept both amendments, and I add one essential link. Right now the calf is a dark blob on dark turf, and the eye path breaks exactly there: line ends, nothing, then sprouts. Give the calf's back and outstretched muzzle a thin amber rim light, so the reach reads at phone size and carries the eye from the cord's end to the leader. And the mould's pale edge stays dimmer than the green. The green sprouts must be the only thing below the spiral that shouts."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございます。三つの修正をすべて取り入れ、全員一致で決定です。子牛が紐を押さえ込んで縁へ首を伸ばし、紐はぴんと張る。輪は五度傾き、鉤に目に見える張りが出る。小さな芽が四、五本、大きさではなく色と数で目立たせる。子牛の伸びには細い琥珀色の縁光。カビの淡い縁は緑より暗く、穴を指します。",
+        "en": "Thank you. The decision is unanimous, with all three amendments adopted. The calf pins the cord and reaches for the rim, pulling it taut; the ring leans five degrees with visible strain in its hooks; four or five tiny seedlings, bright by colour and number, never size; a thin amber rim light on the calf's reach; the mould's pale edge, dimmer than the green, points to the pit."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。漆黒に近い地に、小さな巻き鉤が並ぶ暗い卵形の輪があり、中に赤い渦、上に細い青い弧がかかる。輪全体はわずかに右へ傾いている。輪の左下にある霜の針の留め具から、張った編み紐がまっすぐ斜めに下り、霜の芝に横たわる、ほつれた赤いショールの暗い子牛の脇腹の下へ消える。子牛は灰色の楕円の灰の穴へ首を低く伸ばし、背と鼻先は細い琥珀の光で縁取られている。鼻先のすぐ前の穴の縁に鮮やかな緑の小さな芽が五本立ち、右下のほつれた淡い灰色のカビが穴へ向けて細く尖った舌を伸ばしている。",
+        "en": "Done. On a near-black field, a dark egg-shaped ring of small curled hooks surrounds a red spiral, with a thin blue arc over its top. The whole ring tilts slightly to the right. From a frost-needled clip at its lower left, a taut braided cord runs in a straight diagonal down to a dark calf in a frayed red shawl lying on frosted turf, and disappears under its flank. The calf stretches its neck low toward a grey oval ash pit, its back and muzzle edged in thin amber light. On the pit's rim just ahead of its muzzle stand five tiny vivid-green seedlings, and a ragged pale-grey mould at the lower right pushes a thin pointed tongue toward the pit."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "組み手が生きました。留め具から仔牛の脇腹へ一本の張った線、そして琥珀色の鼻先がその引きを真っすぐ緑へ運んでいる。ただ正直に言うと、留め具近くのフックの張力はほとんど見えないので、傾きは崩されたというより少し傾いたように見えます。崩しではあるけど、静かな崩しですね。",
+        "en": "The grip is alive now: one taut line from the clip into the calf's flank, and the amber muzzle carries the pull straight to the green. But honestly, the hooks near the clip barely show strain, so the lean reads more as a tilt than as a balance being broken; it is kuzushi, but a quiet one."
+      },
+      "titleProposal": {
+        "ja": "押さえ込み、緑へ首を伸ばす",
+        "en": "Held Down, Reaching for the Green"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "子牛がようやく焼け跡の向こうへ首を伸ばす草食動物に見えるし、緑も小さいままなので「初日」は守られました。正直な不満は、五本の芽が苗床のトレイみたいに等間隔に並んでいて、本葉を出した先頭の一本がないこと。カビの舌もほとんど見えません。本物のパイオニアの芽吹きは、もっと不揃いに散らばるものです。",
+        "en": "The calf finally reads as a grazer reaching across a burn, and the green stayed small, so day one survives. My honest complaint: the five seedlings stand in an even little row like a nursery tray, no leader with a true leaf, and the mould's tongue barely registers; a real pioneer flush is scattered and uneven."
+      },
+      "titleProposal": {
+        "ja": "張りつめた一本、焼け跡の初芽",
+        "en": "Pinned Line, First Flush on the Burn"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "視線の道はついに通りました。渦巻き、張った線、琥珀の鼻先。あの緑は今、渦巻きより下で唯一声を上げているので、フィードサイズでも子牛に目が行きます。ただ正直、コードが細すぎてスマホでは消えかけていますし、芽は生き物というより、きれいに並んだ商品の列に見えますね。",
+        "en": "The eye path finally works: spiral, taut line, amber muzzle, and that green is now the only thing below the spiral that shouts, so at feed size people will find the calf. Honestly, though, the cord is so thin it almost disappears at phone size, and the seedlings read as a tidy product row rather than something alive."
+      },
+      "titleProposal": {
+        "ja": "緑へ引かれる",
+        "en": "The Pull Toward Green"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題はどれも緑へ向かう引きを捉えていたので、一つにまとめました。生態学者さんの「張りつめた一本」、柔道家さんの「首を伸ばす」、そしてマーケターさんが目指した緑です。第36世代の題は「張りつめた一本、緑へ首を伸ばす」です。皆さん、ありがとうございました。",
+        "en": "All three titles share the same pull toward the green, so I've joined them. The Ecologist's pinned line, the Judoka's reach, and the Marketer's green as the goal. Generation 36 is titled \"Pinned Line, Reaching for the Green\". Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "子牛が紐の端を押さえ込み灰の縁へ首を伸ばすことで紐が張り、鉤の輪が目に見える張りとともに五度崩れる。線の終点では、色と数で目立つ小さな芽の群れが待つ。",
+      "en": "The calf pins the cord's tail and stretches toward the ash rim, drawing the cord taut and pulling the hook ring five degrees off balance, with visible strain; a tiny flush of seedlings, bright by colour and number, waits at the end of the line."
+    },
+    "keep": {
+      "ja": "黒い卵形の巻き鉤の輪、赤い渦と細い青い弧、霜の針の留め具、灰色の灰の穴のそばのほつれた赤いショールの子牛、地面のかすかな琥珀の帯、漆黒の地の霜の芝、右下のカビ。",
+      "en": "The dark egg-shaped ring of curled hooks, red spiral and thin blue arc, the frost-needled clip, the calf in its frayed red shawl beside the grey ash pit, the faint amber ground strip, the frosted turf on a near-black field, and the mould at lower right."
+    },
+    "change": {
+      "ja": "紐は留め具から子牛の脇腹の下まで一直線の斜めに張り、荷重で編み目は細くなる。垂直の垂れもS字もなし。子牛は紐の端の上に横たわり、立たずに縁へ首を伸ばす。輪は子牛側へ約五度傾き、留め具近くの鉤はほどけて開き、上部反対側の鉤は寄り集まる。縁には今の芽より大きくない双葉が四、五本、渦より下で最も鮮やかな緑。鼻先に最も近い先頭の一本だけが本葉を一枚開き、琥珀の帯の終わりを受ける。子牛の背と鼻先に細い琥珀の縁光。カビの淡い縁は矢印のように穴へ這い寄り、緑より暗く。",
+      "en": "Cord runs in one taut straight diagonal from the clip to vanish under the calf's flank, braid thinner under load, no plumb drop, no S-curves. Calf lies on the tail and stretches its neck toward the rim without rising. Ring leans about five degrees toward the calf: hooks near the clip uncurl and spread, far upper hooks bunch. Four or five tiny two-leaf seedlings on the rim, no larger than today's sprout, brightest saturated green below the spiral; the leader nearest the muzzle has one true leaf catching the end of the amber strip. Thin amber rim light on the calf's back and muzzle. Mould's pale edge creeps toward the pit as an arrow, dimmer than the green."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 35; do not redraw from scratch. PRESERVE: near-black field, frosted dark turf, the egg-shaped ring of small curled hooks, the red spiral inside it, the thin blue arc over its top, the frost-needled clip at lower left of the ring, the dark calf in its frayed red shawl, the grey oval ash pit, the faint low amber ground strip, the ragged mould patch at lower right. Keep the overall palette and darkness. CHANGES: (1) Cord: remove the plumb drop and all slack S-curves below the clip. From the clip the braid runs as one taut, perfectly straight diagonal down-right and disappears under the calf's flank (the calf lies on the tail). Draw the braid visibly thinner and tighter than the upper section, as if under load. (2) Ring: rotate the whole hook ring, spiral and arc about 5 degrees toward the calf (clockwise/down toward lower right pivot). Show strain: the 6-10 hooks nearest the clip uncurl partly and their spacing widens progressively; hooks on the far upper-left side sit closer together. Subtle, not broken. (3) Calf: neck stretched forward toward the pit rim without rising, muzzle low and reaching. Add a thin amber rim light along its back and outstretched muzzle so its silhouette reads at small size. (4) Sprouts: replace the single sprout with 4-5 tiny two-leaf seedlings on the pit rim directly ahead of the muzzle, each no larger than the current sprout. Make them the brightest saturated green below the spiral. The leader, nearest the muzzle and slightly ahead, has one extra opened true leaf; extend the amber strip so it ends on that leaf. (5) Mould: give its pale edge a tapering tongue creeping toward the pit, arrow-like, kept dimmer than the green. Eye path must read: spiral, taut cord, calf's reach, seedlings."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "S字に垂れていた紐の端を、留め具から子牛の脇腹の下へ消える一本のまっすぐな三つ編みに替えた。上の部分より細く、撚りもきつくしてある。輪のレイヤー全体(鉤、赤い渦、青い弧、上の紐)を留め具を軸に時計回りへ5度回した。左腕の鉤は間隔を組み直し、上の遠い鉤は寄り集まり、留め具近くの鉤は広がって一部ほどけている。子牛は首と頭を低く縁へ伸ばし、背と鼻先に細い琥珀の縁光が入った。一本だった芽は縁に並ぶ五本の鮮やかな緑の双葉になり、先頭の一本の本葉が琥珀の帯の終わりを受ける。カビは細く尖った舌を穴の方へ伸ばしている。",
+      "en": "The slack S-curved tail is replaced by one straight, thinner, tighter three-strand braid running from the clip in under the calf's flank. The whole ring layer (hooks, spiral, blue arc, upper cord) is rotated 5° clockwise about the clip; the left arm's hooks are re-spaced so the far upper ones bunch and those near the clip spread and partly uncurl. The calf's head and neck now stretch low toward the rim with a thin amber rim light along its back and muzzle. The single sprout became five small bright-green seedlings on the rim, and the leader's true leaf catches the end of the amber ground strip. The mould now sends a narrow tapering tongue toward the pit."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "漆黒に近い地に、小さな巻き鉤が並ぶ暗い卵形の輪があり、中に赤い渦、上に細い青い弧がかかる。輪全体はわずかに右へ傾いている。輪の左下にある霜の針の留め具から、張った編み紐がまっすぐ斜めに下り、霜の芝に横たわる、ほつれた赤いショールの暗い子牛の脇腹の下へ消える。子牛は灰色の楕円の灰の穴へ首を低く伸ばし、背と鼻先は細い琥珀の光で縁取られている。鼻先のすぐ前の穴の縁に鮮やかな緑の小さな芽が五本立ち、右下のほつれた淡い灰色のカビが穴へ向けて細く尖った舌を伸ばしている。",
+    "en": "On a near-black field, a dark egg-shaped ring of small curled hooks surrounds a red spiral, with a thin blue arc over its top. The whole ring tilts slightly to the right. From a frost-needled clip at its lower left, a taut braided cord runs in a straight diagonal down to a dark calf in a frayed red shawl lying on frosted turf, and disappears under its flank. The calf stretches its neck low toward a grey oval ash pit, its back and muzzle edged in thin amber light. On the pit's rim just ahead of its muzzle stand five tiny vivid-green seedlings, and a ragged pale-grey mould at the lower right pushes a thin pointed tongue toward the pit."
+  },
+  "minutes": {
+    "ja": "第36世代の評議会は柔道家、生態学者、マーケター。柔道家は「誰も握っていない死んだ組み手」と見て、均衡しすぎた輪を崩すため子牛に紐をくわえさせたいと述べた。生態学者は「子牛は紐をつかまず草を食む」と反論し、右下のカビを芽を養う菌類と捉えた。マーケターは、スマホサイズでは赤い渦しか残らないと指摘。柔道家は案を押さえ込みに改め、子牛が紐の端に横たわり緑へ首を伸ばすことで紐が張り、輪が五度崩れるとした。生態学者は大きな芽を焼け跡一日目の嘘として退け、大きさでなく数で見せることに。全員一致で、張った紐、張りの出た輪、小さく鮮やかな芽四、五本、子牛の琥珀の縁光、穴を指すカビの舌を決定。結果、視線の流れは通ったが、鉤の張りは弱く、紐は消えかけ、芽は先頭のない整列になった。題は「張りつめた一本、緑へ首を伸ばす」。",
+    "en": "Generation 36 council: Judoka, Ecologist, Marketer. The Judoka saw a dead grip and a ring too balanced to act; he wanted the calf to bite the cord. The Ecologist objected that calves graze, not grip, and saw the mould as the sprout's fungal feeder. The Marketer said at phone size only the red spiral survived. The Judoka reworked it as a hold-down: the calf lay on the tail and reached for the green, pulling the cord taut and the ring five degrees off balance. The Ecologist refused a giant sprout as a lie on a fresh burn: legible by number, not size. Unanimous: taut cord, strained ring, four or five tiny bright seedlings, amber rim light on the calf, mould tongue toward the pit. Result: the eye path works, but hook strain barely shows, the cord nearly vanishes, and the seedlings stand in a tidy row with no leader. Title: \"Pinned Line, Reaching for the Green\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

@@ -1,0 +1,423 @@
+{
+  "generation": 34,
+  "createdAt": "2026-12-11T00:30:38.955Z",
+  "seed": 525839490,
+  "imageHash": "1a31c654a5c44c2dbaa32cb0347aa6a20a5f1e0924b359eab47cbb50c26134dc",
+  "title": {
+    "ja": "冷えても確か、つないだままの一本",
+    "en": "Cold but Sound, Kept on the Line"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "看護師",
+        "en": "Nurse"
+      },
+      "specialty": {
+        "ja": "新生児集中治療室の夜勤看護",
+        "en": "Neonatal intensive care night nursing"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "宇宙飛行士",
+        "en": "Astronaut"
+      },
+      "specialty": {
+        "ja": "船外活動とテザー運用",
+        "en": "EVA spacewalks and tether operations"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "法医学者",
+        "en": "Forensic Pathologist"
+      },
+      "specialty": {
+        "ja": "死後経過時間の推定",
+        "en": "Postmortem interval and time-of-death estimation"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。今日は看護師さん、宇宙飛行士さん、法医学者さんにお集まりいただきました。前回の評議会では、白い麹を暗くし、仔牛の鼻先にかすかな琥珀色の光を置いて、近くの鉤を段階的に仔牛へ向けました。真ん中の一本だけは振り向かない暗い鉤として残しています。今日はこれを第34世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone. We have a nurse, an astronaut and a forensic pathologist with us today. Last time the council dimmed the white koji, put a faint amber glow at the calf's muzzle, and made the nearby hooks turn toward it in steps, leaving one dark hook that did not turn. Today we decide how this grows into Generation 34. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "NICUで夜勤をしている看護師です。巡回のとき最初に見るのは、赤ちゃんが息をしているか、体が温かいか。この子牛は霜の降りた地面に寝ていて、麹のかさぶたは保温ランプを下げすぎたみたいに見えます。鼻先のかすかな琥珀色だけが生きているしるしで、でもリズムが見えないんです。鼻先から外へ薄れていく柔らかい琥珀の輪を三つか四つ、規則正しい呼吸数みたいに等間隔で描きたい。振り向かなかった暗いフックは、私なら真っ先に様子を見に行く患者です。",
+        "en": "I'm a NICU night-shift nurse. On rounds, the first thing I check is whether the little one is breathing and whether it's warm. This calf lies on frosted ground, and the koji crust looks like a warming lamp someone turned down too far. That faint amber at the muzzle is the only sign of life, and it doesn't show a rhythm. I'd draw the breath as three or four soft amber rings fading outward from the muzzle, evenly spaced like a steady respiratory rate. The dark hook that didn't turn is the patient I'd walk to first."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "専門は船外活動、テザーと手すりの運用です。僕にはあのフックの輪が船外活動用の手すりの列に見えますし、右側に垂れている編み紐は、どこにも繋がっていない命綱に見えます。宇宙では、どこにも繋がらずに漂い出したクルーは助かりません。看護師さんに賛成で、最初に向かうべきは暗いフックです。命綱を振り下ろしてあのフックに掛け、ピンと張らせる。そこから子牛の鼻先まで細い琥珀色の線を一本引きたい。看護師さんの呼吸の輪は、その線に沿って脈打たせればいいと思います。",
+        "en": "I train spacewalks, tethers and handrails. To me that ring of hooks is a run of EVA handrails, and the braided cord on the right is a safety tether hanging loose, clipped to nothing. Out there, a crewmember who drifts free is lost. I agree with the nurse: the dark hook comes first. I'd have the tether swing down and clip onto that hook, pulled taut, with a thin amber line running from it to the calf's muzzle. Her breathing rings could pulse along that line."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私の仕事は死亡推定時刻を出すことです。お二人ともこの子牛は生きている前提ですが、私はまだそこに署名できません。かすかな光やランプのような輪は、私たちが見たいものなんです。体そのものが示すのは熱です。温かい体なら下の霜を溶かすし、冷えていく体なら毛の上に霜が降ります。だから子牛のお腹に沿って、霜が溶けた細く暗い輪を描き、背中には霜を載せない。それは希望じゃなくて証拠です。それと、あの暗いフックを繋ぐ前に、まず私に検分させてほしいですね。",
+        "en": "I estimate time of death for a living. You both assume this calf is alive; I wouldn't sign that yet. A faint glow and lamp-like rings are what we want to see. What the body itself would show is heat. A warm body melts the frost beneath it, and a cooling one lets frost settle on its fur. So draw a thin dark thawed halo in the frost hugging the calf's belly, with no frost on its back. That's evidence, not hope. And before we tether that dark hook, I'd like to examine it first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "法医学者さんは、まだ仔牛が生きているとは言えないそうです。呼吸の輪ではなく、お腹の下の霜が解けた輪、つまり熱で命を示したいと。看護師さん、その解けた跡で証拠として十分ですか。それとも、生きていると伝わるには新生児の呼吸が目に見える必要がありますか。",
+        "en": "Our pathologist won't call the calf alive yet. She'd show its life through heat: a thawed halo in the frost under the belly instead of your breathing rings. Nurse, is that thaw enough evidence for you, or does a newborn's breath need to be visible to read as alive?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "正直、彼女の言う解けた跡のほうが私の輪より確かな証拠です。お腹の下の輪っかは、この体が何時間も温かかったことを示してくれる。でも「今」のことは分からないんです。霜の上なら呼吸だって物理的に見えます。温かくて湿った息は白い湯気になるから。私の輪はやめて、鼻の穴から小さく淡い白い息をひとつ、上へ行くほど薄くなるように。解けた跡と白い息で、過去と今。それと宇宙飛行士さん、鼻先に線をつなぐのはやめてください。新生児の気道には何も触れさせたくないんです。",
+        "en": "Honestly, her thaw is better evidence than my rings. A halo under the belly tells me the body has been warm for hours. But it doesn't tell me about right now. On frosted ground, breath is physical too: warm, wet air turns to vapour. So drop my lamp rings and give the calf one small, pale breath cloud at the nostrils, thinning as it rises. Thaw plus vapour, past and present. And to our astronaut: please don't run a line to the muzzle. Nothing should touch a newborn's airway."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "宇宙飛行士さん、看護師さんは鼻先へ琥珀色の線を引く案に反対しています。法医学者さんも、暗い鉤に何かをつなぐ前に調べたいとのことです。仔牛に触れずに、テザーはまだ役目を果たせますか。それと、もし調べた結果、その鉤が固定点として安全でないとわかったらどうしますか。",
+        "en": "Astronaut, the nurse has ruled out your amber line to the muzzle. And our pathologist wants to examine the dark hook before anything gets clipped to it. Can your tether still do its job without touching the calf? And what would you do if her examination finds that hook isn't safe to anchor to?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "看護師さん、ごもっともです。鼻先からは線を外します。そもそも命綱の役目はクルーに触れることじゃなくて、構造物がクルーを見失わないようにすることなんです。法医学者さんにも賛成です。船外活動では、荷重をかける前にアンカーを必ず点検します。もしあの暗いフックが駄目なら、僕らの鉄則は「別の場所に掛けるまで外すな」です。命綱は隣の振り向いたフックに掛けて、少したるませておく。先端は解けた霜の跡の上、子牛から手のひら一つ分のところに置きます。いつでも使えるけど、触れてはいない。",
+        "en": "Fair, nurse, the line comes off the muzzle. A tether's job isn't to touch the crewmember anyway. It keeps the structure from losing them. And I'm with the pathologist: on EVA we inspect every anchor before we put load on it. If that dark hook fails, we follow our rule of never unclipping before you're clipped somewhere else. The tether clips to the turned hook beside it and holds slack, its loose end lying in the thawed patch a hand's width from the calf. It's ready, but not touching."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "法医学者さん、暗い鉤を調べたいとおっしゃっていましたね。どうぞ。何が見えますか。固定点として壊れているのか、それとも別の何かでしょうか。それから看護師さんは、あなたの解けた跡に加えて、鼻先に息の白いもやを描きたいそうです。そのもやは証拠になりますか。それともまた願望でしょうか。",
+        "en": "Pathologist, you asked to examine the dark hook, so the floor is yours. What do you find, and is it a failed anchor or something else? Also, the nurse now wants a breath cloud at the nostrils on top of your thaw. Does that vapour pass as evidence for you, or is it wishful again?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "暗いフックの所見です。骨折も変形もなく、損傷はありません。ただ冷えているだけで、反応できるほど温まらなかった一本なんです。だから、そのフックにだけ地面と同じ白さの細かい霜を付けてください。壊れたアンカーではありません。冷えてはいても健全なので、宇宙飛行士さんにはそこに繋いでもらっていいと思います。息の湯気については、溶けた霜の輪を裏付けるので認めます。独立した二つの所見が一致すれば証拠になります。ただし薄く、無色で、小さく。決して光らせないでください。光る息、それこそが願望の部分です。",
+        "en": "My finding on the dark hook: no fracture, no deformity. It's intact. It's simply cold, the one hook that never got warm enough to respond. So draw a fine rime of frost along just that hook, the same white as the ground. It isn't a failed anchor. It's cold but sound, so I'd let the astronaut clip there. As for the vapour, I accept it because it corroborates the thaw. Two independent signs that agree count as evidence. Keep it faint, colourless and small, never glowing. A glowing breath would be the wishful part."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "宇宙飛行士さん、法医学者さんの見立てでは、暗い鉤は冷えて霜をまとっているけれど壊れてはいないので、つないでいいそうです。テザーは冷えたその鉤自体につなぎますか。それともやはり隣の温かい鉤にしますか。前回の振り向きは近くでしか見えなかったので、部屋の向こうからはどちらがよく伝わるでしょう。",
+        "en": "Astronaut, the pathologist calls the dark hook cold but sound, frosted, and says you may clip there. Would you clip the tether to the cold hook itself, or still to its warm neighbour? Which reads more clearly from across the room? Last time's turn only showed up close."
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "法医学者さんが健全だと診断するなら、冷えたフックの方に掛けます。軌道上でも、日陰のハードウェアは芯まで冷えますが、それでもちゃんと体を支えてくれるんです。部屋の向こうから見ると、琥珀色の先端が並ぶ中で霜をまとった白いフックが一本だけあれば、それだけでもう列の中で一番目立つ異物になります。そこに編み紐が輪の右側から離れて、闇を横切る長くたるんだ弧を描いてその白いフックに落ちていく。小さな向きの変化は遠目に見えなかったけど、大きな弧なら遠くからでも読めます。紐の端は解けた霜の跡に置いて、看護師さんの吐く息のそばだけど触れない位置に。",
+        "en": "If she certifies it sound, I clip to the cold one. In orbit, hardware sitting in shadow goes cold-soaked, and it still holds you. From across the room, a single rime-white hook among warm amber tips is already the brightest odd point in that row. Then the braided cord leaves the ring's right side and drops in one long, sagging curve across the dark to that white hook. A big curve reads at distance where small turns didn't. The loose end lies in her thaw, near the nurse's breath cloud but not touching it."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "看護師さん、ここまでで出ているのは、解けた輪、かすかな無色の息、霜をまとった冷たい鉤、そしてそこへ垂れ下がってつながるテザーです。最初に、灰色の麹は保温ランプを下げすぎたように見えるとおっしゃっていましたね。このままにしますか。それとも、あなたの患者さんのために少し戻すべきでしょうか。",
+        "en": "Nurse, here's what we have so far: a thaw halo, a faint colourless breath, a rime-frosted cold hook, and the tether sagging down to clip onto it. You opened by saying the grey koji looked like a warming lamp turned down too far. Do we leave it as it is, or does your patient need it brought back up?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "少しだけ上げて、でも上げすぎないで。新生児は温め直すときもゆっくりなんです。温めすぎは寒さと同じくらい害になるので。前回の議事録にも麹が枯れすぎたとあって、私もそう思います。かさぶたを穴の方へ少しだけ戻して、縁を埋めて、死んだような灰色から柔らかいオフホワイトに。光らせないで、子牛までは届かせない。冷たいフックが霜をまとったまま、それでも信頼されるのがいいですね。冷えた赤ちゃんにもそうするんです。見放さないで、そばに置いておく。",
+        "en": "Bring it up a little, never all the way. With newborns we rewarm slowly, because overheating harms them as surely as cold does. Last council's notes say the koji died back too far, and I agree. Let the crust creep a short step back toward the pit, edge filling in, colour from dead grey to a soft off-white. No glow, and it shouldn't reach the calf. I like the cold hook staying frosted and still being trusted. That's how we treat a cold baby: you don't give up on it, you keep it close."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。法医学者さん、決める前に一点だけ確認させてください。宇宙飛行士さんは、霜の白い鉤がいちばん目立つ点になると見込んでいますが、麹もオフホワイトへ明るくなります。二つの白がぶつかりませんか。それと、解けた跡、かすかな息、霜の鉤、そこへつなぐテザー、麹を一段戻す、という全体で納得できますか。",
+        "en": "We're close. Pathologist, one check before we decide. The astronaut is counting on the rime-white hook as the brightest odd point, and now the koji brightens toward off-white too. Will two whites compete? And is the full package acceptable to you: thaw, faint breath, frosted hook, tether clipped there, koji rewarmed a step?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "化学的に正直に描けば、競合はしません。霜は氷です。くっきりと結晶質で、ほのかに青白く、鋭い針のような質感です。生きた麹はマットでクリーム色、柔らかい縁の温かいオフホワイト。片方は冷たく、片方は生きて見えるので、目はちゃんと区別します。看護師さんの言う通り、麹はフックより暗く抑えてください。全体の案には同意します。条件は一つだけ、子牛の背中には霜を付けないこと。その一点で、見る人が眠っている子牛と読むか遺体と読むかが決まります。私は証拠が眠りを指すようにしたいんです。",
+        "en": "They won't compete if we keep them chemically honest. Rime is ice: crisp, crystalline, faintly blue-white, with sharp needles. Living koji is matte and creamy, a warm off-white with a soft edge. One reads cold and the other alive, so the eye separates them. Keep the koji below the hook's brightness, as the nurse said. I accept the full package. My one condition is that no frost appears on the calf's back. That single detail decides whether a viewer reads a sleeping calf or a body, and I want the evidence pointing to sleep."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。決定案を読み上げます。残すもの：卵形の輪、赤い渦、青い弧、ショール、灰の穴、先が琥珀色に光る振り向いた鉤、そして振り向かない暗い鉤。変えるもの：仔牛のお腹の下の霜に細い解けた輪を入れ、背中には霜を置かない。鼻先に、小さくかすかで色のない息のもやを描く。振り向かない鉤には、青みがかった白で鋭い霜をまとわせる。編み紐は長く垂れた一本の弧を描いてその鉤につながり、端は仔牛に触れずに解けた跡の中に置く。麹は灰の穴のほうへ一歩だけ戻し、つやのないクリーム色のオフホワイトにする。光らせず、鉤より暗く保つ。お一人ずつ、賛成か修正かをお聞かせください。",
+        "en": "Thank you all. Here's the draft. Keep: the ring, spiral, arc, shawl, ash pit, the amber-tipped turned hooks, and the dark hook still unturned. Change: a thin thawed halo in the frost under the calf's belly, with no frost on its back. Add a small, faint, colourless breath cloud at the nostrils. Frost the unturned hook with crisp blue-white rime. The braided cord drops in one long sagging curve to clip onto that hook, its loose end resting in the thaw without touching the calf. The koji creeps back a step toward the pit in matte, creamy off-white, never glowing and kept dimmer than the hook. Please accept it or amend it, each of you."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。いい申し送りみたいです。下は温かくて、今も息をしていて、冷えた一本はちゃんと診てもらって命綱につながれていて、ランプはそっと上げてある。修正ではなく職人さんへのお願いですが、白い息は本当に小さく、鼻先からも命綱の端からも離れて上へ立ちのぼるようにしてください。気道をふさいでいるようには絶対に見えないように。",
+        "en": "I accept. It reads like a good handover: warm underneath, breathing now, the cold one checked and kept on the line, the lamp nudged up gently. My only plea is for the craftsman, not an amendment: keep the breath cloud truly small, rising away from the muzzle and the tether's loose end, so nothing ever looks like it's covering the airway."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。法医学者さんの、鋭い霜と柔らかなクリーム色の麹の描き分けで、白が二つになる心配は解消しました。修正ではなく職人さんへのお願いを一つだけ。紐の上端は今垂れている輪の位置にしっかり留めたままにしてください。構造物から冷えたフックまで、両端が固定されていて、その間に本物のたるみがあるように見せたいんです。上が外れた命綱は、ただ落ちたロープです。それと、紐の端は看護師さんの立ちのぼる息から離しておいてください。",
+        "en": "I accept. The pathologist's split between crisp rime and creamy koji solves my worry about two whites. One note for the craftsman, not an amendment: the cord's upper end must stay fixed to the ring where it hangs now, so it reads as anchored at both points, structure to cold hook, with a real sag between them. A tether that's loose at the top is just a dropped rope. And keep the loose end clear of the nurse's rising breath."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "同意します。所見がお互いに矛盾していません。下は温かく、今も呼吸していて、冷えたフックは健全なまま使われている。修正ではなく職人さんへの一言です。溶けた霜の輪は光らせず、内側の縁が柔らかい、湿って暗くなった地面として描いてください。霜が溶けた跡に残るのは湿った土で、光じゃありません。それと、合意通り子牛の背中には霜を付けないこと。私が報告書に署名する根拠はそこです。",
+        "en": "I accept. The findings are consistent with each other: warm underneath, breathing now, the cold hook sound and in use. One note for the craftsman, not an amendment: the thaw halo should be darker wet ground with a soft inner edge, not a glow. Thaw leaves damp soil, not light. And keep the calf's back clean of frost, as agreed. That detail is what I'd sign the report on."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全員一致です。第34世代は、願望ではなく生きている証拠を示します。お腹の下の湿った解け跡、小さく色のない息、霜をまとって確かめられ、なおテザーを託される冷たい鉤、そしてやさしく一段だけ戻した麹です。皆さんから職人への注意点も指示書に入れます。息は小さく何にも触れないこと、テザーは両端で固定すること、解け跡は光ではなく湿った地面であること。ありがとうございました。",
+        "en": "It's unanimous. Generation 34 shows evidence of life instead of hope: a damp thaw under the belly, a small colourless breath, the cold hook frosted and checked and still trusted with the tether, and the koji rewarmed one gentle step. Your notes for the craftsman go into the brief: the breath stays small and clear of everything, the tether is anchored at both ends, and the thaw is damp ground, not light. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。小さな巻いた鉤が並ぶ暗い卵形の輪が、赤い渦の糸と細い青い弧を囲んでいる。輪の右側から淡い編み紐が一本の長いたるみを描いて左下の鉤まで垂れ、明るい青白の霜の針をまとった一本の鉤に留め具でつながり、そこから短い端がまっすぐ地面へ垂れている。下では霜の降りた暗い草地に、ほつれた赤いショールをまとった仔牛が灰色の灰の穴のそばに伏し、そのまわりの地面は解けて暗く、鼻先からかすかな無色の息が上っている。右下の縁には、つやのないクリーム色の麹のぎざぎざした皮がしがみついている。",
+        "en": "Done. A dark egg-shaped ring of small curled hooks surrounds a red spiral thread and a thin blue arc. From the ring's right side a pale braided cord now sags in one long curve down to the lower-left hooks, clipping onto a single hook bristling with bright blue-white frost needles; from there a short loose end hangs straight down to the ground. Below, on frosted dark turf, a calf wrapped in a frayed red shawl lies beside a grey ash pit, its body ringed by a darker patch of thawed ground, a faint colourless breath rising from its muzzle. A ragged crust of matte cream mould clings to the lower right edge."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "霜をまとったフックと命綱は部屋の向こうからでも読めます。命綱につないだまま見守る冷えた赤ちゃんそのもの。でも私の患者のサインは静かすぎるくらいで、息も解けた跡も顔を近づけないと見えないし、麹は「そっと一段」より強く戻ってしまいましたね。",
+        "en": "The frosted hook on its tether reads from across the room, exactly like the cold baby you keep on the line. But my patient's signs are almost too quiet: I have to lean in to find the breath and the thaw, and the koji came back stronger than one gentle step."
+      },
+      "titleProposal": {
+        "ja": "冷えても確か、つないだままの一本",
+        "en": "Cold but Sound, Kept on the Line"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "アンカーは効いています。霜をまとったフックと、闇を横切る紐は部屋の向こうからでも見える。前回の向きの変化ではできなかったことです。ただ正直に言うと、紐がほぼ一直線で、頼んだたるみより張りつめているし、紐の端も解けた霜の跡じゃなく子牛からずっと離れた地面に落ちている。冷えたフックはちゃんと支えているのに、子牛はまだ命綱の外にいる感じです。",
+        "en": "The anchor works: you see that frosted hook and the cord crossing the dark from across the room, which the last turn never managed. But honestly it runs nearly straight, more taut than the slack sag I asked for, and the loose end drops to the ground well away from the calf instead of resting in the thaw, so the cold hook holds while the calf sits off the line."
+      },
+      "titleProposal": {
+        "ja": "冷えた一本に掛ける",
+        "en": "Clipped to the Cold One"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "子牛の背中に霜はなく、体に眠りと矛盾する所見もないので、そこまでは署名できます。ただ、この絵でいちばん強い所見は患者じゃなくて霜の付いたフックです。溶けた跡と息は見る人が見落とすほど薄いし、麹は戻りすぎて、クリーム色というより黄土色になっています。",
+        "en": "The calf's back is clean of frost and nothing on the body contradicts sleep, so I can sign that much. But the strongest finding in the image is the frosted hook, not the patient: the thaw and breath are faint enough that a viewer will miss them, and the koji came back too far, toward tan rather than cream."
+      },
+      "titleProposal": {
+        "ja": "所見は眠りと矛盾しない",
+        "en": "Findings Consistent with Sleep"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも、いちばん強く伝わるのはテザーにつながれた霜の鉤で、仔牛の兆しはまだ静かすぎて題を担えないという点で一致しています。看護師さんの案はその鉤を名指していて、宇宙飛行士さんの「冷えた一本に掛ける」も含んでいます。第34世代の題は「冷えても確か、つないだままの一本」とします。かすかな解け跡と息、たるみ、麹のことは次の評議会への記録に残します。",
+        "en": "All three of you agree the frosted hook on its tether is what reads strongest, while the calf's signs stay too quiet to carry a title. The nurse's proposal names that hook, and it already holds the astronaut's clip to the cold one. So Generation 34 is \"Cold but Sound, Kept on the Line.\" The faint thaw, breath, slack and koji go into the minutes for the next council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全員一致：仔牛の命を物理的な証拠（解け跡とかすかな息）で示し、振り向かない鉤に霜をまとわせて垂れたテザーを長いたるみでつなぎ、麹をやさしく一段戻す。",
+      "en": "Unanimous: show the calf alive through physical evidence (thaw halo, faint breath), frost the unturned hook and clip the hanging tether to it in a long sag, and rewarm the koji one gentle step."
+    },
+    "keep": {
+      "ja": "卵形の鉤の輪、赤い渦、青い弧、赤いショールの仔牛、霜の地面、灰の穴、段階的に振り向いた琥珀色の先の鉤、振り向かない鉤の位置と姿勢、輪に留まった紐の上端。新たな光は一切加えない。",
+      "en": "The egg-shaped ring of hooks, red spiral, blue arc, calf with red shawl, frosted ground, ash pit, the graded amber-tipped turned hooks, the unturned hook's position and pose, and the cord's upper anchor on the ring; no new glow anywhere."
+    },
+    "change": {
+      "ja": "仔牛のお腹に沿う暗く湿った解け跡、背中に霜なし。鼻先から離れて上る、ごく小さくかすかな無色の息。振り向かない鉤に青白く鋭い霜。編み紐は輪から長い一本のたるみで垂れてその鉤につながり、端は仔牛と息から離れて解け跡に置く。麹は灰の穴へ一歩戻り、つやのないクリーム色のオフホワイトで、霜より暗く。",
+      "en": "Dark damp thaw halo hugging the calf's belly, no frost on its back; a tiny faint colourless breath cloud rising away from the muzzle; crisp blue-white rime on the unturned hook; the braided cord sags in one long curve from the ring down to clip onto that hook, its loose end resting in the thaw clear of calf and breath; the koji creeps a step toward the pit in matte creamy off-white, dimmer than the rime."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 33; preserve everything not named here: the egg-shaped hook ring, red spiral, blue arc, calf and frayed red shawl, frosted ground, ash pit with dull amber cracks, the graded amber-tipped hooks turning toward the calf, and the one unturned hook's position and pose. Add no new glow anywhere.\n\n1. Thaw: a thin halo of darker, damp-looking ground (desaturated near-black brown, slightly wet sheen at most) hugging the calf's belly and flanks where it touches the frost, soft inner edge, frost resuming outside it. It must never read as light. The calf's back, shawl and fur get no frost at all.\n\n2. Breath: one tiny, faint, colourless vapour wisp at the nostrils, low opacity, drifting up and away from the muzzle, thinning to nothing. No amber, no glow. Keep it small; it must not cover the muzzle or touch the tether.\n\n3. Cold hook: coat the unturned dark hook in crisp rime: fine faintly blue-white crystalline needles along its outline, sharp-edged. It should be the brightest odd point in the hook row, readable at distance.\n\n4. Tether: the braided cord keeps its upper end fixed exactly where it hangs on the ring's right side. Extend it downward in one long, visibly sagging catenary curve across the dark to clip onto the frosted hook (draw a small clip/loop at the hook). Past the clip, a short loose end drops and rests inside the thaw about a hand's width from the calf, touching neither calf nor breath.\n\n5. Koji: the lower-right crust grows a short step back toward the ash pit, ragged edge filling in. Recolour from dead grey to matte, creamy warm off-white with soft edges. No glow, no sparkle; keep it dimmer than the rime hook and clear of the calf."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "仔牛の背・耳・鼻先の霜を消し、お腹と脇腹、尻のまわりにぼかした暗く湿った解け跡を敷き、鼻孔から右上へ上る小さな無色の息を加えた。紐の縦の螺旋は輪の固定点をそのままに、計算したカテナリー（a=170）に沿って振り向かない鉤の灰色の留め具まで垂らした。その鉤には鋭い青白の霜の針と小さな霜の結晶をまとわせ、留め具の先から短い編み紐の端が落ちて解け跡の中でほどける。麹のむき出しの三日月を縮めて灰の穴へ一歩這い戻らせ、灰色から控えめなつやのないクリーム色に塗り替えた。",
+      "en": "Removed the calf's back/ear/muzzle frost and laid a blurred near-black damp thaw halo round its belly, flanks and rump, with a tiny colourless breath wisp rising up and right off the nostrils. The cord's vertical helix was rerouted from its unchanged ring anchor along a computed catenary (a=170) to a grey clip on the unturned hook, which now carries crisp blue-white rime needles and a few frost plates; a short braided loose end drops past the clip and frays out in the thaw. The koji's bare crescent shrank so it creeps back toward the pit, recoloured from grey to a dim matte cream."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "小さな巻いた鉤が並ぶ暗い卵形の輪が、赤い渦の糸と細い青い弧を囲んでいる。輪の右側から淡い編み紐が一本の長いたるみを描いて左下の鉤まで垂れ、明るい青白の霜の針をまとった一本の鉤に留め具でつながり、そこから短い端がまっすぐ地面へ垂れている。下では霜の降りた暗い草地に、ほつれた赤いショールをまとった仔牛が灰色の灰の穴のそばに伏し、そのまわりの地面は解けて暗く、鼻先からかすかな無色の息が上っている。右下の縁には、つやのないクリーム色の麹のぎざぎざした皮がしがみついている。",
+    "en": "A dark egg-shaped ring of small curled hooks surrounds a red spiral thread and a thin blue arc. From the ring's right side a pale braided cord now sags in one long curve down to the lower-left hooks, clipping onto a single hook bristling with bright blue-white frost needles; from there a short loose end hangs straight down to the ground. Below, on frosted dark turf, a calf wrapped in a frayed red shawl lies beside a grey ash pit, its body ringed by a darker patch of thawed ground, a faint colourless breath rising from its muzzle. A ragged crust of matte cream mould clings to the lower right edge."
+  },
+  "minutes": {
+    "ja": "第34世代評議会：NICU看護師、船外活動の宇宙飛行士、法医学者。Aは呼吸の輪を、Bは暗い鉤から鼻先へのテザーを提案。Cは願望で生存と判断せず、お腹の下の解け跡と背中に霜がないことを証拠に求めた。Aは輪を取り下げ無色のかすかな息に替え、気道に触れるものを禁じた。Cは暗い鉤を調べ、壊れておらず冷えているだけと判定。Bはそこへテザーを掛けた。Aは麹を一段だけ温め戻すよう求めた。全員一致：解け跡、かすかな息、霜をまとう振り向かない鉤、輪から垂れてそこへ掛かる編み紐、麹はクリーム色で灰の穴へ一歩戻す、新たな光なし。他は維持。結果：霜の鉤は遠くからも読めるが、紐はほぼ張りつめ、端は仔牛から遠くに落ち、解け跡と息は弱すぎ、麹は戻りすぎて黄褐色寄りに。題「冷えても確か、つないだままの一本」。",
+    "en": "Generation 34 council: NICU Nurse, EVA Astronaut, Forensic Pathologist. A wanted breathing rings; B a tether from the dark hook to the muzzle. C refused to call the calf alive on hope and asked for evidence: a thaw under the belly, no frost on its back. A traded her rings for a faint colourless breath and banned anything at the airway. C examined the dark hook: intact, just cold. B clipped the tether there. A had the koji rewarmed one gentle step. Unanimous: thaw halo, faint breath, rime-frosted unturned hook, braided cord sagging from the ring to clip onto it, koji back toward the pit in matte cream, no new glow. All else kept. Result: the frosted hook reads from across the room, but the cord runs nearly taut, its loose end lands far from the calf, thaw and breath are too faint, and the koji came back too far, toward tan. Title: \"Cold but Sound, Kept on the Line\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

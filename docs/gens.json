@@ -922,8 +922,32 @@
       "createdAt": "2026-12-12T00:33:41.687Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dg1BxLKDK2h/"
+    },
+    {
+      "n": 39,
+      "title": {
+        "ja": "ケインの中の熾火、乾ききった足跡",
+        "en": "Ember in the Cane, the Trail Gone Dry"
+      },
+      "experts": [
+        {
+          "ja": "光学研究者",
+          "en": "Optical Physicist"
+        },
+        {
+          "ja": "ガラス工芸家",
+          "en": "Glass Artist"
+        },
+        {
+          "ja": "書家",
+          "en": "Calligrapher"
+        }
+      ],
+      "createdAt": "2026-12-12T06:29:08.516Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 38,
-  "updatedAt": "2026-12-12T00:34:52.938Z"
+  "latest": 39,
+  "updatedAt": "2026-12-12T06:29:08.517Z"
 }

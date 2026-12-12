@@ -1,0 +1,423 @@
+{
+  "generation": 39,
+  "createdAt": "2026-12-12T06:29:08.516Z",
+  "seed": 2479873070,
+  "imageHash": "a7c58261755111b631fbc7263680ff5a1173cb0befbaa14d4fce2813dba05b0c",
+  "title": {
+    "ja": "ケインの中の熾火、乾ききった足跡",
+    "en": "Ember in the Cane, the Trail Gone Dry"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "光学研究者",
+        "en": "Optical Physicist"
+      },
+      "specialty": {
+        "ja": "斜光とインターフェロメトリ撮像",
+        "en": "Raking-light and interference imaging"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "ガラス工芸家",
+        "en": "Glass Artist"
+      },
+      "specialty": {
+        "ja": "バーナーワークの硼珪酸ガラス彫刻",
+        "en": "Flameworked borosilicate glass sculpture"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "書家",
+        "en": "Calligrapher"
+      },
+      "specialty": {
+        "ja": "楷書と飛白の筆順",
+        "en": "Kaisho and dry-brush stroke-order calligraphy"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。光学研究者さん、ガラス工芸家さん、書家さん、よろしくお願いします。前回の評議会は、ひとりの歩き手の足跡を留め具まで、そして灰の穴まで続かせ、定在波の中で唸るまっすぐな紐を加えることを全員一致で決め、「灰の中の足跡ひとつ」と名づけました。今日は、この作品を第39世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Optical Physicist, our Glass Artist, and our Calligrapher. Last time, the council unanimously added one walker's boot prints leading to the clip and on to the ash pit, with a straight cord humming inside a standing wave, and called it \"One Print in the Ash.\" Today we decide how it evolves into Generation 39. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "光学研究者です。専門は斜光と干渉縞です。私の見立てでは、この絵には一貫した光源がありません。子牛の琥珀色の縁取りの光はどこから来ているのか分からないし、足跡が読めないのは、灰のくぼみはフラットな光の下では見えないからです。くぼみはすれすれの光で影になって初めて見えます。そこで光源を物理的にひとつに決めたい。灰の穴の低い熾火です。地面とほぼ平行に光を走らせれば、足跡ひとつひとつの奥の壁にくっきり影が落ちて、足跡の順番がやっと読めるようになります。紐の定在波の節も、本物の干渉縞として光るはずです。",
+        "en": "I'm an optical physicist; I work with raking light and interference fringes. My diagnosis is that this image has no consistent light source. The calf's amber rim light comes from nowhere, and the boot prints fail because a depression in ash is invisible under flat light. It only shows up as a shadow under grazing light. I propose one physical source, a low ember in the ash pit, sending light almost parallel to the ground. Every print would then cast a crisp shadow on its far wall, so the trail's order could finally be read, and the cord's standing-wave nodes would flash as real interference fringes."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "バーナーで硼珪酸ガラスの棒を引いている者です。素材として見ると、このコードは死んだ針金にしか見えません。ここまで細く張り詰めたものなら、引き伸ばしたガラスのように内側に光を抱えているはずです。Aさんの低い熾火には賛成で、もう一歩進めたい。熾火の光を傷口のところからコードに入れて、ケインの中を光が走るように上へ通すんです。根元は灼熱に光って、クリップに近づくほど冷えて白く曇っていく。そうすると節のところが、ガラスに応力がかかって割れかねない場所になります。",
+        "en": "I'm a flameworker; I pull borosilicate rod in a torch. To me this cord is wrong as material: it reads as dead wire, while anything stretched that thin and taut should be pulled glass, holding light inside it. I like A's low ember, and I'd go further. Let the ember actually enter the cord at the furrow and run up it like light through a cane, glowing hot at the bottom and cooling to frosted white at the clip. Then the nodes are where the glass is stressed and could crack."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "書家です。筆順は墨の減り方で読みます。Aさんの斜めの光だと、足跡を外から照らすことになります。でも筆は、自分の線の中にもう順番を残しているんです。最初の一画は墨をたっぷり含んで黒く、最後の画はかすれて飛白になる。ブーツにも同じように灰を含ませたい。左端の足跡は濃く湿っていて、穴に近づくほど白くかすれていく。そうすれば順番ははっきり読めます。それと、紐が定規で引いた線のようです。留め具のところで起筆をぐっと押さえて、溝できちんと止めてほしい。",
+        "en": "I'm a calligrapher, and I read stroke order through how the ink runs out. A's grazing shadows would light the prints from outside, but a brush already records order in its own body. The first stroke is wet and black, and the last one breaks into dry-brush streaks. Let the boots carry ash the same way: the prints at the left edge dense and soaked, thinning to scratchy white streaks by the pit, so the order is plain. And the cord is drawn like a ruler line. Give it a pressed entry at the clip and a firm stop in the furrow."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで意見が分かれましたね。光学研究者さん、書家さんは、順序は足跡そのもの、濡れから掠れへの変化に宿るべきで、外からの光は要らないと言っています。灰が墨のように尽きていくなら、低い熾火の斜光はそれでも必要ですか？　それと、ガラス工芸家さんの光る紐は、光源をひとつにまとめますか、それとも競合する二つ目になりますか？",
+        "en": "Here is a real split. Physicist, the Calligrapher says the order should live in the prints themselves, wet to dry, with no outside light needed. Is your grazing ember still necessary if the ash runs out like ink? And would B's glowing cord give you one light source, or two competing ones?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "順番を読むのに私の光は要らない、というCさんの指摘は正しいです。濡れから乾きへの変化は灰の反射率の変化なので、どんな照明でも読めます。ただ、もうひとつの問いはBさんの紐で決着します。熾火の光が溝のところでガラスに入るなら、光源はひとつのままで、紐はその光の導波路になります。光は全反射で内側に閉じ込められるので、外に漏れるのはガラスが散乱する場所だけです。つまり曇ったクリップと、応力のかかった節が明るい粒として光る。だから熾火は低く暗めに抑えて、Cさんのかすれた筋に光の縁がつく程度の斜光だけ残しましょう。",
+        "en": "C is right that the order doesn't need my light. Wet-to-dry is a change in how much the ash reflects, and it reads under any illumination. But B's cord settles the other question. If the ember couples into the glass at the furrow, there is still only one source and the cord is its waveguide. Total internal reflection keeps the light inside, so it escapes only where the glass scatters: at the frosted clip, and at the stressed nodes as bright beads. So keep the ember low and dim, with just enough grazing light to give C's dry streaks a lit edge."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "書家さん、紐は光るガラス、溝で熱く、留め具で白く曇る方向に進んでいます。あなたは、留め具で押し込む入筆と、溝でしっかり止める収筆を持った定規線を望んでいましたね。ガラス工芸家さんのガラス棒はその一画に合いますか？　それとも光る管になると、筆の始まりと終わりが失われてしまいますか？",
+        "en": "Calligrapher, the cord is now heading toward glowing glass, hot at the furrow, frosted at the clip. You wanted a ruler line with a pressed entry at the clip and a firm stop in the furrow. Does B's glass cane fit that stroke, or does a glowing tube lose the brush's beginning and end?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "まず一つ訂正させてください。紐が定規の線みたいだと言ったのは、欠点として言ったんです。太さが均一な管だと、まさに筆の表情が消えてしまう。ただ、太さが筆圧の役目を果たすなら、ガラスでも一画になります。留め具のところは太く曇った結び目にして、そこを起筆にする。中ほどは細く絞って、溝に沈むところで重く熱く膨らませて止める。Bさん、引いたガラス棒でそのくびれを、折らずに保てますか。節にできるAさんの光の粒はいいと思います。線の中に収まっていれば、ですが。",
+        "en": "A small correction first: I said the cord looks like a ruler line, and I meant that as a fault. A tube of even width is exactly what loses the brush. Glass can still be a stroke, though, if its thickness does what brush pressure does. Make a thick frosted knot at the clip as the pressed entry, then let the cane narrow through the middle, and swell into a heavy, hot stop where it sinks into the furrow. B, can a pulled cane keep that waist without snapping? A's beads at the nodes are fine, as long as they stay inside the stroke."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ガラス工芸家さん、書家さんの質問にお答えください。引き伸ばしたガラス棒は、太い結び目、細い胴、重く熱い終わりを、折れずに保てますか？　それと、先ほど節の部分が割れうると言っていましたね。第39世代では実際にひびを入れるべきですか、それとも割れそうな気配だけに留めますか？",
+        "en": "Glass Artist, C's question is for you: can a pulled cane hold a thick knot, a narrow waist and a heavy hot end without snapping? And you said earlier the nodes are where it could crack. Should a crack actually appear in Generation 39, or only the threat of one?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "Cさん、できます。ケインは実際そうやって引くんです。太い玉を巻き取って、柔らかいうちに細く引き伸ばす。炎に残っている端は重く垂れる。徐冷さえしてあれば、くびれは持ちます。危ないのは熱いところと冷えたところの境目です。だから割れはまだ入れずに、予兆だけにしたい。傷口に一番近い節、光が白い曇りに変わるところに、ガラスの内側だけに髪の毛ほどのヒビを一本入れる。Aさんの光がそれを一枚の明るい割れ面として拾ってくれます。目には見えるけれど、割れてはいないし、ヒビもまだ走っていない。",
+        "en": "Yes, C, that's how a cane is actually pulled: you gather a fat knot, draw it out thin while it's soft, and the end still in the flame slumps heavy. The waist holds as long as it's annealed. The danger is where hot meets cold. So no crack yet, only the threat. At the node nearest the furrow, where the glow turns to frost, put one hairline check inside the glass. A's light would catch it as a single bright fracture plane. It's visible, it isn't broken, and it hasn't run."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "紐はまとまりつつあります。曇った結び目、細い胴、熱く重い終わり、そしてひとすじのひび。光学研究者さん、あなたの診断から残った点が二つあります。低い熾火ひとつになったとき、子牛の琥珀色の縁の光はどうなりますか？　そしてこの中に、見る人を揺さぶるものはありますか。それとも、ただ場面を正しくしただけでしょうか？",
+        "en": "The cord is converging: frosted knot, narrow waist, hot heavy end, one hairline check. Physicist, two loose ends from your diagnosis. What happens to the calf's amber rim light under a single low ember? And is anything here going to unsettle a viewer, or have we just made the scene correct?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "縁取りの光は消すべきです。灰の穴に低い熾火がひとつだけなら、光るのはそちらを向いた面だけです。鼻先と喉と顎が下から照らされて、背中は闇に沈みます。下からの光だと、あの甘い閉じた目が不気味に変わります。不穏さで言えば、溝に沈んだBさんの熱い端を見てください。生きた組織は赤い光を散乱させます。懐中電灯にかざした手が光るのと同じです。だから傷のまわりで、お尻が内側から鈍く赤く光るべきです。紐の光が体の中に溜まっているように。これは単に正しいだけじゃない、ぞっとする絵になります。",
+        "en": "The rim light has to go. Under one low ember in the pit, only the surfaces facing it light up: her muzzle, throat and chin, lit from below, and her back falls into black. Lighting from below turns that sweet closed eye uncanny. As for unsettling, look at B's hot end sunk in the furrow. Living tissue scatters red light, the way your hand glows over a torch. So her rump should glow dull red from inside around the wound, as if the cord's light were pooling in her body. That isn't just correct. It's disturbing."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "大きな変化ですね。縁の光をなくし、顔を下から照らし、腰が内側から赤く光る。書家さん、これはあなたの一画を強めますか、それとも呑み込んでしまいますか？　濡れから掠れへと続く足跡は、熾火のある灰の穴で終わります。最後の掠れた足跡は、その光の中に埋もれてしまいませんか？",
+        "en": "That's a big shift: no rim light, her face lit from below, and her rump glowing red from inside. Calligrapher, does that strengthen your stroke or drown it? Your wet-to-dry prints end at the pit, right where the ember sits. Does that last dry print now get lost in the glow?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "強くなると思います。光を広げすぎなければ、ですが。飛白の白いかすれは、墨の隙間から紙がのぞいているだけなんです。穴のところでは熾火が紙の役になる。だから最後の足跡は光の輪の中に沈めないでほしい。途切れた暗い筋を何本か置いて、Aさんの斜めの光がその縁だけを拾うようにすれば、ちゃんと読めます。お尻の中の赤い光は、濡れた紙に墨がにじむのと同じです。にじみが人の心を動かすのは、どこかで止まっているときだけ。熱い先端のまわりにぎゅっと収めて、体じゅうに広げないでください。",
+        "en": "It strengthens it, if we keep the glow from spreading too far. In dry-brush, the white streaks are just the paper showing through gaps in the ink. At the pit, the ember plays the paper, so the last print shouldn't sit in a halo. Make it a few broken dark ridges, with A's grazing light catching only their edges. Then it's still legible. The red inside her rump is a bleed, like ink soaking into wet paper, and a bleed only moves people when its edge stops somewhere. Keep it tight around the hot end, not a wash over her whole body."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "計画が見えてきました。低い熾火ひとつ、一画として形づくられひびを抱えたガラスの紐、濡れから掠れへの足跡、縁の光の撤去、腰の中の締まった赤いにじみ。ガラス工芸家さん、もし作り手がこのうちひとつしか完璧にできないとしたら、どれですか？　そして輪、螺旋、苗など、他に変えるべきものはありますか？",
+        "en": "We're close to a plan: one low ember, the glass cord shaped as a stroke with a hairline check, wet-to-dry prints, rim light removed, a tight red bleed in her rump. Glass Artist, if the maker can only land one of these perfectly, which is it? And does anything else in the frame, the ring, the spiral, the seedling, need to change?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "熱い端が彼女のお尻に沈み込む、その接合部です。ガラスでは異なる素材同士の封着こそが成否の分かれ目で、ここはAさんの光がケインを出ていく場所であり、Cさんの滲みが始まる場所でもある。光がガラスから肉へ移って、きゅっと締まった縁で止まっていれば、ほかは多少粗くても構いません。輪と渦巻きはそのままに。今回の世代は下の部分が主役です。ただ、苗は熾火のすぐそばにあるので、葉を逆光で透かせてください。光を宿すものが、ほかにもう一つだけある、という形で。",
+        "en": "The joint where the hot end sinks into her rump. In glass, the seal between two materials is where everything succeeds or fails, and it's where A's light leaves the cane and C's bleed starts. If that glow passes from glass into flesh and stops in a tight edge, the rest can be rough. Leave the ring and spiral alone; the new generation belongs down here. But the seedling sits by the ember, so let its leaf be backlit and translucent, the only other thing carrying light."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めて、決定案をお示しします。輪と螺旋はそのまま、変化は下の部分に集中します。灰の穴の薄暗い熾火ひとつを唯一の光源にします。紐は筆の一画のような形のガラスにして、ひとすじのひびを入れ、その光が輪郭の締まったにじみとして腰に染み込みます。足跡は濡れから掠れへ、縁の光は消し、苗の葉は透けて光ります。皆さん、承認か修正をお願いします。",
+        "en": "Let me close the discussion with a draft. Keep the ring and spiral untouched; the change happens below. One dim ember in the pit becomes the only light. The cord turns into glass shaped like a brush stroke, with one hairline check, and its glow bleeds into her rump with a tight edge. The prints run wet to dry, her rim light goes, and the seedling leaf glows. Please each accept or amend."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "受け入れます。ただ、ひとつだけ欠かせない修正があります。紐の熱い端と熾火は同じ色温度、同じ鈍いオレンジがかった赤で光らせてください。そうしないと目が光源を二つと読んでしまって、私が最初に指摘した問題が戻ってきます。顔を下から照らすことも、暗黙にせずはっきり計画に入れましょう。それから、熾火の光は輪にも渦にも届かないように。あれは自分たちの闇の中に置いたままにして、穴からの光の減衰はその手前で終わらせます。",
+        "en": "I accept, with one amendment I think is essential. The cord's hot end and the ember must glow at the same colour temperature, the same dull orange-red. Otherwise the eye reads two light sources, and my whole diagnosis comes back. Make her face lit from below a stated part of the plan, not something left implied. And no ember light should reach the ring or the spiral. They stay in their own dark, and the falloff from the pit should end below them."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。Aさんの色温度を揃える案も支持します。熱いガラスと熾火を並べると、実際そう見えますから。私にとって欠かせない修正は一つだけ、コードが光る針金ではなくガラスに見えることです。ケインの壁に光が集まるように、中心より縁を明るくすること。クリップのところの曇った玉は、しっかり不透明な乳白色にすること。そして髪の毛ほどのヒビは、傷口に一番近い節の、ガラスの内側に入れて、輪郭は割らないでください。",
+        "en": "I accept, and I back A's matched colour; that's simply what hot glass and coals look like together. My one essential amendment is that the cord must read as glass, not a lit wire. Its edges have to be brighter than its core, the way light gathers at the walls of a cane, and the frosted knot at the clip has to be properly opaque and milky. And the hairline check sits at the node nearest the furrow, inside the glass, not breaking the outline."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。ただ、どうしても加えたい修正が一つあります。「筆の一画のような形」だけでは曖昧すぎて、作り手は結局ただの管を描いてしまう。形を書いてください。留め具で太い結び目、中ほどではっきり細くくびれて、溝では重く膨らんで止まる。足跡も同じくらい具体的に。一つ一つが前のものより目に見えて乾いていて、説明されなくても順番が数えられること。最後の足跡は穴の縁に置いて、途切れた筋を何本か、縁だけ光らせる。熾火の光の輪には入れないでください。",
+        "en": "I accept, with one essential amendment. \"Shaped like a brush stroke\" is too vague, and the maker will draw a tube. Write the shape down: a thick knot at the clip, a clearly narrow waist, and a heavy swollen stop in the furrow. The prints need the same precision. Each one should be visibly drier than the one before it, so a viewer can count the order without being told. The last print sits at the pit's rim, as a few broken ridges with lit edges, outside the ember's halo."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。全員一致で、三つの修正もすべて採用します。灰の穴の薄暗い熾火ひとつを唯一の光源とし、紐の熱い端はそれとまったく同じ色にします。顔は下から照らし、縁の光はなくします。紐はガラスにして、縁を芯より明るく、乳白の結び目、細い胴、膨らんだ収筆、内側にひとすじのひびを持たせます。足跡はひとつ進むごとに乾いていきます。輪と螺旋は闇の中に残します。",
+        "en": "Thank you all. It's unanimous, and all three amendments are adopted. One dim ember in the pit becomes the only light, and the cord's hot end matches its exact colour. Her face is lit from below and the rim light is gone. The cord becomes glass with brighter edges, a milky knot, a narrow waist, a swollen stop and one internal hairline check. Each print is drier than the one before. The ring and spiral stay in the dark."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒い地に、暗く巻いた鉤の傾いた輪が赤い螺旋と細い青い弧を囲み、どれも光を受けずそれぞれの闇にある。その下で大きな暗い子牛が目を閉じて横たわり、首を小さな灰の穴へ伸ばす。穴では鈍い橙赤の熾火がひとつ低く光り、彼女の鼻先・顎・喉の下側だけを照らす。輪の留め具から細いガラスの紐がまっすぐ垂れ、腰の生々しい溝に入る。上は乳白、胴は細く、下は熾火色の熱い端へ膨らみ、彼女の肉の内側にかすかな赤いにじみが収まる。左から足跡の列が地を横切り、はじめは濃く墨のようで、次第に掠れて途切れ、最後は穴の縁の数本の畝だけになる。鼻先のそばでは小さな苗の葉が透けて光る。",
+        "en": "Done. In a near-black field, a tilted ring of curled dark hooks surrounds a red spiral and a thin blue arc, all unlit in their own darkness. Below, a large dark calf lies with her eye closed and her neck stretched toward a small ash pit, where one dull orange-red ember glows low and lights only the underside of her muzzle, chin and throat. A slender glass cord hangs plumb from a clip on the ring into a raw furrow in her rump: milky white at the top, narrow at the waist, and swelling to an ember-coloured hot end, with a faint red glow held inside her flesh. A line of boot prints crosses the ground from the left, dense and inky at first, then breaking apart, until the last is only a few ridges at the pit's rim; beside her muzzle a small seedling's leaf glows translucent."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "光学的には、ようやく光源ひとつの法則に従いました。熾火と紐の熱い端の色が揃い、顎は下から照らされ、輪は自分の闇の中にあります。ただ、赤い滲みはきゅっとした縁で止まらずに背中全体に広がってしまったし、足跡はほとんど闇に消えています。頼んだことの半分が届いた、というところです。",
+        "en": "Optically it finally obeys one source. The ember and the cord's hot end match, her chin is lit from below, and the ring sits in its own dark. But the red bleed has spread over her whole back instead of stopping at a tight edge, and the boot prints have almost disappeared into the dark. Half of what we asked for came through."
+      },
+      "titleProposal": {
+        "ja": "熾火ひとつ、下からの灯",
+        "en": "One Ember, Lit from Below"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "ケインはうまく出ました。クリップの乳白色の玉、ちゃんとしたくびれ、熾火と同じ色に膨らんだ熱い端。引いたガラスに見えます。でも髪の毛ほどのヒビが見つからないし、Aさんの言う通り封着が漏れていて、赤が接合部で止まらずに背中一面に広がっている。半分だけ徐冷できた、という出来です。",
+        "en": "The cane came through: milky knot at the clip, a real waist, a hot swollen end that matches the ember, and it reads as pulled glass. But I can't find the hairline check, and as A says, the seal leaks; the red has spread over her back instead of stopping at the joint. It's half annealed."
+      },
+      "titleProposal": {
+        "ja": "ケインの中の熾火",
+        "en": "Ember in the Cane"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "紐はやっと一画になりました。留め具で起筆を押さえて、中ほどで細くくびれて、溝で重く止まっている。でも足跡は、始まる前に乾ききってしまった。一つも数えられないので、約束した順番が消えています。赤も縁のない、ただのにじみに広がってしまった。",
+        "en": "The cord is finally a stroke: a pressed entry at the clip, a narrow waist, a heavy stop in the furrow. But the trail dried out completely before it started. I can't count a single print, so the order we promised is gone, and the red has bled into a wash with no edge."
+      },
+      "titleProposal": {
+        "ja": "一画、乾ききった足跡",
+        "en": "One Stroke, the Trail Gone Dry"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "ガラスの紐とその熾火は実現し、足跡は失われた。この点は三人とも一致しています。そこで、その両方の事実を記録に残すガラス工芸家さんと書家さんの案を組み合わせます。第39世代の題は「ケインの中の熾火、乾ききった足跡」です。皆さん、ありがとうございました。",
+        "en": "All three of you agree the glass cord and its ember came through, and that the trail was lost. So I'm combining B's and C's proposals, which keep both truths on the record. Generation 39 is titled \"Ember in the Cane, the Trail Gone Dry.\" Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "灰の穴の低い熾火ひとつを唯一の光源とする。紐は筆の一画の形をした光る引きガラスとなり、割れきっていないひとすじのひびを抱える。その熱は子牛の腰に締まった輪郭でにじみ、足跡は墨のように濡れから掠れへと尽きていく。",
+      "en": "One low ember in the ash pit becomes the only light source. The cord becomes glowing pulled glass, shaped like a brush stroke and carrying a single unbroken hairline check. Its heat bleeds tightly into the calf's rump, and the boot prints run out wet to dry like ink."
+    },
+    "keep": {
+      "ja": "鉤の輪、赤い螺旋、青い弧は変えず、光も当てずにそれぞれの闇に残す。暗い地、子牛の姿勢と閉じた目、生々しい溝、留め具から溝へまっすぐ垂れる紐の線、灰の穴、塚の上の苗、歩き手の足跡の道筋も残す。",
+      "en": "The ring of curled hooks, the red spiral and the blue arc are kept unchanged and unlit, in their own dark. Also kept: the dark field, the calf's pose and closed eye, the raw furrow, the cord's straight plumb line from clip to furrow, the ash pit, the seedling on its mound, and the path of the walker's trail."
+    },
+    "change": {
+      "ja": "低く薄暗い熾火ひとつを穴に置く。鈍い橙赤色で、地を這うように照らし、光は輪より下で消える。縁の光は取り除き、鼻先・喉・顎を下から照らす。紐は引きガラスにする。留め具に不透明な乳白の結び目、細い胴、溝の中に重く膨らんだ熱い端を持たせ、その端は熾火と同じ色にする。縁を芯より明るくし、定在波の節は輪郭の内側の光の粒にする。溝にいちばん近い節で、ガラスの内側にひとすじのひびを入れる。熱い端のまわりから、腰の内側へ赤いにじみを締まった輪郭で広げる。足跡はひとつごとに前より乾かし、最後は光の輪の外で、縁だけが光る途切れた畝数本とする。苗の葉は逆光で透かす。",
+      "en": "A single dim ember sits in the pit, dull orange-red and grazing low. Its falloff ends below the ring. The rim light is removed, and her muzzle, throat and chin are lit from below. The cord becomes pulled glass: an opaque milky knot at the clip, a narrow waist, and a heavy swollen hot end in the furrow, matching the ember's colour. Its edges are brighter than its core, and the standing-wave nodes become beads inside the outline. One hairline check sits inside the glass at the node nearest the furrow. A tight red subsurface bleed spreads into the rump around the hot end. Each print is drier than the one before, and the last one is a few broken ridges with lit edges, outside the halo. The seedling leaf is backlit and translucent."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 38; do not redraw it. Preserve exactly: the dark field, the tilted ring of curled hooks, the red spiral, the blue arc, the calf's pose and closed eye, the raw furrow, the ash pit, the seedling mound, the trail's path, and the cord's straight plumb line from the clip to the furrow.\n\nLIGHT: Make one low, dim ember in the ash pit the only light source. It is dull orange-red (about 1800K) and grazes almost parallel to the ground. Its falloff ends well below the ring, so the ring and spiral receive no ember light. Remove the calf's amber rim light completely. Light only her muzzle, throat and chin, from below, in ember colour, and let her back fade into black.\n\nCORD: Replace the wire with pulled glass. Width profile: an opaque, milky-white frosted knot at the clip (about 3x mid width), a clearly narrow waist, then a heavy, swollen end sunk in the furrow. Colour runs from hot orange-red at the bottom, the exact same hue as the ember, to frosted white at the clip. Make the edges brighter than the core. The standing-wave nodes become small bright beads inside the outline. At the node nearest the furrow, add one hairline check: a thin bright fracture plane inside the glass that does not break the outline.\n\nJOINT: Where the glass enters the rump, add a dull red subsurface glow inside her body with a tight edge, its radius about 1.5x the cord end's width. Do not let it wash over her body.\n\nPRINTS: Make each print visibly drier than the one before. They are solid and dense at the left edge, then increasingly broken by dry-brush gaps, so the order can be counted. The last print sits at the pit's rim, outside the ember's halo: a few broken dark ridges with only their edges lit.\n\nSEEDLING: Backlight the leaf so it is translucent, with a faint green-amber glow."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "ほかの光（子牛の赤・月・琥珀の縁光、息の光とそれが鉤の先に落とす琥珀、斜光、夜明けの線）をすべて消し、灰の穴に薄暗い橙赤の熾火をひとつ置いた。平たい光の輪は地を這い、彼女の鼻先・顎・喉だけを下から照らし、背と肩掛けは闇へ沈む。紐の定在波は画素ごとに陰影をつけたガラスの棒に替えた。留め具に乳白のすりガラスの結び目、細い胴、熾火と同じ色の膨らんだ端が溝の縁のあいだに沈む。縁は明るく、旧い節の位置に明るい粒がふたつ、下の節にひとすじのひびがある。腰の内側には締まった赤いにじみを収めた。足跡は一歩ごとに隙間の広がるかすれ筆のマスクで押し、穴の縁の最後のひとつは縁だけが熾火に光る途切れた畝数本とした。苗の葉は透ける緑がかった琥珀に光る。",
+      "en": "Put out every other light (the calf's red, moon and amber rims, the breath glow and its amber hook tips, the raking light, the dawn line) and set one dim orange-red coal in the ash pit whose flattened halo grazes the ground and lights only her muzzle, chin and throat from below, while her back and the shawl sink toward black. The cord's standing wave became a per-pixel shaded glass rod: a milky frosted knot at the clip, a narrow waist, and a swollen end in the ember's colour sunk between the furrow's lips. It has bright edges, two bright beads at the old nodes and a hairline check at the lower node, and a tight red glow is clipped inside the rump. The boot prints are now laid through dry-brush masks that open wider with each step, and the last one at the pit's rim is only a few broken ridges with ember-lit edges; the seedling's leaf glows translucent green-amber."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒い地に、暗く巻いた鉤の傾いた輪が赤い螺旋と細い青い弧を囲み、どれも光を受けずそれぞれの闇にある。その下で大きな暗い子牛が目を閉じて横たわり、首を小さな灰の穴へ伸ばす。穴では鈍い橙赤の熾火がひとつ低く光り、彼女の鼻先・顎・喉の下側だけを照らす。輪の留め具から細いガラスの紐がまっすぐ垂れ、腰の生々しい溝に入る。上は乳白、胴は細く、下は熾火色の熱い端へ膨らみ、彼女の肉の内側にかすかな赤いにじみが収まる。左から足跡の列が地を横切り、はじめは濃く墨のようで、次第に掠れて途切れ、最後は穴の縁の数本の畝だけになる。鼻先のそばでは小さな苗の葉が透けて光る。",
+    "en": "In a near-black field, a tilted ring of curled dark hooks surrounds a red spiral and a thin blue arc, all unlit in their own darkness. Below, a large dark calf lies with her eye closed and her neck stretched toward a small ash pit, where one dull orange-red ember glows low and lights only the underside of her muzzle, chin and throat. A slender glass cord hangs plumb from a clip on the ring into a raw furrow in her rump: milky white at the top, narrow at the waist, and swelling to an ember-coloured hot end, with a faint red glow held inside her flesh. A line of boot prints crosses the ground from the left, dense and inky at first, then breaking apart, until the last is only a few ridges at the pit's rim; beside her muzzle a small seedling's leaf glows translucent."
+  },
+  "minutes": {
+    "ja": "第39世代評議会：光学研究者（斜光）、ガラス工芸家（バーナーワーク）、書家（掠れと筆順）。光学研究者は光源に一貫性がないと指摘し、灰の穴に低い熾火をひとつ置くよう提案した。ガラス工芸家は紐を、その光を通す引きガラスに変えた。書家は、足跡の順序を外からの光で見せる案を退け、墨が尽きるように濡れから掠れへ変えるべきだと主張した。光る管か、筆の一画かという対立は、乳白の結び目、細い胴、膨らんだ熱い端を持つガラス棒として解決した。縁の光は消し、顔を下から照らし、赤いにじみは接合部で締め、輪と螺旋は闇に残すことにした。全員一致。結果：光源はひとつになり、紐は真のガラスの一画になった。だが、にじみは背中全体に広がり、ひびは見えず、足跡は数えられなくなった。題は「ケインの中の熾火、乾ききった足跡」。",
+    "en": "Generation 39 council: Optical Physicist (raking light), Glass Artist (flameworked glass), Calligrapher (dry-brush stroke order). The Physicist found no consistent light source and proposed one low ember in the ash pit. The Glass Artist recast the cord as pulled glass carrying that ember. The Calligrapher rejected outside light as the way to show the trail's order: the prints should run out wet to dry like ink. The conflict was a glowing tube against a brush stroke, resolved as a cane with a milky knot, a narrow waist and a swollen hot end. Rim light was cut, her face lit from below, a red bleed kept tight at the joint, and the ring and spiral left dark. Unanimous. Result: one light source and a true glass stroke, but the bleed washed over her back, the hairline check vanished, and the prints are uncountable. Title: \"Ember in the Cane, the Trail Gone Dry\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

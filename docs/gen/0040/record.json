@@ -1,0 +1,401 @@
+{
+  "generation": 40,
+  "createdAt": "2026-12-12T12:25:54.350Z",
+  "seed": 1953638061,
+  "imageHash": "e6a3f4225a501020e5bf29a8d10b0728920202849cf01c20f16de73a8422c6ff",
+  "title": {
+    "ja": "縁で火の番をして、去ったのは誰か",
+    "en": "Who Kept the Fire at the Rim, Then Left"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "小説家",
+        "en": "Novelist"
+      },
+      "specialty": {
+        "ja": "省略の短編小説、描かれない場面",
+        "en": "Elliptical short fiction, the withheld scene"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "ジャズピアニスト",
+        "en": "Jazz Pianist"
+      },
+      "specialty": {
+        "ja": "バラードのコンピングとペダルの響き",
+        "en": "Ballad comping and sustain-pedal voicing"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "マーケター",
+        "en": "Marketer"
+      },
+      "specialty": {
+        "ja": "スクロールを止めるサムネイル検証",
+        "en": "Scroll-stopping thumbnail creative testing"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。小説家さん、ジャズピアニストさん、マーケターさんです。前回の評議会は、紐を灰の穴の低い熾火を宿したガラスのケインに変えましたが、赤い滲みが彼女の背中に広がり、足跡は数えられないほど薄れてしまいました。今日は、これを第40世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Novelist, our Jazz Pianist and our Marketer. Last time the council turned the cord into a glass cane carrying a single low ember from the ash pit, though the red bleed spread over her back and the trail of prints faded beyond counting. Today we decide how this grows into Generation 40. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は、肝心の出来事が舞台の外で起きる短編を書いています。この絵は目撃者のいない事件現場に見えます。子牛は熾火に顎をのせて眠っていて、背中にはガラスの針が立ち、赤い染みが誰も求めていない告白みたいに広がっている。唯一の証人だった足跡は、もう消えてしまった。そこが筋書きの穴なんです。足跡をひとつだけ、輪郭のはっきりした完全な形で、火床の縁に戻したい。向きは彼女から離れる方へ。誰かがこの火の番をして、立ち去ったということです。",
+        "en": "I write short fiction where the main event happens offstage. To me this image is a crime scene with no witness. A calf sleeps with her chin over an ember, a glass needle stands in her back, and a red stain spreads over her like a confession nobody asked for. The boot prints were our only witness, and they're gone. That's the hole in the plot. I'd bring back one boot print, whole and sharp, at the rim of the pit, pointing away from her. Someone tended this fire, then left."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "僕はバラード弾きで、弾かない音にこそ意味があると思っています。この絵は、ダンパーペダルを踏みっぱなしにしたスローな曲に聞こえますね。彼女の背中に広がった赤い滲みは、足を一度も上げないときに出る濁りです。それにフックの輪はメトロノームで、どの拍も同じでスウィングがない。だからペダルを上げて、赤は関節のところまでぎゅっと戻したい。それからフックを拍の後ろへ少しずつ遅らせて、いくつかは抜いて休符にする。小説家さんの足跡ひとつ、僕は賛成です。静かに置くなら、それはアウフタクトの一音になります。",
+        "en": "I play ballads, where the notes you leave out matter most. I hear this as a slow tune with the sustain pedal held down too long. That red bleed over her back is the smear you get when you never lift your foot. And the ring of hooks is a metronome, every beat identical with no swing. I'd lift the pedal and pull the red back tight to the joint. Then let the hooks lag behind the beat, and drop a few out as rests. Novelist, your single boot print works for me. It's a pickup note, as long as it stays quiet."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私はサムネイルの検証をしています。スクロール中の指を1秒以内に止めるのは何か、という仕事です。これをスマホサイズに縮めると、主役の子牛が消えてしまうんです。画面の下5分の1にある暗いシミにしか見えない。目はまず赤い渦巻きに行きますが、その先には何もありません。本当のフックは熾火に照らされたあごなのに、それが爪くらいの大きさしかない。彼女の顔と熾火を画面でいちばん明るい一点にして、渦巻きは暗く落としたいです。小説家さん、足跡を視線誘導に使うのはいいと思いますが、向きはどっちにすべきでしょう？",
+        "en": "I test thumbnails: what stops a thumb mid-scroll in under a second. Shrink this to phone size and the calf, our hero, is gone. She's a dark smudge in the bottom fifth. The eye lands on the red spiral, which leads nowhere. Our real hook is that lit chin over the ember, and it's the size of a fingernail. I'd make her face and that ember the single brightest point in the frame and dim the spiral. Novelist, I like your boot print as a directional cue, but which way should it point?"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "小説家さん、マーケターさんが足跡の向きを尋ねています。あなたは「彼女から離れる方向」とおっしゃいました。でもそれだと、マーケターさんが光らせたい顎から視線が画面の外へ逃げてしまいます。離れていく足跡でも子牛に目を留めておけますか？それとも物語としては逆向きが必要でしょうか？",
+        "en": "Novelist, the Marketer asks which way your print points, and you said away from her. But that sends the eye out of the frame, away from the chin she wants to light up. Can a print pointing away still hold us on the calf, or does the story need it the other way?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "やっぱり、離れていく向きです。彼女の方を向いた足跡は、誰かがやって来るということで、それはまだ私たちが手にしていないハッピーエンドなんです。ただ、ひとつ仕掛けがあります。足跡ってかかとから読むもので、体重が乗っていたのもかかと。だから、かかとを火床の縁の灰に深く沈めて、彼女の顎と同じ熾火で照らす。つま先は闇に溶かしていく。目はまず光に止まって、それから「ここに誰が立っていたんだろう」と考える。マーケターさん、その問いこそがフックです。ピアニストさん、赤からペダルを上げてくれれば、彼女の傷はその足跡だけになります。",
+        "en": "Away, still. A print pointing toward her is a visitor arriving, and that's a happy ending we haven't earned. But here's the trick: the eye reads a footprint from the heel, and the heel is where the weight was. Press the heel deep into the ash at the rim, lit by the same ember as her chin, and let the toe fade into the dark. Your eye lands on the glow, then asks who stood there. Marketer, that question is your hook. Pianist, lifting the pedal on the red makes the print her only wound."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "マーケターさん、ここには本当の対立があります。あなたは彼女の顔と熾火を画面で一番明るくしたい。ピアニストさんは足跡を静かなままにしておきたい。かかとが同じ熾火の光を受けるとしたら、全体をどこまで明るくすればバラードでなくなってしまうでしょう？そのために、具体的に何を暗くしますか？",
+        "en": "Marketer, there's a real tension here. You want her face and the ember to be the brightest point in the frame. The Pianist wants that print to stay quiet. If the heel catches the same ember light, how bright can the whole group get before it stops being a ballad? And what exactly would you dim to get there?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "明るくする必要はないんです。周りを暗くすればいい。サムネイルで勝つのは音量じゃなくてコントラストです。熾火は今のくすんだ明るさのままにして、赤い渦巻き、青い弧、ガラスのケインの熱い先端を半分くらいまで落とす。そうすれば、あご、熾火、かかとの温かいかたまりが、画面で唯一の暖色になります。小説家さん、かかとの案には乗りました。「誰がそこに立っていたのか」は、私が書くどんなコピーよりいいフックです。ただ一つルールを。かかとの明るさは、いつも彼女のあごより一段下にしてください。同じ明るさには絶対しないこと。",
+        "en": "It doesn't need to get brighter. It needs everything else to get darker. In a thumbnail, contrast wins, not volume. Keep the ember as dull as it is now, and take the red spiral, the blue arc and the glass cane's hot end down by half. Then that one warm cluster, chin, ember and heel, is the only warm spot on the screen. Novelist, I'm sold on the heel. 'Who stood there?' is a better hook than anything I'd write. One rule, though: the heel sits a step below her chin in brightness, never level with it."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ピアニストさん、マーケターさんはケインの熱い先端を半分に落としたいそうですが、前回の評議会はその光る先端を作品の核として作りました。それを暗くするのは曲に息をさせる休符ですか、それともメロディを落としてしまうことになりますか？それと、輪のフックは実際にいくつ、どこで抜きますか？",
+        "en": "Pianist, the Marketer wants the cane's hot end cut by half, but last council built that glowing end as the heart of the piece. Is dimming it a rest that lets the tune breathe, or does it drop the melody? And how many hooks would you actually drop from the ring, and where?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "休符ですよ、メロディを落とすわけじゃない。メロディは熾火の上の彼女の顎です。ケインの熱い先端はその下で鳴る左手で、ソリストが弾いているときはコンピングを弱めるものです。だからマーケターさん、半分に落としていい。ただし色は熾火とまったく同じにして、1オクターブ下の同じ音として彼女に応えさせたい。フックは7つ抜きます。全部、右下の弧の彼女の顔にいちばん近いところで、続けて抜く。その空白がダウンビートの前のブレスになって、小説家さんのかかとと彼女の顎の上に空が開くんです。",
+        "en": "It's a rest, not a dropped melody. The tune is her chin over the ember. The cane's hot end is the left hand under it, and when a soloist plays, you comp softer. So halve it, Marketer, but keep it exactly the ember's colour, the same note an octave down, answering her. As for the hooks, drop seven, all in a row on the lower right arc, the stretch nearest her face. That gap is the breath before the downbeat, and it opens the sky over the Novelist's heel and her chin."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなりまとまってきました。小説家さん、残る糸がひとつあります。左から続く薄れた足跡の列です。消して、あなたのかかとだけを残しますか？それとも、そこへ至る幽霊のように残しますか？そして赤を継ぎ目まで引き戻したとき、彼女の背中はきれいになるのか、それとも傷口そのものにまだ何かを語らせるべきでしょうか？",
+        "en": "We're close. Novelist, one loose thread: the faded trail of prints from the left. Does it vanish so your heel stands alone, or stay as a ghost leading up to it? And the red pulled back to the joint: does that leave her back clean, or should the furrow itself still say something?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "足跡の列は消しましょう。前の足跡が残っていると、たとえ幽霊みたいに薄くても、それがかかとの説明になってしまう。説明された手がかりは死んでしまうんです。どこから来たのかわからない足跡がひとつだけあるから、読者は何度もその一文を読み返す。ピアニストさんが抜いた七つのフックとも合いますね。音の前後に沈黙がある。溝のほうは、生々しいまま、でも血は流さない。暗い裂け目にして、ケインが入る縁にだけ、細く熾火色の赤をひと筋。もう塞がりかけている傷は、時間が経ったことを語ります。それが前日譚です。ひと針で語る。",
+        "en": "Let the trail vanish. If the earlier prints stay, even as ghosts, they explain the heel, and an explained clue is dead. One print with no approach is the sentence the reader rereads. That fits the Pianist's seven dropped hooks too: silence on both sides of the note. As for the furrow, keep it raw but bloodless, a dark seam with one thin bead of ember-red at the lip where the cane enters. A wound that's already closing says time has passed. That's the backstory, told in a single stitch."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めて、決定案をお示しします。眠る子牛、彼女の顎を照らす鈍い熾火、ガラスのケイン、そして輪は残します。変更点は、赤を継ぎ目まで引き戻し、螺旋・青い弧・ケインの熱い先端を半分の明るさにし、彼女の顔に近いフックを七つ抜き、足跡の列を消して、穴の縁に彼女から離れる向きのかかとの跡をひとつ、顎より暗く刻むことです。承認か修正をお願いします。",
+        "en": "Let me close the discussion with a draft. Keep the sleeping calf, the dull ember lighting her chin, the glass cane and the ring. Change: pull the red back tight to the joint, halve the spiral, blue arc and cane's hot end, drop seven hooks near her face, erase the trail, and press one heel print at the pit's rim, pointing away, dimmer than her chin. Please accept or amend."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "ほぼ賛成です。ただ、言葉にしておかないと職人さんが外しそうな細部が二つあります。足跡はかかとに重心を置くこと。かかとは深く沈んで光が当たり、つま先は闇に溶けていく。そうでないとただのシールに見えて、誰かがそこに体重を預けていたことが伝わりません。それから溝。赤を引かせたあと、ただ綺麗にすればいいわけじゃない。もう塞がりかけた暗い裂け目にして、ケインが入る縁にだけ、熾火色の赤を細くひと筋。この二つを入れてもらえれば賛成です。",
+        "en": "Almost. Two details the craftsman will get wrong if we don't name them. The print must be heel-heavy: deep and lit at the heel, the toe dissolving into the dark, or it reads as a sticker and not a weight someone carried. And the furrow shouldn't just be clean once the red pulls back. It should be a dark seam that's already closing, with one thin bead of ember-red at the lip where the cane enters. Give me those and I'm in."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。小説家さんのかかとと、閉じかけた縫い目も受け入れます。ただ、ドラフトから一つ抜けた点があります。ケインの熱い先端は半分に落としても、色は熾火とまったく同じにしておくこと。1オクターブ下の同じ音でないと、彼女に応えなくなってしまう。それから、フック7つは彼女の顔にいちばん近い右下の弧から、続けて抜くこと。ばらばらに抜いたら、それはブレスじゃなくて音飛びするメトロノームです。この二つを明記してくれれば、曲になります。",
+        "en": "I'm in, and I'll take the Novelist's heel and the closing seam. One thing the draft lost, though. When the cane's hot end is halved, it must keep the ember's exact colour, the same note an octave down, or it stops answering her. Also, the seven hooks come out consecutively on the lower right arc nearest her face. If you scatter them, it's a skipping metronome and not a breath. Name those two and it plays."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。小説家さんと、ピアニストさんの細かい指定も両方込みで。ただ一つ、どうしても入れたい修正があります。今の案だと半分しか言えていないので。あごと熾火のかたまりを、画面でいちばん明るい暖色の一点にすること。かかとはそこから一段暗く。つまり、半分にした渦巻きも、ケインも、傷口の赤い一粒も、あごより暗いだけじゃなく、かかとよりも暗くするということです。それと、鼻先の明るい緑の芽がフックと競合しているので、熾火の光で照らされる程度まで落としてください。スマホサイズに縮めて、目が最初にあごに行かなかったら失敗です。",
+        "en": "I'm in, with both the Novelist's and the Pianist's details. One essential amendment, because the draft only half-says it: the chin and ember group must be the single brightest warm spot in the frame, with the heel one step dimmer. That means the halved spiral, cane and furrow bead all sit below the heel, not just below her chin. And those bright green seedlings by her muzzle compete with the hook, so dim them to the ember's light. Shrink it to phone size: if your eye doesn't land on her chin first, it failed."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致です。子牛、低い熾火、ガラスのケインは残し、彼女の周りをすべて暗くして、照らされた顎が最初に目に入るようにします。足跡の列は消し、離れていく向きの、かかとに重みのある足跡をひとつだけ置きます。彼女の顔の横でフックが七つ沈黙し、赤は治りかけの縫い目に閉じ、芽は熾火の明かりまで落とします。皆さん、ありがとうございました。",
+        "en": "The council is unanimous. We keep the calf, the low ember and the glass cane, and we darken everything around her so her lit chin is the first thing the eye finds. The trail is erased and replaced by one heel-heavy print pointing away. Seven hooks fall silent beside her face, the red closes into a healing seam, and the seedlings dim to the ember's light. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒の画面に、傾いた暗いフックの輪がかすかな赤い螺旋と細い青い弧を囲む。輪の右下は開いていて、眠る子牛の上に何もない暗い空が広がる。下では子牛が闇の中で目を閉じて丸くなり、浅い灰の穴にあるひとつの熾火が、その顎・鼻先・喉を下から鈍い橙色に照らしている。輪からガラスのケインが垂れ、暗く閉じかけた縫い目を通って尻に入り、穴の手前の縁には子牛から離れていく足跡がひとつ、かかとだけが熾火の光でかすかに光り、つま先は闇に消えている。",
+        "en": "Done. On a near-black field a tilted ring of dark hooks circles a faint red spiral and a thin blue arc; the ring's lower right is open, leaving empty dark sky above the sleeping calf. Below, the calf lies curled in darkness with her eye closed, her chin, muzzle and throat lit dull orange from beneath by a single ember in a shallow ash pit. A glass cane hangs from the ring into her rump, entering through a dark, closing seam, and at the pit's front rim one boot print steps away from her, its heel glowing faintly with the ember's light while the toe fades into the dark."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "背中から告白の染みが消えて、リングの切れ目にできた空のおかげで、ようやく彼女が主人公になりました。ただ、縁のかかとはあまりにかすかで、ほとんどの人は見落とすでしょう。描かない場面を一歩描かなさすぎた。でも、見つけた人には物語が丸ごと届きます。",
+        "en": "The confession is gone from her back, and the open sky in the ring finally makes her the main character. My heel, though, is so faint at the rim that most readers will miss it, which is a withheld scene withheld one step too far, but those who find it will get the whole story."
+      },
+      "titleProposal": {
+        "ja": "火の番をして、誰かが去った",
+        "en": "Someone Kept the Fire, Then Left"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "やっとペダルが上がりました。背中の濁りが消えて、顔の上の輪が開いたところは、ダウンビート前の休符そのままに息をしています。不満はひとつだけ、ケインの熱い先端です。まだ彼女の顎より少し大きく鳴っていて、ソリストの下で弾くことを覚えきれていない左手みたいなんです。",
+        "en": "The pedal is finally up. Her back rings clean, and the open run of the ring above her face breathes exactly like the rest before a downbeat. My one complaint is the cane's hot end. It still plays a touch louder than her chin, like a left hand that hasn't quite learned to comp under the soloist."
+      },
+      "titleProposal": {
+        "ja": "熾火の上の七つの休符",
+        "en": "Seven Rests Above the Ember"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "半分は成功です。赤はもう叫んでいないし、熾火がようやく画面で唯一の暖色になりました。でもスマホサイズだと、最初に目を取るのはまだ輪っかで、彼女のあごは相変わらず爪くらいの大きさです。ケインの熱い先端が彼女より目立っているというピアニストさんの指摘は正しい。小説家さんの問いこそがフックなので、それをタイトルにしたいです。",
+        "en": "Half a win. The red no longer shouts and the ember is finally the only warm point on the screen, but at phone size the ring still takes the first glance, and her chin is still a fingernail. The Pianist is right that the cane's hot end outshines her. The Novelist's question is the hook, so I'd put it in the title."
+      },
+      "titleProposal": {
+        "ja": "縁に立っていたのは誰か",
+        "en": "Who Stood at the Rim"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "小説家さんの物語とマーケターさんの問いは、同じかすかなかかとを指しています。そこで二つを合わせ、誰かが番をした火を、見る人を引き込む問いとして掲げます。第40世代のタイトルは「縁で火の番をして、去ったのは誰か」です。ピアニストさん、その問いの余白をつくったのはあなたの七つの休符です。皆さん、ありがとうございました。",
+        "en": "The Novelist's story and the Marketer's question point at the same faint heel, so I'll join them: the fire someone tended, asked as the question that hooks the viewer. Generation 40 is titled \"Who Kept the Fire at the Rim, Then Left\". Pianist, your seven rests are what make room for that question. Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "子牛の周りの世界を暗くし、熾火に照らされた顎を唯一最も明るい暖色点にする。薄れた足跡の列を、離れていく向きのかかとの重い足跡ひとつに置き換える。顔のそばの輪にフック七つ分の休符を開ける。赤を治りかけの縫い目に閉じる。",
+      "en": "Darken the world around the calf so that her ember-lit chin is the single brightest warm point; replace the faded trail with one heel-heavy print pointing away; open a seven-hook rest in the ring by her face; close the red into a healing seam."
+    },
+    "keep": {
+      "ja": "目を閉じて眠る子牛。今の低い明るさのままの熾火ひとつ（顎・鼻先・喉を下からだけ照らす）。輪から尻へ垂れるガラスのケイン（乳白の上部、細いくびれ、膨らんだ先端）。構造としてのフックの輪、赤い螺旋、青い弧。鼻先の芽。",
+      "en": "The sleeping calf with closed eye; the single dull ember at its current low intensity, lighting only her chin, muzzle and throat from below; the glass cane (milky top, narrow waist, swollen end) hanging from the ring into her rump; the ring of hooks, red spiral and blue arc as structures; the seedlings by her muzzle."
+    },
+    "change": {
+      "ja": "背中から赤い滲みを引く。傷口は治りかけの暗い縫い目にし、縁に熾火色の細い一粒だけ。螺旋・青い弧・ケインの熱い先端を半分の明るさに、熱い先端は熾火とまったく同じ色に。顔に最も近い右下の弧からフックを七つ連続で抜く。足跡の列はすべて消し、穴の縁に離れる向きのくっきりした足跡をひとつ：かかとは深く熾火に照らされ、つま先は闇に溶け、顎より一段暗く。芽は熾火の明かりまで暗く。明るさの順序：顎・熾火＞かかと＞その他すべて。",
+      "en": "Red bleed pulled off her back; the furrow becomes a dark, already-closing seam with one thin bead of ember-red at the lip. Spiral, blue arc and cane hot end halved in brightness, the hot end in the ember's exact colour. Seven consecutive hooks removed from the lower-right arc nearest her face. The whole boot-print trail erased; one sharp print at the pit rim pointing away, heel deep and ember-lit, toe dissolving, one step dimmer than her chin. Seedlings dimmed to the ember's light. Brightness order: chin/ember > heel > everything else."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 39; do not rebuild. Preserve the composition, the near-black field, the tilted ring of hooks, the red spiral, the blue arc, the sleeping calf with closed eye, the ash pit with its single dull orange-red ember (do not brighten it), and the glass cane (milky top, narrow waist, swollen end) hanging from its clip into her rump.\n\nBRIGHTNESS HIERARCHY (the governing rule): the calf's ember-lit chin, muzzle and throat plus the ember are the single brightest warm spot in the frame. The new heel print is one step dimmer. Everything else sits below the heel. At phone-thumbnail size the eye must land on her chin first.\n\n1. Darken, don't brighten: reduce the red spiral, the blue arc and the cane's hot end to about half their current brightness. The hot end keeps exactly the ember's hue.\n2. Remove the red bleed that washes over her back. Red stays only tight at the cane's joint. The furrow becomes a dark, narrow seam that looks already closing, with one thin bead of ember-red at the lip where the cane enters, dimmer than the heel.\n3. Remove seven consecutive hooks from the lower-right arc of the ring, the stretch nearest her face, leaving open dark sky over her head and the pit. Do not scatter the gaps. Nudge the remaining hooks slightly irregular in spacing and angle, as if lagging behind the beat.\n4. Erase the entire trail of boot prints. At the pit's rim add one sharp boot print pointing away from the calf: the heel pressed deep into the ash, its edge lit by the ember's warm underlight; the toe fading into darkness.\n5. Dim the green seedlings by her muzzle so they read only by the ember's light, no brighter than the heel."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "足跡の列と背中の赤い肩掛けを取り除き、生々しい溝を暗く細い縫い目に閉じて縁に熾火色の細い一粒だけを残した。右腕の最も下に描かれていたフックを七つ連続で抜き、残りは間隔と角度をわずかに遅らせた。穴の手前の縁に、子牛から離れていくかかとの深い足跡をひとつ加え、かかとの奥の壁を熾火で照らし、つま先は闇に溶かした。赤い螺旋・青い弧・ケインの熱い先端を半分にし、乳白の結び目を抑え、芽・麹・霜・霧氷を暗くして、熾火に照らされた顎が最も明るく、かかとがその一段下になるようにした。",
+      "en": "Removed the boot-print trail and the red shawl over her back, closed the raw furrow into a dark narrow seam with one thin ember-red bead at the lip, and took the seven lowest drawn hooks off the right arm (the rest now lag slightly in spacing and angle). Added one heel-deep print at the pit's front rim stepping away from her, its far heel wall lit by the ember and its toe fading out; halved the red spiral, blue arc and cane's hot end, capped the milky knot, and dimmed the seedlings, koji, frost and rime so her ember-lit chin stays brightest and the heel one step below."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒の画面に、傾いた暗いフックの輪がかすかな赤い螺旋と細い青い弧を囲む。輪の右下は開いていて、眠る子牛の上に何もない暗い空が広がる。下では子牛が闇の中で目を閉じて丸くなり、浅い灰の穴にあるひとつの熾火が、その顎・鼻先・喉を下から鈍い橙色に照らしている。輪からガラスのケインが垂れ、暗く閉じかけた縫い目を通って尻に入り、穴の手前の縁には子牛から離れていく足跡がひとつ、かかとだけが熾火の光でかすかに光り、つま先は闇に消えている。",
+    "en": "On a near-black field a tilted ring of dark hooks circles a faint red spiral and a thin blue arc; the ring's lower right is open, leaving empty dark sky above the sleeping calf. Below, the calf lies curled in darkness with her eye closed, her chin, muzzle and throat lit dull orange from beneath by a single ember in a shallow ash pit. A glass cane hangs from the ring into her rump, entering through a dark, closing seam, and at the pit's front rim one boot print steps away from her, its heel glowing faintly with the ember's light while the toe fades into the dark."
+  },
+  "minutes": {
+    "ja": "第40世代評議会：小説家（語られない場面）、ジャズピアニスト（サステインペダル）、マーケター（サムネイル）。小説家は目撃者のいない事件現場と読み、穴の縁に彼女から離れる足跡をひとつ求めた。ピアニストは赤い滲みに踏みっぱなしのペダルを、フックの輪にメトロノームを聴いた。マーケターはスマホ画面では子牛が見えないと指摘。明るさと静けさの対立は、他をすべて暗くすることで解決した：螺旋・弧・ケインの熱い先端を半減、赤は熾火色の一粒を残す治りかけの縫い目に、顔のそばのフックを七つ抜き、足跡の列を消してかかとの重い足跡ひとつに、芽も暗く。全会一致。結果：背中は清まり空が開いたが、かかとはほぼ見えず、ケインの先端はまだ顎より明るく、サムネイルでは輪が勝つ。タイトル「縁で火の番をして、去ったのは誰か」。",
+    "en": "Generation 40 council: Novelist (the withheld scene), Jazz Pianist (sustain pedal), Marketer (thumbnails). The Novelist read a crime scene with no witness and wanted one boot print at the pit, pointing away. The Pianist heard a held pedal in the red bleed and a metronome in the hooks. The Marketer found the calf invisible at phone size. The conflict was brightness against quiet, resolved by darkening everything else: spiral, arc and cane's hot end halved, red closed to a healing seam with one ember bead, seven hooks removed by her face, the trail erased for a single heel-heavy print, seedlings dimmed. Unanimous. Result: her back is clean and the sky opens, but the heel is barely visible, the cane's hot end still outshines her chin, and the ring still wins at thumbnail size. Title: \"Who Kept the Fire at the Rim, Then Left\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

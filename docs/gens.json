@@ -946,8 +946,32 @@
       "createdAt": "2026-12-12T06:29:08.516Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 40,
+      "title": {
+        "ja": "縁で火の番をして、去ったのは誰か",
+        "en": "Who Kept the Fire at the Rim, Then Left"
+      },
+      "experts": [
+        {
+          "ja": "小説家",
+          "en": "Novelist"
+        },
+        {
+          "ja": "ジャズピアニスト",
+          "en": "Jazz Pianist"
+        },
+        {
+          "ja": "マーケター",
+          "en": "Marketer"
+        }
+      ],
+      "createdAt": "2026-12-12T12:25:54.350Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 39,
-  "updatedAt": "2026-12-12T06:29:08.517Z"
+  "latest": 40,
+  "updatedAt": "2026-12-12T12:25:54.351Z"
 }

@@ -898,8 +898,32 @@
       "createdAt": "2026-12-11T18:31:27.333Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dg0YaPtD0vc/"
+    },
+    {
+      "n": 38,
+      "title": {
+        "ja": "灰の中の足跡ひとつ",
+        "en": "One Print in the Ash"
+      },
+      "experts": [
+        {
+          "ja": "ホテルコンシェルジュ",
+          "en": "Hotel Concierge"
+        },
+        {
+          "ja": "調律師",
+          "en": "Piano Tuner"
+        },
+        {
+          "ja": "ジャーナリスト",
+          "en": "Journalist"
+        }
+      ],
+      "createdAt": "2026-12-12T00:33:41.687Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 37,
-  "updatedAt": "2026-12-11T18:33:31.559Z"
+  "latest": 38,
+  "updatedAt": "2026-12-12T00:33:41.688Z"
 }

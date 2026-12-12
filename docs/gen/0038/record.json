@@ -1,0 +1,423 @@
+{
+  "generation": 38,
+  "createdAt": "2026-12-12T00:33:41.687Z",
+  "seed": 1895736592,
+  "imageHash": "4290f6b6b945d8475b6ff1b02a4a31045cd98397b2a9f5e5c120f1438fbad857",
+  "title": {
+    "ja": "灰の中の足跡ひとつ",
+    "en": "One Print in the Ash"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "ホテルコンシェルジュ",
+        "en": "Hotel Concierge"
+      },
+      "specialty": {
+        "ja": "高級ホテルの先回りおもてなし",
+        "en": "Luxury hotel guest-anticipation concierge"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "調律師",
+        "en": "Piano Tuner"
+      },
+      "specialty": {
+        "ja": "コンサートグランドのユニゾン・張力調律",
+        "en": "Concert grand unison and tension tuning"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "ジャーナリスト",
+        "en": "Journalist"
+      },
+      "specialty": {
+        "ja": "調査報道（責任追及）",
+        "en": "Investigative accountability reporting"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。ホテルコンシェルジュの方、調律師の方、そしてジャーナリストの方です。前回の評議会は、動かされた留め具の新しい張り、古い噛み跡、空いて曲がった鉤と、あらゆる痕跡に「時間」を刻みましたが、小さな細部はスマホの画面では見えなくなってしまいました。今日は、この作品を第38世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Hotel Concierge, our Piano Tuner, and our Journalist. Last time the council gave every mark an age, a fresh strain at the moved clip, an old bite and an empty bent hook, though the small details vanish at phone size. Today we decide how this grows into Generation 38. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "こんばんは、高級ホテルのコンシェルジュです。お客様がベルを鳴らす前に必要を察するのが私の仕事です。この絵には、誰にも気づいてもらえなかったお客様が見えます。子牛は手の届かない苗に向かって首を伸ばしていて、鉤の輪はコートを一着しか預からなかったクロークのようで、あの曲がった空の鉤が残っている。私の本能は「見えないおもてなし」です。夜のうちに誰かが来た、という痕跡を見せたい。たとえば苗をひとつ、そっと鼻先近くに置いておく。ただし縄の張りはそのままで。",
+        "en": "Good evening, I'm a luxury-hotel concierge; my craft is anticipating a guest's need before they ring. Reading this, I see a guest who was never attended to: the calf strains toward seedlings nobody placed within reach, and the ring of hooks is a cloakroom where only one coat was ever taken, leaving that empty bent hook. My instinct is the 'unseen service': show that someone came in the night. Perhaps one seedling set down closer to her muzzle, a quiet courtesy, while the cord stays exactly as tight."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "コンサートグランドの調律師で、主にユニゾンと弦の張力を見ています。私にはあの輪がピン板に、鉤の一つひとつがチューニングピンに見えます。そしてあの紐は、音程よりずっと高く巻き上げられた一本の弦です。あれだけ張った弦なら鳴るはずなのに、ここでは何も鳴っていない。紐を目に見えて振動させたいですね。動かない節と、そのあいだのぼやけた膨らみがある定常波です。隣の弦もわずかに狂うので、近くの鉤も揺らぐはずです。コンシェルジュさん、苗の心遣いは好きですが、紐をこれだけ張ったままの優しさは表面だけですよ。",
+        "en": "I tune concert grands, mostly unisons and string tension. To me that ring is a pin block, every hook a tuning pin, and the cord is one string cranked far above pitch. A string that tight sings, and nothing here is singing. I'd make the cord visibly vibrate: a standing wave with still nodes and a blurred swell between them. Its neighbours should go slightly out of tune, so the nearby hooks waver too. Concierge, I like your seedling, but any kindness that leaves the cord this tight is cosmetic."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "調査報道の記者です。私が追うのは「誰がやったか」です。この絵は受け身で書かれています。紐は「短くされた」、留め具は「動かされた」。タイトルは「一つの手」と約束しているのに、その手はどこにも見えません。しかも本筋が埋もれていて、子牛は隅に小さく、一面は鉤の輪が独占している。私なら行為者を記録に残します。動かされた留め具から画面の外へ続く、霜に残った新しい靴跡です。コンシェルジュさん、夜中の匿名の親切は広報発表であって、説明責任ではありませんよ。",
+        "en": "I'm an investigative reporter; I chase who did it. This picture is written in the passive voice: the cord 'was shortened', the clip 'was moved', and the title promises one hand we never see. The lede is buried too, because the calf sits small in a corner while the hooks take the whole front page. I'd put the actor on the record: a trail of fresh boot prints in the frost, running from the moved clip out past the frame edge. Concierge, an anonymous kindness in the night is a press release, not accountability."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "コンシェルジュさん、二方向から反論が出ています。調律師さんは、紐が張ったままなら苗は見せかけだと言い、ジャーナリストさんは、匿名の親切はプレスリリースにすぎないと言っています。夜の訪問者は見えないままでなければいけませんか？それとも、ジャーナリストさんの言う足跡をその訪問者のものにしてもいいですか？",
+        "en": "Concierge, you've been challenged twice: the Tuner calls your seedling cosmetic while the cord stays tight, and the Journalist calls an anonymous kindness a press release. Does your night visitor have to stay unseen, or would you let the Journalist's boot prints be that visitor's?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "お二人とも、ごもっともです。私どもの世界でも夜勤のスタッフは絨毯に足跡を残しますし、良いコンシェルジュは毎朝それを読みます。ですから、記者さんのブーツの足跡は採用しましょう。ただし一人分で、行き帰りの往復にしたい。画面の端からクリップへ入って、そこから灰の穴へ寄り道し、苗がひとつ鼻先ひとつ分近くに置かれていて、また出ていく。縄を締めた手と、もてなした手が同じだということです。調律師さん、縄については譲ります。震わせてください。優しさが緊張を消したふりをしないように。",
+        "en": "Fair hits, both. In my trade the night staff leave footprints too, on the carpet, and a good concierge reads them every morning. So yes, give the Journalist his boot prints, but make it one set, walking two ways: in from the frame edge to the clip, then a detour to the ash pit where a seedling now sits a muzzle-length closer, then out again. One hand that tightened and also served. And Tuner, I'll concede the cord: let it hum, so the kindness doesn't pretend the strain is gone."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ジャーナリストさん、コンシェルジュさんはあなたの足跡を借りて、寄り道させました。紐を締めた同じ人物が、苗を近づけもした、と。それは責任の追及になりますか、それとも親切が話を洗い流してしまいますか？それと前回の教訓ですが、小さな細部はスマホでは消えました。その足跡は本当に読み取れるでしょうか？",
+        "en": "Journalist, the Concierge has taken your boot prints and sent them on a detour: one walker who tightened the cord and also moved a seedling closer. Is that accountability, or does the kindness launder the story? And remember last time's lesson: small details vanished at phone size. Would those prints actually read?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "洗い流すことにはなりません。順序がちゃんと記録に残っていれば、です。紐を締めて、それから餌をやる人間というのは、単なる悪役よりずっと本当の話です。ただ、順序は証明できないといけない。留め具へ向かう足跡が先で、灰の穴へ向かう足跡がその上を踏んでいる。それとスマホの大きさで読めるかですが、細かい字はまず読まれません。足跡は数を減らして大きくする。一つ一つが子牛の頭くらいで、前景いっぱいに、霜を突き抜けて黒く深く押し込む。脚注じゃなくて見出しにするんです。",
+        "en": "It doesn't launder it, as long as the order stays on the record. A person who tightens the cord and then feeds the animal is a truer story than a villain, but the sequence has to be provable: the prints to the clip come first, and the prints to the pit step on top of them. As for reading at phone size, fine print never does. Use few prints, big ones, each as large as the calf's head, pressed dark and deep through the frost across the whole foreground. That's a headline, not a footnote."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "調律師さん、最初の発言以来お静かでしたね。前景いっぱいの大きく深い足跡は、あなたの唸る紐をかき消してしまいますか、それとも両立できますか？そして具体的に、定在波はスマホで読めるためにどれくらいの大きさが必要でしょう。節はいくつ、ぶれの幅はどれほどですか？",
+        "en": "Tuner, you've been quiet since your opening. Giant, deep boot prints across the whole foreground: do they drown out your humming cord, or can both carry? And concretely, how big must your standing wave be to read on a phone: how many nodes, how wide the blur?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "音域を分ければ両方とも鳴りますよ。足跡は低音で、暗く、低く、動かない。紐は高音で、明るく、動く。足跡を光らせずにマットにしておけば、紐は埋もれません。紐の節は止まった点を二つだけにして、膨らみを三つにします。細かい倍音列にするとスマホでは消えてしまいます。それぞれの膨らみのぶれは、一番広いところで子牛の頭くらいの幅、だいたい40ピクセルにして、暗い地に淡く浮かせる。ジャーナリストさん、一番深い足跡はクリップの真下に置いてください。締め上げたとき、体重がかかったのはそこですから。",
+        "en": "Both can carry if they sit in different registers. The prints are the bass: dark, low, still. The cord is the treble: bright and moving. Keep the prints matte, with no glow, and they won't mask it. For the cord, use just two still nodes, which gives three loops. A fine overtone series would vanish on a phone. At its widest, each loop's blur should be about as wide as the calf's head, roughly forty pixels, and pale against the dark. Journalist, put the deepest print right under the clip. That's where the weight went into the tightening."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。艶のない一組の足跡、いちばん深いのは留め具の真下、そして節が二つの唸る紐。まだ二つ残っています。コンシェルジュさん、動かされた苗は今、彼女に届くのでしょうか、もう食べられたのか、それともまだ少し届かないのか？そしてジャーナリストさんの言う「埋もれたリード」、子牛は隅で小さいままでいいのでしょうか？",
+        "en": "We're converging: one set of matte prints, deepest under the clip, and a humming cord with two nodes. Two things are still open. Concierge, the moved seedling: is it now within her reach, already eaten, or still just short? And the Journalist's buried lede: does the calf stay small in her corner?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "届く距離です、でもまだ食べていない。私どもの仕事で大事なのは、お客様がアメニティに気づくその瞬間で、空になったお皿ではありません。ですから苗は小さな新しい土の盛り上がりの上に立っていて、葉先が琥珀色の鼻先に触れている。丸ごと緑のままで、かじられた苗は茶色いまま後ろに残します。それから、お客様を隅に押し込めてはいけません。子牛を二倍に。そうすれば頭の大きさが記者さんの足跡と揃いますし、調律師さんの振動の幅も、ちゃんと見えるものを基準に測れます。",
+        "en": "Within reach, not yet eaten. In my trade the moment that matters is the guest finding the amenity, not the empty plate afterwards. So the seedling stands on its own small fresh mound of turf, its leaf touching her amber muzzle, whole and green, while the bitten one stays browned behind it. And no, the guest should not be tucked in the corner. Double the calf, so her head is the size the Journalist wants his prints, and the Tuner's loops are measured against something we can actually see."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ジャーナリストさん、コンシェルジュさんが「埋もれたリード」に応えました。子牛を倍の大きさにし、青々とした葉が鼻先に触れています。これで一面は成立しますか、それとも話が甘くなりすぎて、締められた紐よりも「心遣い」が目立ってしまいますか？何がはっきり厳しいまま残るべきか教えてください。",
+        "en": "Journalist, the Concierge has answered your buried lede: double the calf, and a whole green leaf now touches her muzzle. Does that fix your front page, or has the story tipped too sweet, the amenity outshining the tightened cord? Tell us what must stay visibly harsh."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "子牛を倍にすれば一面は直ります。そこは受け入れます。でも葉が鼻先に触れているのはハッピーエンドで、記事が都合よく脚色されるのはまさにそこなんです。だから厳しい部分も子牛と一緒に大きくする。尻の新しい赤い溝も倍にして生々しく、紐は真っ直ぐ張ったまま。あの葉は、締められた紐が許すぎりぎりの位置にあるんです。首は伸びきったまま。それとコンシェルジュさん、その緑は艶を消して、傷より明るくしないでください。もてなしが溝より目立ったら、結局広報発表を刷ったことになりますから。",
+        "en": "Doubling the calf fixes my front page; I accept it. But a leaf touching her muzzle is a happy ending, and that's where stories get spun. So the harsh part has to scale up with her: the fresh red furrow at the rump, doubled too and raw, and the cord dead straight, so that leaf sits exactly at the limit the tightening allows. Her neck stays fully stretched. And Concierge, keep that green matte, no brighter than the wound. If the amenity outshines the furrow, we've printed the press release after all."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "調律師さん、ここに本当の対立があります。ジャーナリストさんは紐を一直線に張りたい。でもあなたは、幅40ピクセルでぶれる三つのループを求めています。限界まで張っていて、なおかつ振動している紐はあり得ますか？彼と折り合いをつけてください。それと、隣の鉤はまだ揺らぎますか？",
+        "en": "Tuner, there's a real clash here. The Journalist wants the cord dead straight, but you want three loops blurring forty pixels wide. Can a cord be both at its limit and vibrating? Settle it with him, and tell us whether the neighbouring hooks still waver."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "衝突はしていませんよ。限界まで張った弦は、完全にまっすぐな線を軸にして振れるんです。だからクリップから傷まで、鋭くてまっすぐな芯を一本引く。これがジャーナリストさんの定規です。そのまわりに、淡く透ける包絡線で膨らみを三つ。張力が高いほど振幅は締まるので、私の幅は半分の20ピクセルくらいに下げます。子牛が倍になるなら、その幅でも十分読めます。鉤のほうは、揺らぐのはクリップの両隣の二本だけで、薄い二重の輪郭で描きます。空いた曲がった鉤だけは微動だにしない。切れた弦は鳴らない。その沈黙こそ聞かせるべき音です。",
+        "en": "There's no clash, because a string at its limit vibrates around a perfectly straight line. So draw a sharp, dead-straight core from the clip to the furrow, which is the Journalist's ruler. Around it goes a pale, translucent envelope with three loops. Higher tension means tighter loops, so I'll halve mine to about twenty pixels. Even at that width they read against a doubled calf. As for the hooks, only the two beside the clip waver, drawn as faint double outlines. The empty bent hook stays perfectly still. A broken string doesn't sound, and that silence is what we should hear."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございます、はっきり着地しました。案をお読みします。残すもの：鉤の輪、渦と弧、留め具、ショールの子牛、灰の穴、噛まれた苗、そして完全に静止したままの空いて曲がった鉤。変えるもの：子牛を倍の大きさに、一人の人物の艶のない足跡、一直線のまま唸る紐、そして生々しい溝より明るくない、鼻先に触れる無傷の苗。コンシェルジュさん、調律師さん、ジャーナリストさん、承認か修正か、お願いします。",
+        "en": "Thank you, that's a clear landing. Here is the draft. Keep: the ring of hooks, the spiral and arc, the clip, the calf in her shawl, the ash pit, the bitten seedling, and the empty bent hook, which stays perfectly still. Change: the calf doubled in size, one walker's matte boot prints, a humming dead-straight cord, and a whole seedling touching her muzzle, no brighter than the raw furrow. Concierge, Tuner, Journalist: accept or amend?"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "ほぼ全面的に賛成です。緑を控えめにするのも賛成です。良いアメニティは決して部屋より目立ちません。ただ、ひとつだけ欠かせない修正があります。案には「ブーツの足跡」とだけあって、その道筋がない。足跡は画面の端からクリップへ入り、その真下が一番深く、そこから新しい苗の横の灰の穴へ向かって最初の足跡を踏み越え、また外へ出ていく。この寄り道がないと、縄を締めた手ともてなした手が別人になってしまいます。それと、記者さんの言う通り、生々しい溝も子牛と一緒に二倍にしてください。",
+        "en": "I accept almost all of it, and I accept the matte green; a good amenity never outshines the room. One amendment I consider essential: the draft says 'boot prints' but not their route. They must go in from the frame edge to the clip, deepest beneath it, then on to the ash pit beside the new seedling, stepping over the first trail, then out again. Without that detour the hand that tightened and the hand that served become two people. And please double the raw furrow with the calf, as the Journalist asked."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成ですし、コンシェルジュさんの足跡の道筋と、倍にした傷にも賛成します。ただ、私の修正は欠かせません。「鳴っている」というのはただの言葉で、職人は言葉を小さく描いてしまいます。だから仕組みを書き込んでください。紐は鋭くてまっすぐな芯に、淡く透ける包絡線で膨らみを三つ。一番広いところで約20ピクセル、両端はクリップと傷で固定します。クリップの両隣の鉤二本は、薄い二重の輪郭で揺らがせる。それがないと、空いた鉤の静けさが、何に対しての沈黙なのか伝わりません。",
+        "en": "I accept, and I back the Concierge's route and the doubled furrow. My amendment is essential, though. 'Humming' is just a word, and a craftsman will draw a word too small. So write the mechanism down. The cord needs a sharp, dead-straight core and a pale, translucent envelope with three loops, about twenty pixels at its widest, with the ends fixed at the clip and the furrow. The two hooks beside the clip waver as faint double outlines. Without that, the empty hook's stillness has nothing to be silent against."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。コンシェルジュさんの足跡の経路も、調律師さんの仕組みも込みで。私が欠かせないと思う修正は、前回学んだ教訓です。大きさを指定しないと、足跡は細かい字になってしまう。足跡は七つほどに絞って、一つ一つを倍にする前の子牛の頭くらいの大きさにし、艶を消して霜の奥まで黒く押し込む。灰の穴へ向かう足跡は、留め具へ向かう足跡にはっきり重ねて、順序が証明できるように。それからはっきり書いておいてください。首は伸びきったまま、葉は紐の限界ちょうどの位置で鼻先に触れる。それより近くはしない、と。",
+        "en": "I accept, with the Concierge's route and the Tuner's mechanism. My essential amendment is the one we learned last time: specify the scale, or the prints become fine print. Use only about seven prints, each as large as the calf's head before doubling, matte and pressed dark through the frost. The prints to the pit must visibly overlap the ones to the clip, so the order can be proved. And state it plainly: her neck stays fully stretched, and the leaf touches her exactly at the cord's limit, no closer."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全会一致です。三つの修正もすべて取り入れます。子牛は倍になって見出しとなり、生々しい溝も一緒に倍に。約七つの大きく艶のない足跡が、紐を締め、その後に苗を差し出した一人の歩みを、順序の証明できる形で記録します。紐は一直線のまま目に見えて唸り、空いた鉤は沈黙を保ちます。皆さん、ありがとうございました。",
+        "en": "Unanimous, with all three amendments folded in. The calf doubles and becomes the headline, her raw furrow doubles with her, and about seven large matte boot prints record one walker who tightened the cord and then served the seedling, with their order provable. The cord stays dead straight yet visibly hums, and the empty hook keeps its silence. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い画面に、巻いた鉤が傾いた卵形の輪を描き、その内側に赤い渦と細い青い弧がある。輪の左下の腕にある霜のついた留め具から、短く一直線の紐が大きな黒い子牛の尻へ落ちる。紐は淡い定在波のループに包まれ、生々しい赤い溝で終わる。子牛はほつれた赤いショールをまとって画面下部に横たわり、右の灰色の灰の穴へ首を伸ばしている。琥珀色の鼻先は、新しい盛り土の小さな苗の葉にちょうど触れている。暗い足跡の列が霜の上を左端から留め具の真下まで続き、その後の足跡は子牛の背の向こう、灰の中、そして右端に再び現れる。",
+        "en": "Done. A dark field holds a tilted egg-shaped ring of curled hooks, with a red spiral and a thin blue arc inside it. From a frosted clip on the ring's lower-left arm, a short dead-straight cord drops into the rump of a large dark calf. Pale standing-wave loops surround the cord, and it ends in a raw red furrow. The calf lies across the bottom of the frame under a frayed red shawl, her neck stretched toward a grey ash pit on the right, where her amber muzzle just touches the leaf of a small seedling on a fresh mound. A line of dark boot prints crosses the frost from the left edge to beneath the clip; the walker's later prints reappear behind her back, in the ash and at the right edge."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "お客様がようやく隅ではなくロビーの真ん中に通されました。葉の前で目を閉じた顔は、静かに到着した瞬間に見えますし、震える縄も効いています。ただ正直に言うと、夜の訪問者の道筋はほとんど読めません。足跡はかすかな染みで、戻ってもてなしたと分かるのは灰の中の一つだけです。",
+        "en": "The guest is finally in the lobby rather than the corner, and her closed eye at the leaf reads as a quiet arrival; the humming cord works too. But honestly, the night visitor's route is barely legible: the prints are faint smudges, and only the one in the ash tells you someone came back to serve."
+      },
+      "titleProposal": {
+        "ja": "行きも帰りも同じ靴",
+        "en": "The Same Boots, Both Ways"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "弦はちゃんと鳴るようになりました。まっすぐな芯に淡い膨らみがあって、ひと目でわかります。ただ、短くて縦向きなので、張り詰めた斜めの弦というより下げ振りの糸に見えます。隣の鉤もほとんど揺らいでいないので、空いた鉤の沈黙が何かと対比されていません。それでも、紐と傷と葉が、どれも限界ぎりぎりで、越えずに、互いに調律し合っています。",
+        "en": "The string sounds now: a straight core with pale loops, and you can read it at a glance. But it's short and vertical, more a plumb line than a diagonal under strain. The neighbouring hooks barely waver, so the empty hook's silence has little to stand against. Still, the cord, the furrow and the leaf are now tuned to each other, each at its limit and none past it."
+      },
+      "titleProposal": {
+        "ja": "葉に届くまで張られて",
+        "en": "Tuned to the Leaf's Reach"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "ようやく本筋が一面の上に来ました。子牛も、生々しい赤い溝も、真っ直ぐな紐も一目で読めます。でも私の証拠は紙面に載りませんでした。留め具へ続く足跡はかすれた染みで、順序は証明できない。はっきり読めるのは灰の中の足跡ひとつだけで、それが唯一の証人です。それに閉じた目のせいで、記事は私が承認するより少し甘い方へ傾いています。",
+        "en": "The lede is finally above the fold: the calf, the raw red furrow and the plumb-straight cord read at a glance. But my evidence didn't make print; the trail to the clip is faint smudges, so the order is unprovable, and the single clear print in the ash is our only witness, while her closed eye leans the story sweeter than I'd sign off on."
+      },
+      "titleProposal": {
+        "ja": "灰の中の足跡ひとつ",
+        "en": "One Print in the Ash"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも、実際に画面に残ったものとして同じものを挙げました。灰の中にひとつだけはっきり残った足跡です。コンシェルジュさんは、誰かが世話をしに戻ってきた唯一の証だと言い、ジャーナリストさんは、私たちの唯一の証人だと言いました。ですから第38世代の題名は「灰の中の足跡ひとつ」とします。評議会の皆さん、ありがとうございました。",
+        "en": "All three of you named the same thing that actually made it into the picture: the single clear print in the ash. The Concierge called it the only sign someone came back to serve, and the Journalist called it our only witness. So Generation 38 is titled \"One Print in the Ash\". Thank you, council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "記録に残る一人の歩み：倍になった子牛と生々しい溝、留め具へ、そしてその上を踏んで移された苗へ向かう約七つの深く艶のない足跡、紐の限界ちょうどの苗、そして沈黙する空いた鉤を背に、一直線のまま定在波で唸る紐。",
+      "en": "One walker on the record: the calf doubled with a raw furrow, about seven deep matte boot prints to the clip and then over them to a moved seedling at the cord's exact limit, and a dead-straight cord humming in a standing wave against the silent empty hook."
+    },
+    "keep": {
+      "ja": "傾いた卵形の巻いた鉤の輪、赤い渦、細い青い弧、霜のついた留め具、編み紐、解けた芝の上でほつれた赤いショールの黒い子牛、灰色の灰の穴と苗、噛まれて茶色くなった苗、尻の古く淡い線、そして完全に静止した空いて曲がった鉤。",
+      "en": "The tilted egg-shaped ring of curled hooks, red spiral, thin blue arc, frosted clip, braided cord, dark calf in frayed red shawl on thawed turf, grey ash pit and seedlings, the bitten browned seedling, the pale old line at the rump, and the empty bent-open hook, perfectly still."
+    },
+    "change": {
+      "ja": "子牛を倍に、首は完全に伸ばす。新しい溝も倍に、生々しく。無傷の艶のない緑の苗を小さな新しい盛り土に移し、葉が紐の限界ちょうどで鼻先に触れる。約七つの艶のない足跡（一つが元の子牛の頭ほど）：画面端から留め具へ（真下が最も深い）、その足跡に重ねて灰の穴へ、そして外へ。紐：一直線の芯と、最大幅約20ピクセルの三つのループを持つ淡い定在波の包絡線、両端は固定。留め具の両隣の鉤二本はかすかな二重輪郭で揺らぐ。",
+      "en": "Calf doubled, neck fully stretched; fresh furrow doubled and raw. One whole matte-green seedling moved onto a small fresh mound, its leaf touching her muzzle exactly at the cord's limit. About seven matte boot prints, each the size of the calf's original head: frame edge to clip (deepest under it), then overlapping that trail to the pit, then out. Cord: dead-straight core plus a pale three-loop standing-wave envelope about 20 px wide, ends fixed. The two hooks beside the clip waver as faint double outlines."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 37 into 38; preserve everything not named here: the tilted egg-shaped ring of curled hooks, red spiral, thin blue arc, frosted clip on the lower-left arm, braided cord, frost field, grey ash pit, the bitten browned seedling, the pale old line at the rump, and the empty bent-open hook, which must stay perfectly still and single-outlined.\n\n1. CALF: scale the calf and her frayed red shawl to twice their current size, so she is a main subject, not a corner. Neck fully stretched toward the ash pit. Scale the fresh red furrow where the cord enters her rump with her: raw, dark red, clearly visible at phone size.\n\n2. SEEDLING: one whole seedling stands on its own small fresh mound of dark turf, moved a muzzle-length closer; its leaf just touches her amber muzzle, exactly at the limit the cord allows, no closer. Matte green, never brighter than the furrow. The bitten seedling stays behind it.\n\n3. BOOT PRINTS: about seven prints of one walker, each roughly the size of the calf's original (pre-doubling) head. Matte, dark, pressed deep through the frost, no glow or highlight. Route: from the frame edge in to the clip, the deepest print directly beneath the clip; then on to the ash pit beside the new seedling, these prints visibly overlapping/stepping on top of the first trail; then out past the frame edge again.\n\n4. CORD: a sharp, dead-straight core from clip to furrow. Around it a pale translucent standing-wave envelope: ends fixed at clip and furrow, two still nodes, three loops, about 20 px wide at widest, pale against the dark.\n\n5. HOOKS: only the two hooks adjacent to the clip waver, drawn as faint double outlines."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "子牛・ショール・縁光・生々しい暗赤の溝を倍の大きさで描き直した（輪郭は元の単位のまま持ち、2倍の変換で配置）。首を伸ばして頭を下げ、無傷の艶のない緑の苗を一本、小さな暗い盛り土に移して葉を鼻先に触れさせた。奥の壁が深い艶のない足跡を八つ加えた。四つは左端から入って留め具の真下の最も深い足跡へ至り、次の一つが最初の跡を踏み、残りは子牛の背後を通って灰の中へ、そして右端から外へ出る。紐の端は鋭い一直線の芯と、それを包む淡い三つのループの定在波になった。留め具の両隣の鉤二本は、かすかな二重の残像として描いた。",
+      "en": "Redrew the calf, shawl, rims and raw dark-red furrow at twice the size (her outline is kept in its old units and mapped by a 2x transform). Her neck is stretched and her head lowered, and one whole matte-green seedling now stands on a small dark mound with its leaf touching her muzzle. I added eight matte boot prints with deep far walls: four come in from the left edge to the deepest print beneath the clip, then one steps on the first trail, and the rest pass behind her into the ash and out at the right edge. The cord's tail is now a sharp straight core inside a pale three-loop standing-wave envelope, and the two hooks beside the clip are drawn as faint doubled ghosts."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い画面に、巻いた鉤が傾いた卵形の輪を描き、その内側に赤い渦と細い青い弧がある。輪の左下の腕にある霜のついた留め具から、短く一直線の紐が大きな黒い子牛の尻へ落ちる。紐は淡い定在波のループに包まれ、生々しい赤い溝で終わる。子牛はほつれた赤いショールをまとって画面下部に横たわり、右の灰色の灰の穴へ首を伸ばしている。琥珀色の鼻先は、新しい盛り土の小さな苗の葉にちょうど触れている。暗い足跡の列が霜の上を左端から留め具の真下まで続き、その後の足跡は子牛の背の向こう、灰の中、そして右端に再び現れる。",
+    "en": "A dark field holds a tilted egg-shaped ring of curled hooks, with a red spiral and a thin blue arc inside it. From a frosted clip on the ring's lower-left arm, a short dead-straight cord drops into the rump of a large dark calf. Pale standing-wave loops surround the cord, and it ends in a raw red furrow. The calf lies across the bottom of the frame under a frayed red shawl, her neck stretched toward a grey ash pit on the right, where her amber muzzle just touches the leaf of a small seedling on a fresh mound. A line of dark boot prints crosses the frost from the left edge to beneath the clip; the walker's later prints reappear behind her back, in the ash and at the right edge."
+  },
+  "minutes": {
+    "ja": "第38世代の評議会：ホテルコンシェルジュ（客の先回り）、調律師（弦の張力）、ジャーナリスト（責任追及）。コンシェルジュは夜の見えない親切として苗を子牛の近くへ置くことを望み、調律師は紐が張ったままなら見せかけだと退け、紐を鳴らせと求めた。ジャーナリストは匿名の親切はプレスリリースだとして、行為者を記録に残せと迫った。結論は一人の足跡：画面端から留め具へ、その上を踏んで灰の穴へ。ジャーナリストの「一直線の紐」と調律師の「振動」の対立は、一直線の芯を三つのループの定在波が包む形で解決。子牛を倍に、溝は生々しく、葉は紐の限界ちょうどで鼻先に触れ、空いた鉤は沈黙のまま。全会一致。結果：子牛・溝・唸る紐は読めたが、足跡はかすれて順序が証明できず、紐は短い垂線になり、閉じた目はジャーナリストには甘すぎた。題名「灰の中の足跡ひとつ」。",
+    "en": "Generation 38 council: Hotel Concierge (anticipating guests), Piano Tuner (string tension), Journalist (accountability). The Concierge wanted an unseen night kindness, a seedling set nearer the calf; the Tuner called it cosmetic while the cord stayed tight and wanted it to sing; the Journalist called it a press release and demanded the actor on record. They merged: one walker's boot prints in to the clip, then over that trail to the pit. Conflict: Journalist's dead-straight cord vs Tuner's vibration, solved as a straight core inside a three-loop standing wave. Calf doubled, furrow raw, leaf touching her muzzle at the cord's limit; the empty hook stays silent. Unanimous. Result: calf, furrow and humming cord read; the trail is faint smudges, the order unprovable, the cord short and plumb, the closed eye sweeter than the Journalist liked. Title: \"One Print in the Ash\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

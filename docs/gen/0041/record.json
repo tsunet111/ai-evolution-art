@@ -1,0 +1,387 @@
+{
+  "generation": 41,
+  "createdAt": "2026-12-12T18:24:48.744Z",
+  "seed": 1030322450,
+  "imageHash": "c53aac71b6c907cd84fb1fc635b8a44c3c2e24ddcf06bd1a8231225399581a15",
+  "title": {
+    "ja": "眠るあいだに、見張りは交代した",
+    "en": "The Watch Changed While She Slept"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "電子音楽家",
+        "en": "Electronic Musician"
+      },
+      "specialty": {
+        "ja": "ダークアンビエントの音響設計とスペクトル・ミキシング",
+        "en": "Dark ambient sound design and spectral mixing"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "保育士",
+        "en": "Nursery Teacher"
+      },
+      "specialty": {
+        "ja": "0〜2歳児の午睡見守り",
+        "en": "Infant nap-time care, ages 0-2"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "軍事戦略家",
+        "en": "Military Strategist"
+      },
+      "specialty": {
+        "ja": "夜間の外周防御と歩哨運用",
+        "en": "Night perimeter and picket doctrine"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。電子音楽家さん、保育士さん、そして軍事戦略家さんです。前回の評議会は、眠る子牛の周りをすべて暗くし、残り火ひとつと、立ち去っていく足跡ひとつだけを残して、「縁で火の番をして、去ったのは誰か」と名付けました。今日は、これを第41世代へどう進化させるかを決めます。まずは自己紹介と、最初に目に入ったものを教えてください。",
+        "en": "Welcome, everyone: our Electronic Musician, our Nursery Teacher, and our Military Strategist. Last time, the council darkened everything around the sleeping calf, leaving one ember and a single boot print stepping away, titled \"Who Kept the Fire at the Rim, Then Left.\" Today we decide how it evolves into Generation 41. Please introduce yourselves, and tell us what you see first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "ダークアンビエントのミックスをやってる人間なので、これはスペクトルとして聞こえます。フックの輪は四十ステップのシーケンサーで、まだループしてて、高域を独り占めしてる。灰の穴の残り火はサブベースのドローンなのに、低域に余白がないから誰にも聞こえない。子牛はノイズフロアに沈んでます。僕の直感はサイドチェインです。残り火を脈打たせて、それに合わせてフックが一つずつ音量を下げる。彼女の呼吸から外へ、輪が波紋みたいに暗くなる。火が主導して、ループが従う。",
+        "en": "I mix dark ambient, so I hear this as a spectrum. The ring of hooks is a forty-step sequencer, still looping, and it hogs the high end. The ember at the pit is a sub-bass drone nobody can hear because the mix has no headroom down there. The calf is drowned in the noise floor. My instinct is sidechain compression: let the ember pulse, and every hook ducks in level with it, so the ring dims in rings outward from her breath. Fire leads, the loop follows."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "0〜2歳児のお昼寝の見守りをしています。まず目に入るのは、大人のいない眠る子なんです。熾火は常夜灯だと思えばいい。でも足跡は去っていくし、あのガラスの杖は寝ている間もお尻に刺さったまま。保育室ではありえません。うちでは誰かがそばに残って、5分おきに呼吸を確認します。だから杖は抜いてあげて、音楽家さんの言うとおり熾火に合わせて体がふくらんだりしぼんだりするようにしたい。それと、あの足跡は向きを変えて、足音がこの子のところへ戻ってくるようにしたいです。",
+        "en": "I look after infants at nap time. The first thing I see is a sleeping child with no adult. The ember is a nightlight, fine, but the boot print walks away and that cane is still stuck into her body while she sleeps. We'd never allow that. In my room someone stays and checks breathing every five minutes. So I'd take the cane out and let her body rise and fall with the ember, as our musician says, and turn that boot print round so the footsteps come back to her."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "夜間の外周防御と歩哨運用が専門です。私に見えるのは配置の悪い防御線です。四十本のフックが何もない空を守るように奥側に固まっていて、唯一開いている区画が彼女の無防備な脇腹と火に向いている。夜の火は自分の位置を敵に教えるものですから、火の番をした者はそれを承知していたはずです。先生、ブーツの向きは変えたくありません。歩哨というのは必ず去るものです。大事なのは交代のほうです。去っていく足跡はそのまま残して、暗闇からやって来る二つ目の足跡を加えましょう。つま先は彼女のほうを向けて、まだ火の光は当てない。それなら持ち場の放棄ではなく、見張りの交代になります。",
+        "en": "Night perimeter defence and picket doctrine. I see a badly sited perimeter. Forty hooks are massed on the far side guarding empty sky, and the one open sector faces her exposed flank and the fire. A fire at night gives away your position, so whoever kept it knew that. Teacher, I wouldn't turn the boot around. Sentries are always leaving. What matters is the relief. Leave the departing print where it is and add a second print arriving from the dark, toe towards her, still unlit. That's a changeover, not an abandoned post."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "保育士さん、戦略家さんは去る足跡を残し、まだ照らされていない到着する足跡を加えたいそうです。引き返すのではなく、交代だと。その引き継ぎで「必ず誰かがそばにいる」というあなたの原則は満たされますか？　新しく来る人の一歩は照らすべきでしょうか、暗いままでしょうか。",
+        "en": "Teacher, our strategist wants to keep the departing print and add an unlit one arriving: a changeover, not a return. Does a handover satisfy your rule that someone always stays? And should the newcomer's step be lit, or stay dark?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、引き継ぎならいいんです。お昼寝のときも毎日やっていますから。ただルールがひとつあって、次の先生がそこに立つまで、前の先生は離れないこと。だから二つの足跡は重なっていないといけません。両方とも縁にあって、去っていくかかとが暗くなる前に、来た人のつま先がもう熾火の光の中に入っている。暗いままの新しい人は、まだ何も見ていないのと同じです。つま先はかすかに照らして、古いかかとは新しいほうより少し暗くしてください。それから戦略家さん、見張りを立てるなら、ついでにあの杖も抜いてあげてくださいね。",
+        "en": "Yes, a handover works. We do it every day at nap time, but there's one rule. The first teacher doesn't leave until the second one is standing there. So the two prints have to overlap, both at the rim, the arriving toe already inside the ember's light before the departing heel goes dark. A newcomer who stays dark isn't watching anything yet. Light her toe, just faintly, and leave the old heel a little dimmer than the new one. And Strategist, while she's being guarded, please pull that cane out of her."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "戦略家さん、保育士さんから二つの問いです。火は位置を知らせるからとあなたは暗いままを望みましたが、彼女は到着するつま先を照らしたい。そして杖を抜いてほしいと。あの杖はあなたの防衛線の一部ですか、それとも外せますか。",
+        "en": "Strategist, two direct challenges from the Teacher. She wants the arriving toe lit, though you wanted it dark because fire betrays position. And she asks you to pull the cane out. Is that cane part of your perimeter, or can it go?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "先生、今おっしゃったのは「現地での交代」そのもので、先生が正しいです。交代の歩哨が持ち場に着いてから前の者が下がる。それは光の中で行うものです。ですから来る足跡のつま先はかすかに照らして、二つの足跡を縁で重ねて、古いかかとのほうを暗くしましょう。杖は抜いて構いません。あれは防御ではなく、輪から彼女につながれた紐です。しかも熱い先端が戦場でいちばん明るい目印になっている。抜いて、傷口は閉じたままにして、杖が掛かっていたところには空のフックを一本残しておきましょう。",
+        "en": "Teacher, you've just described relief in place, and you're right. The incoming sentry takes the position before the outgoing one withdraws, and that happens inside the light. So light the arriving toe faintly, overlap the two prints at the rim, and make the old heel the dimmer one. The cane can go. It isn't a defence, it's a tether from the ring into her, and its hot end is the brightest beacon on the field. Pull it out, leave the seam healed, and leave one empty hook where it hung."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "電子音楽家さん、お二人は合意しました。杖を抜き、傷は癒え、空のフックをひとつ残し、縁に重なる二つの足跡。でもあなたのサイドチェインの案にはまだ誰も答えていません。杖がなくなった今、残り火の脈動は輪に何をしますか。どのフックが、どこまで沈み、開いた区画は変わりますか。",
+        "en": "Musician, the other two now agree: cane out, seam healed, one empty hook, two overlapping prints at the rim. Your sidechain idea hasn't been answered yet. With the cane gone, what does the ember's pulse actually do to the ring? Which hooks duck, how far, and does the open sector change?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "杖を抜いたら、トリガーになるのは残り火だけです。輪をそれにサイドチェインする。穴に一番近いフック、空いたフックのあたりが一番深く沈んで、明るさは五分の一くらいまで落ちる。距離で効きが弱まるので、何もない空を守ってる奥のフックはほとんど落ちない。静止画だと、リリースの途中で止まったグラデーションに見えるはずです。それと戦略家さん、開いてる区画は開けたままにしましょう。あの隙間はヘッドルームなんです。埋めたら子牛の呼吸の逃げ場がなくなる。あと一つ、二つの足跡は残り火の拍頭にぴったり置いてほしい。",
+        "en": "With the cane out, the ember is the only key signal. Sidechain the ring to it: the hooks nearest the pit, by the empty hook, duck hardest, down to maybe a fifth of their brightness, and the effect falls off with distance, so the far hooks guarding empty sky barely dip. In a still image that reads as a gradient frozen mid-release. And Strategist, your open sector stays open. That gap is the headroom. Fill it and the calf's breath has nowhere to go. One more thing: the two prints should sit right on the ember's downbeat."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "戦略家さん、一点だけ残っています。あなたは遠い側のフックを「空っぽの空を守る配置の悪い防衛線」と呼びましたが、電子音楽家さんはそれをほぼそのままにしています。それで良いですか、それとも遠い側も暗くすべきですか。その答えと、全体案に賛成できるかを聞かせてください。",
+        "en": "Strategist, one point left open. You called the far hooks a badly sited perimeter guarding empty sky, yet the Musician leaves them almost untouched. Do you accept that, or should the far side dim too? Answer that, and tell us if you can sign the whole package."
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。軍事的な理由もあります。奥のフックを明るいまま残せば、あれは囮になります。見当違いの側にある明るい線が、目を、そして敵を本当の陣地から引き離す。その一方で、彼女が眠っているそばのフックは暗くなる。演奏家さんのグラデーションは良い欺瞞です。開いた区画も、もう突破口ではありません。縁にある二つの足跡がそこを守っていますから。条件は一つだけ。奥のフックは今の明るさを保って、それ以上明るくしないこと。でないと、また囮がサムネイルで勝ってしまう。それなら、この案全体に署名します。",
+        "en": "I accept it, and for a military reason. Leave the far hooks lit and they become a decoy. A bright line on the wrong side pulls the eye, and any enemy, away from the real position, while the near hooks go dark where she sleeps. The Musician's gradient is good deception. The open sector isn't a breach now either, because the two prints at the rim cover it. One condition: the far hooks hold their current level and get no brighter, or the decoy wins the thumbnail again. With that, I sign the whole package."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方、ありがとうございました。草案です。残すもの：眠る子牛、ひとつの残り火、去る足跡、彼女の上の開いた区画、そして遠い側のフックは今の明るさのまま、それ以上明るくしない。変えるもの：杖を抜き、傷は癒えたままにして、杖が掛かっていた所に空のフックをひとつ残す。輪はグラデーションで暗くし、近いフックは約五分の一まで、距離とともに弱める。縁に、古い足跡と重なる到着の足跡を加え、つま先をかすかに照らし、古いかかとは新しいつま先より暗く。電子音楽家さん、保育士さん、戦略家さん、賛成か修正か、お聞かせください。",
+        "en": "Thank you, all three. Here is the draft. Keep: the sleeping calf, the single ember, the departing print, the open sector above her, and the far hooks at their current level, no brighter. Change: pull the cane out, leave the seam healed and one empty hook where it hung; dim the ring as a gradient, near hooks down to about a fifth, fading with distance; add an arriving print overlapping the old one at the rim, its toe faintly lit, the old heel dimmer than the new toe. Musician, Teacher, Strategist: accept or amend?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。戦略家さんの囮という読みは、言葉が違うだけでミックスの判断と同じです。ボーカルから離れたところに明るい要素を残して耳の休み場所にするけど、リードより大きくは絶対にしない。職人さんへのメモを一つだけ、条件ではないです。杖の熱い先端がなくなったら、残り火が画面で一番明るい点であり続けること。どれか一つでもフックが彼女の顎より明るかったら、サイドチェインは失敗です。",
+        "en": "I accept. The Strategist's decoy reading is just a mix decision in different words: keep a bright element far from the vocal so the ear has somewhere to rest, but never let it get louder than the lead. My one note for the craftsman, not a condition: the ember must stay the brightest point in the frame once the cane's hot end is gone. If any hook outshines her chin, the sidechain has failed."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。杖は抜けたし、次の人が来るまで誰もいなくならないし、お昼寝の時間に部屋を暗くするみたいに、あの子の近くの明かりも落ちる。職人さんにひとつだけ、条件ではなくお願いです。来る人のつま先は、熾火の光が自然に届くくらい近くに置いてください。穴の向こう側に離れていたら意味がありません。お昼寝を見守る先生は、手の届くところに座るんです。新しい足跡が遠くから見張っているように見えたら、あの子はまだひとりぼっちのままです。",
+        "en": "I accept. The cane is out, nobody leaves before the next one is standing there, and the light near her goes down the way we dim the room at nap time. One note for the craftsman, not a condition: put the arriving toe close enough that the ember's glow reaches it naturally, not off on the far side of the pit. A teacher on nap watch sits within arm's reach. If the new print looks like it's guarding from a distance, she's still alone."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。奥のフックについての私の条件は案に入っていますし、先生の「手の届く距離に」という注文も、戦術的に筋が通っています。支援できる距離の外に置いた歩哨は、歩哨とは言えません。職人さんへの一言、これは条件ではありません。二つの足跡は重なるところで、かかととつま先を合わせて、はっきり逆向きにしてください。そうすれば、ただ二人がうろうろしているのではなく、交代だと読めます。空のフックは見えるように残してください。杖がそこにあったことを示す、唯一の証拠ですから。",
+        "en": "I accept. My condition on the far hooks is in the draft, and the Teacher's arm's-reach note is sound doctrine too. A picket posted beyond supporting distance is no picket. One note for the craftsman, not a condition: the two prints should point in clearly opposite directions where they overlap, heel to toe, so it reads as a relief and not just two people milling about. The empty hook should stay visible, because that's the only evidence the cane was ever there."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全会一致です。杖を抜き、輪はお昼寝の部屋のように彼女に向かって暗くなり、最初の見張りが去る前に二人目が立ちます。職人への三つの注記も加えます。残り火が画面で最も明るい点であること、到着の足跡はその光が届く手の届く距離に置くこと、二つの足跡ははっきり逆向きで、空のフックが見えること。皆さん、ありがとうございました。",
+        "en": "Unanimous. The cane comes out, the ring dims toward her like a room at nap time, and a second watcher steps in before the first one leaves. We add your three notes for the craftsman: the ember stays the brightest point, the arriving print sits within arm's reach of its glow, and the two prints point clearly opposite, with the empty hook visible. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒の画面に、小さく暗いフックが並ぶ傾いた輪が浮かび、右下に近づくほど薄れていく。その内側には淡い赤の渦と細い青の弧がある。下では大きな暗い子牛が目を閉じて丸くなって眠り、浅い灰の穴にひとつだけ灯る残り火が、顎と鼻先を下から鈍い橙に照らしている。穴の手前の縁では二つの足跡が逆向きにかかととつま先で重なる。ひとつは去っていく足跡でかかとはもう冷えており、もうひとつはつま先を彼女に向けて到着した足跡で、残り火にかすかに温められている。彼女の背の上の輪では、かつて何かが掛かっていたフックがひとつ空のまま下がっている。",
+        "en": "Done. A near-black field holds a tilted ring of small dark hooks that grows fainter as it nears the lower right, around a faint red spiral and a thin blue arc. Below, a large dark calf lies curled asleep with her eye closed, her chin and muzzle lit dull orange from beneath by a single ember glowing in a shallow ash pit. At the pit's front rim two boot prints overlap heel to toe in opposite directions: one leaving, its heel now cold, and one arriving with its toe toward her, faintly warmed by the ember. On the ring above her back, one hook hangs empty where something used to hang."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "ダッキングは効いてます。杖がなくなって、やっと残り火がミックスで一番大きい音になったし、近くのフックはリリースの尾みたいに彼女の背中へ消えていく。ただ二つの足跡は音量が低すぎて、ほとんどノイズフロアの下です。耳を澄ませば引き継ぎは聞こえる。お昼寝の時間に起きることなら、それで正しいのかもしれません。",
+        "en": "The ducking works: with the cane gone, the ember is finally the loudest thing in the mix, and the near hooks fade like a release tail into her back. But the two prints are mixed so low they're almost under the noise floor. The handover is there if you listen closely, which may be right for something that happens at nap time."
+      },
+      "titleProposal": {
+        "ja": "彼女が息をすると、輪は音をひそめる",
+        "en": "The Ring Ducks When She Breathes"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、これでやっとお昼寝の部屋になりました。杖はなくなって、背中のあたりの明かりも落ちて、もう何もあの子を引っぱっていない。足跡はかすかで、しゃがみこまないと見つからないくらいです。でもお昼寝の引き継ぎがうまくいくと、ちょうどこんな感じなんです。目を覚ましても、見守る人が替わったことに気づかないくらい。",
+        "en": "Yes, this is a nap room now. The cane is gone, the light near her back has gone down, and nothing is pulling at her anymore. The prints are so faint I had to kneel to find them, but that's how a good handover at nap time looks. If she woke up, she wouldn't notice anyone had changed."
+      },
+      "titleProposal": {
+        "ja": "見守りが替わったことを、あの子は知らない",
+        "en": "She Never Noticed the Watch Change"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "防御線は狙いどおりになりました。杖という目印は消え、手前のフックは暗くなり、奥側は熾火より目立つことなく囮として持ちこたえている。ただ、交代があまりに静かで、私でさえ本当に行われたのか確認できません。任務としては上出来ですが、絵としては弱い。それでも受け入れます。誰にも気づかれない交代こそ、正しく行われた交代ですから。",
+        "en": "The perimeter came out right. The cane's beacon is gone, the near hooks are dark, and the far side holds as a decoy without outshining the ember. But the relief is so quiet even I can't confirm it happened, which is good tradecraft and a weak picture. I'll accept it, because a changeover nobody notices is a changeover done properly."
+      },
+      "titleProposal": {
+        "ja": "眠るあいだに、見張りは交代した",
+        "en": "The Watch Changed While She Slept"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お二人は同じ瞬間に名前をつけました。保育士さんの気づかれない引き継ぎと、戦略家さんの眠りの中の交代です。電子音楽家さん、彼女のために音をひそめる輪、その静けさこそが交代を気づかれないものにしています。ですから第41世代の題は「眠るあいだに、見張りは交代した」とします。お三方、ありがとうございました。",
+        "en": "Two of you named the same moment: the Teacher's unnoticed handover and the Strategist's changeover in sleep. Musician, your ring ducks for her, and that quiet is exactly what lets the change go unnoticed. So the council's title for Generation 41 is \"The Watch Changed While She Slept.\" Thank you, all three."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "縁での任務交代。杖を取り除いて空のフックをひとつ残し、輪は残り火に向かってグラデーションで暗くなり、到着の足跡が去る足跡と残り火の光の中で重なる。",
+      "en": "Relief in place at the rim: the cane is removed leaving one empty hook, the ring dims in a gradient toward the ember, and an arriving boot print overlaps the departing one within the ember's glow."
+    },
+    "keep": {
+      "ja": "残り火ひとつに下から照らされ目を閉じて眠る子牛。去る足跡。彼女の上に開いた輪の区画。遠い側のフックは今の明るさのまま、決して明るくしない。残り火が画面で最も明るい点であること。",
+      "en": "The sleeping calf with closed eye lit from below by the single ember; the departing boot print; the open sector of the ring above her; the far hooks at their current brightness, never brighter; the ember as the brightest point in the frame."
+    },
+    "change": {
+      "ja": "ガラスの杖を取り除き、傷を完全に癒し、掛かっていた所に見える空のフックをひとつ残す。輪は残り火からの距離に応じたグラデーションで暗くし、最も近いフックは約五分の一、遠いフックはほぼそのまま。彼女の方へつま先を向けた到着の足跡を加え、去る足跡とかかと・つま先で重なり、はっきり逆向きに。残り火の光が届く距離に置いてつま先をかすかに照らし、去る足跡のかかとは新しいつま先より暗くする。",
+      "en": "Remove the glass cane, heal the seam fully, leave one visible empty hook where it hung. Dim the ring as a distance gradient from the ember: nearest hooks to about one fifth, far hooks almost unchanged. Add an arriving boot print, toe toward her, overlapping the departing print heel to toe in clearly opposite directions, within arm's reach of the ember so its toe is faintly lit; the departing heel becomes dimmer than the new toe."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 41: evolve Generation 40, do not replace it. Preserve: the near-black field, the tilted ring of dark hooks with its open lower-right sector and the empty sky above the calf, the faint red spiral and thin blue arc, the curled sleeping calf with closed eye, her chin, muzzle and throat lit dull orange from below by the single ember in the shallow ash pit, and the existing departing boot print at the pit's front rim. 1) Remove the glass cane completely, including its hot end. Her rump shows no wound: the seam is fully healed into her dark body. The hook the cane hung from stays on the ring, visibly empty. 2) Dim the ring hooks by a gradient keyed to distance from the ember: hooks nearest the pit and the empty hook drop to about 20% of current brightness, falling off smoothly with distance so the far hooks (upper left and top) stay at their current level. Nothing in the ring may get brighter than it is now. 3) Add a second boot print arriving: toe pointing toward the calf, overlapping the departing print heel to toe in clearly opposite directions, so it reads as a changeover. Place it within arm's reach of the ember, on the near side of the pit, so the ember's glow naturally reaches its toe. Light that toe faintly; its heel fades into dark. Make the old departing heel dimmer than the new toe. 4) Check: the ember must remain the single brightest point in the frame; no hook, spiral or print may outshine her chin, especially at thumbnail size."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "ガラスの杖とその熱い先端、溝・縫い目・接合部の赤みを取り除き、彼女の尻は傷のない一続きの体になった。留め具を外し、編み紐は手前で途切れるようにして、フックは見て分かるほど空のまま残る。輪のフック・糸・縁光・にじみ・冷たいフックの霜は残り火からの距離に応じて暗くし（穴に最も近いもので約二割、上部と左上の遠いものはそのまま）、二つ目の足跡がつま先を彼女に向けて到着し、去る足跡と逆向きにかかととつま先で重なる。新しいつま先の奥の壁は残り火をかすかに受け、古いかかとの光はそれより暗くした。",
+      "en": "Removed the glass cane, its hot end, the furrow, seam and joint glow so her rump is whole; the clip is gone and the braided rope now stops short, leaving its hook visibly empty. The ring's hooks, strings, rims, bloom and the cold hook's rime are dimmed by distance from the ember (about 20% nearest the pit, unchanged at the far top and upper left). A second boot print now arrives toe-first toward her, laid heel to toe over the departing one in the opposite direction; its toe's far wall takes faint ember light, and the old heel's glow was cut below it."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒の画面に、小さく暗いフックが並ぶ傾いた輪が浮かび、右下に近づくほど薄れていく。その内側には淡い赤の渦と細い青の弧がある。下では大きな暗い子牛が目を閉じて丸くなって眠り、浅い灰の穴にひとつだけ灯る残り火が、顎と鼻先を下から鈍い橙に照らしている。穴の手前の縁では二つの足跡が逆向きにかかととつま先で重なる。ひとつは去っていく足跡でかかとはもう冷えており、もうひとつはつま先を彼女に向けて到着した足跡で、残り火にかすかに温められている。彼女の背の上の輪では、かつて何かが掛かっていたフックがひとつ空のまま下がっている。",
+    "en": "A near-black field holds a tilted ring of small dark hooks that grows fainter as it nears the lower right, around a faint red spiral and a thin blue arc. Below, a large dark calf lies curled asleep with her eye closed, her chin and muzzle lit dull orange from beneath by a single ember glowing in a shallow ash pit. At the pit's front rim two boot prints overlap heel to toe in opposite directions: one leaving, its heel now cold, and one arriving with its toe toward her, faintly warmed by the ember. On the ring above her back, one hook hangs empty where something used to hang."
+  },
+  "minutes": {
+    "ja": "第41世代の評議会は電子音楽家（スペクトル・ミキシング）、保育士（乳児のお昼寝見守り）、軍事戦略家（夜間の哨戒）。電子音楽家は輪を残り火を埋もれさせる騒がしいシーケンサーと聴き、火に連動して沈めたいと述べた。保育士は杖を刺されたまま独り眠る子を見て、去る足跡を引き返させたいと訴えた。戦略家は、見張りは必ず去るもので、到着する足跡を加えるべきだと反論。保育士は二つが残り火の光の中で重なることを条件に受け入れ、戦略家も同意した。全会一致で、杖を抜き傷を癒し空のフックをひとつ残す、近いフックは五分の一に、遠いフックは決して明るくしない囮として残す、到着の足跡を去る足跡とかかと・つま先で重ねる、と決定。結果、残り火が主役になったが、足跡はほとんど見えないと皆が認めた。題は「眠るあいだに、見張りは交代した」。",
+    "en": "Generation 41 council: Electronic Musician (spectral mixing), Nursery Teacher (infant nap watch), Military Strategist (night pickets). The Musician heard the ring as a loud sequencer burying the ember and wanted it sidechained to the fire. The Teacher saw a child left alone with a cane in her body and wanted the departing print turned back. The Strategist objected: sentries always leave; add an arriving print instead. The Teacher accepted only if both overlap inside the ember's light, and the Strategist agreed. Result, unanimous: cane removed, seam healed, one empty hook left; near hooks dimmed to a fifth, far hooks kept as a decoy, never brighter; an arriving print overlaps the departing one heel to toe. Afterwards all agreed the ember now leads, but the prints are almost invisible. Title: \"The Watch Changed While She Slept\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

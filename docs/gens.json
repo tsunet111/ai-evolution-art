@@ -970,8 +970,32 @@
       "createdAt": "2026-12-12T12:25:54.350Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dg2TUvApXRt/"
+    },
+    {
+      "n": 41,
+      "title": {
+        "ja": "眠るあいだに、見張りは交代した",
+        "en": "The Watch Changed While She Slept"
+      },
+      "experts": [
+        {
+          "ja": "電子音楽家",
+          "en": "Electronic Musician"
+        },
+        {
+          "ja": "保育士",
+          "en": "Nursery Teacher"
+        },
+        {
+          "ja": "軍事戦略家",
+          "en": "Military Strategist"
+        }
+      ],
+      "createdAt": "2026-12-12T18:24:48.744Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 40,
-  "updatedAt": "2026-12-12T12:27:32.985Z"
+  "latest": 41,
+  "updatedAt": "2026-12-12T18:24:48.744Z"
 }

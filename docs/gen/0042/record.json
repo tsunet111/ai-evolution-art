@@ -1,0 +1,391 @@
+{
+  "generation": 42,
+  "createdAt": "2026-12-13T00:27:11.365Z",
+  "seed": 730642770,
+  "imageHash": "5d71452aa611872051a72a59dfaf0b59f4ac9ee8b65bb58c32a37cbda36db079",
+  "title": {
+    "ja": "姿より先に、足音が届いた",
+    "en": "She Heard the Steps Before She Saw Them"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "マラソンランナー",
+        "en": "Marathon Runner"
+      },
+      "specialty": {
+        "ja": "夜間ウルトラマラソンのペーシング",
+        "en": "Overnight ultramarathon pacing"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "ホテルコンシェルジュ",
+        "en": "Hotel Concierge"
+      },
+      "specialty": {
+        "ja": "深夜フロント・深夜到着客の受け入れ",
+        "en": "Night desk, late-arrival guest reception"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "漫画家",
+        "en": "Manga Artist"
+      },
+      "specialty": {
+        "ja": "セリフなし夜景コマの演出",
+        "en": "Wordless night-scene panel direction"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。マラソンランナーさん、ホテルコンシェルジュさん、漫画家さんです。前回の評議会では、杖を取り除き、手前のフックを暗くし、熾火の光の中で去っていく足跡に到着する足跡を重ねました。ただ、足跡はほとんど見えなくなってしまいました。今日は、この作品を第42世代へどう進化させるかを決めます。まずはお一人ずつ自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Marathon Runner, our Hotel Concierge, and our Manga Artist. Last time, the council removed the cane, dimmed the near hooks, and laid an arriving boot print over a departing one inside the ember's light, though the prints ended up almost invisible. Today we decide how this work evolves into Generation 42. First, please introduce yourselves."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "夜間ウルトラマラソンのペーサーをやっています。真っ暗な中で走者を引き継ぐ、午前2時から5時の時間帯が専門です。僕にはあのリングがコースに見えて、フックはゴールに近づくほど薄れていくエイドステーションです。子牛は最後の焚き火で止まった走者ですね。でもペーサーっていきなり現れるものじゃない。足音が近づいてくるのが聞こえるんです。足跡が見えないのは、そこに至る道のりがないから。リングが途切れたところから足跡を少しずつ並べて、一歩ごとにわずかに温かくして、熾火で終わらせたいです。",
+        "en": "I pace overnight ultramarathons, the hours from 2 to 5 a.m. when runners hand off in the dark. To me that ring is a course, and the hooks are aid stations fading toward the finish. The calf is a runner who stopped at the last fire. But a pacer never just appears; you hear their stride coming. The prints are invisible because they have no approach. I'd lay a short trail of arriving prints down from where the ring breaks off, each one slightly warmer, ending at the ember."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "深夜0時過ぎに到着するお客様をお迎えする、夜間フロント担当です。私にはあの輪がキーボックスに見えます。空いたフックが一つあるのは、誰かがチェックイン済みだという印。眠っている子牛がそのお客様です。ただランナーさんの言う通り、到着が見えない。私たちの仕事では、それは足音の問題ではなく準備不足なんです。お客様が自分でドアを探すのを待つことはしません。明かりを一つ残しておく。熾火から、輪が途切れるあたりへ向けて細い暖かな光の帯を一本伸ばして、到着する足跡がその用意された道の中に収まるようにしたいですね。",
+        "en": "I run the night desk, receiving guests who arrive after midnight. To me that ring is a key board, and the one empty hook says someone has checked in: the calf is our guest, asleep. But you're right, Runner, the arrival is invisible, and in my trade that's a failure of preparation, not of footsteps. We never wait for the guest to find the door. We leave a lamp on. I'd have the ember throw one narrow warm strip of light out toward where the ring breaks, so the arriving prints sit inside a path that was laid for them."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "セリフが一切ないページ、夜の無言シーンの演出をやっています。僕にはこれが一コマの無言のコマに見えるんですが、問題ははっきりしていて、足跡が地面と同じインクで描かれているんです。漫画なら細い白のフチを入れて、黒の中で読めるようにします。それとランナーさん、コンシェルジュさん、足跡の列も灯りも、到着そのものを見せていますよね。漫画では到着をリアクションで見せるんです。目は閉じたまま、子牛の耳を片方だけ立てて、輪が途切れるほうへ向けたいですね。",
+        "en": "I direct wordless night sequences, pages with no dialogue at all. To me this is one silent panel, and its problem is clear: the prints are drawn in the same ink as the ground. In manga we'd give them a thin pale outline so they read against black. And Runner, Concierge, a trail and a lamp both show the arrival itself. Manga sells an arrival through the reaction. I'd have one of the calf's ears lift and turn toward where the ring breaks, while her eye stays shut."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ランナーさん、漫画家さんは、足跡の列は到着を見せても実感させない、持ち上がった耳のほうが効くと言っています。彼女の耳が切れ目のほうへ向くなら、それでも足跡の列は必要ですか？",
+        "en": "Runner, the Manga Artist says a trail of prints shows the arrival but never makes us feel it, and that a lifted ear would do more. Is your trail still needed if her ear turns toward the break?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "耳の案には納得しました。でも耳だけじゃ足りない。午前4時に力尽きた走者は、ペーサーが来ても目を開けないんです。先に足音が聞こえて、耳がそっちを向く。何もない暗闇に向いた耳は、ただピクッとしただけに見えてしまう。だから僕の足跡は削ります。リングが途切れたところから三歩だけ、最後の一歩はコンシェルジュさんの光の帯の中に。漫画家さんの淡い輪郭線も付けて。そうすれば耳が指す先ができて、目は閉じたままでいられます。",
+        "en": "The ear wins me over, but not alone. When a runner is spent at 4 a.m., she doesn't open her eyes for the pacer. She hears the footfall first, and her ear finds it. An ear turned toward empty dark is just a twitch. So cut my trail down: three prints, no more, coming from the break, the last one in the Concierge's strip of light. Give them the Artist's pale outline. Then the ear has something to point at, and the eye still stays shut."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "コンシェルジュさん、ランナーさんは三つ全部を求めています。輪郭をつけた足跡、あなたの光の帯、そして耳です。前回は足跡が闇に消えてしまいました。光の道に輪郭つきの足跡が三つ、さらに耳まで加えると、静かな到着にしては知らせすぎではありませんか？どれかを外すとしたら、何を手放しますか？",
+        "en": "Concierge, the Runner now wants all three: outlined prints, your strip of light, and the ear. Last time the prints vanished into the dark. Is a lit path plus three outlined prints plus an ear too much announcing for one quiet arrival? If something has to go, what would you give up?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、やりすぎです。深夜3時のフロントは、ロビー越しにお客様の名前を呼んだりしません。控えめであることがサービスなんです。私なら白い輪郭線を手放します。輪郭線は足跡を声高に知らせるインクですが、明かりは足跡を見つけさせるものです。光の帯をスポットライトではなく常夜灯くらいに暗くすれば、熾火の温もりが縁をかすめて三つの足跡が読めます。輪の切れ目では一番かすかに、最後の一つで一番はっきりと。そうすれば知らせる役は漫画家さんの耳が静かに担ってくれて、他には何もいりません。",
+        "en": "Yes, it's too much. At 3 a.m. the night desk never calls the guest's name across the lobby; discretion is the service. I'd give up the pale outline. An outline is ink announcing the prints; my lamp lets them be found. If the strip is dim, a night-light rather than a spotlight, the three prints read because the ember's warmth catches their edges, faintest at the break, clearest at the last one. Then the Artist's ear does the announcing, quietly, and nothing else needs to."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "漫画家さん、コンシェルジュさんはあなたの白い輪郭を外して、代わりに熾火の温もりで足跡の縁を浮かばせたいそうです。でも輪郭は、足跡が墨に沈む問題へのあなたの解決策でした。薄暗い常夜灯で本当に読めるでしょうか。それとも前回の失敗を繰り返すことになりますか？",
+        "en": "Artist, the Concierge wants to drop your pale outline and let the ember's warmth catch the print edges instead. But the outline was your fix for prints vanishing into ink. Will a dim night-light really make them read, or are we repeating last time's mistake?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "コンシェルジュさん、半分は賛成です。白いフチを全周に入れたら確かにうるさい。でも、ぼんやりした明かりで照らすのは、まさに前回足跡が消えた原因なんです。暗いインクにやわらかい光を当てても、暗さが増えるだけなので。漫画ならここはリムライトを使います。熾火に向いた側の縁だけに、細くてシャープな暖色の線を入れて、反対側は黒に溶かす。あなたの常夜灯を、ぼかしじゃなくてキレのある線で描くということです。足跡は三つで、火に近づくほど縁が明るくなって、耳はいちばん明るい一つを向く。",
+        "en": "Concierge, you're half right. A full white outline would shout. But a dim wash is exactly how we lost them last time: soft light on dark ink just makes more dark. In manga we'd use a rim light here. Only the edge facing the ember gets a thin, sharp warm line, and the far side melts into black. That's your night-light, but drawn as a crisp line instead of a glow. Three prints, the rim getting brighter toward the fire, and the ear points at the brightest one."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまりつつあります。コンシェルジュさん、漫画家さんは、各足跡の熾火側の縁だけに細く温かいリムライトを入れる案を出しています。それで納得できますか？それと、リムが光を担うなら、地面の光の帯はまだ必要ですか、それとも外しますか？",
+        "en": "We're close. Concierge, the Artist offers a thin warm rim only on the ember-facing edge of each print. Can you accept that? And if the rims carry the light, does your strip on the ground still need to exist, or does it go?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "リムライト、喜んで受け入れます。私の明かりがやりたかったことを、正直に描いたものですから。光が来る方向だけに光が当たる。そうなると光の帯は外します。明かりを残したうえで足跡ごとに縁が光るのは、ドアマンとベルボーイが二人そろって出迎えるようなものです。もう熾火そのものが明かりなんです。フロントから一つだけ条件を。縁の色は熾火のオレンジ、彼女のあごと同じ色にしてください。お出迎えの光源は一つだけ、お客様のために誰かが別の照明を据えたようには見せたくないんです。",
+        "en": "I accept the rim, gladly. It's what my lamp was trying to do, only drawn honestly: light caught where light comes from. And yes, then the strip goes. A lamp left on and a rim on every print is the doorman and the bellboy both greeting you. The ember itself is the lamp now. One condition from the desk: the rims must be the ember's orange, the same colour as her chin, so we see one source of welcome, not a second light someone installed for the guest."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ランナーさん、今の案はこうです。輪の切れ目から三つの足跡、火に向いた縁だけに熾火色のリム、火に近づくほど明るく。光の帯も輪郭もなし。耳はいちばん明るい足跡へ、目は閉じたまま。あなたの最後の足跡は光の帯の中にありましたが、帯はなくなりました。これで合意できますか？",
+        "en": "Runner, the proposal on the table: three prints from the ring's break, ember-orange rim only on the fire-facing edge, brightening toward the fire; no strip of light, no outline; her ear turned to the brightest print, eye shut. Your last print sat in the strip, which is now gone. Can you sign off on this?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。光の帯は松葉杖みたいなものでした。焚き火そのものが照らす縁取りのほうがいいし、彼女の顎と同じオレンジであるべきだというコンシェルジュさんの意見ももっともです。ただ、走る側から一つだけ。歩幅に気をつけてほしい。ペーサーは近づくとき同じ歩幅のままじゃないんです。走者を驚かせないように、引き継ぎの前に減速する。だから間隔をだんだん縮めてください。リングの切れ目では長く、次は短く、三つ目は今ある重なった足跡のちょうど上に着地させる。そうすれば、到着は明るくなるほど遅くなって、彼女の耳は最後の、いちばん静かな一歩を捉えるんです。",
+        "en": "I sign off. The strip was a crutch; a rim lit by the fire itself is better, and the Concierge is right that it must be her chin's orange. One thing from the road: watch the spacing. A pacer coming in doesn't keep stride; they ease down before the handoff so they don't startle the runner. Make the gaps shorten, long at the break, shorter, then the third print landing right on the existing overlapping pair. Then the arrival slows as it brightens, and her ear catches the last, softest step."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方、ありがとうございました。案をまとめます。残すもの：輪、フック、渦巻き、弧はそのまま。目を閉じて眠る子牛。唯一の光としての熾火。既存の重なった一対の足跡。変えるもの：輪が途切れる所から熾火に向かって、到着する足跡を三つ加えます。間隔はだんだん短くなり、三つ目は既存の一対にぴたりと重なります。各足跡には熾火に向いた縁にだけ、彼女のあごと同じオレンジの細く鋭いリムを入れ、火に近づくほど明るく、反対側は闇に溶かします。光の帯も輪郭線もなし。彼女の片耳が持ち上がり、いちばん明るい最後の足跡のほうへ向きます。それぞれ、承認か修正をお願いします。",
+        "en": "Thank you, all three. Here is my draft. Keep: the ring, hooks, spiral and arc as they are; the sleeping calf with her eye shut; the ember as the only light; the existing overlapping pair of prints. Change: add three arriving prints coming from where the ring breaks off toward the ember, with gaps shortening so the third lands right on the existing pair. Each print gets a thin, crisp rim only on its ember-facing edge, in the same orange as her chin, brightening toward the fire; the far side melts into black. No strip of light, no outline. One of her ears lifts and turns toward the brightest, last print. Please each accept or amend."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。きれいな引き継ぎです。ペーサーが減速して、光が足元を見つけて、走者は目で見る前に耳で聞く。修正ではなく職人さんへの一言だけ。間隔が縮んでいくのが一目でわかるように、最初の間隔を二つ目よりはっきり長くしてください。等間隔に見えたら、それは到着じゃなくて行進になってしまいます。",
+        "en": "I accept. It's a clean handoff: the pacer slows, the light finds the feet, the runner hears before she sees. My only note for the craftsman, not an amendment: the shortening gaps have to be obvious at a glance, so make the first gap clearly longer than the second. If the spacing reads as even, it's a march, not an arrival."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。良い深夜到着はこういうものです。大げさな出迎えはなく、お客様は扉の前で歩みをゆるめ、館はもう気づいている。職人さんへのお願いは一つ、輪の切れ目の最初の足跡は控えめに。ほとんど気づかれないくらいの、かすかなオレンジで。お客様が中に入るにつれて歓迎が育っていくように。三つが同じように光ったら、ロビーの照明を全部つけてしまったのと同じですから。",
+        "en": "I accept. It's how a good late arrival goes: no fanfare, the guest slows at the door, the house already knows. My only plea to the craftsman is restraint on the first print at the break. It should be barely a whisper of orange, almost unwelcomed, so the welcome grows as the guest comes in. If all three glow alike, we've switched the lobby lights on."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。これでちゃんとした無言のシーンになりました。歩みがゆるむ足音が三拍あって、そのあとにリアクション。職人さんに一つだけ、耳の動きは小さくしてください。眠っている子牛の耳が片方だけ、最後の足跡のほうへ三十度くらい傾く。体のほかの部分は動かさない。頭が向いたり、目が少しでも開いたりしたら、彼女は起きていることになって、コマが出迎えのシーンに変わってしまう。眠ったまま聞いている、というのが肝心なんです。",
+        "en": "I accept. It's a proper silent sequence now: three beats of footsteps slowing down, then the reaction. One note for the craftsman, about the ear: keep the movement small. It's a single ear on a sleeping calf, angled maybe thirty degrees toward the last print, and nothing else on her body moves. If the head turns or the eye opens even a crack, she's awake and the panel turns into a greeting scene. The whole point is that she hears it in her sleep."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方とも承認されましたので、全会一致で決定です。輪が途切れる所から到着の足跡が三つ入り、火に近づくにつれて歩みが遅くなり、三つ目は既存の一対に重なります。各足跡は火に向いた縁だけが熾火のオレンジに光ります。最初はささやくほどかすかに、最後がいちばん明るく。光の帯も輪郭線もありません。片耳が最後の足跡へ三十度ほど向き、それ以外の体は動きません。職人への三つのメモはブリーフに盛り込みました。ありがとうございました。",
+        "en": "All three accept, so the decision is unanimous. Three arriving prints come in from where the ring breaks off, slowing as they near the fire, with the third landing on the existing pair. Each print has an ember-orange rim only on its fire-facing edge. The first is barely a whisper and the last is the brightest. There is no light strip and no outline. One ear turns about thirty degrees toward the last print, and nothing else on her moves. I've folded your three notes for the craftsman into the brief. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒い地の上に、赤い渦巻きと青い弧を抱いた、傾いた大きく暗いフックの輪がかかっている。下には暗い子牛が目を閉じて眠り、そばの灰の穴では小さな熾火が一つ光って、あごをオレンジに照らしている。右上から三つの足跡が穴へ近づき、一歩ごとに間隔が詰まっていく。どの足跡も熾火に向いた縁だけが細いオレンジの線で縁取られ、最初のものはほとんど見えず、穴の縁で重なる一対では最も明るい。眠る子牛の片耳が持ち上がり、その足跡の方を向いている。",
+        "en": "Done. A vast dark tilted ring of hooks with a red spiral and a blue arc hangs over a near-black field. At the bottom a dark calf sleeps with her eye closed beside an ash pit where one small ember glows, and it lights her chin orange. Three boot prints approach the pit from the upper right, each closer to the last than the one before. Each is outlined only on its ember-facing edge by a thin orange line, barely visible on the first and full on the overlapping pair at the pit's rim. One of the calf's ears now stands raised and turned toward those prints while she sleeps."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "正直、半分は届きました。耳は今、地面の上でいちばん強い存在です。彼女は眠ったまま、耳だけが高く立って起きている。でも減速していく三歩はほとんど見つけられなくて、穴の縁にオレンジの切れ端がいくつか見えるだけ。だから耳は、僕らが信じるしかない何かに耳を澄ませている。でも午前4時ってそういうものかもしれません。ペーサーの姿が見えるずっと前に、足音が聞こえるんです。",
+        "en": "Honestly, half of it landed: the ear is the strongest thing on the ground now, tall and alert while she stays asleep, but I can barely find my three slowing steps, only a few orange slivers at the pit's rim, so the ear is listening to something we have to take on faith. Maybe that's fair at 4 a.m.: you hear the pacer long before you see them."
+      },
+      "titleProposal": {
+        "ja": "姿より先に、足音が届いた",
+        "en": "She Heard the Pacer Before She Saw Him"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "控えめにと頼みましたが、想像以上でした。お客様の足音はあまりに慎ましくて、穴の縁にオレンジのかけらが見えるだけ。それでも、あの立った耳が「誰かが来る」と館が気づいていることを教えてくれる。夜間フロントにとっては、それこそが仕事のすべてです。まだ扉に着いていない到着。それで良しとします。",
+        "en": "I asked for restraint and got more than I bargained for: the guest's footsteps are so discreet I can only find slivers at the pit's rim, yet that raised ear tells me the house knows someone is coming, which on a night desk is the whole job. It's an arrival that hasn't quite reached the door yet, and I can live with that."
+      },
+      "titleProposal": {
+        "ja": "深夜に着く人",
+        "en": "Expected After Midnight"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "リアクションのコマは効いています。ただ、ちょっと演技過剰ですね。耳が長く描かれすぎて、ほとんどウサギの耳に見えるし、それが応えている足音のほうはまだ細い切れ端くらいしか見えない。だからこのコマは、反応だけを描いて、反応している対象が描けていないんです。でもランナーさんと同じで、夜の理屈としては受け入れます。無言のページでは、音が音源より一コマ先に来ることもありますから。",
+        "en": "The reaction shot works, but it's overacted. That ear is drawn so tall it almost reads as a rabbit's, and the footsteps it's answering are still slivers, so the panel shows the reaction without the thing she's reacting to. Like the Runner, I'll accept that as night logic: in a silent page, sometimes the sound comes one panel before its source."
+      },
+      "titleProposal": {
+        "ja": "足音は、届く前に聞こえていた",
+        "en": "She Heard the Steps Before They Came"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方とも同じ率直な感想でした。足音より先に、耳が着いてしまったと。ランナーさんと漫画家さんのタイトルもその点を捉えていました。二つを合わせ、ペーサーにも深夜の客にも通じるよう、漫画家さんの「足音」を残しました。第42世代のタイトルは「姿より先に、足音が届いた」です。お三方、ありがとうございました。",
+        "en": "All three of you said the same honest thing: the ear has arrived before the footsteps have. The Runner and the Artist both titled it that way. I've combined them, keeping the Artist's 'steps' so it works for a pacer or a late guest alike. Generation 42 is \"She Heard the Steps Before She Saw Them\". Thank you, all three."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全会一致：熾火の縁取りを受けながら歩みを緩める三つの足跡と、眠ったままそれを聞く片耳で到着を描く。",
+      "en": "Unanimous: an arrival told in three slowing, ember-rimmed footsteps and one ear that hears it in her sleep."
+    },
+    "keep": {
+      "ja": "輪、フック、赤い渦巻き、青い弧はそのまま。目を閉じ、頭も動かさずに眠る子牛。唯一の光源としての熾火。灰の穴の前縁にある既存の重なった一対の足跡。",
+      "en": "The ring, hooks, red spiral and blue arc unchanged; the sleeping calf with her eye closed and head still; the ember as the only light source; the existing overlapping pair of prints at the pit's front rim."
+    },
+    "change": {
+      "ja": "輪の途切れる所から熾火へ向かう到着の足跡を三つ加え、間隔をはっきり短くしていき、三つ目は既存の一対に重ねる。各足跡は熾火側の縁にだけ、あごと同じオレンジの細く鋭いリムライトを入れる。最初はほとんど見えず、最後に向かって明るくする。反対側は闇に溶かす。光の帯も輪郭線もなし。片耳が持ち上がり、最後の足跡へ約30度向く。子牛の体はほかに一切動かさない。",
+      "en": "Add three arriving prints from where the ring breaks off toward the ember, with clearly shortening gaps so the third lands on the existing pair. Each print gets a thin, sharp rim light only on its ember-facing edge, in the calf's chin orange: the first barely visible, brightening to the last. The far side of each print melts into black. No light strip, no outline. One ear lifts and turns about 30 degrees toward the last print. Nothing else on the calf moves."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 42: evolve Generation 41. Do not redraw it. PRESERVE exactly: the tilted ring of hooks with its fading toward the lower right, the empty hook, the red spiral, the blue arc, the near-black field, the grass texture, the ash pit and its single ember. Keep the sleeping calf's pose, head and closed eye, and her dull-orange underlit chin. Keep the existing overlapping boot-print pair at the pit's front rim. ADD three arriving boot prints on the ground. They come from the direction of the point where the ring breaks off and walk toward the ember, staying on open ground and never crossing the calf's body. Make the deceleration obvious at a glance: gap 1 (between print 1 and print 2) is clearly longer than gap 2 (roughly 1.0 : 0.6). The third step lands on the existing overlapping pair, toe toward the calf, so that this pair becomes the last print. Print bodies stay dark, the same ink as the ground. LIGHTING RULE: each print gets a thin, crisp rim line (1-2 px, no blur halo) only on the edge facing the ember, computed from the direction to the ember. The far side fades fully into black. Rim colour must be the same orange as the calf's lit chin, sampled from it, with no new hue. Rim intensity rises along the path: print 1 about 15% (a whisper, barely visible), print 2 about 45%, the last print 100%, but never brighter than the chin. There must be NO light strip on the ground, NO pale outline and NO glow wash. EAR: lift one ear (the one nearer the prints) and rotate it about 30 degrees toward the last print. Only the ear moves: the head, eye and body stay unchanged, and the eye must not open even a crack. The ear may take a faint ember rim of its own."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "輪の途切れる右上から熾火へ向かう暗い足跡を二つ加えた。地面上の間隔は約1:0.6で縮まり、穴の前縁にある既存の一対が三つ目、最後の足跡になる。すべての足跡を一つの規則で照らした。熾火に向いた縁にだけ約1.5pxの鋭いリムを入れ、その色は子牛の照らされたあごのピクセルから取った。強さは15%、45%、100%。この規則に合わせ、一対にあった古い壁の光と底の温かみは消した。子牛の片耳だけを最後の足跡の方へ30°前上方に回し、かすかな熾火のリムを添えた。体のほかの部分は変えていない。",
+      "en": "Added two new dark boot prints walking in from the upper right (where the ring breaks off) toward the ember, with gaps shortening about 1 : 0.6 in ground units, so the existing pair at the pit's front rim becomes the third, last print. Every print is now lit by one rule: a crisp ~1.5 px rim only on the edge whose normal faces the ember, coloured from a pixel sampled off the calf's lit chin, at 15%, 45% and 100%. The pair's older wall glows and floor warmth were put out to obey it. The calf's single ear was rotated 30° forward and upward toward the last print, with a faint ember rim of its own. Nothing else on her changed."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒い地の上に、赤い渦巻きと青い弧を抱いた、傾いた大きく暗いフックの輪がかかっている。下には暗い子牛が目を閉じて眠り、そばの灰の穴では小さな熾火が一つ光って、あごをオレンジに照らしている。右上から三つの足跡が穴へ近づき、一歩ごとに間隔が詰まっていく。どの足跡も熾火に向いた縁だけが細いオレンジの線で縁取られ、最初のものはほとんど見えず、穴の縁で重なる一対では最も明るい。眠る子牛の片耳が持ち上がり、その足跡の方を向いている。",
+    "en": "A vast dark tilted ring of hooks with a red spiral and a blue arc hangs over a near-black field. At the bottom a dark calf sleeps with her eye closed beside an ash pit where one small ember glows, and it lights her chin orange. Three boot prints approach the pit from the upper right, each closer to the last than the one before. Each is outlined only on its ember-facing edge by a thin orange line, barely visible on the first and full on the overlapping pair at the pit's rim. One of the calf's ears now stands raised and turned toward those prints while she sleeps."
+  },
+  "minutes": {
+    "ja": "第42世代評議会。マラソンランナー（夜間ペーサー）、ホテルコンシェルジュ（深夜の到着客）、漫画家（台詞のない夜の場面）が参加。前回、足跡は見えなくなっていた。ランナーは到着の足跡の列を、コンシェルジュは客のための光の帯を求めた。漫画家は白い輪郭線と、片耳が上がるという「反応」を提案。コンシェルジュは輪郭線を「騒がしい」と退け、漫画家は薄い光ではまた足跡が沈むと反論した。結論は、各足跡の火に向いた縁だけに熾火色の鋭いリムを入れることで、光の帯は削除された。全会一致で決定：輪の切れ目から三つの足跡、間隔は次第に縮み、リムは火に近いほど明るく。片耳を30度向け、目は閉じたまま。結果、耳は効いた（大きすぎて兎のようではあったが）。一方で足跡はかけらにしか見えず、原因より先に反応が届いた。題「姿より先に、足音が届いた」。",
+    "en": "Generation 42 council: Marathon Runner (night pacing), Hotel Concierge (late arrivals), Manga Artist (wordless panels). Last time's prints had vanished. The Runner wanted a trail of arrivals. The Concierge wanted a lamp-strip laid out for the guest. The Artist wanted pale outlines and a reaction: one ear lifting. The Concierge called outlines shouting. The Artist warned that a dim wash loses the prints again. They met on a crisp ember-orange rim on each print's fire-facing edge, and the strip was dropped. Unanimous: three prints from the ring's break, gaps shortening, rims brightening toward the fire, one ear turned 30 degrees, eye shut. All agreed the ear landed (oversized, almost a rabbit's), but the prints read only as slivers: the reaction arrives before its cause. Title: \"She Heard the Steps Before She Saw Them\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

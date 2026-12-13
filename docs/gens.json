@@ -994,8 +994,32 @@
       "createdAt": "2026-12-12T18:24:48.744Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dg28VmwDs_x/"
+    },
+    {
+      "n": 42,
+      "title": {
+        "ja": "姿より先に、足音が届いた",
+        "en": "She Heard the Steps Before She Saw Them"
+      },
+      "experts": [
+        {
+          "ja": "マラソンランナー",
+          "en": "Marathon Runner"
+        },
+        {
+          "ja": "ホテルコンシェルジュ",
+          "en": "Hotel Concierge"
+        },
+        {
+          "ja": "漫画家",
+          "en": "Manga Artist"
+        }
+      ],
+      "createdAt": "2026-12-13T00:27:11.365Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 41,
-  "updatedAt": "2026-12-12T18:25:58.078Z"
+  "latest": 42,
+  "updatedAt": "2026-12-13T00:27:11.366Z"
 }

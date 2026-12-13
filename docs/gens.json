@@ -1018,8 +1018,32 @@
       "createdAt": "2026-12-13T00:27:11.365Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dg3lzDNFaVr/"
+    },
+    {
+      "n": 43,
+      "title": {
+        "ja": "霜が避けたのは、眠る者だけ",
+        "en": "The Frost Spared Only the Sleeper"
+      },
+      "experts": [
+        {
+          "ja": "分子生物学者",
+          "en": "Molecular Biologist"
+        },
+        {
+          "ja": "気象予報士",
+          "en": "Weather Forecaster"
+        },
+        {
+          "ja": "DJ",
+          "en": "DJ"
+        }
+      ],
+      "createdAt": "2026-12-13T06:28:48.932Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 42,
-  "updatedAt": "2026-12-13T00:28:10.331Z"
+  "latest": 43,
+  "updatedAt": "2026-12-13T06:28:48.933Z"
 }

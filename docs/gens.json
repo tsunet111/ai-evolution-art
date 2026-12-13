@@ -1066,8 +1066,32 @@
       "createdAt": "2026-12-13T12:34:35.430Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dg45DMrj0Ii/"
+    },
+    {
+      "n": 45,
+      "title": {
+        "ja": "遠い席で、いちばん古い傷が菌輪になった",
+        "en": "At the Far Table, the Oldest Wound Has Become a Fairy Ring"
+      },
+      "experts": [
+        {
+          "ja": "ウェディングプランナー",
+          "en": "Wedding Planner"
+        },
+        {
+          "ja": "生態学者",
+          "en": "Ecologist"
+        },
+        {
+          "ja": "宇宙飛行士",
+          "en": "Astronaut"
+        }
+      ],
+      "createdAt": "2026-12-13T18:29:10.497Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 44,
-  "updatedAt": "2026-12-13T12:35:42.169Z"
+  "latest": 45,
+  "updatedAt": "2026-12-13T18:29:10.501Z"
 }

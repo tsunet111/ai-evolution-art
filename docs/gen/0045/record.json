@@ -1,0 +1,401 @@
+{
+  "generation": 45,
+  "createdAt": "2026-12-13T18:29:10.497Z",
+  "seed": 1108816490,
+  "imageHash": "54804fa852c9607e3f834a8a26170926c92a4ef1778959d83b007675e0f5d98b",
+  "title": {
+    "ja": "遠い席で、いちばん古い傷が菌輪になった",
+    "en": "At the Far Table, the Oldest Wound Has Become a Fairy Ring"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "ウェディングプランナー",
+        "en": "Wedding Planner"
+      },
+      "specialty": {
+        "ja": "挙式の入場演出とバージンロード設計",
+        "en": "Ceremony processional and aisle choreography"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "生態学者",
+        "en": "Ecologist"
+      },
+      "specialty": {
+        "ja": "踏圧攪乱と回復遷移",
+        "en": "Trampling disturbance and recovery succession"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "宇宙飛行士",
+        "en": "Astronaut"
+      },
+      "specialty": {
+        "ja": "月面船外活動とレゴリス踏査",
+        "en": "Lunar surface EVA and regolith traverses"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。ウェディングプランナーさん、生態学者さん、宇宙飛行士さんです。前回の評議会は、子牛を眠らせたまま、三つの足跡に年齢を刻み、いちばん古い足跡にきのこを実らせました。今日は、この作品を第45世代へどう進化させるかを決めます。まずは自己紹介と、この絵に何が見えるかをお聞かせください。",
+        "en": "Welcome, everyone: our Wedding Planner, our Ecologist, and our Astronaut. Last time, the council dated three boot prints by age, crowning the oldest with mushrooms, while keeping the calf asleep. Today we decide how this work evolves into Generation 45. First, please introduce yourselves, and tell us what you see."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は入場の演出を組む仕事をしています。誰が、どの順番で、どのくらいの間隔でバージンロードを歩くか。この絵には、眠る花嫁の上に指輪が浮かんでいて、熾火が祭壇になっています。でも参列者の入場が渋滞しているんです。三つの足跡が右下の隅に詰め込まれて、真ん中の一つは列から外れかけている。だから、ちゃんとした通路をつくりたい。霜の上にゆるくカーブした道を引いて、古い足跡から順に、一番新しいのを火のそばに、等間隔で並べる。そうすれば、目が一定の歩調で行列をたどれます。",
+        "en": "I choreograph processionals: who walks the aisle, in what order, at what spacing. Here I see a ring hanging over a sleeping bride-to-be and an ember for an altar, but the guests arrived in a pile-up. The three prints are jammed into the bottom-right corner, and the middle one has nearly lost its place in line. My idea is to give them a real aisle: spread them along an even, slightly curving path across the frost, oldest first and newest at the pit, so the eye walks the procession at a steady pace."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は踏み荒らされた地面がその後どうなるかを研究しています。私にとってこの足跡はクロノシーケンス、つまり距離が時間を表す並びです。だからウェディングプランナーさんには半分賛成です。足跡に余裕は必要ですが、等間隔ではいけません。生態の時間は不均一ですから。右から左へ広げて、いちばん古い足跡は開けた霜の遠くに置き、ほとんど治りかけで、キノコが完全な輪になるまで育っている。真ん中の足跡には菌糸をはっきり見せる。いちばん新しい足跡はピットのそばで生々しいまま。そしてそれらを、霜の粒が押し潰されて灰色になった、かすかな踏み固めの道でつなぎたいんです。",
+        "en": "I study what trampled ground does afterwards. To me these prints are a chronosequence, where distance stands for time, so I half agree with our Wedding Planner. They do need room, but not even spacing. Ecological time is uneven. Spread them right to left so the oldest sits far out on the open frost, almost healed, its caps grown into a full ring. The middle one should show its threads clearly. The newest stays raw at the pit. Join them with a faint compacted trail where the frost grains lie crushed and grey."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "月面での船外活動でレゴリスの上を歩いてきた者です。月では何も削らないので、足跡は何百万年もくっきり残ります。だから古さは縁にしか出ないんです。今のこの足跡はただの黒い塊で、靴底の模様が読めません。生態学者さんには賛成で、右から左へ、間隔を不揃いにして広げましょう。ただ光は、私たちが自分の足跡を撮ったときのように、熾火から低く斜めに当ててほしい。そうすれば靴底の凸凹ひとつひとつが長い影を落とします。一番新しい足跡は模様をくっきりと。一番古い足跡は縁が崩れて、霜で丸く柔らかくなるまで。",
+        "en": "I walked regolith on EVA traverses. On the Moon a boot print stays sharp for millions of years because nothing erodes it, so age shows only in the edges. Right now these prints are dark blobs. You can't read any tread. I agree with the Ecologist: spread them right to left with uneven gaps. But light them the way we photographed ours, with low raking light from the ember so every lug casts a long shadow. The newest gets crisp tread. The oldest loses its edges until it is soft and frost-rounded."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ウェディングプランナーさん、お二人とも足跡に余白が必要だという点は同じですが、等間隔には反対です。時間は均等には流れない、と。間隔が不揃いな入場でも成り立ちますか。それとも視線のリズムが崩れますか。そして、いちばん古い客はどこに立たせますか。",
+        "en": "Wedding Planner, both of them agree the prints need room, but they reject your even spacing: time is uneven, they say. Would a processional with uneven gaps still work for you, or does the eye lose its pace? And where exactly would the oldest guest stand?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "納得しました。実際の入場も、等間隔なんてことはまずないんです。祖父母はゆっくり歩くから間が大きく開くし、フラワーガールは走っちゃう。だから不揃いでいい。ただし、間隔はだんだん詰まっていくこと。一番古い足跡のところが一番広くて、火の近くが一番狭い。祭壇に向かってテンポが上がる行進みたいにすれば、目はちゃんとリズムを保てます。一番古いお客様は左の開けた霜の上、子牛のしっぽくらいの高さ。そこが主賓席です。キノコの輪がコサージュになる。それから、宇宙飛行士さんの熾火の低い光、大好きです。バージンロードのキャンドルみたいで。",
+        "en": "I'm persuaded. Real processionals are never evenly spaced either. Grandparents walk slowly and leave a long gap, and the flower girl rushes. So uneven gaps work, as long as they shrink steadily, widest at the oldest and tightest near the pit, like a march that speeds up toward the altar. Then the eye still keeps a rhythm. The oldest guest stands far left on the open frost, at about the calf's tail height, seated in the place of honour. Its full ring of caps is its corsage. And I love the Astronaut's raking ember light, which works like aisle candles."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "生態学者さん、ウェディングプランナーさんは、いちばん古い足跡を左端、子牛の尾のあたりに置き、ピットに近づくほど間隔を詰める案です。あなたのクロノシーケンスと合いますか。ただ問題が一つ。熾火から遠いと、宇宙飛行士さんの斜光はほとんど届きません。治りかけの足跡ときのこの輪は、暗がりでも読み取れますか。",
+        "en": "Ecologist, the Wedding Planner now puts the oldest print far left, by the calf's tail, with gaps shrinking toward the pit. Does that match your chronosequence? And a catch: far from the ember, the Astronaut's raking light barely reaches it. Can your healed print and full ring of caps still read in near darkness?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、それに、間隔が縮まっていくことには本当の意味があります。訪れる頻度が増えているということです。登山道が荒れていくように、攪乱がピットに向かって激しくなっている。暗さについては、いちばん古い足跡に熾火はいりません。朽ち木の上のキツネ火や光るクヌギタケのように、キノコの輪をかすかな緑色に自分で光らせればいい。片方の端には冷たい光、もう片方には温かい熾火。治りかけの足跡そのものは、より濃く明るい霜で埋め直されたくぼみとして見せます。影ではなく、白い幽霊のように。",
+        "en": "Yes, and the shrinking gaps say something real: visits are getting more frequent. Disturbance is intensifying toward the pit, the way a trail degrades. As for the darkness, the oldest print doesn't need the ember. Let its ring of caps glow faintly green on its own, the way foxfire and bioluminescent Mycena do on old wood. Cold light at one end, warm ember at the other. The healed print itself reads as a hollow refilled with denser, brighter frost, so it's a pale ghost rather than a shadow."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "宇宙飛行士さん、生態学者さんは第二の光源を提案しています。いちばん古い足跡のきのこが緑に光り、足跡自体は霜で埋まった淡い幽霊になる。あなたは斜光の影ですべての足跡を読ませたいと言いました。奥で自ら光る輪は、あなたのライティングを助けますか、それとも濁しますか。そして靴底の模様は、いくつの足跡に残すべきでしょう。",
+        "en": "Astronaut, the Ecologist proposes a second light: green glowing caps on the oldest print, which becomes a pale, refilled ghost. You wanted every print read by raking shadow. Does a self-lit ring at the far end support your lighting, or muddy it? And how many prints should still show tread?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "支えになりますよ。ただし二つ目の光も低い位置に置くこと。月では二つの光の下で作業しました。強烈な太陽と、柔らかく青い地球照です。それぞれが自分の向きの影を落としていました。だから熾火は、新しい足跡から左へ長い影を伸ばす。緑のキノコは地面の高さにあって、治りかけたくぼみの内側へ短い影を落とす。そうすれば幽霊はただ白っぽいだけじゃなく、凹凸が出ます。靴底の模様が残るのは二つ。一番新しいのはくっきりした凸凹、真ん中のは半分埋まった凸凹。一番古いのには模様はまったくありません。",
+        "en": "It supports it, as long as the second light also sits low. On the Moon we worked under two lights, a harsh sun and soft blue earthshine, and each kept its own shadow direction. So the ember throws long shadows leftward out of the newest prints. The green caps sit at ground level and cast short shadows inward across the healed hollow, so the ghost has relief, not just paleness. As for tread, two prints keep it: crisp lugs on the newest and half-filled lugs on the middle one. The oldest has no tread at all."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなりまとまってきました。ウェディングプランナーさん、残る点が二つあります。生態学者さんの、霜が踏み固められたかすかな小道は、三つの足跡をつなぐバージンロードとして要りますか、それとも邪魔になりますか。そして参列者は三人のままでいいですか、それとも増やすべきですか。そのあと全員の合意を確認します。",
+        "en": "We're close. Wedding Planner, two loose ends: does the Ecologist's faint crushed-frost trail belong in your aisle, linking the three prints, or does it clutter it? And do we stay at three guests, or does the procession need more? Then we'll check that everyone can sign off."
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "あの踏み跡は必要です。あれがバージンロードの敷物そのものですから。ただし薄く、細く。灰色に押しつぶされた帯が、一番古い足跡に届く前に消えていくように。昔のお客様は、敷物が敷かれる前に歩いた人たちなんです。その消え方が、生態学者さんの言う回復も表してくれる。それと、三人のままで。四人目が入ると、行列がただの人混みになってしまう。今日はずっと渋滞をほどいてきたんですから。火に向かって間隔が詰まっていく三つの足跡なら、目で数えられるリズムになります。宇宙飛行士さんの二つの光のもとで、私は賛成です。",
+        "en": "The trail belongs. It is the runner, the aisle cloth itself. But keep it faint and narrow, a grey crushed strip that fades out before it reaches the oldest print, because guests from long ago walked before anyone laid a runner. That fade also carries the Ecologist's healing. And we stay at three. A fourth guest turns a procession into a crowd, and we just spent the whole meeting untangling one. Three gaps shrinking toward the ember is a rhythm the eye can count. Under the two lights the Astronaut described, I can sign off."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "決定案です。残すもの：空と輪、眠る子牛、霧のヴェール、熾火。変えるもの：三つの足跡を霜の上に右から左へ広げ、ピットに近づくほど間隔を詰める。熾火と光るきのこ、二つの低い光で照らし、いちばん古い足跡の手前で消えるかすかな小道でつなぐ。ウェディングプランナーさん、生態学者さん、宇宙飛行士さん、このままでよいですか、それとも修正しますか。",
+        "en": "Here is the draft. Keep: the sky and ring, the sleeping calf, the veil, the ember. Change: spread the three prints right to left across the frost, gaps shrinking toward the pit, under two low lights, ember and glowing caps, joined by a faint trail that fades before the oldest. Wedding Planner, Ecologist, Astronaut: accept, or amend?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただ、一つだけどうしても入れてほしい修正があります。前回は真ん中のお客様が隅に押しつぶされましたから。席次を明記してください。足跡はちょうど三つ。一番古いものは左の開けた霜の上、子牛のしっぽあたりの高さに。そして三つとも画面の中にきちんと収めて、端で切れたり子牛に隠れたりしないこと。そうすれば宇宙飛行士さんの靴底の跡と影も、生態学者さんの光るキノコも、推測ではなくちゃんと読めます。それなら署名します。",
+        "en": "I accept, with one amendment I consider essential, because last time the middle guest was crushed into the corner. Write down the seating: exactly three prints, the oldest far left on the open frost at about the calf's tail, and all three fully inside the frame, none clipped by an edge or swallowed by the calf. Then the Astronaut's tread and shadows and the Ecologist's glowing caps can be read rather than guessed. With that, I sign."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "ウェディングプランナーさんの席順には賛成です。でも草案には遷移が抜けていて、それがないと三つの足跡はただ間隔を空けた塊になってしまいます。段階を書き込んでください。いちばん新しい足跡は生々しく暗く、溝がくっきりしている。真ん中は溝が半分埋まって、底に細く白い菌糸が走っている。いちばん古い足跡は、より明るい霜で埋め直されたくぼみで、靴底の跡はなく、かすかに緑に光るキノコが完全な輪になっている。それぞれの段階が次の段階とはっきり違って見えること。それがあれば署名します。",
+        "en": "I accept the Wedding Planner's seating, but the draft leaves out the succession, and without it the three prints are just spaced blobs. Write down the stages. The newest is raw and dark, with crisp lugs. The middle one has half-filled lugs and fine white threads running across its floor. The oldest is a hollow refilled with brighter frost, with no tread and a complete ring of faintly green caps. Each stage must look clearly different from the next. With that, I sign."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "お二人の修正案はどちらも受け入れます。そのうえで私からも一つ。「低い二つの光」だけでは職人さんには曖昧すぎるので、影の幾何学を書いておいてください。足跡はすべて凹凸として描くこと。光に面した縁は明るく、反対側の縁は影になる。平たい黒の塗りつぶしは絶対にだめです。熾火の影は穴から離れる左方向へ長く伸びて、距離とともに短く薄れていく。緑のキノコの影は、一番古いくぼみの内側へ短く落ちる。どちらの光も、相手の足跡には届かない。それで署名します。",
+        "en": "I accept both amendments, plus one of mine, because 'two low lights' is too vague for a craftsman. Write down the shadow geometry. Every print is drawn in relief, with a lit rim facing its light and a shadowed rim opposite, never as a flat dark fill. The ember's shadows stretch long and leftward, away from the pit, and they shorten and fade with distance. The green caps cast short shadows inward across the oldest hollow. Neither light reaches the other's print. With that, I sign."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全会一致です。三つの修正案もすべて採用します。足跡はちょうど三つ、すべて画面内に収め、ピットから左端の霜まで広げ、古いほど間隔を広く。それぞれが遷移の段階を示し、それぞれの低い光で立体的に描きます。新しい二つは熾火、いちばん古いものは狐火のきのこ。皆さん、ありがとうございました。",
+        "en": "Unanimous, with all three amendments adopted. Exactly three prints, fully in frame, spread from the pit out to the far left frost, gaps widening with age. Each print shows its own stage of succession, and each is drawn in relief under its own low light: the ember for the newer two, foxfire caps for the oldest. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い空に傾いたフックの輪、赤い渦巻き、かすかな青い弧があり、その下の青銀の霜の上で黒い子牛が眠っている。顎は灰のピットにある一つの熾火にオレンジ色に照らされている。ピットの右には新しい暗い靴跡があり、くっきりしたV字の凹凸の縁が熾火の色に光る。その一歩上の古い足跡は凹凸に霜が半ば積もり、底に細い白い糸が走る。遠く左、尾の高さにある最古の足跡は霜で埋まった淡い窪みにすぎず、冷たい緑にかすかに光る小さなきのこの輪に囲まれている。踏まれた霜のかすかな灰色の道が足跡の間を走り、子牛の向こうに消えていく。",
+        "en": "Done. A dark calf sleeps on silver-blue frost beneath a black sky with a tilted ring of hooks, a red spiral and a faint blue arc, her chin lit orange by a single ember in an ash pit. To the pit's right a fresh dark boot print shows crisp chevron lugs edged in ember orange; a step above it, an older print has frost half-filling its lugs and fine white threads across its floor. Far to the left, at the height of her tail, the oldest print is only a pale hollow filled with frost and ringed by small mushroom caps glowing faint cold green. A faint grey trail of trodden frost runs between the prints and disappears behind her."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "一番古いお客様に、やっと主賓席ができました。左端の緑の輪に囲まれた小さなくぼみは、地面の上で一番美しいものですし、隅の渋滞も解消されました。ただ正直に言うと、新しい二つの足跡は小さく右端に寄り集まっていて、敷物も子牛に隠れている。行列というより、部屋の向こうでひとり待っているお客様、という絵になりましたね。",
+        "en": "The oldest guest finally has her seat of honour. That little green-ringed hollow far left is the most beautiful thing on the ground, and the corner jam is gone. But honestly, the two newer prints came out small and huddled at the right edge, and the calf hides the runner, so this reads less like a procession than like one guest waiting alone across the room."
+      },
+      "titleProposal": {
+        "ja": "いちばん古い客は、遠い席で待っている",
+        "en": "The Eldest Guest Waits at the Far Table"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "クロノシーケンスは読めます。生々しい靴底の溝、次に菌糸、そしてキツネ火に囲まれた治りかけのくぼみ。いちばん古い足跡はついに傷ではなく、生き物のすみかになりました。ただ、ウェディングプランナーさんの言う通り、新しい二つの足跡は小さすぎて隅に寄りすぎていて、探さないと真ん中の段階が見えません。",
+        "en": "The chronosequence reads. Raw lugs, then threads, then a healed hollow ringed with foxfire, and the oldest print has finally become habitat instead of damage. I agree with the Wedding Planner, though, that the two newer prints are too small and too tucked away for anyone to see the middle stage without hunting for it."
+      },
+      "titleProposal": {
+        "ja": "いちばん古い傷が、菌輪になった",
+        "en": "The Oldest Wound Has Become a Fairy Ring"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "望んだことの半分は実現しました。一番新しい足跡には、やっと熾火に照らされた凸凹が出た。アポロの写真みたいにね。ただ、お二人の言う通り、新しい二つは小さすぎて端に縮こまっているし、一番古いくぼみは凹凸のない、平たく白っぽい円盤にしか見えません。それでも、二つの光は地面の両端に分かれました。太陽と地球照みたいに。",
+        "en": "Half of what I hoped for happened. The newest print finally has lugs lit by the ember, like our Apollo frames. But I agree with you both that the two newer prints are tiny and tucked against the edge, and the oldest hollow reads as a flat pale disc with no relief. Still, the two lights now sit at opposite ends of the ground, like sun and earthshine."
+      },
+      "titleProposal": {
+        "ja": "歩みの両端に、ふたつの灯",
+        "en": "Two Lights at Either End of the Walk"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方がそろって称えたのは、左端にひとつ離れた、緑の輪に囲まれた窪みでした。そこで生態学者さんの菌輪と、ウェディングプランナーさんの遠い席を合わせます。宇宙飛行士さんの二つの灯がまたぐ距離も、そこに込められています。第45世代の題名は「遠い席で、いちばん古い傷が菌輪になった」です。評議会の皆さん、ありがとうございました。",
+        "en": "All three of you praised the same thing: the green-ringed hollow alone at the far left. So I'll join the Ecologist's fairy ring with the Wedding Planner's far table, which also keeps the distance the Astronaut's two lights span. Generation 45 is titled: \"At the Far Table, the Oldest Wound Has Become a Fairy Ring.\" Thank you, council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "三つの足跡は隅を出て、時間をたどる読み取れる行列になる。ピットから左端の霜まで、古いほど広い間隔で並び、それぞれが異なる遷移段階を示し、それぞれ自分の低い光で立体的に浮かぶ。",
+      "en": "The three boot prints leave the corner and become a readable procession through time: spaced from the pit to the far left frost with gaps widening with age, each in a distinct succession stage, each modelled in relief by its own low light."
+    },
+    "keep": {
+      "ja": "黒い空、傾いたフックの輪、赤い渦巻き、かすかな青い弧。眠る黒い子牛、閉じた目、耳の先までの霧のヴェール。灰のピットの熾火と、照らされた顎。青銀の霜と前足の吹きだまり。足跡はちょうど三つ。",
+      "en": "Black sky, tilted ring of hooks, red spiral, faint blue arc; the sleeping dark calf, closed eye, mist veil to her ear tip; the ember in the ash pit lighting her chin; blue-silver frost and the drift at her hoof. Exactly three prints."
+    },
+    "change": {
+      "ja": "足跡はすべて画面内に収め、子牛に隠さない。最新はピットのそば、中間はその近く、最古は左端の開けた霜の上、子牛の尾の高さに。間隔は古いほど広い。段階：最新は生々しく暗く、凹凸がくっきり。中間は凹凸が半ば埋まり、細い白い菌糸が走る。最古は霜で埋まった淡い窪みで靴底の跡はなく、かすかに緑に光るきのこが輪を描く。どの足跡も立体的に（光に向く縁は明るく、反対の縁は影）。熾火の影はピットから遠ざかる方向へ長く伸び、距離とともに薄れる。きのこは窪みの内側へ短い影を落とす。互いの光は相手の足跡に届かない。踏み固められた灰色の霜のかすかで細い帯がそれらをつなぎ、最古の手前で消える。",
+      "en": "Spread the prints, all fully inside the frame and not hidden by the calf: newest by the pit, middle nearby, oldest far left on open frost at the calf's tail height; gaps widest at the oldest. Stages: newest raw, dark, crisp lugs; middle half-filled lugs with fine white threads; oldest a frost-refilled pale hollow, no tread, full ring of faint green glowing caps. Every print in relief (lit rim toward its light, shadowed rim opposite). Ember shadows stretch long away from the pit and fade with distance; caps cast short inward shadows; neither light reaches the other's print. A faint narrow grey crushed-frost trail links them, fading before the oldest."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "PRESERVE unchanged: black sky, tilted ring of hooks, red spiral, faint blue arc; the dark sleeping calf with closed eye, mist veil to her ear tip, chin lit orange; the ash pit and its single ember; blue-silver frost grain texture and the bright drift at her front hoof.\n\nPRINTS: exactly three boot prints (remove the current three and redraw). Every print must sit fully inside the frame, never clipped by an edge and never overlapped by the calf. Scale them smaller if needed (roughly 90-120 px long on a 1080 canvas). Placement: NEWEST close to the pit on open frost (e.g. just above or beside the pit rim, right side); MIDDLE a short step further along, on the open frost upper right above the pit; OLDEST far away on the open frost at far left, about the height of the calf's rump/tail (around x 100-200, y 940-1000). Gaps must shrink toward the pit: oldest-to-middle much wider than middle-to-newest.\n\nSTAGES, clearly distinct: NEWEST raw, deep, dark, with crisp regular tread lugs. MIDDLE shallower, lugs half-filled with frost, fine white thread-like hyphae crossing its floor. OLDEST no tread at all: a soft rounded hollow refilled with denser, brighter frost (a pale ghost, not a dark blob), encircled by a complete ring of small caps glowing faint cold green like foxfire.\n\nLIGHT: draw every print in relief, never as a flat fill: rim facing its light source is lit, opposite rim and floor edge shadowed. The ember lights only the newest and middle prints, warm orange, with long lug and rim shadows pointing directly away from the ember, shorter and fainter with distance. The green caps light only the oldest hollow, casting short shadows inward toward its centre. No orange on the oldest, no green on the others.\n\nTRAIL: a faint, narrow strip of compacted grey frost (fewer, duller grains) linking the prints; it may pass behind the calf and must fade out completely before reaching the oldest print."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "第44世代の隅の三つの足跡と波紋を取り除き（蹄元の吹きだまりだけは残した）、より小さな三つの靴跡を時間の順に並べ直した。最新はピットの右の縁、中間は霜の上へ一歩、最古は左端の尾の高さにある。各足跡を高さの場として作り、それぞれ自分の低い光で陰影をつけた。熾火は最新と中間を照らし、影は熾火から遠ざかる方向へ伸びる。最古は緑に光るきのこの輪が照らす。踏み固められた灰色の霜の細い道がそれらをつなぎ、最古の手前で消える。",
+      "en": "Removed Gen 44's three corner prints and the ripple (keeping only its drift at her hoof), and redrew three smaller boot prints spread through time: newest at the pit's right rim, middle a short step up the frost, oldest far left at her tail's height. Each print is now a height field shaded by its own low light: the ember lights the newest and middle with shadows marched away from the coal, and a full ring of green foxfire caps lights the oldest. A narrow trail of crushed grey frost links them and fades out before the oldest."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "The code is 60175 bytes; the limit is 60000."
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い空に傾いたフックの輪、赤い渦巻き、かすかな青い弧があり、その下の青銀の霜の上で黒い子牛が眠っている。顎は灰のピットにある一つの熾火にオレンジ色に照らされている。ピットの右には新しい暗い靴跡があり、くっきりしたV字の凹凸の縁が熾火の色に光る。その一歩上の古い足跡は凹凸に霜が半ば積もり、底に細い白い糸が走る。遠く左、尾の高さにある最古の足跡は霜で埋まった淡い窪みにすぎず、冷たい緑にかすかに光る小さなきのこの輪に囲まれている。踏まれた霜のかすかな灰色の道が足跡の間を走り、子牛の向こうに消えていく。",
+    "en": "A dark calf sleeps on silver-blue frost beneath a black sky with a tilted ring of hooks, a red spiral and a faint blue arc, her chin lit orange by a single ember in an ash pit. To the pit's right a fresh dark boot print shows crisp chevron lugs edged in ember orange; a step above it, an older print has frost half-filling its lugs and fine white threads across its floor. Far to the left, at the height of her tail, the oldest print is only a pale hollow filled with frost and ringed by small mushroom caps glowing faint cold green. A faint grey trail of trodden frost runs between the prints and disappears behind her."
+  },
+  "minutes": {
+    "ja": "第45世代評議会：ウェディングプランナー（入場の振付）、生態学者（踏圧からの回復遷移）、宇宙飛行士（月面船外活動）。三人とも、隅に詰まった三つの足跡を問題視した。プランナーは等間隔のバージンロードを望んだが、生態学者と宇宙飛行士は時間は不均等だと反論。プランナーは譲り、祭壇へ速まる行進のように、ピットへ向かって詰まる間隔とした。生態学者は段階を定めた：生々しい靴底、菌糸、霜で癒えた窪みと狐火色の緑のきのこの輪。宇宙飛行士は熾火ときのこ、二つの低い光による立体感を加えた。修正：足跡は三つのみ、すべて画面内、最古の手前で消える小道。全会一致。空、輪、子牛、ヴェール、熾火は維持。結果：左端にひとつ離れた緑の輪の窪みは皆の心を動かしたが、新しい二つは右端に小さく寄り、小道は子牛に隠れ、窪みは平板に見えた。題名「遠い席で、いちばん古い傷が菌輪になった」。",
+    "en": "Generation 45 council: Wedding Planner (processionals), Ecologist (trampling recovery), Astronaut (lunar EVA). All found the three prints jammed in the corner. The Planner wanted an evenly spaced aisle; the Ecologist and Astronaut insisted time is uneven. The Planner conceded: gaps shrinking toward the pit, like a march speeding to the altar. The Ecologist set stages: raw lugs, threads, a frost-healed hollow ringed by foxfire-green caps; the Astronaut added relief under two low lights, ember and caps. Amendments: three prints only, fully in frame, a faint trail fading before the oldest. Unanimous; sky, ring, calf, veil, ember kept. Result: the green-ringed hollow sits alone far left, moving everyone, but the two newer prints came out small, huddled at the right edge, the calf hides the trail, and the hollow looks flat. Title: \"At the Far Table, the Oldest Wound Has Become a Fairy Ring\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

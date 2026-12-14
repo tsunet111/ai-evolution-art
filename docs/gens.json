@@ -1114,8 +1114,32 @@
       "createdAt": "2026-12-14T00:35:29.800Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dg6Llq3DGAC/"
+    },
+    {
+      "n": 47,
+      "title": {
+        "ja": "静かな三十の火花、くぼみはまだ待っている",
+        "en": "Thirty Quiet Sparks, and the Hollow Still Waiting"
+      },
+      "experts": [
+        {
+          "ja": "起業家",
+          "en": "Entrepreneur"
+        },
+        {
+          "ja": "測量士",
+          "en": "Surveyor"
+        },
+        {
+          "ja": "禅僧",
+          "en": "Zen Monk"
+        }
+      ],
+      "createdAt": "2026-12-14T12:32:03.843Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 46,
-  "updatedAt": "2026-12-14T00:36:50.981Z"
+  "latest": 47,
+  "updatedAt": "2026-12-14T12:32:03.844Z"
 }

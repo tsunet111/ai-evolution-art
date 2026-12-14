@@ -1,0 +1,387 @@
+{
+  "generation": 48,
+  "createdAt": "2026-12-14T18:29:01.818Z",
+  "seed": 3051862897,
+  "imageHash": "2cdd0516e0712fdb3f331cc6b6c10506f1569455d2a1179c90449df71e6ad0a4",
+  "title": {
+    "ja": "いちばん小さな駒が、自分の火花を運んで歩み入る",
+    "en": "The Smallest Piece Walks In, Carrying Her Own Spark"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "プロ棋士",
+        "en": "Professional Shogi Player"
+      },
+      "specialty": {
+        "ja": "終盤と詰将棋創作",
+        "en": "Endgame and tsume-shogi composition"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "彫刻家",
+        "en": "Sculptor"
+      },
+      "specialty": {
+        "ja": "ロストワックス鋳造とレリーフ",
+        "en": "Lost-wax bronze casting and relief"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "神学者",
+        "en": "Theologian"
+      },
+      "specialty": {
+        "ja": "ケノーシス（自己空化）のキリスト論と終末論",
+        "en": "Kenotic Christology and eschatology"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。プロ棋士の方、彫刻家の方、そして神学者の方です。前回の評議会は、大きな足跡を霜で冷やし、小さな火花をひとつずつ灯した約三十の等しい足跡を、くぼみの一歩手前まで並べると決めました。今日は、この作品を第48世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Professional Shogi Player, our Sculptor, and our Theologian. Last time, the council frosted the great boot print and laid about thirty equal footprints, each with one tiny spark, stopping one step short of the hollow. Today we decide how the work evolves into Generation 48. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "詰将棋を創っています。私にはこの盤面が「一手すき」に見えます。三十手まで指して、玉の位置、あの緑のくぼみだけがまだ手つかずなんです。私たちの世界では、そこで止める人はいません。ただ、最後の一手はたいてい素直な前進じゃなくて、捨て駒なんですよ。だから最初の案としては、最後の足跡をくぼみの中に置く。そして曲がり角に一つだけ残っている子牛の火花を、そこへ届くための捨て駒にする。あの火が消えて、くぼみに灯りがともるんです。",
+        "en": "I compose tsume problems, the endgame puzzles. To me this board reads 'one move from mate': thirty steps played, the king's square, that green hollow, left untouched. In my world nobody stops there. But the last move is rarely a plain step forward. It's usually a sacrifice. So my first idea is that the final print lands inside the hollow, and the calf's spark, the one piece left behind at the bend, is the piece we give up to get there. Its light goes out while the hollow lights up."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私はロストワックスでブロンズを鋳造しています。だからこの足跡はどれも鋳型に見えるんです。まだ何も流し込まれていない、陰の形。手前の巨大な足跡は見事な空洞ですが、一度も満たされたことがない。それに、あなたの言う「捨て駒」はいいですね。私の仕事でも必ず何かが犠牲になる。蝋が溶け出て、そこに金属が入るんです。だから子牛の火花をその蝋にしましょう。それが列を伝って流れ出し、地平線のくぼみが溶けた琥珀色で縁まで満たされる。作品全体で初めての「凸」の形です。",
+        "en": "I cast bronze by lost wax, so I see every one of these prints as a mold, a negative waiting to be filled. That giant print at the bottom is a beautiful cavity, but nothing has ever been poured into it. And I like your sacrifice, because in my craft something is always sacrificed: the wax melts out so the metal can take its place. So let the calf's spark be that wax. It runs out along the line, and the hollow on the horizon fills to the brim with molten amber, the first positive form in the whole work."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私はケノーシス、つまり神の自己空化と、終末論を研究しています。正直、お二人の案にはどちらも少し引っかかるんです。眠っている子牛の灯を消して、くぼみを手に入れる。それは古い祭壇の論理で、罪のない者が他の誰かの到着の代価を払わされる形です。私が立つ神学では、犠牲は奪われるものではありません。与える者自身が歩くんです。だから子牛を目覚めさせて、自分の火花を抱いたまま最後の一歩を彼女自身に踏ませたい。そしてその火花をくぼみに注ぎ込ませる。自由に差し出された一つの贈り物として。そうすればくぼみは、代価で満たされるのではなく、光を受け入れることになります。",
+        "en": "I study kenosis, God's self-emptying, and the last things. I'm uneasy with both of you. Putting out a sleeping calf's light to buy the hollow is the old altar logic, an innocent paying for someone else's arrival. In the theology I work in, the victim is never taken. The one who gives is the one who walks. So let the calf wake and take the last step herself, carrying her own spark, and let it empty into the hollow. One gift, freely given, and the hollow takes in light instead of being paid for."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "神学者の方が、あなたの「捨て駒」に正面から異を唱えました。罪のない駒を差し出すのではなく、子牛が自ら歩いて入る、と。詰将棋で言えば、それでも最後の一手として成り立ちますか？それとも、何も捨てなければ作品としての意味が失われますか？",
+        "en": "The Theologian has challenged your sacrifice directly: no innocent piece given up, the calf walks in herself. In tsume-shogi terms, does that still work as a final move? Or does a problem lose its point if nothing is given up?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "正直に言うと、神学者さんのほうが私より将棋に近いです。将棋の捨て駒って、外から奪われるものじゃない。駒が自分でその地点に歩いていくんです。それに、打ち歩詰めという厳しい禁じ手があります。持ち駒の歩を打って詰ますのは反則だけど、盤上を歩いてきた歩で詰ますのは許される。子牛は一番小さな駒です。置かれるんじゃなく、自分で歩かないといけない。だから手を変えます。子牛が目を覚まして最後の一歩を踏み、その火花がくぼみに入る。彫刻家さん、ではブロンズは彼女の火花ひとつから流し込むことになりますか？",
+        "en": "Honestly, the Theologian is closer to shogi than I was. A sacrifice in our game is never taken from outside: the piece itself walks onto the square. And we have a strict rule, uchifuzume: you may not mate by dropping a pawn from your hand, but a pawn that walks up the board can deliver it. The calf is our smallest piece. She can't be placed; she must walk. So I'll change my move: she wakes, takes the last step, and her spark goes into the hollow. Sculptor, then is the bronze poured from her spark alone?"
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "彫刻家の方、棋士の方から問いが来ています。小さな火花ひとつで、縁まで満たしたいと言ったくぼみに注げるのか、それとも底で光るだけなのか。そして手前の巨大な空の足跡はどうなりますか？",
+        "en": "Sculptor, the Shogi Player has put the question to you. One tiny spark against a hollow you wanted filled to the brim: does it pour, or only glint at the bottom? And what happens to that giant empty print in the foreground?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "鋳物師として正直に言います。火花ひとつでは、あのくぼみは満たせません。大きな型に少ない湯を無理に流すと、湯境ができて割れた失敗作になる。だから「縁まで」は諦めます。神学者のおっしゃることも受け入れます。子牛は溶かしません。彼女の火花には、薄い湯が実際にすることをさせましょう。壁を伝って流れ、くぼみの内側を金箔のような光る薄皮で覆う。底は明るく、上は開いたまま。そして手前の巨大な足跡は、霜をかぶった空のまま残す。型には一つ、流し込まずに残すものが要るんです。あれは、見る人自身の足のための型です。",
+        "en": "I'll be honest as a founder: one spark can't fill that hollow. If you force a small pour into a big mold you get a cold shut, a cracked, failed casting. So I give up the brim. I accept the Theologian's point too; I won't melt the calf. Let her spark do what a thin pour actually does: it runs down the walls and lines the hollow with a glowing skin, like gilding, bright at the bottom, open at the top. And the giant print stays empty and frosted. Every mold needs one left unpoured: that one belongs to the viewer's own foot."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "神学者の方、お二人ともあなたの側に歩み寄りました。では具体的に。火花を注いだあと、子牛はどう見えますか？光を失って縁に立っているのか、くぼみの中へ消えたのか。そして、上が開いたままの薄い金色の膜で、あなたの言う「終末」として十分でしょうか？",
+        "en": "Theologian, they've both moved toward you. Now be concrete: after she pours her spark, what do we see of the calf? Standing at the rim, dark and emptied, or gone into the hollow? And is a thin gilded skin, open at the top, enough for your 'last things'?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "縁に立っていてほしい。消えてしまうのではなく。ケノーシスは自分を空にすることであって、消滅ではありません。フィリピ書でも、自分を空にした方はその後に高く上げられる。だから彼女の傍らの火花は消えて、体は暗いまま。でも顔と胸だけは、自分が注いだ金色の膜に下から照らされている。炎として与えたものを、照り返しとして受け取るんです。そして、上が開いた薄い膜、これはまさにその通りです。私の分野では「すでに、そして、いまだ」と言います。終わりは始まったけれど、まだ完成していない。縁まで満ちたくぼみは、閉じた終末論になってしまう。彫刻家さん、注がれない大きな足跡も残してください。あれが「いまだ」ですから。",
+        "en": "Standing at the rim, not gone. Kenosis empties; it never annihilates. In Philippians the one who empties himself is then lifted up, so I want her dark, spark gone from her side, but her face and chest lit from below by the gilding she poured. She receives back as reflection what she gave as flame. And yes, the thin skin open at the top is exactly right. My field calls it 'already and not yet': the end has begun, not finished. A brimming hollow would be a closed eschatology. Sculptor, keep your unpoured print too; that's the not-yet."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づいてきました。ひとつ実際的な穴があります。子牛は曲がり角で眠っていて、くぼみからは遠い。棋士の方、彼女はどうやってそこへ行きますか？地平線沿いに彼女自身の小さな足跡を新しく刻むのか、それともただ一歩なのか。そして元の列の三十の火花は灯ったままですか、それとも変わりますか？",
+        "en": "We're close. One practical gap: the calf sleeps at the bend, far from the hollow. Shogi Player, how does she get there? Her own new small prints along the horizon, or one single step? And do the thirty sparks on the old line stay lit or change?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "歩は飛びません。一マスずつしか進めない。だから彼女は歩きます。曲がり角から地平線沿いに、くぼみの縁まで、小さな蹄の足跡を短く一列に。その足跡は暗いまま、火花はなしで。最後の一歩まで、彼女が自分の火花を一つ運んでいるからです。三十の火花は灯したまま、変えません。将棋では棋譜を残します。詰み上がった問題でも、それまでの手は消さない。ただ、これで一続きの手順として読めるようになる。人の三十歩、小さな蹄がいくつか、そして最後に金色に光るくぼみ、という流れです。",
+        "en": "A pawn never jumps. It moves one square at a time, so she walks: a short row of her own small cloven hoofprints from the bend along the horizon to the rim. Leave them dark, with no sparks, because she carries her one spark until the last step. The thirty sparks stay lit, unchanged. In shogi we keep the kifu, the record of every move, and a finished problem doesn't erase its earlier moves. Only now they read as one sequence: thirty human steps, a few small hooves, and the gilded hollow at the end."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を閉じ、案をお示しします。残すもの：空、リング、霜、灯った三十の足跡、そして霜をまとった空のままの巨大な足跡。変えるもの：子牛が目覚め、火花のない小さな蹄の跡を刻んでくぼみまで歩き、ひとつの火花を注いで、上の開いた薄く光る膜とする。彼女は光を失って縁に立ち、下から照らされる。この案で承認か、修正か、お聞かせください。",
+        "en": "Let me close here with a draft. Keep: sky, ring, frost, the thirty lit prints, and the giant print empty and frosted. Change: the calf wakes and walks a short row of dark hoofprints to the hollow, pours her one spark in as a thin glowing skin, open at the top, and stands dark at the rim, lit from below. Accept or amend?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。これで詰み上がった問題として読めます。それまでの手はすべて盤上に残っていて、一番小さな駒が自分の足で入っていく。外から奪われるものは何もありません。条件ではなく、職人さんへの小さなお願いを一つだけ。蹄の跡は人の足跡よりはっきり小さく、間隔も詰めてください。一手一手を目で数えられるように。詰将棋では、最後の数手こそ一番読みやすくあるべきなんです。",
+        "en": "I accept. It reads as a finished problem: every earlier move is still on the board, the smallest piece walks in on her own, and nothing is taken from outside. One small note for the craftsman, not a condition: her hoofprints should be clearly smaller and closer together than the human steps, so the eye can count them as separate moves. In a problem, the last few moves should be the easiest to read."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。これで正直な鋳造になりました。小さな一回の流し込み、型に見合った量。そして空の足跡は「まだ」として残る。職人さんへの一言、条件ではありません。曲がり角の、彼女が眠っていた場所に、体の跡を霜に押し残してください。丸まった柔らかなくぼみです。立ち上がった後も、地面はその重さを覚えている。そうすると平原には三つの凹みが並びます。巨大な靴跡、眠っていた子牛の跡、そして金色のくぼみ。満たされるのは最後の一つだけ、それも薄くだけです。",
+        "en": "I accept. It's an honest casting now: one small pour, the right size for the mold, and the empty print kept as the not-yet. One note for the craftsman, not a condition. Where she slept at the bend, leave her body's impression pressed into the frost, a soft curled hollow. When a figure gets up, the ground remembers its weight. Then the plain holds three kinds of negative: the giant boot, the sleeping calf, and the gilded hollow. Only the last one is filled, and only thinly."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "喜んで賛成します。何も奪われず、記録は残り、終わりは始まったけれど閉じてはいない。彫刻家さんの注文も大歓迎です。彼女が眠っていた跡の空っぽのくぼみは、小さな空の墓なんです。誰かが起き上がって歩いていった、という徴です。職人さんへのささやかなお願いを一つ、条件ではありません。最後の一歩のところで、彼女の火花がまだ見えていて、少し先に運ばれているようにしてほしい。注がれる前に、贈り物が動いているのが見えるように。そして元の寝床の傍らの火花は消しておいてください。彼女が持っていったのですから。",
+        "en": "I accept, gladly. Nothing is taken, the record is kept, and the end is begun but not closed. I also welcome the Sculptor's note: the empty bed where she slept is an empty tomb in miniature, the sign that someone rose and walked. One small note for the craftsman, not a condition: her spark should still be visible, carried just ahead of her, in the hoofprints' final step, so the gift is seen in motion before it is poured. The spark beside her old bed should be gone, since she took it with her."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全会一致です。子牛は目覚め、自分の小さな歩みでくぼみまで歩き、ひとつの火花を注いで、上の開いた薄く光る膜とします。彼女は暗いまま縁に立ち、下から照らされます。三つの注記もすべて取り入れます。数えられるほど小さく詰まった蹄の跡、霜に残る丸まった寝床の跡と消えた火花、そして最後の一歩で縁を越えて流れ込む、動いている火花です。",
+        "en": "Unanimous. The calf wakes, walks her own small steps to the hollow, and pours her one spark in as a thin glowing skin, open at the top; she stands dark at the rim, lit from below. All three notes are taken in: smaller, countable hoofprints; her curled bed left pressed in the frost with its spark gone; and the spark seen in motion at her last step as it runs over the rim."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い空に、目盛りのある鉤状のリングと、かすかな青い弧、暗いワイン色の渦がある。渦の腕は低い地平線に触れている。下には銀青色の斑な霜の平原が広がる。手前には霜をまとった空の巨大な靴跡があり、奥へ靴跡の列が曲がりながら続き、それぞれのつま先に小さな琥珀の火花が灯る。左には子牛が眠っていた柔らかな丸いくぼみが霜に残り、そこから小さな暗い対の蹄跡が地平線沿いに、緑に縁どられた小さなくぼみへ続く。くぼみは薄い溶けた金の内張りで光り、ひとしずくの琥珀が縁を越えて流れ込む。その縁に小さく暗い子牛が頭を下げて立ち、下からだけ温かく照らされている。",
+        "en": "Done. A black sky holds a ticked, hooked ring with a faint blue arc and a dim wine-red spiral whose arm touches a low horizon. Below it a speckled silver-blue frost plain carries a huge empty frosted boot print in the foreground and a winding line of boot prints, each with a tiny amber spark at its toe. On the left, a soft curled hollow in the frost marks where a calf slept, and a row of small dark paired hoofprints leads from it along the horizon to a small green-ringed hollow. There the hollow glows with a thin molten-gold lining, a single amber droplet runs over its rim, and a tiny dark calf stands at the edge with her head lowered, lit warm only from below."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "詰みは盤上にあって、手順も正しいです。寝床は空になり、棋譜は残り、くぼみが光っている。ただ正直に言うと、最後の数手が盤の隅の小さなところで指されている。蹄の跡はほとんど数えられません。目を凝らさないと最後の一手が見えない問題は、まだ完全には決まっていないんです。題は、一番小さな駒が自分の足で入っていく、という形にしたいです。",
+        "en": "The mate is on the board and it's correct: the bed is empty, the record is kept, the hollow glows. But honestly, the final moves are played in a tiny corner. I can barely count her hoofprints, and a problem whose last move you have to squint for hasn't fully landed yet. For the title, the smallest piece walking in by herself."
+      },
+      "titleProposal": {
+        "ja": "いちばん小さな駒が、自分の火花を運んで歩み入る",
+        "en": "The Smallest Piece Walks In, Carrying Her Own Spark"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "流し込みは正しいです。薄い金の皮膜と、縁からこぼれる一滴。でも棋士さんと同じ意見で、それが砂粒ほどの大きさで鋳込まれていて、手前の空の靴跡は百倍の重さがある。だから目は型ばかりを読んで、鋳物をほとんど見つけられない。タイトルは彼の案を生かしたいと思います。",
+        "en": "The pour is right, a thin gold skin and a drip over the rim, but I agree with the Shogi Player: it's cast at the scale of a grain of sand while the empty boot in front weighs a hundred times more, so the eye reads the mold and barely finds the casting. For the title I'll build on his idea."
+      },
+      "titleProposal": {
+        "ja": "いちばん小さな駒が歩み入り、くぼみに薄い湯が注がれる",
+        "en": "The Smallest Piece Walks In, and the Hollow Takes a Thin Pour"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "神学的には正しくできています。霜の上の空っぽの寝床ははっきり読めるし、贈り物が世界のいちばん片隅で起きるというのは、飼い葉桶やからし種のように、私の伝統が語ってきた形そのものです。ただ、お二人の言う通り、小ささがほとんど見えなさにまで滑り落ちています。金色は見つけられても、彼女自身はほとんど見えない。それでも、タイトルは棋士さんの案を支持します。",
+        "en": "Theologically it's right: the empty bed in the frost reads clearly, and the gift happening in the smallest corner of the world is very much how my tradition tells it, the manger, the mustard seed. But I agree with you both that smallness has slipped into near-invisibility; I can find the gold, I can hardly find her. Still, I'll support the Shogi Player's title."
+      },
+      "titleProposal": {
+        "ja": "いちばん小さなものが、自分の足で入っていった",
+        "en": "The Smallest One Walked In by Herself"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "彫刻家の方も神学者の方も、棋士の方の言葉を土台にしてくださったので、その題をそのまま採ります。第48世代の題は「いちばん小さな駒が、自分の火花を運んで歩み入る」です。贈り物の形は正しいが、小さすぎて見えにくいという皆さん共通の心残りも、議事録に残します。お三方、ありがとうございました。",
+        "en": "Both the Sculptor and the Theologian built on the Shogi Player's wording, so we'll take it as it stands. Generation 48 is titled \"The Smallest Piece Walks In, Carrying Her Own Spark\". The minutes will also note your shared regret: the gift is right, but too small to see. Thank you, all three."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "眠っていた子牛が目覚め、小さな暗い蹄の跡を一列刻んでくぼみへ歩き、ひとつの火花を注いで、上の開いた薄い金の内張りとする。彼女は暗いまま縁に立ち、下から照らされる。空になった寝床の跡は霜に残り、巨大な靴跡は注がれぬまま。",
+      "en": "The sleeping calf wakes and walks a short row of small dark hoofprints to the hollow, pouring her single spark into it as a thin gilded lining open at the top; she stands dark at the rim, lit from below. Her empty bed stays pressed into the frost; the giant boot print stays unpoured."
+    },
+    "keep": {
+      "ja": "目盛りのある鉤状のリング、かすかな青い弧、ワイン色の渦を抱き、その腕が地平線に触れる黒い空。銀青色の霜の平原と低い視点。琥珀の火花を灯した三十の等しい足跡はそのまま（棋譜は残す）。手前の霜をまとった巨大な靴跡は空のまま。地平線上の緑に縁どられたくぼみ。",
+      "en": "Black sky with the ticked hooked ring, faint blue arc and wine spiral, its arm touching the horizon; the silver-blue speckled frost plain and low viewpoint; the thirty equal footprints with their amber toe sparks, unchanged (the record is kept); the giant frosted boot print at the bottom, left empty; the green-ringed hollow on the horizon."
+    },
+    "change": {
+      "ja": "子牛は曲がり角を離れる。そこには丸まった体の柔らかな跡が霜に残り、火花は消えている。その跡から、小さく間隔の詰まった暗い蹄の跡が火花なしで地平線沿いにくぼみまで続く。縁の最後の蹄跡で火花が縁を越えて流れ込む姿が見え、内側では内壁を薄く光る金の膜として覆い、底が最も明るく、上は開いて暗い。子牛は縁に暗く立ち、顔と胸だけが下から温かく照らされる。",
+      "en": "The calf leaves the bend: a soft curled impression of her body remains in the frost there, its spark gone. From it, a short row of small, closely spaced, dark cloven hoofprints runs along the horizon to the hollow, with no sparks. At the last hoofprint on the rim, her spark is seen running over the edge; inside, it lines the hollow's walls as a thin glowing gilded skin, brightest at the bottom, open and dark at the top. She stands at the rim, dark, her face and chest lit warmly from below."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 47; do not rebuild. PRESERVE exactly: the black sky, ticked hooked ring, faint blue arc, dim wine spiral and its arm touching the horizon; the silver-blue speckled frost plain and low camera; the giant frosted boot print at the bottom, still empty (do not fill or light it); all thirty equal human footprints with their amber toe sparks, same size, brightness and positions; the green-ringed hollow on the horizon. CHANGES: (1) The calf has left the bend. Where she slept, press a soft curled, calf-shaped depression into the frost (slightly darker, smoother frost, a faint rim of displaced crystals). Remove the spark that sat beside her. (2) From that bed to the hollow, add a row of small dark cloven hoofprints (paired split ovals) along the horizon in correct perspective: clearly smaller and more closely spaced than the human steps, each individually readable, no sparks on them, roughly 8-14 prints depending on distance. (3) The calf stands at the near rim of the hollow, small, dark silhouette, head lowered toward it. (4) At her last hoofprint, a single amber spark is caught mid-pour: a short bright droplet with a thin glowing thread running over the rim into the hollow. (5) Inside the hollow, a thin warm gilded lining on its walls: brightest molten amber-gold at the bottom, fading up the sides, the top and centre left open and dark — not filled to the brim. Keep the green ring visible. (6) Warm upward light from the lining catches only the calf's face, chest and front legs; the rest of her stays dark. Keep the overall image quiet: the gilded hollow should be the brightest small point on the plain, but no bloom that overwhelms the thirty sparks."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "眠る子牛を消し、霜に押された丸い体の跡を残した。跡は平たく暗く、縁に押し上げられた結晶がある。彼女の火花も取り除いた。寝床から地平線沿いにくぼみの手前の縁まで、十三の小さな対の蹄跡を加えた。蹄跡は遠くなるほど小さく、間隔も詰まっていく。最後の蹄跡では琥珀のしずくから細く光る糸が縁を越え、新しい金の内張りへ流れ込む。内張りは底が溶けたように最も明るく、壁を上るほど薄れ、上は暗いまま残る。縁には小さく暗い子牛が立ち、その光を受けるのは顔、首、胸、前脚だけ。空、霜、火花のある三十の靴跡、空の巨大な靴跡、緑に縁どられたくぼみは変えていない。",
+      "en": "The sleeping calf is replaced by a flattened, darker imprint of her curled outline in the frost, edged with displaced crystals, and her spark is removed; thirteen small paired cloven hoofprints, shrinking and closing up with distance, run from the bed along the horizon to the hollow's near rim. At the last print an amber droplet sends a thin glowing thread over the lip into a new gilded lining, molten at the bottom and fading up the walls with the top left dark, and a small dark standing calf at the rim catches its warm light only on her face, neck, chest and front legs. The sky, the frost, the thirty sparked boot prints, the empty giant print and the green-ringed hollow are unchanged."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い空に、目盛りのある鉤状のリングと、かすかな青い弧、暗いワイン色の渦がある。渦の腕は低い地平線に触れている。下には銀青色の斑な霜の平原が広がる。手前には霜をまとった空の巨大な靴跡があり、奥へ靴跡の列が曲がりながら続き、それぞれのつま先に小さな琥珀の火花が灯る。左には子牛が眠っていた柔らかな丸いくぼみが霜に残り、そこから小さな暗い対の蹄跡が地平線沿いに、緑に縁どられた小さなくぼみへ続く。くぼみは薄い溶けた金の内張りで光り、ひとしずくの琥珀が縁を越えて流れ込む。その縁に小さく暗い子牛が頭を下げて立ち、下からだけ温かく照らされている。",
+    "en": "A black sky holds a ticked, hooked ring with a faint blue arc and a dim wine-red spiral whose arm touches a low horizon. Below it a speckled silver-blue frost plain carries a huge empty frosted boot print in the foreground and a winding line of boot prints, each with a tiny amber spark at its toe. On the left, a soft curled hollow in the frost marks where a calf slept, and a row of small dark paired hoofprints leads from it along the horizon to a small green-ringed hollow. There the hollow glows with a thin molten-gold lining, a single amber droplet runs over its rim, and a tiny dark calf stands at the edge with her head lowered, lit warm only from below."
+  },
+  "minutes": {
+    "ja": "第48世代の評議会：プロ棋士（詰将棋）、彫刻家（ロストワックス鋳造）、神学者（ケノーシス論）。棋士は盤面を「詰みの一手前」と読み、子牛の火花を捨て駒にしてくぼみを灯す案を、彫刻家はそれを蝋のように溶かしてくぼみを琥珀で満たす案を出した。対立点：神学者は、罪なき者が他者の到来の代価を払う論理を拒み、「与える者が自ら歩むべき」と主張。二人は歩み寄り、彫刻家も火花ひとつで型は満たせないと認めた。全会一致。残したもの：空、リング、霜、火花を灯した三十の足跡、そして見る者の「まだ」として空のまま残す巨大な靴跡。変えたもの：子牛が目覚め、霜に丸い寝床の跡を残し、小さな暗い蹄の跡でくぼみまで歩き、火花を注いで上の開いた薄い金の内張りとした。子牛は縁に暗く立ち、下から照らされる。心残り：三人とも、彼女が小さすぎて見えにくいと感じた。題：「いちばん小さな駒が、自分の火花を運んで歩み入る」。",
+    "en": "Generation 48 council: Shogi Player (tsume endgames), Sculptor (lost-wax bronze), Theologian (kenosis). The Shogi Player read the board as one move from mate and wanted the calf's spark sacrificed to light the hollow; the Sculptor wanted it melted out like wax to fill the hollow with amber. Conflict: the Theologian refused an innocent paying for another's arrival: the giver must walk. Both yielded; the Sculptor admitted one spark cannot fill that mold. Unanimous. Kept: sky, ring, frost, thirty sparked prints, the giant boot print left empty as the viewer's not-yet. Changed: the calf woke, left her curled bed in the frost, walked small dark hoofprints to the hollow and poured her spark in as a thin gold lining, open at the top; she stands dark at the rim, lit from below. Regret: all three found her too small to see. Title: \"The Smallest Piece Walks In, Carrying Her Own Spark\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

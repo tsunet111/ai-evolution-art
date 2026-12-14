@@ -1138,8 +1138,32 @@
       "createdAt": "2026-12-14T12:32:03.843Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 48,
+      "title": {
+        "ja": "いちばん小さな駒が、自分の火花を運んで歩み入る",
+        "en": "The Smallest Piece Walks In, Carrying Her Own Spark"
+      },
+      "experts": [
+        {
+          "ja": "プロ棋士",
+          "en": "Professional Shogi Player"
+        },
+        {
+          "ja": "彫刻家",
+          "en": "Sculptor"
+        },
+        {
+          "ja": "神学者",
+          "en": "Theologian"
+        }
+      ],
+      "createdAt": "2026-12-14T18:29:01.818Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 47,
-  "updatedAt": "2026-12-14T12:32:03.844Z"
+  "latest": 48,
+  "updatedAt": "2026-12-14T18:29:01.819Z"
 }

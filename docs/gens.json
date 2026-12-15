@@ -1162,8 +1162,32 @@
       "createdAt": "2026-12-14T18:29:01.818Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 49,
+      "title": {
+        "ja": "初光、初窯、初めての苗",
+        "en": "First Light, First Firing, First Seedling"
+      },
+      "experts": [
+        {
+          "ja": "林業家",
+          "en": "Forester"
+        },
+        {
+          "ja": "天文学者",
+          "en": "Astronomer"
+        },
+        {
+          "ja": "陶芸家",
+          "en": "Ceramicist"
+        }
+      ],
+      "createdAt": "2026-12-15T00:29:45.421Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 48,
-  "updatedAt": "2026-12-14T18:29:01.819Z"
+  "latest": 49,
+  "updatedAt": "2026-12-15T00:29:45.423Z"
 }

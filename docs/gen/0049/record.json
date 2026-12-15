@@ -1,0 +1,437 @@
+{
+  "generation": 49,
+  "createdAt": "2026-12-15T00:29:45.421Z",
+  "seed": 2709906145,
+  "imageHash": "94ed3914b79bb102f2d941db8d10723affbcb3941f34d241610f1d555957bca6",
+  "title": {
+    "ja": "初光、初窯、初めての苗",
+    "en": "First Light, First Firing, First Seedling"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "林業家",
+        "en": "Forester"
+      },
+      "specialty": {
+        "ja": "北方林の天然更新と苗床",
+        "en": "Boreal natural regeneration and seedbeds"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "天文学者",
+        "en": "Astronomer"
+      },
+      "specialty": {
+        "ja": "地平線位置天文学と大気差",
+        "en": "Horizon astrometry and atmospheric refraction"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "陶芸家",
+        "en": "Ceramicist"
+      },
+      "specialty": {
+        "ja": "穴窯の薪窯焼成と灰釉",
+        "en": "Anagama wood firing and ash glazes"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "林業家さん、天文学者さん、陶芸家さん、ようこそ。前回の評議会では、小さな子牛が自ら窪みまで歩き、自分の火花を細い金の内張りとして注ぎ込むことに決めました。ただ、全員が「小さすぎて見えない」と感じていました。今日は、この作品を第49世代へどう進化させるかを決めます。まずは自己紹介と、この絵に何が見えるかを聞かせてください。",
+        "en": "Welcome, Forester, Astronomer, Ceramicist. Last time the council had the tiny calf walk to the hollow herself and pour her spark in as a thin gold lining, though all agreed she was too small to see. Today we decide how this work evolves into Generation 49. First, please introduce yourselves and tell us what you see."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "林業家です。専門は北方林の天然更新、つまり山火事や凍害のあとで森が種一粒ずつどう戻ってくるか、です。この絵は、生きた幹が一本もない凍った伐採跡地に見えます。地平線にある金で縁取られた小さな窪みは、私たちがわざわざ作るものそのもの、地掻きした苗床なんです。霜が食い込めない、むき出しの鉱質土壌。子牛はただ光を注いだんじゃなく、土を整えたんですよ。だから、そこで何かが芽吹いてほしい。苗木を一本、根が金の縁取りに沿って伸びていくように。今度はちゃんと見える大きさで。",
+        "en": "I'm the Forester; I work on how boreal forest comes back after fire and frost, seed by seed. What I see is a frozen clearing with not one living stem. That little gold-lined hollow on the horizon is exactly what we cut on purpose: a scarified seedbed, bare mineral soil the frost can't grip. The calf hasn't just poured light in, she has prepared ground. My idea is that something germinates there: one small seedling, its roots following the gold lining, and big enough to see this time."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "天文学者です。地平線近くの天体を測っています。そこでは空気が天体を平たく、赤く、少し持ち上げて見せるんです。あのくぼみは、渦の腕が地平線に触れるちょうどその点にあります。上の目盛り付きの輪は私には目盛環に見えますが、この空ではまだ何も観測されていない。私の案は、金の縁から何かが昇ること。厚い大気越しに見たように、琥珀色の楕円に潰れて、てっぺんにグリーンフラッシュが分かれて光る。林業家さん、あなたの芽生えと私の昇る光、同じくぼみを分け合えませんか。",
+        "en": "I'm the Astronomer; I measure objects at the horizon, where the air flattens, reddens and lifts them. That hollow sits exactly where the spiral arm touches the horizon, under a ticked ring that reads to me like a graduated setting circle, though nothing in this sky has been observed yet. My idea: something rises from the gold lining as seen through thick air, an amber body squashed into an oval and split into a green flash on top. Forester, could your seedling and my rising light share that one hollow?"
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "陶芸家です。穴窯で何日も薪を焚き、灰と炎が土に残したものを読むのが仕事です。私にはあの霜の平原は焼く前の生の泥漿に見えますし、窪みはついさっき釉を掛けたばかりの器です。金の薄掛けで、もう一滴が口縁を流れ落ちている。あんなに薄い釉は縮れて消えてしまいます。私の案は、焼いてしまうこと。金が底に溜まって深いガラスの溜まりになり、その熱で周りの霜が広い輪になって艶のある緑の釉に変わる。ちゃんと見える大きさで。林業家さん、あなたの苗はガラスの中でも育ちますか？",
+        "en": "I'm the Ceramicist; I fire wood kilns for days and read what ash and heat leave on clay. To me that frost plain is raw, unfired slip, and the hollow is a bowl someone has just glazed: a thin gold wash, one drip already running over the lip. A wash that thin will crawl and vanish. My idea: let it fire. The gold pools at the bottom into a deep glassy well, and the heat vitrifies a wide ring of frost around it into glossy green glaze, big enough to see. Forester, can your seedling grow in glass?"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "林業家さん、陶芸家さんの問いは核心を突いています。あの地面をガラスに焼き締めれば、子牛が整えた苗床そのものを封じてしまう。ガラス化した霜の中で何かが芽吹けるのか、それとも炎か成長か、お二人はどちらかを選ぶしかないのでしょうか。",
+        "en": "Forester, the Ceramicist's question goes to the heart of it: firing that ground to glass would seal the very seedbed the calf prepared. Can anything germinate in vitrified frost, or must you two choose between fire and growth?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "どちらかを選ぶ必要はないと思います。私の森は火で更新するんです。バンクスマツの球果は、熱を受けるまで閉じたままですから。ただ、種はガラスには根を張れない。だから器そのものをガラス化するのはやめましょう。陶芸家さん、釉薬って冷めるときに貫入が入りますよね？金の溜まりの中で火が球果を一つ開いて、緑のガラスの輪には細かい貫入のひびが網目のように走る。そのひびの一つから苗木が一本伸びて、背後に昇る天文学者さんの潰れた琥珀色の光のほうへ傾いていく。火、光、それから成長、という順番です。",
+        "en": "We don't have to choose. Fire is how my forests regenerate: jack pine cones stay sealed until heat opens them. But a seed can't root in glass, so don't vitrify the bowl itself. Ceramicist, your glaze crazes as it cools, doesn't it? Let the fire open one cone in the gold well, and let the green glass ring craze into a fine crack network. One seedling comes up through a crack in the glass and leans toward the Astronomer's flattened amber light rising behind it. That gives you fire, then light, then growth."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "天文学者さん、林業家さんは松かさ、ひび割れたガラス、芽生え、そしてあなたの昇る光を、ひとつの小さな窪みに積み重ねました。前回の問題は「何も見えない」ことでした。屈折した天体は本当にあの込み合った場所にあるべきですか、それとも別の場所から昇るべきでしょうか。",
+        "en": "Astronomer, the Forester just stacked cone, cracked glass, seedling and your rising light into one small hollow. Last time the problem was that nothing could be seen. Does your refracted body really belong in that crowded spot, or should it rise somewhere else?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "くぼみの中ではなく、その真後ろに置くべきです。本当の問題は見えるかどうかで、天文屋はそれを望遠レンズの月の出で解決します。遠くの円盤が小さな人影の真後ろから昇ると、その影がくっきり浮かび上がる。だから、画面の五分の一ほどもある大きく潰れた琥珀色の円盤を、くぼみの真後ろの地平線に置く。大気差で輪切りの層に分かれて、てっぺんにグリーンフラッシュ。そうすれば子牛も林業家さんの芽生えも、その前に黒いシルエットとして読める。陶芸家さんの緑の輪は地面に残せますよ。",
+        "en": "It shouldn't sit inside the hollow, it should sit behind it. Visibility is our real problem, and astronomers solve that with the long-lens moonrise: a distant disc rising directly behind a tiny figure turns her into a crisp silhouette. So let a huge flattened amber disc, perhaps a fifth of the canvas wide, sit on the horizon right behind the hollow, stacked in refracted slices, green flash on top. Then the calf and the Forester's seedling read as black shapes against it. Ceramicist, your green ring can stay down on the ground."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "陶芸家さん、画面の五分の一もの円盤は、この暗い世界でいちばん明るいものになります。それでも広い艶やかな緑の輪は必要ですか、それともあの円盤がすでに熱の役目を果たしているでしょうか。そして林業家さんの、貫入の入ったガラスから芽が出る案は受け入れられますか。",
+        "en": "Ceramicist, a disc a fifth of the canvas wide would become the brightest thing in this whole dark world. Does your firing still need its wide glossy green ring, or does that disc already do the work of heat? And do you accept the Forester's crazed glass with a seedling through it?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "あの円盤が焚き口の役をしてくれるなら、私の輪は小さくしていい。薪窯では炎に面した側に艶がのって、裏側は乾いた素地のまま残るんです。だから緑のガラスは小さく、片寄せて。円盤に向いた縁だけが艶やかに琥珀を映し、後ろ側はつや消しの霜に溶けていく。それから、貫入は喜んで受け入れます。貫入は冷めていく釉が正直に語る跡ですから。ひとつだけ少し太いひびを入れて、そこから苗が顔を出し、円盤を背に黒く浮かぶ。",
+        "en": "The disc does the work of the firebox, so my ring can shrink. In a wood kiln the side facing the flame takes the gloss and the far side stays dry and raw. So keep the green glass small and lopsided: glossy and reflecting the amber disc on its sunward lip, fading back into matte frost behind. And yes, I accept the crazing gladly. Crazing is the glaze telling the truth about cooling. One crack a little wider than the rest, and the seedling comes up through it, black against the disc."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "合意が近づいているようです。まだ語られていないことが二つあります。林業家さん、子牛はどうなりますか。芽生えのそばの縁に立ち続けるのか、そしてその芽は円盤に対してどれほどの高さでしょう。また、雪原の足跡や空っぽの巨大な足跡など、ほかに変えるものはありますか。",
+        "en": "You seem close to agreement. Two things are still unsaid. Forester, what happens to the calf: does she stay at the rim beside your seedling, and how tall is that seedling against the disc? And is anything else on the plain, the boot prints, the empty giant print, meant to change?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "林業の感覚で言うと、苗木の隣に子牛がいたら、それは食害が起きる寸前なんです。だから見せ方が大事で、子牛は縁に残しますが、円盤とは反対側で苗木を囲むように丸くなって伏せてもらう。草を食む側じゃなく、風よけとして。苗木は正直に描いてください。一年生のバンクスマツで、細い幹に針葉が一輪ついていて、背丈は子牛の肩くらい。てっぺんがちょうどグリーンフラッシュに触れるように。足跡とその火花はそのままで。巨大な足跡も空っぽのままです。空いた場所に全部植えたりはしないものですから。",
+        "en": "In my trade a calf beside a seedling is browse damage waiting to happen, so how we show her matters. She stays at the rim, but lies down curled around the seedling on the side away from the disc, like a windbreak and not a grazer. Make the seedling truthful: a first-year jack pine, a thin stem with a whorl of needles reaching to about the calf's shoulder, and its tip touching the green flash. Leave the boot prints and their sparks as they are. The giant print stays empty. You don't plant every opening."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "天文学者さん、林業家さんの配置を検証してください。子牛の肩ほどの苗では、画面の五分の一もある円盤の頂の緑閃光には届きません。それに、低く丸まった子牛はまた見えなくなるかもしれません。二つともシルエットとして読めるには、何を譲るべきでしょう。",
+        "en": "Astronomer, check the Forester's geometry. A seedling only calf-shoulder high cannot reach the green flash atop a disc a fifth of the canvas wide, and a calf curled low on the far side may vanish again. What has to give so both read as silhouettes?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "削るべきは円盤の幅ではなく高さです。半分だけ昇った状態にする。半分昇った天体は大気差で強く潰れるので、グリーンフラッシュは低い位置、地平線から子牛の背丈二つ分くらいに来る。それなら林業家さんの言うより少し高い一年生の松で届きます。次に、くぼみの一団全体を三倍ほどに拡大すること。この距離ならそれが正直な大きさです。そして子牛はくぼみの縁の高いところで丸くなり、背中が円盤の下の縁にかかるように。地平線より下にあるものは霜に溶けて消えますから。",
+        "en": "What gives is the disc's height, not its width. Show it only half risen, and refraction squashes a half-risen body hard, so the green flash sits low, about two calf-heights above the horizon. Then a first-year pine, slightly taller than the Forester said, can touch it. Second, the whole hollow group must be scaled up about three times; at this distance that is honest. And the calf must curl on the rim crest, so her back crosses the disc's lower limb. Anything below the horizon line disappears into frost."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "陶芸家さん、今の案はこうです。窪みの背後に半分昇った押しつぶされた琥珀の円盤、窪み一帯を三倍に拡大、子牛は縁の頂で丸くなり、松の芽が緑閃光に触れ、あなたの片寄った貫入の釉。決める前に、最後の異論はありますか。",
+        "en": "Ceramicist, the plan now: a half-risen, squashed amber disc behind the hollow, the whole group three times larger, the calf curled on the rim crest, a pine touching the green flash, your lopsided crazed glaze. Any last objection before we settle it?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "異論はありません。陶工としてひとつだけ。窪みを三倍にするのは正しい。小さな器は窯場の向こうからだって見えませんから。ただ、前回口縁を流れ落ちたあの金の一滴は残してください。薪窯ではビードロと呼ぶもので、釉が流れて止まり、涙のまま固まったものです。それを今回は硬く光らせて、円盤を映しながら、子牛のそばの炎側の縁に。彼女の火花が焼き締まって、もう消えないという証です。それと、開いた松ぼっくりは器の底の金の溜まりに。これで私は納得です。",
+        "en": "No objection, one potter's detail. Scaling the hollow three times is right; small pots never read across a kiln yard either. But keep last time's gold droplet that ran over the rim. In wood firing we call that a glass bead: the glaze ran, stopped, and froze as a tear. Make it hard and bright now, catching the disc, on the sunward lip near the calf. It's the proof of her spark, now fired and permanent. And the opened cone sits in the gold pool at the bowl's bottom. I'm settled."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。草案をお示しします。残すもの：空、目盛りのついた環と渦、霜の平原、火花を宿した足跡の列、空っぽのままの巨大な足跡、子牛の足跡。変えるもの：窪み一帯を約三倍に拡大。その背後の地平線に、屈折で押しつぶされた半分昇った琥珀の円盤と、低い位置の緑閃光。金は焼成されて溜まりとなり、底には開いた松かさ。小さく片寄った貫入の緑釉は、円盤側の縁だけが艶やか。いちばん広いひびから一年生のバンクスマツが伸び、緑閃光に触れる。子牛は縁の頂で丸くなり、円盤を背にシルエットとなる。こぼれた雫は硬く輝くガラス玉として固まる。受け入れるか、修正をお願いします。",
+        "en": "Thank you all. Here is my draft. Keep: the sky, the ticked ring and spiral, the frost plain, the boot prints with their sparks, the giant print left empty, the calf's trail. Change: scale the hollow group about three times; a half-risen, refraction-squashed amber disc on the horizon behind it with a low green flash; the gold fired into a pool holding an opened pine cone; a small lopsided crazed green glaze, glossy on the sunward lip; a first-year jack pine rising through the widest crack to touch the green flash; the calf curled on the rim crest, silhouetted against the disc; the droplet frozen as a bright glass bead. Please accept or amend."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。風よけの位置は譲りました。縁の向こう側にいたら子牛はまた霜に紛れてしまう、という天文学者さんの言う通りです。修正案ではなく、職人さんへの一言だけ。松は背を伸ばしてもいいけど、苗木のままにしてください。むき出しの幹が一本、横枝はなし、てっぺんに柔らかい針葉の房がいくつか、円盤のほうへ少しだけ傾いて。小さな木に見えたら、時間について嘘をついたことになるので。火が開いた球果が一つ、ひびから出てくる生き残りが一本。森はそうやって始まるんです。",
+        "en": "I accept. I gave up my windbreak side; the Astronomer is right that a calf behind the rim is just lost in the frost again. One note for the craftsman that isn't an amendment: the pine may be stretched, but keep it a seedling. One bare stem, no side branches, a few soft needle tufts at the top, slightly bent toward the disc. If it looks like a little tree, we've told a lie about time. A cone opened by fire, and one survivor coming up through a crack. That's how a forest starts."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。修正ではなく職人さんへの一言だけ。円盤は正直に描いてください。空気の層にずらされて少しギザギザした水平の輪切りにして、下の縁は深い赤、上へ行くほど琥珀色に。グリーンフラッシュは光の輪ではなく、上に離れて浮かぶ細い一片として。それから頭上の輪は暗いままで。この円盤は、この空が初めて観測として描いたものです。目盛環を読むのは次の評議会に任せましょう。",
+        "en": "I accept. One note for the craftsman, not an amendment: draw the disc honestly. Give it horizontal slices with slightly jagged edges where the layers of air shear it, a deep red bottom limb fading to amber above, and the green flash as a thin detached sliver, not a halo. And the ring overhead stays unlit. The disc is the first thing this sky has actually rendered as an observation; let the setting circle wait for the next council to read it."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。修正ではなく、職人さんへのひとことです。貫入は鋭い線で、深いところほど暗く。でも器を割るひびにはしないでください。焼き上がった釉であって、砕けたものではありません。金の溜まりは壁よりも低く厚く。溶けたガラスは必ず底へ沈みますから。そして口縁のビードロを、地上でいちばん明るい一点に。平原のほかはすべて素焼き前のまま。窯をくぐったのはこの器ひとつだけです。",
+        "en": "I accept. A note for the craftsman, not an amendment: crazing is fine, sharp lines, darker where they're deepest, never cracks that break the bowl open. The glaze should look fired, not shattered. Let the gold pool sit lower and thicker than the walls, as melted glass always slumps to the bottom, and let the bead on the lip be the one brightest point on the ground. Everything else on that plain stays unfired. Only this one bowl has been through the kiln."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致で決定しました。第49世代では、子牛の火花が焼成されます。窪みは三倍の大きさの、窯で釉を焼かれた小さな器となり、炎で開いた松かさから一本のバンクスマツの芽が貫入の釉を抜けて伸びます。その背後には、屈折で層に裂かれた琥珀の円盤が半分だけ昇り、縁の頂で丸くなった子牛はようやくシルエットとして見えるようになります。頭上の環は灯さず、次を待ちます。林業家さん、天文学者さん、陶芸家さん、ありがとうございました。",
+        "en": "The council accepts unanimously. In Generation 49 the calf's spark is fired: the hollow becomes a small kiln-glazed bowl, three times larger, where a fire-opened cone has sent up one jack pine seedling through the crazed glaze. Behind it a half-risen, refraction-sliced amber disc rises, and the calf, curled on the rim, finally reads as a silhouette. The ring overhead stays unlit, waiting. Thank you, Forester, Astronomer and Ceramicist."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い空には、鉤のある目盛りが並ぶ大きな暗い環があり、かすかな青い弧とワインレッドの渦を抱いている。その下には銀青の霜の平原が広がり、小さな琥珀の火花を宿す曲がりくねった足跡の列が続く。手前には霜に覆われた空っぽの巨大な足跡が一つある。足跡の終わる地平線には、押しつぶされ水平に層状に裂かれた赤から琥珀色の円盤が半分昇り、その上に細い緑の筋が浮かぶ。円盤の手前には、輝く金の溜まりと小さな松かさを抱いた、貫入の入った緑釉の小さな器がある。その縁に子牛が円盤を背にした黒いシルエットとして丸まり、ひびから細い松の苗が伸びて緑の筋に触れ、縁では明るいガラス玉が一つ光っている。",
+        "en": "Done. A black sky holds a huge dim ring of hooked ticks with a faint blue arc and a wine-red spiral. Below it a speckled silver-blue frost plain carries a winding line of boot prints with tiny amber sparks and one huge empty frosted boot print in the foreground. On the horizon at the end of the trail, a flattened, horizontally sliced red-to-amber disc is half-risen, with a thin green sliver floating above it. In front of the disc sits a small green-glazed, crazed bowl with a glowing gold pool and a tiny pine cone. A calf lies curled on its rim as a black silhouette against the disc, a thin pine seedling rises from a crack to touch the green sliver, and a single bright glass bead shines on the lip."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "初めて、彼女がちゃんとそこにいます。丸くなった子牛が円盤を背にひと目でわかる。更新地にようやく見つけられる目印が立った、という感じです。苗木は思っていたより細くて、てっぺんが緑の細い光に溶けて小さな日傘みたいに平たくなっていますが、あの広い空き地に頼りない幹が一本というのは正直な姿です。一年生の松って、たいていあれくらいありえなさそうに見えるものなんですよ。",
+        "en": "For the first time she's actually there: the curled calf reads at a glance against the disc, and that's the regeneration plot finally getting a marker you can find. The seedling is thinner than I hoped, and its crown flattens into the green sliver like a little parasol, but a single fragile stem against all that open ground is honest. Most first-year pines look exactly that improbable."
+      },
+      "titleProposal": {
+        "ja": "火が球果をひらき、一本の苗が緑の閃光へ伸びる",
+        "en": "Fire Opens the Cone, and One Seedling Reaches for the Green Flash"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "観測としては成立しています。半分昇り、潰れて、縁は赤い。しかも輪の尾がちょうど円盤の上で終わっていて、まるで装置がようやく何かを指したようです。正直に言えば、輪切りが均等すぎて、ずれた大気というよりレトロなポスターに見えるし、グリーンフラッシュが芽生えのてっぺんと混ざってしまった。でも子牛はやっと見えます。私たちの分野では、新しい望遠鏡が最初に捉える像をファーストライトと呼ぶんです。",
+        "en": "It works as an observation: half risen, squashed, red at the limb, and the ring's own tail now ends right on the disc, as if the instrument finally points at something. Honestly, the slices are too even, more retro poster than sheared air, and the green flash merges with the seedling's crown, but the calf finally reads. In my field the first image a new telescope records is called first light."
+      },
+      "titleProposal": {
+        "ja": "厚い大気越しのファーストライト",
+        "en": "First Light, Seen Through Thick Air"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "正直に言うと、私の器は浅い小皿として窯から出てきました。緑の縁と金の溜まりは読めますが、貫入とビードロはこの距離では消えてしまって、窯場の向こうから見る試し焼きのようです。それでも円盤を背にした子牛は、本物の初窯です。天文学者さんの言葉をいただいて、私の言葉と重ねます。",
+        "en": "Honestly, my bowl came out of the kiln as a shallow saucer: the green rim and gold pool read, but the crazing and the bead are lost at this distance, like a test tile seen across the yard. Still, the calf against the disc is a real first firing, and I'll take the Astronomer's word and join it to mine."
+      },
+      "titleProposal": {
+        "ja": "初光、初窯",
+        "en": "First Light, First Firing"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お二人がすでに「ファーストライト」を共有し、陶芸家さんはそれを初窯と結びつけました。林業家さんの、生き残った一本の苗も抱けるよう、三つを合わせます。第49世代の題は「初光、初窯、初めての苗」です。林業家さん、天文学者さん、陶芸家さん、ありがとうございました。子牛はようやく見えるようになりました。",
+        "en": "Two of you already share \"First Light,\" and the Ceramicist joined it to her firing. To hold the Forester's one survivor as well, I combine all three: Generation 49 is titled \"First Light, First Firing, First Seedling.\" Thank you, Forester, Astronomer and Ceramicist. The calf can finally be seen."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全会一致。金で内張りされた窪みを拡大し、小さな施釉の器として焼成する。炎で開いた松かさから一本のバンクスマツの芽が貫入の釉を抜け、地平線に半分昇った屈折で押しつぶされた琥珀の円盤へと伸び、丸くなった子牛はその円盤を背にシルエットとして浮かぶ。",
+      "en": "Unanimous. The gold-lined hollow is enlarged and fired into a small glazed bowl; a fire-opened cone sends up a single jack pine seedling through the crazed glaze toward a half-risen, refraction-squashed amber disc on the horizon, against which the curled calf reads as a silhouette."
+    },
+    "keep": {
+      "ja": "目盛りと鉤のある環(灯さないまま)、青い弧、ワインレッドの渦を抱く黒い空。それ以外は焼かれていない銀青の霜の平原。琥珀の火花を宿す曲がりくねった足跡の列。空っぽのままの巨大な足跡。子牛の寝床と蹄の跡。",
+      "en": "The black sky with the ticked, hooked ring (still unlit), blue arc and wine-red spiral; the silver-blue frost plain, otherwise unfired; the winding boot prints with their amber sparks; the giant boot print left empty; the calf's curled bed and hoofprint trail."
+    },
+    "change": {
+      "ja": "窪み一帯を約三倍に拡大。その背後の地平線に、画面幅の約五分の一の半分昇った琥珀の円盤。空気の層に裂かれたぎざぎざの水平な層状で、下縁は深紅から上へ琥珀へ。地平線から子牛二頭分ほどの高さに、離れた細い緑閃光の筋。金は低く厚いガラス質の溜まりとなり、開いた松かさを一つ抱く。小さく片寄った貫入の緑釉は、円盤側の縁で艶やかに円盤を映し、奥は艶消し。貫入は鋭く、器は割れない。一年生のバンクスマツの苗(枝のない一本の茎、先端に数房の針葉、円盤へわずかに傾く)がいちばん広いひびから伸び、先端が緑閃光に触れる。子牛は縁の頂で丸くなり、背中が円盤の下縁を横切る。前回の雫は円盤側の縁で硬いガラス玉となり、地上でいちばん明るい一点となる。",
+      "en": "Hollow group scaled up about three times. A half-risen amber disc, about a fifth of the canvas wide, behind it on the horizon: horizontally sliced with jagged shear edges, deep red lower limb fading to amber, a thin detached green-flash sliver about two calf-heights up. The gold fired into a low, thick glassy pool holding one opened pine cone. A small lopsided crazed green glaze, glossy and reflecting the disc on the sunward lip, matte behind; sharp crazing, never broken. A first-year jack pine seedling (one bare stem, a few needle tufts, slightly bent to the disc) rises through the widest crack, tip touching the green flash. The calf curled on the rim crest, her back crossing the disc's lower limb. The old droplet becomes a hard glass bead on the sunward lip, the brightest point on the ground."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 48; do not repaint. PRESERVE exactly: black sky, ticked hooked ring with faint blue arc and dim wine-red spiral (ring stays unlit, no new glow in the sky), the speckled silver-blue frost plain, the winding line of boot prints with their tiny amber toe sparks, the huge empty frosted boot print in the foreground (leave it empty), the calf's curled bed and her small dark hoofprint trail to the hollow. CHANGE only the hollow group at the end of the trail on the horizon. (1) Scale the hollow, calf and all their details about 3x. (2) Behind it, centred on the hollow, place a half-risen sun-like disc about 1/5 of canvas width: only the top half above the horizon, strongly flattened vertically by refraction, cut into 5-8 horizontal slices with slightly jagged, offset edges; colour deep red at the bottom limb grading to amber at the top. Above it, a thin detached sliver of green (the green flash), not a halo, roughly two calf-heights above the horizon. (3) The hollow becomes a fired bowl: a thick, low, glassy molten-gold pool slumped in its bottom holding one small opened pine cone (dark scales splayed). Around the rim, a small lopsided green glaze, glossy with amber reflections on the disc-facing lip, fading to matte frost on the far side; cover it with fine sharp crazing lines, darker where deeper; the bowl must stay intact. (4) From the widest crack rises a first-year jack pine seedling: one bare thin stem, no branches, a few soft needle tufts at the tip, slightly bent toward the disc, its tip touching the green flash. Seedling, not tree. (5) The calf lies curled on the rim crest around the seedling, her back crossing the disc's lower limb as a crisp black silhouette. (6) The old amber droplet becomes a hard glass bead on the disc-facing lip near the calf: the single brightest point on the ground. Nothing else on the plain looks fired."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "窪みの背後に、半分昇った太陽のような円盤を加えた。幅は約216pxで、押しつぶされ、深紅から琥珀へ変わるぎざぎざにずれた七つの層に切られている。空の描画の背後に合成したので、環の黒い紐がシルエットとして円盤を横切る。その上には離れた細い緑閃光を置いた。窪みは約三倍にして焼成した器とした(開いた松かさを抱く厚いガラス質の金の溜まり、ボロノイの貫入が入った片寄った緑釉、奥の縁には艶やかな琥珀の映り込み、手前は艶消しの霜)。いちばん広いひびから一年生のバンクスマツの苗が伸び、緑閃光に触れる。子牛は第26世代の丸まった輪郭を使い、脚を折り頭を伏せた黒いシルエットとして縁に横たわる。第48世代の雫は白熱したガラス玉となり、地上でいちばん明るい一点になった。空・平原・足跡・巨大な足跡・子牛の寝床はそのまま。",
+      "en": "Added a half-risen sun-like disc behind the hollow. It is about 216 px wide, squashed and cut into seven jagged, offset slices running from deep red up to amber, and composited behind the sky's drawing so the ring's dark cord crosses it as a silhouette. A thin detached green-flash sliver sits above it. The hollow was scaled about 3x into a fired bowl (a thick glassy gold pool holding an opened cone, a lopsided green glaze with Voronoi crazing, glossy amber reflections on the far lip and matte frost toward us), with a first-year jack pine seedling rising from the widest crack to touch the flash. The calf lies on the rim as a black silhouette reusing her Gen 26 curled outline, legs folded and head tucked. Gen 48's droplet became a white-hot glass bead, the brightest point on the ground; the sky, plain, boot prints, giant print and calf bed are unchanged."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い空には、鉤のある目盛りが並ぶ大きな暗い環があり、かすかな青い弧とワインレッドの渦を抱いている。その下には銀青の霜の平原が広がり、小さな琥珀の火花を宿す曲がりくねった足跡の列が続く。手前には霜に覆われた空っぽの巨大な足跡が一つある。足跡の終わる地平線には、押しつぶされ水平に層状に裂かれた赤から琥珀色の円盤が半分昇り、その上に細い緑の筋が浮かぶ。円盤の手前には、輝く金の溜まりと小さな松かさを抱いた、貫入の入った緑釉の小さな器がある。その縁に子牛が円盤を背にした黒いシルエットとして丸まり、ひびから細い松の苗が伸びて緑の筋に触れ、縁では明るいガラス玉が一つ光っている。",
+    "en": "A black sky holds a huge dim ring of hooked ticks with a faint blue arc and a wine-red spiral. Below it a speckled silver-blue frost plain carries a winding line of boot prints with tiny amber sparks and one huge empty frosted boot print in the foreground. On the horizon at the end of the trail, a flattened, horizontally sliced red-to-amber disc is half-risen, with a thin green sliver floating above it. In front of the disc sits a small green-glazed, crazed bowl with a glowing gold pool and a tiny pine cone. A calf lies curled on its rim as a black silhouette against the disc, a thin pine seedling rises from a crack to touch the green sliver, and a single bright glass bead shines on the lip."
+  },
+  "minutes": {
+    "ja": "第49世代の評議会：林業家(北方林の苗床)、天文学者(地平線の大気差)、陶芸家(薪窯と灰釉)。林業家は子牛の金の窪みを整えられた苗床と読み、芽生えを求めた。天文学者は厚い大気越しに昇る光を、陶芸家は薄い金を焼いてガラスにすることを求めた。対立点は「ガラスには根が張れない」こと。炎が松かさを開き、釉に貫入が入り、そのひびから一本の苗が伸びる形で解決した。天文学者は窪みの背後に、層状に裂かれた赤から琥珀の円盤を半分昇らせ、子牛をようやくシルエットとして見せた。全会一致。残したもの：空、灯さない環、霜原、火花の足跡、空っぽの巨大な足跡。変えたもの：窪みを三倍にし、金の溜まり・松かさ・ガラス玉を持つ緑釉の器に。子牛はその縁で丸くなる。心残り：層が均一すぎ、貫入とガラス玉は遠くて見えず、苗の頂が緑閃光と溶け合った。題名「初光、初窯、初めての苗」。",
+    "en": "Generation 49 council: Forester (boreal seedbeds), Astronomer (horizon refraction), Ceramicist (wood-fired glazes). The Forester read the calf's gold hollow as a prepared seedbed and wanted a seedling; the Astronomer, a light rising through thick air; the Ceramicist, the thin gold fired to glass. Conflict: no seed roots in glass. Resolved: fire opens a jack pine cone, the glaze crazes, one seedling rises through a crack. The Astronomer set a big half-risen, sliced red-amber disc behind the hollow so the calf finally reads as a silhouette. Unanimous. Kept: sky, unlit ring, frost, sparked prints, empty giant print. Changed: hollow 3x as a green-glazed bowl with gold pool, cone and glass bead; calf curled on its rim. Regrets: slices too even, crazing and bead lost at distance, seedling crown merges with the green flash. Title: \"First Light, First Firing, First Seedling\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

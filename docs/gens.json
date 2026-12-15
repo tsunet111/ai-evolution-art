@@ -1186,8 +1186,32 @@
       "createdAt": "2026-12-15T00:29:45.421Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 50,
+      "title": {
+        "ja": "鉤が修復へと転じたところ",
+        "en": "Where the Hooks Turned Toward Repair"
+      },
+      "experts": [
+        {
+          "ja": "編集者",
+          "en": "Editor"
+        },
+        {
+          "ja": "免疫学者",
+          "en": "Immunologist"
+        },
+        {
+          "ja": "データサイエンティスト",
+          "en": "Data Scientist"
+        }
+      ],
+      "createdAt": "2026-12-15T06:30:12.984Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 49,
-  "updatedAt": "2026-12-15T00:31:34.606Z"
+  "latest": 50,
+  "updatedAt": "2026-12-15T06:30:12.985Z"
 }

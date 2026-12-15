@@ -1136,8 +1136,8 @@
         }
       ],
       "createdAt": "2026-12-14T12:32:03.843Z",
-      "posted": false,
-      "permalink": null
+      "posted": true,
+      "permalink": "https://www.instagram.com/p/Dg8vupIDcxp/"
     },
     {
       "n": 48,
@@ -1160,8 +1160,8 @@
         }
       ],
       "createdAt": "2026-12-14T18:29:01.818Z",
-      "posted": false,
-      "permalink": null
+      "posted": true,
+      "permalink": "https://www.instagram.com/p/Dg8vxztDYCu/"
     },
     {
       "n": 49,
@@ -1189,5 +1189,5 @@
     }
   ],
   "latest": 49,
-  "updatedAt": "2026-12-15T00:29:45.423Z"
+  "updatedAt": "2026-12-15T00:31:34.606Z"
 }

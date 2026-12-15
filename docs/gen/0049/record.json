@@ -433,5 +433,9 @@
     "mode": "scheduled-task",
     "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
   },
-  "instagram": null
+  "instagram": null,
+  "discordPost": {
+    "postedAt": "2026-12-15T00:31:38.498Z",
+    "threadId": null
+  }
 }

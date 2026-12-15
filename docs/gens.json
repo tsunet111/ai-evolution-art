@@ -1234,8 +1234,32 @@
       "createdAt": "2026-12-15T12:29:33.006Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dg-CEKLHLr_/"
+    },
+    {
+      "n": 52,
+      "title": {
+        "ja": "一滴のあとの休符",
+        "en": "The Rest After One Drop"
+      },
+      "experts": [
+        {
+          "ja": "振付家",
+          "en": "Choreographer"
+        },
+        {
+          "ja": "ホスピス医",
+          "en": "Hospice Physician"
+        },
+        {
+          "ja": "時計職人",
+          "en": "Watchmaker"
+        }
+      ],
+      "createdAt": "2026-12-15T18:28:52.409Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 51,
-  "updatedAt": "2026-12-15T12:30:37.773Z"
+  "latest": 52,
+  "updatedAt": "2026-12-15T18:28:52.410Z"
 }

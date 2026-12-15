@@ -1,0 +1,405 @@
+{
+  "generation": 51,
+  "createdAt": "2026-12-15T12:29:33.006Z",
+  "seed": 3446726497,
+  "imageHash": "ceea7112552722c06918c8fc21767619fe8695903d92da18faba952ca16dc84b",
+  "title": {
+    "ja": "一滴の歩留まり",
+    "en": "The Yield of One Drop"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "農家",
+        "en": "Farmer"
+      },
+      "specialty": {
+        "ja": "高地の松苗育成と子牛の飼育",
+        "en": "Highland pine nursery and calf rearing"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "半導体技術者",
+        "en": "Semiconductor Engineer"
+      },
+      "specialty": {
+        "ja": "ウェハ欠陥検査と歩留まり解析",
+        "en": "Wafer defect inspection and yield"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "看護師",
+        "en": "Nurse"
+      },
+      "specialty": {
+        "ja": "血管アクセス・点滴管理",
+        "en": "Vascular access and IV therapy"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそお集まりくださいました。農家の方、半導体技術者の方、そして看護師の方です。前回の評議会では、最後の三つの鉤を一気に緑金色へ転じさせて鉢の縁の松の苗木を囲ませ、一つの黒い鉤にはガラスの玉を抱かせることに決めました。今日は、この作品が第51世代へどう育つかを決めます。まずは自己紹介と、最初に目に留まったものを教えてください。",
+        "en": "Welcome, everyone: our Farmer, our Semiconductor Engineer, and our Nurse. Last time, the council made the last three hooks flip hard to green-gold around a pine seedling on the bowl's lip, while one black hook caught a glass bead. Today we decide how this grows into Generation 51. Please introduce yourselves, and tell us what you notice first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "寒い高地で松の苗と子牛を育てています。まず目に入るのは、苗が見当たらないことです。あの緑金の輪は、何もないところに巻いた苗木ガードですよ。あの平原みたいな霜だと、根の浅い苗は春までに霜で持ち上げられて抜けてしまう。だから背丈より先に根が要る。松をはっきり見えるようにして、根を割れ目から鉢の底まで通して外に出し、鉢の足元の霜を溶かして、そこだけ黒い本物の土にしたいですね。",
+        "en": "I raise pine seedlings and calves up on cold high ground. The first thing I see is that there is no seedling. That green-gold ring is a tree guard tied around nothing. In frost like that plain, a seedling with shallow roots gets heaved out by spring. So it needs roots before it needs height. I would make the pine clearly visible, and send its roots down through the crack and out the bottom of the bowl, so the frost around the foot thaws into one dark patch of real soil."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "ウェハの歩留まりを落とす欠陥を検査しています。まず目に入るのは鉢の釉薬です。全体に細かい貫入が入っていて、ダイに走る応力クラックのように見えます。縁にある輪は、接触しないままのプローブリングのようです。根を割れ目から下ろすという農家さんの案には賛成です。ただ、私の世界ではクラックの網目も配線し直せるんです。根が配線のように貫入の線をたどって、根が通ったクラックだけが緑金色に光るようにしましょう。そうすれば欠陥マップがそのまま回路になります。",
+        "en": "I inspect wafers for defects that kill yield. What I see first is that bowl glaze: fine crazing all over it, like stress cracks across a die. The cuff on the lip reads like a probe ring that never touches down. I agree with the Farmer that the roots go down through the crack. But in my world a crack network can also be rewired. Let the root follow the crazing lines like metal interconnect, so only the cracks it passes through glow green-gold. Then the defect map becomes the circuit."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "点滴療法の看護師です。ルートを入れて、それを保つのが仕事です。まず目に入るのは輸液セットですね。空から垂れてくる鉤の尾がルートで、あのガラス玉は点滴筒。でも一滴も落ちていないし、ルートは宙で途切れている。これは失敗したルートです。それに緑金の輪は、巻きっぱなしの駆血帯に見えます。これは実際に害になる。私ならあの輪を緩めます。そしてガラス玉から琥珀色の一滴をそのまま亀裂に落として、農家さんの根に最初の栄養を届けたい。エンジニアさん、あなたの回路はどこに繋がるんですか？",
+        "en": "I'm an IV therapy nurse. I put in lines and keep them running. What I see first is an infusion set: the hook tail coming down from the sky is the line, and that glass bead is the drip chamber. But nothing drips, and the line ends in midair. That's a failed line. And the green-gold ring is a tourniquet left tied on, which is a real harm. I'd loosen that cuff. Then let one amber drop fall from the bead straight into the crack, so the Farmer's roots get their first feed. Where does your circuit connect, Engineer?"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "技術者さん、看護師さんから直接の質問です。その回路はどこにつながるのでしょう？玉から落ちる一滴の琥珀が、ひびを光らせる電源になるのか、それとも電流は別のところから来るのか。それから、看護師さんはあの輪を緩めたい、農家さんは苗木の保護具だと言っています。あなたにとってはどちらですか？",
+        "en": "Engineer, the Nurse asked you directly: where does your circuit connect? Is the one amber drop from the bead the power that lights your cracks, or does the current come from somewhere else? And the Nurse wants that cuff loosened, while the Farmer calls it a tree guard. Which is it for you?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "看護師さんの一滴が、私にとってのボンディングパッドです。琥珀色の一滴が割れ目に落ちて、その一点だけが電源になる。そこから根が伸びるのに合わせて、光が貫入をたどって広がっていきます。接点のところが一番明るくて、細い配線の電圧降下みたいに、離れるほど暗くなる。一滴が届かないところは光りません。輪については、私たちも敏感な素子をガードリングで囲むので、農家さんに賛成です。でもガードリングには信号を通す開口が要ります。緩めて、根が出ていく隙間をひとつはっきり開けましょう。",
+        "en": "The Nurse's drop is my bond pad. That one amber drop lands in the crack, and that point is the only source. From there the glow spreads through the crazing the way the root grows, bright at the contact and fading with distance, like voltage drop along a thin line. Nothing lights that the drop can't reach. On the cuff, we put guard rings around sensitive devices, so I side with the Farmer. But a guard ring needs an opening for signals to pass. Loosen it to one clear gap where the root comes out."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "農家さん、ここは分かれ道です。あなたは根をまっすぐ鉢の底から下ろし、霜を土に変えたい。技術者さんは根を釉のひびに沿って配線のように這わせたい。本物の根に、彼の言うような動きはできますか？それと、根が出る所だけ保護具に隙間を空ける案は受け入れられますか？",
+        "en": "Farmer, a real fork here. You want the roots to go straight down out of the bowl and thaw the frost into soil. The Engineer wants them to wander along the glaze cracks like wiring. Can a real root do what he describes? And is a gap in the guard where the root exits something you'd accept?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "ええ、本物の根はまさにそう動きます。岩場では根は水を追って割れ目に沿って伸びるし、鉢の中なら壁に沿って回って、排水穴を見つけるまでぐるぐる巻く。だから両方やればいい。看護師さんの一滴が落ちたら、根は光るひび割れを伝って回り、やがて一本の割れ目を見つけて、鉢の底からまっすぐ霜の中へ抜ける。それと、輪の件は看護師さんが正しい。結束をきつく残すと幹が締まって木が枯れるんです。だから輪はゆるく、隙間をひとつ開けてください。首を絞めるガードは守りじゃない。",
+        "en": "Yes, a real root does exactly that. In rocky ground roots run along fissures, chasing water. In a pot they circle the wall until they find the drain hole. So let both happen: after the Nurse's drop lands, the root circles through the lit crazing, then finds one crack and drops straight out the bottom into the frost. And the Nurse is right about the cuff. A tie left tight girdles the stem and kills the tree. So open the guard into one loose gap. A guard that strangles isn't protection."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "看護師さん、あなたの一滴が皆の電源になり、輪も緩めることになりました。ほぼあなたの案が通っていますね。ただ、空から下りる鉤の列を、宙で途切れた失敗したラインだとおっしゃいました。途切れたままにしますか、それとも玉につなぐべきですか？それと、鉢のまわりが混み合わないよう、何を消すか暗くするべきでしょう？",
+        "en": "Nurse, your drop has become everyone's power source and the cuff is opening, so you've largely won. But you called the hook tail a failed line ending in midair. Does it stay broken, or must it connect to the bead? And with so much growing at the bowl, what should be removed or dimmed so it doesn't get crowded?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "繋げなきゃだめです。途切れたルートから落ちる一滴なんて嘘になるし、空気の入ったルートは絶対に吊るしません。だからあの隙間を閉じて、尾が輪からガラス玉まで一本で途切れず続くようにする。プライミング済みのルートみたいに。混み具合でいうと、尾と器の間にぶら下がってる余分な鉤は絡まったチューブにすぎないので、切ります。それと器の琥珀色の池は暗くして、いちばん明るい琥珀色があの一滴だけになるように。エンジニアさんの光もそこから始まる。子牛は残します。看護師みたいに点滴を見守っててほしいので。",
+        "en": "It must connect. A drop from a broken line is a lie, and you never hang a line with air in it. So close that gap so the tail runs unbroken from the ring into the bead, like a primed line. As for crowding, the stray hooks dangling between the tail and the bowl are just tangled tubing, so cut them. And dim the amber pool in the bowl, so the brightest amber is that single drop and the Engineer's glow starts from it. The calf stays, watching the drip like a nurse would."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ほぼまとまってきました。途切れないラインに一滴、光るひびを巡って底から抜ける根、一か所だけ開いた保護具、余分な鉤は削除、液面は暗く。技術者さん、決める前に一つ。すべてがきれいに直りすぎていませんか？光が届かないひびのように、欠陥のまま残すものがあるべきでしょうか？見る人に不安を残すために。",
+        "en": "We're close: primed unbroken line, one drop, root through the lit crazing and out the bottom, guard opened to one gap, stray hooks cut, pool dimmed. Engineer, before we lock it: is everything now too neatly repaired? Should anything stay a defect, a crack the glow never reaches, so the viewer still feels unease?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、残すべきです。歩留まり百パーセントのウェハなんて存在しませんし、完璧なマップを見たら私は改ざんを疑います。貫入の大部分は暗いままにしましょう。光るのは根が通った経路だけ、鉢の表面の五分の一くらいです。それから、はっきりした不良をひとつ残したい。手前側、見る人の正面に長いクラックを一本置いて、根はそこへ回り込みかけるけど、決して入らない。そこだけ暗いまま孤立した、正面のオープン不良です。看護師さんのラインはプライミングされて、農家さんの根も外へ抜ける。でもその死んだクラックが一本あることで、修復にも歩留まりがあるんだと伝わります。",
+        "en": "Yes. No wafer ever yields a hundred percent, and a perfect map would look faked to me. Keep most of the crazing dark. Only the root's path glows, maybe a fifth of the bowl's surface. And leave one clear fault: a long crack on the near face, facing the viewer, that the root circles toward but never enters. It stays dark and cut off, an open circuit right in front. The Nurse's line is primed and the Farmer's root gets out, but that one dead crack reminds us repair has a yield."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "農家さん、締める前に手短に確認を。根が決して入らない死んだひびを、鉢の正面に残すことに納得できますか？それと、あなたの最初の指摘は苗木が見えないことでした。また消えてしまわないよう、松はどのくらいの大きさと鮮明さにすべきですか？",
+        "en": "Farmer, a quick check before we close. Can you live with a dead crack the root never enters, right on the face of the bowl? And your very first point was that the seedling is invisible. How big and clear must the pine be now, so it doesn't vanish again?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "それは受け入れられます。どの苗床にも何も根付かない乾いた筋があって、そこから学ぶことの方が多いくらいです。ただ、松は正直に見せないといけない。高さは少なくとも鉢の半分、子牛が上げた頭より高くして、まっすぐな芯と短い葉の輪をいくつか付けて、暗い空を背に立たせて目が自然に見つけるようにしてください。幹はガードの中に隠れるんじゃなく、開いた隙間から立ち上がる。見えなければ、水をやったことが全部無意味になりますから。",
+        "en": "I can live with it. Every nursery bed has a dry streak where nothing takes, and you learn more from it than from the good rows. But the pine must be honest. Make it stand at least half the bowl's height, taller than the calf's raised head, with a clear vertical leader and a few short whorls of needles, set against the dark sky so the eye finds it. Its stem rises through the open gap in the guard, not hidden inside it. If it can't be seen, nothing we've watered matters."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。草案です。残すもの：空の鉤の輪、霜の平原、暗い円盤、貫入の入った緑の鉢、ガラスの玉、見守る子牛。変えるもの：ラインを途切れなくつなぎ、琥珀の一滴を落とし、根の通り道だけを光らせ、保護具を開き、はっきり見える松を立て、正面に死んだひびを一本残す。詳細は草案のとおりです。農家さん、技術者さん、看護師さん、承認か修正をお願いします。",
+        "en": "Thank you all. Here is my draft. Keep: the sky ring, frost plain, dim disc, crazed green bowl, the bead, and the calf watching. Change: prime the line, drop the amber, light only the root's path, open the guard, raise a visible pine, and leave one dead crack facing us. Details are in the draft. Farmer, Engineer, Nurse: accept or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "受け入れますが、どうしても必要な修正がひとつあります。案では根の通り道を光らせるとありますが、根がどこで終わるのかが書かれていない。根は鉢の底を破って霜の中へ出て、その出口のまわりの霜が溶けて、小さな黒い本物の土になる。そこまで描かないと、ただの根詰まりの鉢です。根詰まりした松は二年目に枯れます。それと松の大きさは話した通りに。鉢の高さの半分、子牛の頭より上、空を背にして。",
+        "en": "I accept, with one amendment I consider essential. The summary lights the root's path but never says where it ends. The root must break out the bottom of the bowl into the frost, and the frost around that exit must thaw into one small dark patch of real soil. Otherwise it's a root-bound pot, and a root-bound pine dies in its second year. And hold the pine to what we said: half the bowl's height, above the calf's head, against the sky."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "受け入れます。農家さんの修正にも賛成です。回路は土のところで閉じなきゃいけない。私からも小さいけど欠かせない修正をひとつ。光は均一にしないでください。一滴が落ちたところが一番明るくて、根に沿って出口に向かうほど暗くなる。長い配線の電圧降下と同じです。光ったクラックが全部同じ明るさだと、電流じゃなくてただの塗装に見えます。それから、光るのは貫入の五分の一くらいに抑えてください。そうすれば正面の死んだクラックが、動いている回路の中の本物の不良として見えます。",
+        "en": "I accept, and I back the Farmer's amendment: the circuit has to close at the soil. Mine is small but essential. The glow must not be even. It is brightest where the drop lands and fades along the root toward the exit, like voltage drop on a long line. If every lit crack glows the same, it looks like paint, not current. And keep it to about a fifth of the crazing, so the dead crack on the front reads as a real fault in a working circuit."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。お二人の修正案にも賛成です。ルートの終わりには、それを受け止める場所が要りますから。私の修正は、一滴を空中に描くこと。ガラス玉と亀裂の間で落ちている途中の、明るい琥珀色の一粒です。落ちるのが見えない点滴なんて誰も信用しません。それと、散らかりについて決めたことは守ってください。余分な鉤は切って、池は暗くする。落ちていく一滴が絵の中でいちばん明るい琥珀色になるように。そうしないと目が池に行って、栄養がどこに入るのか見落とされてしまいます。",
+        "en": "I accept, and I support both amendments; the line has to end somewhere that absorbs it. Mine: show the drop in the air, caught mid-fall between the bead and the crack, a single bright amber bead of fluid. A drip you can't see falling is one nobody trusts. And hold to what we said about clutter: the stray hooks are cut and the pool is dimmed, so that falling drop is the brightest amber in the picture. Otherwise the eye goes to the pool and misses where the feed goes in."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全員一致で決定し、三つの修正もすべて採用します。ラインは途切れずに満たされ、琥珀の一滴は落ちる途中で捉えられ、光はその一滴から根に沿って弱まり、根は鉢の底を破って解けた小さな土へ抜けます。保護具は開き、はっきり見える松がそこから立ち、正面には暗い死んだひびが一本残ります。皆さん、ありがとうございました。",
+        "en": "The decision is unanimous, with all three amendments adopted. The line is primed and unbroken, one amber drop is caught mid-fall, the glow fades from that drop along the root, and the root breaks out the bottom into a small patch of thawed soil. The guard opens, a visible pine rises through it, and one dead crack stays dark facing us. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。小さな黒い鉤の輪が浮かぶ黒い空の下、暗い斑点の霜の平原に、細かな貫入の入った大きな緑釉の鉢が置かれ、背後の地平線には薄暗い赤琥珀色の切られた円盤がある。輪の尾は途切れない黒い玉の鎖となって鉤に抱かれたガラスの玉へ降り、その下では明るい琥珀の一滴が右の縁のひびへ落ちる途中で止まっている。左の縁の黒い子牛はそれへ頭を上げている。そのひびから細い根が鉢を巡って貫入を辿り、狭い帯のひびだけを緑金色に灯しながら次第に弱まり、素地を下って底から解けた小さな黒い土へ抜ける。手前の面の長いひびだけは暗いまま触れられない。右の縁では開いた緑金色の保護輪が細い松の苗木を囲み、四段の短い針葉をつけた苗木は子牛より高く暗い空へ伸びている。",
+        "en": "Done. Under a black sky ringed by small black hooks, a large green-glazed, finely crazed bowl sits on a dark speckled frost plain, a dim sliced red-amber disc on the horizon behind it. The ring's tail now comes down as one unbroken chain of black beads into a glass bead held by a hook, and a single bright amber drop hangs mid-fall below it toward a crack on the right lip; a black calf on the left rim raises her head toward it. From that crack a thin root threads the crazing around the bowl, lighting a narrow band of cracks green-gold that fades as it travels, then drops through the bare clay and out the bottom into a small dark patch of thawed soil, while one long crack on the front stays dark and untouched. On the right lip an open green-gold guard ring surrounds a slender pine seedling with four short whorls of needles, rising well above the calf against the dark sky."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "やっと目に見える木が立ちましたね。空を背にくっきり立っている。ちょっと硬くて、苗札の絵みたいですけど。私にとってもっと大事なのは根の方で、底からちゃんと抜けた。ただ、あの土はあまりに小さくて薄いから、通りがかりの人には霜が解けたことまでは伝わらないでしょう。それでも、これはもう鉢に入っているだけじゃない。地面に植わったんです。",
+        "en": "Finally there's a tree you can see. It stands clear against the sky, though it's a bit stiff, like a nursery tag drawing. What matters more to me is the root: it got out the bottom, but that patch of soil is so small and faint that a passerby wouldn't know the frost gave way. Still, it's planted now, not just potted."
+      },
+      "titleProposal": {
+        "ja": "鉢の底を抜けて、霜の中へ",
+        "en": "Out the Bottom, Into the Frost"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "グラデーションはうまくいきました。一滴のところが一番熱くて、左へ、そして素焼きの部分を下るにつれて細く薄い線になっていく。塗装じゃなくて電流に見えます。正面の暗いクラックも、本物のオープン不良としてちゃんと残っています。ただ農家さんの言う通りで、光の線が土に届く前に消えかけているので、回路はかろうじて閉じている程度です。",
+        "en": "The gradient worked. It's hot at the drop, then thins to a faint trace leftward and down the clay, so it reads as current, not paint. The dark crack on the front holds as a real open fault. I agree with the Farmer, though: the trace dies out before the soil, so the circuit barely closes."
+      },
+      "titleProposal": {
+        "ja": "一滴の歩留まり",
+        "en": "The Yield of One Drop"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "ルートはちゃんとプライミングされました。空からガラス玉まで一本で続いていて、空気も入っていない。それが私の望みでした。正直に不満を言うと一滴のほうです。描かれてはいるけど小さすぎて、緑の光にくっついているから探さないと見つからない。それでも、ちゃんと届くルートになったし、かすかでも栄養は地面まで届いています。",
+        "en": "The line is primed now, one continuous run from the sky into the bead, and there's no air in it. That's what I wanted. My honest complaint is the drop: it's there, but it's tiny and sits so close to the green glow that you have to hunt for it. Still, it's a line that delivers, and the feed reaches the ground, however faintly."
+      },
+      "titleProposal": {
+        "ja": "最初の一滴が入った",
+        "en": "The First Drop Took"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つとも良い題です。技術者さんの案を提案します。看護師さんの一滴、農家さんにとっての「収穫」という言葉、そして薄い土の跡と一本の死んだひびが示す、修復は完全ではないという正直さ、皆さんの思いがすべて入っているからです。第51世代の題は「一滴の歩留まり」です。農家さん、技術者さん、看護師さん、ありがとうございました。",
+        "en": "Three good titles. I propose the Engineer's, because it holds all of you: the Nurse's single drop, the Farmer's harvest word, and the honest admission that repair is partial, with a faint soil patch and one dead crack. Generation 51 is \"The Yield of One Drop\". Thank you, Farmer, Engineer, Nurse."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "途切れたラインを満たす。玉から琥珀の一滴がひびへ落ち、根が弱まっていく緑金色の光を貫入の一部に運び、鉢の底を抜けて解けた土へ至る。保護具は開いてはっきり見える松を囲み、一本のひびだけが意図的な断線として暗いまま残る。",
+      "en": "The broken line is primed: one amber drop falls from the bead into the crack, a root carries a fading green-gold glow through part of the crazing and out the bottom into thawed soil, the guard opens around a clearly visible pine, and one crack stays dark as a deliberate open circuit."
+    },
+    "keep": {
+      "ja": "黒い空の黒い鉤の輪、斑点のある霜の平原、地平線上の暗い赤琥珀色の切られた円盤、貫入の入った大きな緑釉の鉢、黒い鉤が抱くガラスの玉、そして縁で玉へ頭を上げる黒い子牛。",
+      "en": "The ring of black hooks in the black sky, the speckled frost plain, the dim red-amber sliced disc on the horizon, the large green-glazed crazed bowl, the glass bead held by the black hook, and the black calf on the rim with her head raised toward the bead."
+    },
+    "change": {
+      "ja": "鉤の列は輪から玉まで途切れずにつなげ、ぶら下がる余分な鉤は削除。玉と縁のひびの間に、落ちる途中の明るい琥珀の一滴を描き、画面で最も明るい琥珀とする。液面は暗く。ひびから根が貫入をたどって巡り、その通り道だけ（貫入の約五分の一）が緑金色に光る。一滴の地点が最も明るく、出口に向かって弱まる。根は鉢の底を破って抜け、その下の霜が解けて小さな黒い土の一画になる。緑金色の輪は一か所明確な隙間のある保護具に開く。その隙間から松の苗木が立つ：鉢の高さの半分以上、子牛の上げた頭より高く、まっすぐな主軸と短い針葉の輪生、暗い空を背に。鉢の正面に長く暗いひびを一本残し、根は近づくが決して入らない。",
+      "en": "Hook tail runs unbroken from ring into bead; stray dangling hooks cut. One bright amber drop shown mid-fall between bead and lip crack, the brightest amber in the image; pool dimmed. From the crack a root circles through the crazing; only its path glows green-gold (about a fifth of the crazing), brightest at the drop and fading toward the exit. The root breaks out the bottom of the bowl, and the frost beneath thaws into one small dark patch of soil. The green-gold cuff opens into a guard with one clear gap. A pine seedling rises through the gap: at least half the bowl's height, taller than the calf's raised head, vertical leader, short needle whorls, against the dark sky. One long dark crack on the bowl's near face that the root approaches but never enters."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 50; do not redraw. PRESERVE exactly: black sky, the large ring of small black hooked ticks and its faint inner orbit lines, the speckled dark frost plain, the dim red-amber sliced disc on the horizon, the large green-glazed finely crazed bowl (same size and position), the glass bead held by the black hook above the bowl, and the black calf silhouette on the left rim with head raised toward the bead.\n\n1. LINE: Make the hook tail one continuous, unbroken chain from the ring down into the bead, like a primed IV line. Delete the stray dangling hooks between the tail and the bowl.\n2. DROP: Draw one teardrop of bright amber fluid caught mid-fall between the bead and a crack on the bowl's right lip, with a tiny glow. It must be the brightest amber in the image. Darken the amber pool inside the bowl noticeably.\n3. ROOT AND GLOW: From the landing crack, trace a thin root path that follows existing crazing lines, circling around the bowl wall, then dropping straight down out of the bowl's bottom. Only crazing cells along this path glow green-gold (roughly 20% of the crazing; the rest stays dark). Glow intensity decays with path distance from the drop: brightest at the lip, faint near the exit. Not uniform.\n4. SOIL: Where the root exits beneath the bowl, the frost speckle fades into one small, dark brown-black patch of thawed soil, root tip visible entering it.\n5. GUARD: Re-shape the three green-gold hooks into an open guard ring with one clear gap.\n6. PINE: A clearly visible pine seedling rises through that gap: height at least half the bowl's height, top above the calf's raised head, silhouetted against the sky, with a straight vertical leader and 3-4 short whorls of dark green needles.\n7. DEAD CRACK: On the bowl's front face, one long, prominent dark crack that the glowing path curves toward but never touches. It stays unlit."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "ぶら下がっていた二つの鉤を、輪の尾から玉まで途切れずに連なる黒い玉の鎖に置き換え、玉を抱く鉤を下が開くように巻き直し、玉と縁のひびの間に小さな光をまとった明るい琥珀の雫を描いた。液面は暗くした。根は鉢自身のボロノイ貫入を一歩ずつ最寄りの線に吸い付きながら辿り、奥の内壁、右の肩、手前の面を巡り、通り道の貫入線だけを指数的に弱まる緑金色に灯し、素地を下って欠けた高台から抜け、解けた小さな土へ入る。手前の面の長い暗いひびは光を遮り、根はそこへ寄っても決して入らない。緑金色の三つの鉤は奥に明確な隙間を持つ開いた保護輪に組み直し、古い曲がった苗木を、まっすぐな主軸と四段の短い針葉の輪生を持つ松に替え、片側を冷たい光、もう片側を暖かい光で縁取った。",
+      "en": "Replaced the two dangling hooks with one continuous chain of linked black beads from the ring's tail into the bead, re-curled the holding hook to open below, and hung a bright amber teardrop (with a small additive glow) between the bead and the lip crack; the pool was darkened. A root now walks the bowl's own voronoi crazing (each step snapping to the nearest craze line) round the far inner wall, over the right shoulder and across the near face, lighting only the craze lines along its path green-gold with exponential fade, then runs down through the clay and out of a chipped foot into a small patch of thawed soil; a long dark crack on the near face masks the glow so the root bends toward it but never enters. The three green-gold hooks are re-laid as an open guard ring with a clear back gap, and the old curved seedling is replaced by a straight-leadered pine with four short needle whorls, rim-lit cold on one side and warm on the other."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "小さな黒い鉤の輪が浮かぶ黒い空の下、暗い斑点の霜の平原に、細かな貫入の入った大きな緑釉の鉢が置かれ、背後の地平線には薄暗い赤琥珀色の切られた円盤がある。輪の尾は途切れない黒い玉の鎖となって鉤に抱かれたガラスの玉へ降り、その下では明るい琥珀の一滴が右の縁のひびへ落ちる途中で止まっている。左の縁の黒い子牛はそれへ頭を上げている。そのひびから細い根が鉢を巡って貫入を辿り、狭い帯のひびだけを緑金色に灯しながら次第に弱まり、素地を下って底から解けた小さな黒い土へ抜ける。手前の面の長いひびだけは暗いまま触れられない。右の縁では開いた緑金色の保護輪が細い松の苗木を囲み、四段の短い針葉をつけた苗木は子牛より高く暗い空へ伸びている。",
+    "en": "Under a black sky ringed by small black hooks, a large green-glazed, finely crazed bowl sits on a dark speckled frost plain, a dim sliced red-amber disc on the horizon behind it. The ring's tail now comes down as one unbroken chain of black beads into a glass bead held by a hook, and a single bright amber drop hangs mid-fall below it toward a crack on the right lip; a black calf on the left rim raises her head toward it. From that crack a thin root threads the crazing around the bowl, lighting a narrow band of cracks green-gold that fades as it travels, then drops through the bare clay and out the bottom into a small dark patch of thawed soil, while one long crack on the front stays dark and untouched. On the right lip an open green-gold guard ring surrounds a slender pine seedling with four short whorls of needles, rising well above the calf against the dark sky."
+  },
+  "minutes": {
+    "ja": "第51世代の評議会：農家（松の苗畑）、半導体技術者（ウェハ欠陥検査）、看護師（点滴療法）。農家は何も守っていない苗木の保護具を、技術者は貫入を欠陥マップを、看護師は宙で途切れた点滴ラインと締めたままの駆血帯を見た。対立：根を霜へまっすぐ下ろすか、配線のようにひびを這わせるか。解決：本物の根は割れ目をたどり、やがて排水口を見つける。玉からの一滴が電源となり、根に沿って緑金色の光が弱まりながら伝わる。修復にも歩留まりがあるとして、正面のひび一本は断線として暗く残す。全員一致。残す：空の輪、霜、円盤、鉢、玉、子牛。変更：鉤の列を玉まで連続させ余分な鉤を削除、落下中の一滴、液面を暗く、保護具を開く、見える松、根は底を抜けて解けた土へ。悔い：土の跡と一滴が淡すぎた。題「一滴の歩留まり」。",
+    "en": "Gen 51 council: Farmer (pine nursery), Semiconductor Engineer (wafer defects), Nurse (IV therapy). The Farmer saw a tree guard around nothing; the Engineer read the crazing as a defect map; the Nurse saw an IV line ending in midair and a tourniquet left on. Conflict: roots straight down into frost vs roots wandering the cracks like wiring. Resolved: real roots follow fissures, then find the drain. One drop from the bead powers a green-gold glow along the root, fading with distance; one front crack stays dark, an open circuit, because repair has a yield. Unanimous. Kept: sky ring, frost, disc, bowl, bead, calf. Changed: tail unbroken into bead, stray hooks cut, drop mid-fall, pool dimmed, guard opened, visible pine, root out the bottom into thawed soil. Regret: soil patch and drop too faint. Title: \"The Yield of One Drop\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

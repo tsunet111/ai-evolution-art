@@ -1330,8 +1330,32 @@
       "createdAt": "2026-12-16T12:32:01.547Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhAnPZrl5HS/"
+    },
+    {
+      "n": 56,
+      "title": {
+        "ja": "霜の玉ひとつ、間に何もなし",
+        "en": "One Bead of Frost, Nothing Between"
+      },
+      "experts": [
+        {
+          "ja": "パティシエ",
+          "en": "Pastry Chef"
+        },
+        {
+          "ja": "俳人",
+          "en": "Haiku Poet"
+        },
+        {
+          "ja": "暗号学者",
+          "en": "Cryptographer"
+        }
+      ],
+      "createdAt": "2026-12-16T18:29:34.674Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 55,
-  "updatedAt": "2026-12-16T12:33:58.245Z"
+  "latest": 56,
+  "updatedAt": "2026-12-16T18:29:34.674Z"
 }

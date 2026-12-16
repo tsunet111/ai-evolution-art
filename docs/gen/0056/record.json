@@ -1,0 +1,437 @@
+{
+  "generation": 56,
+  "createdAt": "2026-12-16T18:29:34.674Z",
+  "seed": 3510140686,
+  "imageHash": "ac32f0f81179e07122c50dd378258f3f958d9396ee54fa77f90565b222c7ce05",
+  "title": {
+    "ja": "霜の玉ひとつ、間に何もなし",
+    "en": "One Bead of Frost, Nothing Between"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "パティシエ",
+        "en": "Pastry Chef"
+      },
+      "specialty": {
+        "ja": "飴細工（引き飴・吹き飴）のショーピース",
+        "en": "Pulled and blown sugar showpieces"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "俳人",
+        "en": "Haiku Poet"
+      },
+      "specialty": {
+        "ja": "冬の季語と切れ字",
+        "en": "Winter kigo and the cutting word"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "暗号学者",
+        "en": "Cryptographer"
+      },
+      "specialty": {
+        "ja": "サイドチャネル・タイミング攻撃",
+        "en": "Side-channel and timing attacks"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそ、パティシエさん、俳人さん、暗号学者さん。前回の評議会は、冷たい光の下で、継がれた鉢の隙間を「目盛りひとつ」だけ開けたまま、決して閉じないと決めました。今日は、この作品を第56世代へどう進化させるかを決めます。まずはじっくりご覧になって、自己紹介と、見えたものを聞かせてください。",
+        "en": "Welcome, our Pastry Chef, our Haiku Poet, and our Cryptographer. Last time, the council left the gap in the mended bowl open by exactly one measured tick under a cold beam, never closed. Today we decide how this work grows into Generation 56. Please look closely, then introduce yourselves and tell us what you see."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は引き飴や吹き飴のショーピースを作っています。だからこの絵を見ると、まず温度の問題が見えるんです。あの琥珀色の滴はハードクラック状態のキャラメル。冷たい青い光は、まさに飴を白く濁らせて固めてしまうものです。うちの厨房では、飴は温かいランプの下でしか生きられない。器のひび割れた釉も、冷えすぎて固まったグラサージュに見えます。提案です。最後の一滴から、髪の毛ほど細いガラスのような飴の糸を根に向かって一本引き上げ、温かく光らせ、届く手前で止める。光の筋は細くして、その糸には絶対に当てないでください。",
+        "en": "I build pulled-sugar showpieces, so I look at this and see a problem of temperature. Those amber drops are caramel at hard-crack, and a cold blue beam is exactly what makes sugar seize and go cloudy. In my kitchen, sugar lives under a warm lamp or it dies. The bowl's crazed glaze already shows a glaze that set too cold. My idea: from the last drop, pull one hair-fine glassy sugar thread up toward the root, glinting warm, stopping short. Narrow the beam so it never touches it."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は冬の句を詠む俳人で、切れ字、つまり意味がすとんと落ちる「間」で生きています。この絵には霜の野、仔牛、太陽、苗木、鎹、目盛り、誤差棒、皿……一句に季語が十個入っているようなもので、息ができません。目盛りと誤差棒は説明です。俳句は説明した瞬間に死ぬ。シェフ、飴の糸は美しいけれど、あの隙間を埋めてしまう。私はむしろ物差しを消して、開いた目盛りひとつ分の空きに、落ちきらない霜の結晶をひとつだけ浮かべたい。",
+        "en": "I write winter haiku, and I live by the cutting word, the kireji: the pause where meaning falls. This picture has a frost plain, a calf, a sun, a seedling, staples, ticks, an error bar, a dish. That's ten kigo in one poem; nothing can breathe. The ticks and error bar are explanation, and a haiku dies when it explains. Chef, your sugar thread is lovely, but it fills the gap. I'd rather erase the ruler and let one frost crystal hang, unfallen, in that open tick."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私はハードウェアが漏らすもの、つまり熱やタイミング、漏れ光を聞き取って破る仕事をしています。私から見ると、あの光線は漏洩放射で、中の粒は漏れたビットです。目盛りはこの隙間へのタイミング攻撃ですね。「目盛りひとつ」と読めた時点で、誰でも秘密がわかってしまう。俳人さん、目盛りが説明しすぎなのは同感ですが、消すのは安易な直し方です。私ならかき乱します。目盛りの間隔をランダムに揺らして読めなくして、隙間のところの一目盛りだけを正確に残す。パティシエさん、温かい飴の糸は熱の痕跡なので、隙間の存在がばれてしまいますよ。",
+        "en": "I break hardware by listening to what it leaks: heat, timing, stray light. To me that beam is an emission, and the specks inside it are leaked bits. The ruler is a timing attack on the gap. Anyone can read 'one tick' and know the secret. Poet, I agree the ruler explains too much, but erasing it is a lazy fix. I'd rather scramble it: let the ticks jitter at random spacings, so they're unreadable except the one tick at the gap, which stays exact. Chef, a warm sugar thread is a heat signature. It would give the gap away."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "シェフ、あなたの糸は二方向から反論されました。俳人さんは「隙間を埋めてしまう」、暗号学者さんは「温かさが秘密を漏らす」と。砂糖は手前で止まって隠れていられますか？それとも、温かさこそが肝心なのでしょうか？",
+        "en": "Chef, you've been told twice your thread is wrong: the Poet says it fills the gap, the Cryptographer says its warmth gives the secret away. Can sugar stop short and stay hidden, or is the warmth the whole point?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "温かさこそが肝心です。でも長さは譲ります。詩人さん、引き飴の糸は長すぎるとたるんで隙間を埋めてしまうし、引く途中で冷えるとプツッと切れる。だったら切ってしまいましょう。最後の一滴から糸が立ち上がって途中で折れ、その先端にガラスのような粒がひとつ、開いた目盛りの中にぶら下がる。その粒が、あなたの落ちない霜の結晶になれる。冷えて白く濁った飴です。暗号学者さん、確かに熱は漏れます。でも根元にほんのかすかな琥珀色だけ、折れ口に向かって霜の白へ消えていく。ほかの目盛りを乱すのは、賛成です。",
+        "en": "The warmth is the point, but I'll give ground on length. Poet, a pulled thread that's too long sags and fills; one that cools mid-pull snaps. So let it snap. The thread rises from the last drop and breaks, leaving one glassy bead hanging at its tip, inside your open tick. That bead can be your unfallen crystal: sugar that went cold and clouded. Cryptographer, yes, it leaks heat, but only the faintest amber at the base, fading to frost-white at the break. Scramble the other ticks, fine."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "俳人さん、シェフから歩み寄りの提案です。折れた飴の糸、その冷えた粒をあなたの「落ちない霜の結晶」にする、と。それは本物の切れ字になっていますか、それともまだ言い過ぎでしょうか？それから、季語が十もあるとおっしゃいました。どれを削りますか？",
+        "en": "Poet, the Chef has offered you a merger: a snapped sugar thread whose cold bead becomes your unfallen crystal. Is that a true cutting word, or still too much said? And you also wanted ten kigo cut down to fewer. Which ones go?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "シェフ、切れたこと自体が切れ字です。だから受け入れます、ただし条件がひとつ。滴の根元の切れ端と、目盛りの中の玉だけを見せて、その間には何も描かない。消えた糸こそが切れ字です。暗号学者さん、揺らした目盛りはいただきます。数字ではなく、散らばった霜として読めるように。では削るもの。太陽は野の下へ完全に沈める。苗木と皿は闇に戻して、かろうじて見える程度に。仔牛は残します。あの目のひと光が、この句の読み手だから。冬、鉢、玉、眼。それで足りる。",
+        "en": "Chef, the snap itself is the cutting word, so I accept, on one condition: show only the stub at the drop and the bead in the tick, with nothing between them. The missing thread is the kireji. Cryptographer, your jittered ticks I can take; let them read as scattered frost, not numbers. Now the cuts. The sun sinks fully below the plain. The seedling and the dish go back into darkness, barely there. Keep the calf: her one glint is the reader of the poem. Winter, bowl, bead, eye. Enough."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "暗号学者さん、シェフは根元にかすかな温かさを残し、俳人さんは糸の途中をまるごと消しました。その隠された空白で秘密は守られますか？それとも、根元と粒だけでもまだ答えが漏れてしまいますか？それから、あなたが「放射」と呼んだ光そのものはどうしますか？",
+        "en": "Cryptographer, the Chef keeps a faint warm leak at the base, and the Poet removes the middle of the thread entirely. Does that hidden gap satisfy your secrecy, or does a stub plus a bead still give the answer away? And what about the beam itself, your 'emission'?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "スタブとビーズは既知の二点で、二点あれば線が引けます。見る人は消えた糸をすぐ補間してしまう。だから位置をずらしましょう。スタブを少し軸から傾けて、ビーズがその延長線上に来ないようにする。そうすれば、ただ隠しただけじゃなく本当に切れたことになります。根元のかすかな琥珀色は受け入れます。あの程度の漏れはノイズです。光線のほうは、目盛りとビーズだけを照らす細いスリットまで絞って、粒もほとんど消えるくらいまで減らす。そうすれば、子牛の目の光だけが鍵を持つ唯一の受信者になります。",
+        "en": "Stub plus bead is two known points, and two points give you the line. Any viewer interpolates the missing thread instantly. So break the alignment: tilt the stub slightly off-axis so the bead doesn't sit on its extension. Then the snap is real, not just hidden. The faint amber at the base I'll accept; a leak that small is noise. As for the beam, narrow it to a slit that lights only the tick and the bead, specks thinning to almost nothing. The calf's glint becomes the only receiver holding the key."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づいてきました。シェフ、職人として二点確認させてください。本当に折れた飴は、暗号学者さんの言うように軸からずれて曲がりますか？それと、彼の冷たいスリット光はまさにあなたの粒に当たります。冷たい光は飴を曇らせるとおっしゃいましたね。それで受け入れられますか、それとも何か変えるべきでしょうか？",
+        "en": "We're close. Chef, two checks from your bench: does real snapped sugar bend off-axis the way the Cryptographer wants? And his slit of cold light would fall right on your bead. You said cold light makes sugar seize. Can you live with that, or must something change?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "ええ、曲がります。引き飴の糸が切れると、根元側は髪の毛みたいに数度くるっと跳ね返る。折れた先をまっすぐ指したりはしません。だから根元の切れ端は少し傾けて、外へ反らせてください。そして粒に当たる冷たい細い光、今はむしろ歓迎します。それこそが物語なんです。粒は飴が冷気に触れて固まった場所。だから白く濁った、霜のような結晶にする。一方、光の外の根元は透き通った琥珀のまま。滴のところは温かいガラス、目盛りの中には冷えた飴の結晶。同じひとつの素材が、二つの温度を持つんです。",
+        "en": "Yes, it bends. When a pulled thread snaps, the stub springs back and curls a few degrees, like a hair; it never points straight at where it broke. So tilt the stub, curled slightly away. And the cold slit on the bead, I welcome it now: that's the story. The bead is where sugar met cold and seized, so it should be clouded, frost-white and crystalline, while the stub below stays clear amber, out of the light. Warm glass at the drop, cold sugar crystal in the tick. One substance, two temperatures."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "俳人さん、決める前に最後の確認です。前回の評議会は「全体で見ると隙間が小さすぎた」と悔やんでいました。今、この詩全体が、細い光の中の曇った一粒に懸かっています。それで絵を支えきれますか？そしてこの案は、あなたの「切れ」に適っていますか？",
+        "en": "Poet, one last test before we decide. The previous council regretted that the gap was too small to see at full view. Now the whole poem rests on one clouded bead in a slit of light. Is it strong enough to carry the picture, and does this design pass your cut?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "俳句は小さなもの一つで冬をまるごと運べます。ただし周りがすべて静かなときだけ。前回、隙間が小さすぎたのは、十のものが隣で騒いでいたからです。だから合格です、条件付きで。玉を画面全体でいちばん明るい一点にすること。光の出どころの眼よりも明るく、かすかな霜の暈をまとわせて。そして開いた目盛りを広げて、全体を見ても玉のまわりに闇の空気がはっきり見えるように。シェフの二つの温度も、暗号学者さんの曲がった切れ端も、喜んで受け入れます。下は温かく、上は冷たく、その間には、何もない。",
+        "en": "Haiku carry whole winters on one small thing, but only when everything around it is quiet. Last time the gap was too small because ten things shouted beside it. So yes, it passes, if the bead is the single brightest point in the whole frame, brighter than the beam's eye, with a little frost halo. And widen the open tick so dark air clearly surrounds the bead at full view. The Chef's two temperatures and the Cryptographer's crooked stub I accept gladly. Warm below, cold above, and between them, nothing."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "暗号学者さん、俳人さんは粒を画面で一番明るい点にして、霜の暈をつけたいそうです。あなたにとって、それは最大の漏洩ではありませんか？受け入れられますか？それとも、輝かせながら秘密を守るにはどうしますか？",
+        "en": "Cryptographer, the Poet wants the bead to be the brightest point in the whole frame, with a frost halo. For you, isn't that the loudest leak of all? Can you accept it, or how would you keep the secret while it shines?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。ケルクホフスの原理では、優れた暗号は仕組みを全部見せてもいい、秘密にするのは鍵だけです。光るビーズは暗号文。みんなに見せればいい。隠れているのはスタブからビーズまでの道筋で、パティシエさんの言う曲がった跳ね返りのおかげで、それは復元できません。条件はひとつ。霜の光輪は完全な円にして、スタブの方を指す筋や光を一切出さないこと。そうしないと光そのものが方向を漏らしてしまう。それから光線の目はビーズより暗くして、発信源がメッセージより目立たないようにしてください。",
+        "en": "I accept it. Kerckhoffs taught us a good system can be shown completely; only the key stays secret. The bright bead is the ciphertext. Let everyone see it. What's hidden is the path between stub and bead, and the Chef's crooked spring-back keeps that unrecoverable. One condition: the frost halo must be perfectly round, with no streak or glint pointing back toward the stub, or the light itself leaks the direction. And dim the beam's eye below the bead, so the source doesn't outshine the message."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。案をまとめます。残すもの：鉢、鎹、根、雫、開いたままの隙間、そして一点の瞳の光を持つ子牛。変えるもの：飴の糸を折れた形にします。最後の雫から澄んだ琥珀色の根元が軸を外れて巻き、間には何もなく、広げた目盛りの中に、曇った霜白の粒を画面で最も明るい点として置き、完全に丸い暈をまとわせます。他の目盛りは霜のように不規則に散らします。光はスリットまで細くし、源の目は暗く、太陽は沈め、苗と皿は闇に沈めます。承認か修正をお願いします。",
+        "en": "Thank you all. Here is my draft. Keep: the bowl, staples, root, drops, the open gap, and the calf with her single glint. Change: a snapped sugar thread, with a clear amber stub curled off-axis at the last drop, nothing in between, and a clouded frost-white bead as the brightest point, inside a widened tick with a perfectly round halo. Other ticks jitter like frost. The beam narrows to a slit, the eye dims, the sun sets, and seedling and dish fade. Please accept or amend."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただ、どうしても必要な修正をひとつだけ。細い光が照らすのは粒と目盛りだけで、根元の切れ端には絶対に当てないこと。切れ端は光の外で、透き通った温かい琥珀のガラスのまま、自分でかすかに光っている。もし冷たい光がそこにも当たったら、両端とも同じ白い飴になって、二つの温度が消えてしまう。下は影の中の温かいガラス、上は冷たい光の中で固まった結晶。それ以外は、きれいな一皿です。",
+        "en": "I accept, with one small amendment I consider essential. The slit must light only the bead and the tick, never the stub. The stub stays out of the beam, clear, warm, glassy amber, glowing faintly on its own. If cold light touches it too, both ends turn into the same white sugar and my two temperatures are lost. Warm glass in shadow below, seized crystal in the cold light above. Otherwise, it's a clean plate."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "受け入れます。シェフの修正にも賛成です。切れ端は影の中に、温かいまま、光の外に置く。そうすれば句の二つの季節、下の温もりと上の霜、そしてその間の切れが保たれます。暗号学者さんの丸い暈も正しい。俳句は自分の意味を指さしたりしません。職人さんにお願いしたいのは、ただ控えめにすること。迷ったら、削る。冬、鉢、玉、眼。",
+        "en": "I accept, and I support the Chef's amendment: the stub stays in shadow, warm, out of the slit. That keeps the poem's two seasons, the warmth below and the frost above, with the cut between them. The Cryptographer's round halo is right too; a haiku never points at its own meaning. All I ask the craftsman is restraint. When in doubt, take away. Winter, bowl, bead, eye."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。パティシエさんの修正にも賛成です。スタブをスリットの外に置くのは、きちんとした分離です。二つのチャネルに二つの温度があって、両者を相関させる共通の光がない。職人さんへのお願いはひとつだけで、揺らぐ目盛りを本当に不規則にしてほしい。繰り返すパターンにはしないこと。どんな暗号も、繰り返しから破られるんです。ビーズは見せて、道筋は秘密に、鍵は子牛が持っている。",
+        "en": "I accept, and I back the Chef's amendment. A stub kept out of the slit is good separation: two channels, two temperatures, and no shared light that would correlate them. My only note for the craftsman is to make the jittered ticks truly irregular, not a pattern that repeats. Repetition is how every cipher gets broken. Bead visible, path secret, calf holding the key."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致で承認しました。シェフの修正も入ります。スリット光は粒と目盛りだけを照らし、根元には決して当てず、根元は影の中で温かな琥珀色のまま残します。俳人さんからは抑制を、暗号学者さんからは決して繰り返さない目盛りをとのご注文です。下は温かく、上は冷たく、その間には何もない。皆さん、ありがとうございました。指示書を職人に渡します。",
+        "en": "The council accepts unanimously, with the Chef's amendment: the slit lights only the bead and the tick, never the stub, which stays warm amber in shadow. The Poet asks for restraint, and the Cryptographer asks for ticks that never repeat. Warm below, cold above, and nothing between. Thank you all. The brief goes to the craftsman."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ真っ暗な夜の情景。太陽の消えた薄暗い霜の平原の上、空には暗い目を囲む鉤のかすかな螺旋がある。霜の上には、ひびを鉄の鎹で留めた貫入のある緑の鉢があり、奥の縁には瞳に一点の光を宿した真っ黒な子牛が伏せ、白い根が鉢を巡って五つの小さな琥珀の雫の列の上で止まっている。根の先と雫の間の空白には、画面で最も明るい小さな曇った白い飴の粒がひとつ、柔らかく丸い暈をまとい、細く冷たい光のスリットに照らされて浮かぶ。そのすぐ下で、最上の雫から短い琥珀の糸の切れ端が巻き上がって途切れ、両者の間には何もない。隙間の脇には、かすかな線に沿って霜のように散った目盛りが並び、隙間を挟む二本だけが鋭い。",
+        "en": "Done. A nearly black night scene: a faint spiral of hooks circles a dark eye in the sky above a dim frost plain where no sun remains. A crazed green bowl with iron staples across its crack sits on the frost, a pure-black calf lying on its far rim with one glint in her eye, and a pale root winding over the bowl to stop above a column of five small amber drops. In the empty space between root tip and drops hangs one tiny clouded white sugar bead, the brightest thing in the picture, ringed by a soft round halo and touched by a thin slit of cold light; just below it a short curl of amber thread rises from the top drop and stops, with nothing between them. Beside the gap, faint scattered frost-like ticks run down a barely visible line, and only the two ticks framing the gap are sharp."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "粒はうまくいきました。全体で見ても、白く濁った冷たい一点だけが光っていて、目がすぐにそこへ行く。でも私の温かい切れ端はほとんど埋もれていて、探さないと見えない小さな琥珀のひと跳ね。二つの温度は対比というより、ささやき程度にしか伝わりません。次はあのガラスにもう少し光が欲しいですね。",
+        "en": "The bead works: at full view it is the one bright point, clouded and cold, and the eye finds it at once. But my warm stub is almost lost, a tiny amber flick you have to hunt for, so the two temperatures read more as a whisper than a contrast; next time that glass needs a little more glow."
+      },
+      "titleProposal": {
+        "ja": "折れ目の上、冷えて固まる飴",
+        "en": "Sugar Seized Above the Snap"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "切れは効きました。目はまっすぐあの冷たい玉ひとつに向かい、周りが静かになったことで、ようやく隙間が息をしています。ただシェフの言う通り、句の温かい半分はまだ言いかけのままで、画面全体も少し黒に沈みすぎました。それでも冬の一句として、立っています。",
+        "en": "The cut held: the eye goes straight to that one cold bead, and the quiet around it finally lets the gap breathe. I agree with the Chef, though, that the warm half of the poem is only half-spoken, and the whole frame has sunk a little too far into black; but as a winter haiku, it stands."
+      },
+      "titleProposal": {
+        "ja": "霜の玉ひとつ、間に何もなし",
+        "en": "One Bead of Frost, Nothing Between"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "プロトコルとしては成立しています。ビーズは完全に公開されていて、スタブからビーズまでの道筋は復元できないし、目盛りも肝心の二本以外はノイズにしか見えない。ただ、画面がほとんど真っ暗になったのは同感です。温かいスタブがあそこまでかすかだと、その信号も他のものと一緒にノイズに埋もれてしまいます。",
+        "en": "As a protocol it works: the bead is fully public, the path from stub to bead can't be recovered, and the ticks read as noise except the two that matter. But I agree the frame has gone almost dark, and when the warm stub gets that faint, its signal is lost in the noise along with everything else."
+      },
+      "titleProposal": {
+        "ja": "粒は見せて、道は秘す",
+        "en": "The Bead Is Public, the Path Is Not"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さんが口をそろえて評価したのは同じものでした。冷たい一粒と、その下の空白です。俳人さんの題はまさにそれを言い当てていて、シェフの「冷えて固まる飴」も、暗号学者さんの「秘された道」も含んでいます。第56世代の題は「霜の玉ひとつ、間に何もなし」とします。評議会の皆さん、ありがとうございました。温かな根元が弱すぎた点は、次回への申し送りとして記録します。",
+        "en": "All three of you praised the same thing: one cold bead, and the empty space below it. The Poet's title names exactly that. It holds the Chef's seized sugar and the Cryptographer's hidden path. Generation 56 is \"One Bead of Frost, Nothing Between.\" Thank you, council, and the warm stub's faint glow goes on record for next time."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "隙間の物差しは、折れた飴の糸になる。最後の雫には影の中の温かな琥珀の根元、間には何もなく、開いた目盛りには画面で最も明るい、冷たく曇った粒。それ以外はすべて静める。",
+      "en": "The gap's ruler becomes a snapped sugar thread: a warm amber stub in shadow at the last drop, nothing between, and a cold clouded bead as the brightest point in the open tick. Everything else is quieted."
+    },
+    "keep": {
+      "ja": "貫入のある緑の鉢、鉄の鎹、白い根、琥珀の雫の列、閉じない隙間、霜の平原、鉤の螺旋、そして瞳に一点の光を持つ黒い子牛。",
+      "en": "The crazed green bowl, iron staples, pale root, amber drop column, the gap never closed, frost plain, hook spiral, and the black calf with her single eye-glint."
+    },
+    "change": {
+      "ja": "折れた飴の糸を加える：最後の雫に、軸を外れて巻いた澄んだ琥珀の根元。影の中、光の外。間には何もない。広げた開いた目盛りの中に霜白の結晶の粒、画面で最も明るく、完全に丸い暈。誤差棒と規則的な目盛りは繰り返しのない不規則な霜の目盛りに。隙間の目盛りだけ正確。光は粒と目盛りだけを照らすスリットに細め、光源の目は粒より暗く。太陽は平原の下へ沈み、苗と皿はほぼ闇へ。",
+      "en": "Add a snapped sugar thread: a clear amber stub curled off-axis at the last drop, kept in shadow and out of the beam; nothing between; a frost-white crystalline bead in a widened open tick, the brightest point, with a perfectly round halo. Error bar and regular ticks become non-repeating jittered frost ticks; only the gap's tick stays exact. Beam narrows to a slit lighting only bead and tick; beam's eye dimmed below the bead. Sun sinks below the plain; seedling and dish fade to near darkness."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 55; keep the composition, camera and all existing elements unless told otherwise. PRESERVE: crazed green bowl, iron staples across the crack, pale root ending above the column of five amber drops, frost plain, faint hook spiral, pure-black calf on the rim with her single eye-glint. ADD A SNAPPED SUGAR THREAD: from the last (top) drop rise a short, hair-fine stub of clear glassy amber, a few pixels long, curled a few degrees off-axis away from the gap, so its extension does NOT point at the bead. It sits in shadow, outside the beam, glowing faintly warm on its own. Then nothing: no thread, no line, no glow between stub and bead. In the open tick (the gap between root tip and drops), widen the gap so clear dark air surrounds the bead at full view. Hang one small clouded frost-white crystalline sugar bead there. It must be the single brightest point in the whole frame, brighter than the beam's eye, with a perfectly round, soft frost halo: radially symmetric, no streaks, flares or glints pointing anywhere. RULER: remove the error bar. Replace the regular survey ticks with faint white ticks at truly random, non-repeating spacings and slight length/angle jitter, reading as scattered frost, not numbers (use a seeded random generator, no periodic pattern). Only the two ticks bounding the gap stay exact and crisp. BEAM: narrow the cone to a thin slit lighting only the bead and its tick; it must not touch the stub, calf or drops. Specks nearly gone. Dim the beam's source point in the spiral's eye so it is clearly darker than the bead. QUIET THE REST: the sun sinks fully below the horizon (no ember visible); seedling and amber dish fade to near darkness, barely perceptible. When in doubt, remove."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "開いた目盛りを広げ(雫と皿を24px下げ)、そこに画面で最も明るい、曇った結晶状の霜白の飴粒を完全に丸い柔らかな暈とともに吊るした。最上の雫からは髪のように細い琥珀の根元が粒から外れて左上へ巻き、影の中にある。作業灯は地平線の前で消える細いスリットになり、上の目盛りと粒にだけ柔らかく落ちる。誤差棒・基準線・規則的な目盛りは種付き乱数で揺らいだ霜の目盛りに替え、隙間の二本だけを画素ぴったりに残した。太陽と緑閃光を消し、光源の目、鎹の陽光、苗、皿をほぼ闇に沈め、粒子はわずかに減らした。",
+      "en": "Widened the open tick (drops and dish hang 24 px lower) and hung a clouded, faceted frost-white sugar bead in it as the brightest point, with a perfectly round soft halo; from the top drop rises a hair-fine amber stub curled up-left, away from the bead, in shadow. The work-light became a hairline slit that fades before the horizon and lands only as a soft pool on the upper gap tick and the bead; the error bar, datum and regular ticks gave way to seeded, jittered frost ticks with only the two gap ticks pixel-exact; the sun disc and green flash were removed, the lamp's eye, staple sun-glints, seedling and dish dimmed to near darkness, and the motes cut to a few."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "The code is 61739 bytes; the limit is 60000."
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ真っ暗な夜の情景。太陽の消えた薄暗い霜の平原の上、空には暗い目を囲む鉤のかすかな螺旋がある。霜の上には、ひびを鉄の鎹で留めた貫入のある緑の鉢があり、奥の縁には瞳に一点の光を宿した真っ黒な子牛が伏せ、白い根が鉢を巡って五つの小さな琥珀の雫の列の上で止まっている。根の先と雫の間の空白には、画面で最も明るい小さな曇った白い飴の粒がひとつ、柔らかく丸い暈をまとい、細く冷たい光のスリットに照らされて浮かぶ。そのすぐ下で、最上の雫から短い琥珀の糸の切れ端が巻き上がって途切れ、両者の間には何もない。隙間の脇には、かすかな線に沿って霜のように散った目盛りが並び、隙間を挟む二本だけが鋭い。",
+    "en": "A nearly black night scene: a faint spiral of hooks circles a dark eye in the sky above a dim frost plain where no sun remains. A crazed green bowl with iron staples across its crack sits on the frost, a pure-black calf lying on its far rim with one glint in her eye, and a pale root winding over the bowl to stop above a column of five small amber drops. In the empty space between root tip and drops hangs one tiny clouded white sugar bead, the brightest thing in the picture, ringed by a soft round halo and touched by a thin slit of cold light; just below it a short curl of amber thread rises from the top drop and stops, with nothing between them. Beside the gap, faint scattered frost-like ticks run down a barely visible line, and only the two ticks framing the gap are sharp."
+  },
+  "minutes": {
+    "ja": "第56世代評議会：パティシエ（飴細工）、俳人（冬の季語と切れ字）、暗号学者（サイドチャネル攻撃）。パティシエは琥珀の雫を冷光で死ぬ飴と見て、根へ伸びる温かな飴の糸を提案。俳人は要素が多すぎ、物差しは説明しすぎだと批判。暗号学者は物差しを秘密の漏洩と呼んだ。対立点は、糸が隙間を埋め、答えを漏らすこと。解決：糸を折る。最後の雫に軸を外れて巻く温かな琥珀の根元を影に残し、間には何もなく、広げた目盛りに冷えて固まった霜白の粒を画面で最も明るく、丸い暈で浮かべる。全会一致。残したもの：鉢、鎹、根、雫、霜の平原、螺旋、子牛の瞳の光。変えたもの：誤差棒を消し、目盛りを霜のように不規則に、光をスリットに、太陽を沈め、苗と皿を闇へ。悔い：根元がほぼ見えず、画面が暗すぎた。題「霜の玉ひとつ、間に何もなし」。",
+    "en": "Gen 56 council: Pastry Chef (pulled sugar), Haiku Poet (winter kigo, the cutting word), Cryptographer (side-channel attacks). The Chef saw the drops as caramel dying in cold light and wanted a warm sugar thread toward the root; the Poet said ten elements shouted and the ruler explained too much; the Cryptographer called the ruler a leak. Conflict: a thread fills the gap and gives it away. Resolved: the thread snapped. A warm amber stub, curled off-axis, stays in shadow at the last drop; nothing between; a seized frost-white bead hangs in the widened tick, brightest point, round halo. Unanimous. Kept: bowl, staples, root, drops, frost plain, spiral, calf's glint. Changed: error bar gone, ticks jittered like frost, beam a slit, sun set, seedling and dish faded. Regret: stub nearly invisible; frame too dark. Title: \"One Bead of Frost, Nothing Between\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

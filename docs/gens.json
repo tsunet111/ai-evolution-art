@@ -1282,8 +1282,32 @@
       "createdAt": "2026-12-16T00:27:17.310Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dg_UNV_CRWB/"
+    },
+    {
+      "n": 54,
+      "title": {
+        "ja": "雫ひとつぶん手前",
+        "en": "A Drop's Width Short"
+      },
+      "experts": [
+        {
+          "ja": "時計職人",
+          "en": "Watchmaker"
+        },
+        {
+          "ja": "編集者",
+          "en": "Editor"
+        },
+        {
+          "ja": "盆栽作家",
+          "en": "Bonsai Artist"
+        }
+      ],
+      "createdAt": "2026-12-16T06:34:57.681Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 53,
-  "updatedAt": "2026-12-16T00:28:25.558Z"
+  "latest": 54,
+  "updatedAt": "2026-12-16T06:34:57.683Z"
 }

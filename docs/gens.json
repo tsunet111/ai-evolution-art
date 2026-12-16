@@ -1306,8 +1306,32 @@
       "createdAt": "2026-12-16T06:34:57.681Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 55,
+      "title": {
+        "ja": "作業灯の下、目盛りひとつ開いたまま",
+        "en": "One Tick Open Under the Work-Light"
+      },
+      "experts": [
+        {
+          "ja": "測量士",
+          "en": "Surveyor"
+        },
+        {
+          "ja": "文化人類学者",
+          "en": "Cultural Anthropologist"
+        },
+        {
+          "ja": "深海探査パイロット",
+          "en": "Deep-Sea Submersible Pilot"
+        }
+      ],
+      "createdAt": "2026-12-16T12:32:01.547Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 54,
-  "updatedAt": "2026-12-16T06:34:57.683Z"
+  "latest": 55,
+  "updatedAt": "2026-12-16T12:32:01.548Z"
 }

@@ -1,0 +1,387 @@
+{
+  "generation": 53,
+  "createdAt": "2026-12-16T00:27:17.310Z",
+  "seed": 3806387371,
+  "imageHash": "981fb0ffc0282a66c807202ab2937b025d30e013f9300f5d8621e823889cae4a",
+  "title": {
+    "ja": "まだ残る四本目の鎹",
+    "en": "The Fourth Staple Still Owed"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "占星術師",
+        "en": "Astrologer"
+      },
+      "specialty": {
+        "ja": "選日占星術（吉時の選定）",
+        "en": "Electional astrology, timing auspicious moments"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "歴史学者",
+        "en": "Historian"
+      },
+      "specialty": {
+        "ja": "陶磁器の修繕史",
+        "en": "History of ceramic repair practices"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "人事部長",
+        "en": "Head of Human Resources"
+      },
+      "specialty": {
+        "ja": "後継者計画と組織設計",
+        "en": "Succession planning and workforce design"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。占星術師の方、歴史学者の方、そして人事部長の方です。前回の評議会では、一滴の水を黒い子牛の唇に落とし、大きな輪の鉤ひとつを赤い宝石が留めるなか、子牛を安らかに休ませることに決めました。今日は、この作品が第53世代へどう育っていくかを決めます。まずは自己紹介と、この絵に何が見えるかをお聞かせください。",
+        "en": "Welcome, everyone: our Astrologer, our Historian, and our Head of Human Resources. Last time, the council let the single drop land on the black calf's lips, leaving her at rest while a red jewel locked one hook of the great ring. Today we decide how this work grows into Generation 53. First, please introduce yourselves and tell us what you see."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "選日占星術をやっています。物事を始めるべき瞬間を選ぶ仕事です。私にはあのフックの輪がホロスコープの円に見えます。ハウスの幅が不均等で、右側が詰まって左側が広がっている。鎖が垂れているのは左側、アセンダントの位置です。黒い子牛は牡牛座、金星の星座で、月を思わせる水の器のそばで休んでいます。ただ、空洞の中の赤や青のかすかな軌道には惑星がひとつも乗っていない。最初の提案です。その軌道に明るい天体をひとつ、金星を置いて、ちょうど鎖の上でアセンダントを越えるところにしたい。そうすればこの休息に誕生時刻が生まれます。",
+        "en": "I'm an electional astrologer: I choose the moment a thing should begin. To me that ring of hooks is a chart wheel with unequal houses, crowded on the right and stretched on the left. The chain drops from the left side, where the Ascendant sits. A black calf is Taurus, Venus's sign, resting beside a lunar bowl of water. But the faint red and blue arcs in the void have no planet on them. My first idea: put one bright body, Venus, on that orbit, just crossing the Ascendant above the chain. Then the rest has a birth time."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は割れた器を人々がどう直してきたか、宋代の鎹（かすがい）留めから日本の金継ぎまでを研究しています。占星術師さん、あなたは空で時を定めますが、私は修繕の跡で年代を定めます。このひび釉の緑の鉢には、正面に誰も直していない黒いひびがある。だからまだ歴史がなく、ただの損傷なんです。それに黒い玉の鎖が、昔の渡りの修繕職人がひびをまたいで打ち込んだ鉄の鎹の列に見える。提案です。その玉を三つか四つ、ひびをまたぐ鎹としてとめて、誰かが手放さずに大切にしてきた器にしたいんです。",
+        "en": "I study how people mended broken pots, from Song-era staple riveting to Japanese kintsugi. Astrologer, you date things by the sky. I date them by their repairs. This crazed green bowl has a dark front crack that nobody has mended, so it has no history yet, only damage. And the chain of black beads looks to me like a row of the iron staples itinerant menders once drilled across cracks. My idea: three or four of those beads stitch across the crack as rivets, so the bowl becomes an object someone cared enough to keep."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "人事部長で、専門は後継者計画と組織設計です。あの輪は業務量に問題を抱えた組織図に見えます。右側にはフックが詰め込まれ、左側は手が空いていて、ぴんと張った鎖を曲がったフック一本だけが支えている。これはキーパーソン依存のリスクです。それに子牛は休んでいるのに、次を担う者が見当たらない。私の案は、苗木を後継者と見なすことです。子牛の方へしっかり傾けて、もう一本のフックも曲げて鎖の負荷を分担させたい。歴史学者さん、あなたの鎹（かすがい）はリテンション、つまり人材の引き留めですね。いいと思います。",
+        "en": "I'm Head of HR, specifically succession planning and workforce design. I read that ring as an org chart with a workload problem: hooks crammed together on the right, idle gaps on the left, and one bent hook carrying the whole taut chain alone. That's a key-person risk. And the calf rests while nobody is visibly next in line. My idea: the seedling is the successor. Let it lean properly toward the calf, and let a second hook bend to share the chain's load. Historian, your rivets are retention. I like that."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "占星術師さん、歴史学者さんは鎖の珠を外してひびを鋲留めしたいそうですが、あなたはまさにその鎖の上に金星を昇らせたい。珠を器へ移したら、あなたの「誕生の瞬間」は崩れますか？それとも、その修繕こそがホロスコープの刻む出来事になり得ますか？",
+        "en": "Astrologer, the Historian wants to take beads off the chain to rivet the crack, but you want Venus rising right above that chain. Does moving those beads down to the bowl ruin your birth moment, or could a mending be the very event your chart is timing?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "台無しにはなりません。修繕こそ、選日のチャートを立てる典型的な出来事です。器を割る瞬間をわざわざ選ぶ人はいません。選ぶのは直す瞬間です。ですから歴史学者さん、ビーズは持っていってください。ただし数は数えてほしい。鋲を三つにすればトラインで、私の扱うアスペクトの中で一番調和的な角度です。そうすると鎖は短くなって、金星はもっと軽い線の上に昇る。それから人事部長さん、二本目のフックは思ったほど気になりません。二本で荷を分け合うのは二つの惑星のコンジャンクション、つまりパートナーシップです。アセンダントに一番近いフックなら賛成します。",
+        "en": "It doesn't ruin it. A mending is exactly the kind of event an electional chart is cast for. Nobody elects a moment to break a bowl. You elect one to repair it. So take the beads, Historian, but count them. Three rivets is a trine, the most harmonious aspect I have. Then the chain gets shorter, and Venus rises over a lighter line. And HR, your second hook bothers me less than you'd think. Two hooks sharing the load means two planets in conjunction, and that's a partnership. I'd accept it if it's the hook nearest the Ascendant."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "歴史学者さん、占星術師さんは珠を譲ってくれましたが、条件付きです。三角のアスペクトのため、ちょうど三つ。あの長さのひびに対して、三つという数は実際の修繕職人の仕事として誠実ですか？それに、頭上に輝く金星は修繕の物語にふさわしいでしょうか、それとも器の見せ場を奪ってしまいますか？",
+        "en": "Historian, the Astrologer just handed you the beads, but on her terms: exactly three, for a trine. Is three honest to how menders actually stitched a crack that long? And does a bright Venus rising overhead belong in a repair story, or does it steal the bowl's moment?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "正直に言うと、あの長さのひびなら指一本分の間隔で七つか八つは鎹が要ります。でも、上の口縁に三つなら嘘じゃない。ひびは縁から広がるので、職人は必ずそこから留め始めたんです。つまり修繕の途中、終わっていない状態。それは人事部長の後継者の話にも合います。誰かが続きを引き継がなきゃいけない。占星術師さん、金星は残していいです。ただ小さな宵の明星として。職人が道具をしまう時刻の星です。子牛の唇の濡れた光や、新しい鉄の鎹より明るくなったら、空が器の瞬間を奪ってしまいます。",
+        "en": "Honestly, a crack that long would take seven or eight staples, a finger-width apart. But three is still truthful if they sit at the top, at the rim, where menders always started because that's where a crack spreads. So it's a repair begun, not finished, and that suits HR's successor: someone has to carry on. Astrologer, Venus can stay, but as the small evening star, the hour a mender packs his tools. If she outshines the wet glint on the calf's lips or the new iron staples, the sky has taken the bowl's moment."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "人事部長さん、歴史学者さんがあなたの後継者計画を具体的にしてくれました。縁に三つの鋲、始まったけれど終わっていない修繕、そして誰かがそれを引き継がなければならない。その「誰か」は絵の中の誰でしょう？苗木ですか、子牛ですか、それともまだ誰もいないのか。引き継ぎは、具体的にどう見えればいいですか？",
+        "en": "Head of HR, the Historian just made your succession plan literal: three rivets at the rim, a repair begun but not finished, and someone has to carry on. Who is that someone in the picture? The seedling, the calf, or nobody yet? And concretely, how would we see the handover?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "苗木です。子牛は現職者で、休む権利を得ている。眠っている人に次の仕事は任せません。引き継ぎを見せるには二つ必要です。残っている仕事と、それに手を伸ばす後継者。だから三つの鎹の下に、四つ目の鎹のドリル穴を二つ、空のまま描く。そして松から細い根を一本、縁に沿ってその穴へ伸ばし、黒い玉をひとつだけ運ばせる。歴史学者さん、後継者が決まっている未完の修理は、放置ではなく計画ですよ。",
+        "en": "The seedling. The calf is the incumbent: she's earned her rest, and you don't hand the next job to someone asleep. A handover needs two things visible: the work still to do, and the successor reaching for it. So below the three rivets, mark the fourth staple's two drill holes, empty. Then let one pale root from the pine creep along the rim toward those holes, carrying a single loose black bead. Historian, an unfinished repair with a named successor isn't neglect, it's a plan."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "占星術師さん、計画には空いた穴で待つ四つ目の鋲が加わり、あなたのきれいなトラインは崩れます。さらに歴史学者さんは、金星を子牛の濡れた唇より暗い、小さな宵の明星にしたいと。両方受け入れられますか？それと、二つ目の鉤はどこで曲がるのか、はっきり決めてください。",
+        "en": "Astrologer, the plan now has a fourth staple waiting in empty holes, which breaks your neat trine, and the Historian wants Venus as a small evening star, dimmer than the calf's wet lips. Can you live with both? And pin down your second hook: exactly where does it bend?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "どちらも受け入れます、喜んで。空いた穴は、占星術でいうアプライのアスペクトです。トラインはもうすぐだけど、まだ正確には結ばれていない。チャートの中で一番強い約束です。金星については歴史学者さんの言う通りです。宵の明星は太陽のすぐあとに沈みますし、あの輪切りの円盤はもう地平線に乗っています。だから金星は小さく、左の縁の低いところに置いて、子牛の唇よりも暗く。二本目のフックは、宝石のついたフックのすぐ上、アセンダント側に一つ上がったものです。それが下に曲がって、同じ鎖の輪をつかむ。",
+        "en": "I can live with both, and gladly. Empty holes are what we call an applying aspect: the trine is coming but isn't exact yet. An applying aspect is the strongest promise in a chart. And the Historian is right about Venus. As the evening star she sets just after the Sun, and that sliced disc is already on the horizon. So keep her small, low over the left rim, dimmer than the calf's lips. The second hook is the one directly above the jewelled hook, one step up toward the Ascendant. It bends down and grips the same chain link."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めて、決定案をまとめます。残すもの：鉤の輪と虚空、赤い宝石、濡れた唇で休む子牛、器、水たまり、円盤、霜の大地、松。変えるもの：鎖の珠から作った鉄の鎹三つで、前面のひびの上端、縁のところを留める。その下に四つ目を待つ空いた穴が二つ。松から伸びる淡い根が縁を這い、ひと粒の珠を運んでその穴へ向かう。鎖は短くなる。宝石の鉤のすぐ上の鉤が曲がって同じ輪を掴む。左の縁の上、低いところに小さな宵の明星の金星を、子牛の唇より暗く。占星術師さん、歴史学者さん、人事部長さん、このままでよいか、修正があるか教えてください。",
+        "en": "Let me close here with a draft. Keep: the hook ring and void, the red jewel, the calf at rest with her wet lips, the bowl, pool, disc, frost and pine. Change: three iron staples, made from chain beads, rivet the top of the front crack at the rim; two empty drill holes wait below for a fourth; a pale root from the pine creeps along the rim carrying one loose bead toward them; the chain grows shorter; the hook just above the jewelled one bends to grip the same link; a small, low Venus appears as the evening star over the left rim, dimmer than the calf's lips. Astrologer, Historian, Head of HR: accept or amend?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。これでチャートに必要なものが揃いました。出来事と瞬間、それにまだ結ばれていないアプライのアスペクト。職人さんに一つだけお願いがあります。金星は鎖の少し左、地平線近くの低い位置に、光の筋のない静かな点として置いてください。最初に現れる一番星であって、スポットライトではありません。飾りに見えてしまうと、誕生の瞬間が失われます。",
+        "en": "I accept. The chart now has everything it needs: an event, a moment, and an aspect that's applying but not yet exact. One note for the craftsman. Venus should sit a little to the left of the chain, low near the horizon, as a steady point with no rays. She should be the first star out, not a spotlight. If she reads as decoration, the birth moment is lost."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。ただ、どうしても必要な修正を一つ。三つの鎹は、ちゃんとひびをまたいでいなければいけません。短い黒い鉄の棒で、ひびに直交して、両側に一本ずつ脚が打ち込まれている。それぞれの穴のまわりは釉薬が少し欠けている。玉が器の上に載っているだけに見えたら、それは飾りであって修繕じゃない。話全体が崩れます。下の二つの空いた穴も同じようにひびの両側に置いて、四つ目の鎹がどこに入るのか誰が見てもわかるようにしてください。",
+        "en": "I accept, with one amendment I consider essential. The three staples must actually straddle the crack: each a short dark iron bar with one leg sunk on either side, perpendicular to the line, the glaze slightly chipped around each drill hole. If they read as beads simply resting on the bowl, it's decoration, not a repair, and the whole story collapses. The two empty holes below should sit on either side of the crack the same way, so anyone can see exactly where the fourth staple belongs."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "承認しますが、一点だけ修正を。根ははっきり「到着」していなければいけません。根の先端は上の空いた穴のすぐ縁にあって、玉をそこで抱えている。縁の途中ではなく。道半ばで止まった後継者は、ただの欠員に見えます。前回の評議会も松の傾きが弱すぎたと悔やんでいました。だから松もひびの方へはっきり傾けて、苗木から根、玉、穴へと視線が流れるようにしたい。そうすれば引き継ぎが一目で読めます。",
+        "en": "I accept, with one amendment. The root must visibly arrive: its tip should rest right at the edge of the upper empty hole, the loose bead held there, not halfway along the rim. A successor stranded mid-journey reads as a vacancy, and last council already regretted that the pine's lean was too slight. So let the pine lean clearly toward the crack too, so the eye travels from seedling to root to bead to holes. Then the handover is legible at a glance."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致で決定しました。器は初めての修繕を受けます。前面のひびの上端を本当にまたぐ鉄の鎹が三つ、四つ目を待つ空いた穴が二つ、そして松の根がひと粒の珠を運んでその穴にたどり着き、後継者がそこに立ちます。鎖は短くなり、二つ目の鉤が荷を分け合い、金星が低く最初の宵の明星として現れます。三つの修正はすべて採用しました。皆さん、ありがとうございました。",
+        "en": "The council has decided, unanimously. The bowl receives its first repair: three iron staples truly straddling the top of the front crack, two empty drill holes waiting for a fourth, and the pine's root arriving at those holes with a loose bead, the successor in place. The chain shortens, a second hook shares its load, and Venus appears low as the first evening star. All three amendments are adopted. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い夜。霜の粒が散る平原の上で、鉤の輪が黒い虚空を巻き、地平線には切られた赤琥珀の太陽が半ば昇っていて、そのすぐ左に小さく淡い金星がある。張った黒い珠の鎖が一本の長い輪から下がり、二つの鉤がそれを支え、鎖の先の鉤は小さな鈍い赤い宝石に載っている。琥珀の水たまりを湛えた大きな貫入の緑の器の向こうの縁には、目を開けた黒い子牛が休み、唇に暖かく濡れた光が灯る。松の苗木は器の前面の暗いひびの方へ傾いている。そのひびの上端を三つの鉄の鎹がまたぎ、その下で空いた穴が二つ待っている。松から伸びた淡い根が縁を回り、上の穴のそばに黒い珠をひと粒置いている。",
+        "en": "Done. A dark night: a hooked ring curls around a black void above a speckled frost plain, and a sliced red-amber sun sits half-risen on the horizon, with a small pale Venus just to its left. A taut chain of black beads hangs from one long link, held by two hooks, and ends at a hook resting on a small dull red jewel. On the far rim of a large crazed green bowl with an amber pool lies a black calf, eye open, with a warm wet glint on her lips, while a pine seedling leans toward the bowl's dark front crack. Three iron staples cross the top of that crack, two empty holes wait below them, and a pale root runs from the pine round the rim to lay one black bead beside the upper hole."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、チャートは立ちました。金星はまさにいるべき場所に出ています。沈みかけた円盤の横、鎖の真下に、小さく、静かに、低く。鋲はとても小さいですが、これで修繕のために選ばれた時刻として読めるようになりました。四本目の鋲はまだアプライの途中です。",
+        "en": "Yes, the chart is cast. Venus came out exactly where she belongs: small, steady and low beside the setting disc, right under the chain. The staples are tiny, but the moment is now readable as an hour chosen for mending, with the fourth staple still applying."
+      },
+      "titleProposal": {
+        "ja": "繕いの刻",
+        "en": "The Mending Hour"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "正直、鎹は思ったより小さくて、ひびの頭にある小さな結び目みたいで、近づかないと見つかりません。でも、ちゃんとひびをまたいでいるし、縁をまわる白っぽい根のおかげで、器がただ壊れたものじゃなく、大事に持たれているものに見える。これでこの器には歴史ができました。まだ残っている仕事の名前で呼びたいですね。",
+        "en": "Honestly, the staples are smaller than I hoped, a little knot at the head of the crack you have to lean in to find, but they do cross it, and the pale root running round the rim makes the bowl look kept rather than merely broken. It has a history now. I'd call it after the work still owed."
+      },
+      "titleProposal": {
+        "ja": "四つ目の鎹",
+        "en": "The Fourth Staple"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "おおむね期待どおりです。淡い根が縁をぐるりと渡りきって到着しているので、後継者は欠員ではなく任命された者として読めます。ただ鎹が小さすぎて、引き継ぎ資料としては少し薄いですね。歴史学者さんに賛成です。まだ残っている仕事の名で呼びましょう。",
+        "en": "Mostly yes: the pale root clearly travels the whole rim and arrives, so the successor reads as appointed, not a vacancy, though the staples are so small the handover file is thinner than I'd like. I back the Historian: name it after the work still owed."
+      },
+      "titleProposal": {
+        "ja": "まだ残る四本目の鎹",
+        "en": "The Fourth Staple Still Owed"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "歴史学者さんと人事部長さんはともに「まだ残る仕事」にちなんだ名前を望み、占星術師さんの「まだ成立していない四つ目の鎹」も同じ方向を指しています。そこで第53世代の題名は「まだ残る四本目の鎹」とします。繕いは始まり、後継者はたどり着き、宵の明星がその刻を守っています。皆さん、ありがとうございました。これにて評議会を閉会します。",
+        "en": "The Historian and the Head of HR both asked to name it after the work still owed, and the Astrologer's applying fourth staple points the same way. So Generation 53 is titled \"The Fourth Staple Still Owed.\" The mending has begun, the successor has arrived, and the evening star keeps the hour. Thank you all; the council is closed."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "器のひびに、始まったが終わっていない修繕を施す。縁に鉄の鎹三つ、四つ目を待つ空いた穴二つ、そして後継者として珠を運んでたどり着く松の根。二つ目の鉤が鎖の荷を分け合い、小さな金星が宵の明星として昇る。",
+      "en": "The bowl's crack gets a repair begun but unfinished: three iron staples at the rim, two empty holes for a fourth, and the pine's root arriving with a loose bead as successor; a second hook shares the chain's load; a small Venus rises as the evening star."
+    },
+    "keep": {
+      "ja": "かすかな弧を抱く鉤の輪と虚空、鉤を留める赤い宝石、唇の琥珀の濡れた光を空の下で最も明るい暖色とする休む黒い子牛、貫入の緑の器、錆色の水たまり、切られた円盤、霜の大地、松の苗木と囲い。",
+      "en": "Hook ring and dark void with faint arcs, red jewel locking its hook, resting black calf with the wet amber lip glint as the brightest warm point below the sky, green crazed bowl, rust pool, sliced disc, frost plain, pine seedling and guard ring."
+    },
+    "change": {
+      "ja": "黒い鉄の鎹三つが縁のところでひびの上端をまたぎ、ひびに直角に、両側に脚を沈め、各穴の周りの釉は少し欠ける。その下にはひびの両側に四つ目のための空いた穴が二つ。松ははっきりとひびの方へ傾き、淡い根が縁を這って、先端が上の空き穴の縁に届き、黒い珠をひと粒抱える。鎖は短く。宝石の鉤のすぐ上の鉤が曲がって同じ輪を掴む。光芒のない小さな金星が鎖の左、地平線近くの低い位置に、子牛の唇より暗く灯る。",
+      "en": "Three dark iron staples straddle the top of the front crack at the rim, perpendicular, legs sunk on either side, glaze chipped at each hole; two empty holes below flank the crack for a fourth; the pine leans clearly toward the crack and a pale root runs along the rim, its tip resting at the upper empty hole holding one loose black bead; chain shortened; the hook above the jewelled hook bends to grip the same link; a small rayless Venus sits low near the horizon left of the chain, dimmer than the calf's lips."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Generation 53 evolves the current image; preserve everything not named here: black sky, the hook ring with its uneven spacing, dark void and faint red/blue arcs, the red jewel under its bent hook, the speckled frost plain, sliced red-amber disc, green crazed bowl with rust pool, black resting calf with open eye, root glow, and the wet amber glint on her lips, which must remain the brightest warm point below the sky.\n\n1. REPAIR: At the top of the dark front crack, where it meets the rim, add three short dark iron staples (riveting staples), each a small bar laid perpendicular across the crack with a leg sunk into a drill hole on each side, a tiny pale chip in the glaze around every hole. Space them about a finger-width apart going down the crack. They must clearly read as staples straddling the crack, never as beads resting on the surface.\n2. Just below the third staple, two empty drill holes, one on each side of the crack, exactly where a fourth staple would go.\n3. SUCCESSOR: Make the pine seedling lean clearly toward the crack. From its base, a pale thin root creeps along the rim to the crack; its tip rests right at the upper empty hole, holding one loose black bead (same as the chain beads). The eye should travel seedling, root, bead, holes.\n4. CHAIN: Shorten it by about three beads, so it is lighter.\n5. SECOND HOOK: The hook directly above the jewelled hook (toward upper left) bends down and grips the same chain link.\n6. VENUS: One small, steady, rayless pale point, low near the horizon, slightly left of the chain. First star of evening, dimmer than the calf's lips, not decorative."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "器の前面の暗いひびの上端に、ひびと直角に黒い鉄の鎹を三つ渡した。脚は穿った穴に沈み、穴のまわりの釉は淡く欠けている。その下には四つ目のための空いた穴を二つ開けた。松はひびの方へ13°傾き、根元から淡く揺れる根が縁を回って鎹の脇を下り、上の空き穴で黒い珠をひと粒抱える。鎖は珠を三つ減らし、一本の長い共有の輪から始まるようにした。その輪を上の鉤が曲がって掴む。鎖の左、地平線の低いところに光芒のない小さな金星を置いた。コードを容量内に収めるため、古いコメントを短くまとめた。",
+      "en": "Added three dark iron staples laid square across the top of the bowl's dead front crack, each leg sunk in a drilled hole ringed by a pale glaze chip, plus two empty holes below for a fourth; the pine now leans 13° toward the crack and a pale wobbling root runs from its foot round the rim and down beside the staples to rest a loose black bead at the upper empty hole. The chain lost three beads and now starts at one long shared link, gripped by the hook above, which bends down into it; a small rayless Venus sits low over the horizon left of the chain. Old comments were condensed to keep the code under the size limit."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い夜。霜の粒が散る平原の上で、鉤の輪が黒い虚空を巻き、地平線には切られた赤琥珀の太陽が半ば昇っていて、そのすぐ左に小さく淡い金星がある。張った黒い珠の鎖が一本の長い輪から下がり、二つの鉤がそれを支え、鎖の先の鉤は小さな鈍い赤い宝石に載っている。琥珀の水たまりを湛えた大きな貫入の緑の器の向こうの縁には、目を開けた黒い子牛が休み、唇に暖かく濡れた光が灯る。松の苗木は器の前面の暗いひびの方へ傾いている。そのひびの上端を三つの鉄の鎹がまたぎ、その下で空いた穴が二つ待っている。松から伸びた淡い根が縁を回り、上の穴のそばに黒い珠をひと粒置いている。",
+    "en": "A dark night: a hooked ring curls around a black void above a speckled frost plain, and a sliced red-amber sun sits half-risen on the horizon, with a small pale Venus just to its left. A taut chain of black beads hangs from one long link, held by two hooks, and ends at a hook resting on a small dull red jewel. On the far rim of a large crazed green bowl with an amber pool lies a black calf, eye open, with a warm wet glint on her lips, while a pine seedling leans toward the bowl's dark front crack. Three iron staples cross the top of that crack, two empty holes wait below them, and a pale root runs from the pine round the rim to lay one black bead beside the upper hole."
+  },
+  "minutes": {
+    "ja": "第53世代の評議会：占星術師（吉時選定）、歴史学者（陶磁器修繕史）、人事部長（後継者計画）。占星術師は輪をホロスコープと読み、鎖の上に金星を昇らせたいと提案。歴史学者は未修繕のひびを見て、鎖の珠を鉄の鎹にと主張。人事部長は一つの鉤に荷が集中する危うさを指摘し、苗木を後継者とした。対立点は鎖を誰の物語に使うか、空が器より目立つべきか。修繕こそ星図が刻む出来事とされ、金星は小さな宵の明星に留めて全会一致。残す：輪、虚空、宝石、唇の濡れた子牛、器、水たまり、円盤、霜、松。変更：ひびの上端をまたぐ鎹三つ、四つ目を待つ空き穴二つ、松が傾き淡い根が縁を回って珠を穴へ運ぶ、鎖を短く、二つ目の鉤が同じ輪を掴む、鎖の左低くに光芒のない金星。心残り：鎹が小さすぎて読み取りにくい。題名「まだ残る四本目の鎹」。",
+    "en": "Gen 53 council: Astrologer (electional timing), Historian (ceramic repair), Head of HR (succession). The Astrologer read the ring as a chart wheel and wanted Venus rising over the chain; the Historian saw an unmended crack and wanted chain beads as iron staples; HR saw key-person risk in one hook and the seedling as successor. Conflict: who claims the chain, and must the sky outshine the bowl? Resolved: a mending is the event the chart times; Venus stays a small evening star. Unanimous. Kept: ring, void, jewel, calf with wet lips, bowl, pool, disc, frost, pine. Changed: three staples straddle the crack's top, two empty holes await a fourth, pine leans, a pale root rounds the rim to lay a bead at the holes, chain shorter, a second hook grips the same link, low rayless Venus left of chain. Regret: staples too small to read. Title: \"The Fourth Staple Still Owed\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

@@ -1258,8 +1258,32 @@
       "createdAt": "2026-12-15T18:28:52.409Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dg-rMRsDsdF/"
+    },
+    {
+      "n": 53,
+      "title": {
+        "ja": "まだ残る四本目の鎹",
+        "en": "The Fourth Staple Still Owed"
+      },
+      "experts": [
+        {
+          "ja": "占星術師",
+          "en": "Astrologer"
+        },
+        {
+          "ja": "歴史学者",
+          "en": "Historian"
+        },
+        {
+          "ja": "人事部長",
+          "en": "Head of Human Resources"
+        }
+      ],
+      "createdAt": "2026-12-16T00:27:17.310Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 52,
-  "updatedAt": "2026-12-15T18:30:03.691Z"
+  "latest": 53,
+  "updatedAt": "2026-12-16T00:27:17.311Z"
 }

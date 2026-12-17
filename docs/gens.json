@@ -1426,8 +1426,32 @@
       "createdAt": "2026-12-17T12:31:14.496Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhDL4jrHUG-/"
+    },
+    {
+      "n": 60,
+      "title": {
+        "ja": "常夜灯に受けとめられた最後の熱",
+        "en": "The Last Heat, Received by the Night Lamp"
+      },
+      "experts": [
+        {
+          "ja": "ガラス工芸家",
+          "en": "Glass Artist"
+        },
+        {
+          "ja": "マラソンランナー",
+          "en": "Marathon Runner"
+        },
+        {
+          "ja": "介護福祉士",
+          "en": "Care Worker"
+        }
+      ],
+      "createdAt": "2026-12-17T18:32:23.843Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 59,
-  "updatedAt": "2026-12-17T12:32:38.675Z"
+  "latest": 60,
+  "updatedAt": "2026-12-17T18:32:23.845Z"
 }

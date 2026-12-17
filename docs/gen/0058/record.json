@@ -1,0 +1,437 @@
+{
+  "generation": 58,
+  "createdAt": "2026-12-17T06:33:31.019Z",
+  "seed": 1691108073,
+  "imageHash": "1ec0eb4e1089f6cba6d436579405fb7e86c89cf6fdfcdf9642b4eee81b4d8a7f",
+  "title": {
+    "ja": "二つの循環、一筋のひび",
+    "en": "Two Circulations, One Crack"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "気象予報士",
+        "en": "Weather Forecaster"
+      },
+      "specialty": {
+        "ja": "夜間の放射冷却・霜予報",
+        "en": "Nighttime radiation frost forecasting"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "看護師",
+        "en": "Nurse"
+      },
+      "specialty": {
+        "ja": "新生児集中治療室の夜勤看護",
+        "en": "Neonatal intensive care night nursing"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "ガラス工芸家",
+        "en": "Glass Artist"
+      },
+      "specialty": {
+        "ja": "バーナーワークのとんぼ玉制作",
+        "en": "Flameworked glass bead making"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。気象予報士の方、看護師の方、そしてガラス工芸家の方です。前回の評議会は、器の上の光を二つの別々の脈に分けました。上には輪をまとった白い粒、下にはかすかな琥珀色の芽、そしてその間には何も渡らない暗い継ぎ目です。今日は、この作品が第58世代へどう進化すべきかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Weather Forecaster, our Nurse, and our Glass Artist. Last time, the council split the light into two separate pulses on the bowl, a ringed white bead above and a faint amber stub below, with a dark seam that nothing crosses. Today we decide how the work evolves into Generation 58. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は晴れて風のない夜の放射冷却と霜を予報しています。だからこの平原は私の専門領域です。あの暗い継ぎ目は、私には逆転層に見えます。下の暖かい空気が突き抜けられない蓋ですね。ただ、少し離れると二つの脈は見えません。数ピクセルが霧に紛れてしまう。本当の霜の夜には冷気が溜まって、地面に模様を描きます。だから平原の霜に白い玉へ応えさせたい。霜溜まりのように、鉢の下の地面に白く濃い輪を広げるんです。継ぎ目を越えるものは何もないのに、平原が脈を感じている。そういう絵にしたいです。",
+        "en": "I forecast radiation frost on clear, still nights, so this plain is my home ground. That dark seam reads to me as a temperature inversion: a lid that warm air below can't punch through. But from a distance the two pulses are invisible, a few pixels lost in fog. On a real frost night the cold pools and draws patterns on the ground. I'd let the frost on the plain answer the bead: a frost hollow, denser white rings spreading across the ground beneath the bowl. The plain would feel the pulse without anything crossing the seam."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "新生児集中治療室で夜勤をしている看護師です。私には、暗い保育器の中の小さな患者に見えます。でも、ドアのところからでは誰も脈を数えられない。NICUでは心臓そのものより循環を見るんです。肌に赤みがあるか、押したあと色が戻るか。予報士さんの霜はまさにそれ、末梢の脈ですね。一つ足したいのは、ビーズの輪ごとに器の釉と子牛がほんのり赤らみ、スタブのずれた拍では白っぽく血の気が引くようにすること。体全体で循環が見えるように。",
+        "en": "I'm a night nurse in neonatal intensive care. What I see is a tiny patient under a dark incubator, and a pulse nobody at the door could count. In the NICU we don't stare at the heart, we check perfusion: is the skin pink, does colour return when you press? Our forecaster's frost is exactly that, a distal pulse. I'd add one thing: let the bowl's glaze and the calf flush faintly with each bead ring, and blanch pale in the stub's off-beat, so the whole body shows the circulation."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "ガラス工芸家で、バーナーでとんぼ玉を作っています。私にはあの白い点は、釉の中で光っているんじゃなくて、表面に乗っているだけの玉に見えるんです。だから数ピクセルのままなんですよ。ガラスに入った光はじっとしていません。壁が光を運ぶし、貫入の入った釉ならひびの一本一本が光を拾う。玉の光を貫入に沿って、鉢の上半分に明るい細い筋として走らせたい。琥珀の切れ端の光は高台のほうへ下ろします。看護師さん、それがあなたの言う紅潮です。ただ、ひびの線で描くんです。継ぎ目は暗いまま。ひびは光を止めますから。",
+        "en": "Glass artist; I make flameworked beads at the torch. To me that white dot is a bead sitting on glaze, not glowing inside it, and that's why it stays a few pixels. Light put into glass doesn't stay put: the wall carries it, and every crack in a crazed glaze catches it. I'd let the bead's light run up through the crazing as bright hairline veins across the upper bowl, and the stub's amber run down toward the foot. Nurse, that's your flush, but drawn as fractures. The seam stays dark, because a crack stops light."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "同じ問題に三つの答えが出ましたが、場所がそれぞれ違いますね。予報士さん、ガラス工芸家さんは、光はガラスの中にとどまってひびを伝うと言っています。あなたは平原に表したい。器の下の霜は、光がガラスの外へ出なくても粒に応えられますか？それとも外へ出る必要がありますか？",
+        "en": "Three answers to the same problem, but in different places. Forecaster, our Glass Artist says light stays inside the glass and travels along cracks. You want it to show up out on the plain. Can frost under the bowl answer the bead without the light leaving the glass? Or does it have to escape?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "逃げる必要はありません。霜は光でできるのではなく、熱が奪われることでできるんです。晴れた夜には、物の下の地面は空が遮られるので霜が付きません。だからガラス工芸家さんのひびを使わせてもらいます。琥珀の芽の光を高台まで伝わせて、高台が平原に触れるところで霜が輪の形に薄くなる。芽のずれた拍子に合わせた、暗い融解の輪です。ガラスの外は何も光らない。地面が、熱の漏れた場所を見せるだけです。それは看護師さんの言う末梢循環を、地面から読むことでもあります。",
+        "en": "It doesn't have to escape. Frost isn't made by light, it's made by heat leaving. On a clear night the ground under any object stays frost-free because the object blocks the sky. So I'll take the Glass Artist's cracks: let the stub's amber run down to the foot, and where the foot touches the plain, the frost thins in rings, a dark thaw halo following the stub's off-beat. Nothing glows outside the glass. The plain just shows where warmth leaked, which is also the Nurse's perfusion, read from the ground."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "看護師さん、ここに本当の対立があります。あなたは釉薬も子牛も含めた体全体が、粒に合わせて赤らみ、芽に合わせて青ざめることを望んでいます。でも一つの体が両方のリズムを示したら、それは前回禁じた「橋」になりませんか？ガラス工芸家さんは、ひびを境にそれぞれの脈を片側に留めたい。その分け方を受け入れられますか？",
+        "en": "Nurse, here's a real tension. You want the whole body, glaze and calf, to flush with the bead and blanch with the stub. But if one body shows both rhythms, isn't that the bridge last council forbade? The Glass Artist would keep each pulse on its own side of the crack. Would you accept that split?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、受け入れます。むしろ看護ではそのほうが自然です。新生児には右手と足、二か所にサチュレーションのプローブを付けます。上半身はピンクなのに下半身はくすんでいる、その上下の差こそが診断になるんです。だから継ぎ目で体を分けましょう。上は子牛と器の上部の釉が、ガラス作家さんの白い筋に沿ってビーズと一緒に赤らむ。下は器の下部と高台がスタブと一緒に琥珀色に流れて、予報士さんの解けた輪につながる。体は一つ、循環は二つ。その食い違いこそ、見る人が読み取るものです。",
+        "en": "Yes, I accept it, and nursing actually prefers it. In newborns we clip two saturation probes, right hand and a foot. When the upper body is pink and the lower body dusky, that difference across the duct is the diagnosis. So split the body at the seam: above it, the calf and upper glaze flush with the bead along the Glass Artist's white veins; below it, the lower bowl and foot run amber with the stub, down into the Forecaster's thaw rings. Two circulations, one body. The mismatch is what viewers will read."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "形が見えてきましたね。継ぎ目の上は白い筋、下は琥珀色、平原には解けた霜の輪。ガラス工芸家さん、前回の心残りは、まだ数ピクセルで遠くから読めないことでした。あなたの筋は実際どこまで、どのくらい明るく伸びますか？それから子牛はガラスではありません。赤らませますか、それとも暗い影のままにしますか？",
+        "en": "A plan is forming: white veins above the seam, amber below, thaw rings on the plain. Glass Artist, last council's regret was that it was still a few pixels and unreadable from afar. How far do your veins actually reach, and how bright? And the calf isn't glass. Does it flush, or stay a dark silhouette?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "縁まで全部です。ガラスはライトパイプのように働くので、壁に入った光は切り口から出てきます。だから枝分かれした筋を十数本、出だしは玉と同じ明るさで、口縁でもまだ三分の一くらいの明るさを残す。そうすると上の縁全体が一本の途切れない白い線になって光るんです。部屋の向こうからでも見えるのはその線です。子牛は暗いシルエットのまま。肉はガラスじゃないですから。ただ、光る縁に接しているところだけ、逆光で細い白い輪郭が出ます。継ぎ目の下では、高台が同じように琥珀色に光ります。",
+        "en": "All the way to the rim. Glass works like a light pipe: what enters the wall comes out at the cut edge. So a dozen or more branching veins, as bright as the bead where they start and still about a third as bright at the lip, and then the whole upper rim lights up as one continuous white line. That line is what reads from across the room. The calf stays a dark silhouette, because flesh isn't glass, but where it lies against the lit rim it gets a thin white backlit edge. Below the seam, the foot ring glows amber the same way."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "看護師さん、あなたの視点で確認させてください。白く連なる縁と十数本の筋は、かなりの光量です。前回は粒を一番明るい点、つまり患者として残しました。明るい縁は患者をかき消しませんか？それとも、モニターが赤ちゃんより明るくても構いませんか？それに静止画で、赤らみがリズムを刻んでいることを、どうやって見せますか？",
+        "en": "Nurse, a check from your side. A continuous white rim plus a dozen veins is a lot of light. Last council kept the bead as the brightest point, the patient. Does a lit rim drown the patient, or is it fine for the monitor to be brighter than the baby? And in a still image, how does anyone see a flush happening in rhythm?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "NICUでは夜、モニターを暗くします。画面が赤ちゃんより明るくてはいけないから。だから縁の明るさはビーズの半分くらいに抑えてください。それでも離れて見れば一本の線として読めます。静止画でのリズムについては、心電図の記録紙だって静止画です。筋を均一に光らせないで、ビーズの不揃いな三つの輪と同じ間隔で明るい帯が並ぶようにする。進んでいる途中の波を止めたように。その間隔を縁にも明るい粒として繰り返す。継ぎ目の下の琥珀の帯は、スタブ自身のずれた拍を守ります。",
+        "en": "In the NICU at night we dim the monitors, because the screen must never outshine the baby. So cap the rim at about half the bead's brightness; it can still read from across the room as a line. As for rhythm in a still: a rhythm strip is a still too. Don't light the veins evenly. Make them brighten in bands spaced exactly like the bead's three uneven rings, like a wave caught mid-travel, and repeat that spacing as brighter beads along the rim. Below the seam, the amber bands keep the stub's own off-beat."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づいてきました。予報士さん、残る二つはあなたの領分です。まず解けた霜の輪を具体的に。いくつ、どのくらいの幅で、霜に対してどれほど暗くしますか？次に、まだ誰も空に触れていません。薄暗い渦巻きは今も全体の上にかかっています。晴れて風のない夜として、そのまま残しますか、それとも変えますか？",
+        "en": "We're close. Forecaster, two loose ends are yours. First, make the thaw rings concrete: how many, how wide, and how dark against the frost? Second, nobody has touched the sky. The dim spiral still hangs over all this. Does your clear, still night keep it as it is, or change it?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "まず輪です。高台の真下に霜のない暗い地面、その外に芽のずれた拍子の間隔で平たい楕円を二つ。外側の輪は鉢の幅の1.5倍くらい。それぞれ指一本分ほどの帯で、霜が三分の一まで薄くなり、真っ黒ではなく暗い地面が透けて見える。輪の外は霜がびっしり。次に空です。霜は晴れた空の下でしかできません。渦は暗いままで、その暗い目の中に、鋭く冷たい星をいくつか開けてください。その晴れた穴こそ、平原が凍っていく理由なんです。",
+        "en": "Rings first: a bare dark patch right under the foot, then two flattened ellipses spaced in the stub's off-beat, the outer one about one and a half bowl-widths across. Each ring a band roughly a finger thick where the frost thins to a third, so dark ground shows through, not black. Outside them, full frost. Now the sky: frost only forms under a clear sky. Keep the spiral dim, but open its dark eye into a few sharp, cold stars. That clear hole is the reason the plain is freezing."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ガラス工芸家さん、まだ看護師さんに答えていませんね。彼女は縁の明るさを粒の半分までに抑え、筋も均一でなく帯状に光らせる案です。それで納得できますか？それから渦巻きの目に入る新しい星も、粒より暗くすべきでしょうか？それぞれ短く、はいかいいえでお願いします。そのあと決定に向かいます。",
+        "en": "Glass Artist, you haven't answered the Nurse yet. She capped your rim at half the bead's brightness, with the veins lit in bands instead of evenly. Can you live with that? And the new stars in the spiral's eye: should they stay dimmer than the bead too? A short yes or no on each, please, then we'll move toward a decision."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "上限はそれでいいです。帯にするのも理にかなっています。ガラスの中の光は、偏光板で見る徐冷のひずみのように、本当に明暗の帯になって伝わるんです。縁の玉はぼやけた塊じゃなく、小さく鋭い点にしてください。そうすれば線が切子ガラスに見えます。星もイエスです。玉より暗く、針のように鋭く、ハローなしで。そうすれば星は冷たく遠い光に見えて、玉は温かく近いままです。星が玉より明るいと、玉が空の映り込みに見えてしまいますから。",
+        "en": "Yes to the cap. Banding is honest, too: light in glass does travel in bright and dark bands, the way annealing stress shows under a polarizer. Make the rim beads small, sharp points, not soft blobs, so the line reads as cut glass. Yes on the stars as well. They should be dimmer than the bead and pin-sharp, with no halo. That way they read as cold, distant light and the bead stays warm and near. A star brighter than the bead would make it look like a reflection of the sky."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を閉じます。案です。二つの脈と、何も渡らない暗い継ぎ目は残し、粒は一番明るい点のままにします。変えるのは三つです。粒から白い筋が上へ走り、縁を光らせます。芽から琥珀色が下へ走り、器の足から霜の上の解けた輪へ広がります。そして渦巻きの目が開いて、冷たい星がいくつか現れます。皆さん、承認か修正をお願いします。",
+        "en": "Let me close here. Draft: we keep both pulses and the dark seam with nothing crossing it, and the bead stays the brightest point. We change three things. White veins run up from the bead and light the rim. Amber runs down from the stub to the foot and into thaw rings on the frost. The spiral's eye opens into a few cold stars. Each of you, please accept or amend."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。ただし、職人さんがまたぼんやりした染みを描かないように、修正を一つ入れさせてください。融解の輪を正確に書き込んでほしいんです。高台の下に霜のない暗い地面、芽のずれた拍子の間隔で平たい輪を二つ、外側は鉢の幅の1.5倍ほど、帯の中は霜を三分の一まで薄く。それから合意した細部も残してください。縁は玉の半分の明るさで、帯状に光らせる。星は針のように鋭く、玉より暗く。この数字がないと、前回の後悔をまた繰り返します。",
+        "en": "I accept, with one amendment so the craftsman doesn't draw a faint smudge again. Write the thaw rings down exactly: a bare dark patch under the foot, two flattened rings in the stub's off-beat spacing, the outer one about one and a half bowl-widths, frost thinned to a third inside each band. And keep the details we agreed: rim at half the bead's brightness, lit in bands, and the stars pin-sharp and dimmer than the bead. Without those numbers, last council's regret repeats."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "受け入れますが、一つだけ欠かせない修正があります。静止画で脈を読めるようにするのは、これしかないからです。白い筋の明るい帯と縁の明るい点は、ビーズの不揃いな三つの輪の間隔をそのまま繰り返すこと。下の琥珀の帯はスタブのずれた拍を繰り返すこと。二つの間隔がはっきり違わなければ、手はピンクで足はくすんでいる、というあの食い違いが読み取れません。それと、子牛は暗いままで、ガラス作家さんが言った細い逆光の縁だけにしてください。",
+        "en": "I accept, with one amendment I consider essential, because it is the only thing that makes the pulse readable in a still. The bright bands on the white veins and the bright points along the rim must repeat the bead's three uneven ring spacings exactly, and the amber bands below must repeat the stub's off-beat. If the two spacings don't visibly differ, there is no pink-hand, dusky-foot mismatch to read. Also keep the calf dark with only the thin backlit edge the Glass Artist described."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。ただ、ガラスの立場から修正を一つ。継ぎ目は、きれいなひびに見えないといけません。白い筋は継ぎ目の上端でぴたりと止め、琥珀は下端でぴたりと止める。暗い帯の中に光やぼかし、にじみは一切入れない。ガラスでは、割れ目こそ光が終わる場所なんです。どちらかの色が継ぎ目にふわっと溶け込むと、一つの光に見えてしまう。それは私たちが拒んだ橋です。それと、筋は本当に口縁まで届かせてください。十数本、縁でも玉の三分の一くらいの明るさで。",
+        "en": "I accept, with one amendment from the glass. The seam must read as a clean crack: white veins stop sharp at its upper edge and amber stops sharp at its lower edge, with no glow, blur or bleed into the dark band. In glass, a fracture is exactly where light ends. If either colour fades softly into the seam, it reads as one glow, and that's the bridge we refused. And the veins must actually reach the lip: a dozen or more, still about a third of the bead's brightness at the rim."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも承認です。三つの修正はどれも案をより明確にするもので、矛盾しません。全員一致です。二つの脈が体全体を巡ります。継ぎ目の上は白い筋と光る縁、下は琥珀色が足へ、さらに解けた霜の輪へ。それぞれのリズムを保ち、どちらも継ぎ目でくっきり止まります。そして渦巻きの目が開き、冷たい星がいくつか見えます。皆さん、ありがとうございました。",
+        "en": "All three accept, and all three amendments sharpen the draft without contradicting it, so it's unanimous. The two pulses now run through the whole body: white veins and a lit rim above the seam, amber down to the foot and into thaw rings below. Each side keeps its own rhythm, both stop sharply at the seam, and the spiral's eye opens to a few cold stars. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒い夜空に薄暗い鉤状の渦巻きがあり、その下の暗く霜の散る平原に、ひび割れた深緑の器が置かれている。小さくとても明るい霜白の粒から、細い白い筋が釉薬のひびを枝分かれしながら口縁まで登る。口縁は細い白い楕円で縁取られ、小さく鋭い光点が並ぶ。黒い継ぎ目の下では、小さな琥珀色の芽から細い琥珀色の筋が釉のかかっていない下部を下り、高台の光る琥珀色の線へ届く。奥の縁には黒い子牛がかすかな白い輪郭をまとって伏せ、器の足元を霜の薄い二つの輪が囲み、渦巻きの暗い中心には小さな冷たい星がいくつか灯る。",
+        "en": "Done. A crazed dark-green bowl sits on a dark frost-speckled plain under a dim hooked spiral in a near-black sky. Fine white veins branch through the glaze crackle from a small, very bright frost-white bead up to the lip, which is traced as a thin white ellipse dotted with tiny sharp points. Below a black seam, thin amber veins run from a small amber stub down the unglazed lower bowl to a glowing amber line at the foot. A black calf lies on the far rim with a faint white edge, two faint rings of thinner frost surround the bowl's base, and a few tiny cold stars sit in the dark center of the spiral."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "鉢がようやく部屋の向こうからでも読めるようになりましたし、渦の中の星の晴れ間は、まさに霜の夜に必要な空です。でも私の融解の輪はほとんど見えません。地面はまだ応えていない。それが次の評議会へ渡す私の予報です。",
+        "en": "The bowl finally reads from across the room, and the clear hole of stars in the spiral is exactly the sky a frost night needs. But my thaw rings barely show; the ground hasn't answered yet, so that's the forecast I'd hand the next council."
+      },
+      "titleProposal": {
+        "ja": "二つの循環、一筋のひび",
+        "en": "Two Circulations, One Crack"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "ようやくドアのところから二つの循環が読めます。上半身には白が、下半身には琥珀が巡っていて、継ぎ目は何も越えない。まさに二か所のプローブで見たかった姿です。ただ、筋が均一に光っていて、お願いしたリズムはまだ出ていません。次の評議会には、帯に拍を入れてほしいです。",
+        "en": "Now I can read two circulations at the door: white perfusing the upper body, amber the lower, and a seam nothing crosses, which is exactly the two-probe picture I hoped for. But the veins look evenly lit, so the rhythm I asked for isn't there yet; the next council should put the beat into the bands."
+      },
+      "titleProposal": {
+        "ja": "上は桃色、下はくすみ",
+        "en": "Pink Above, Dusky Below"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "ひびは持ちこたえました。白は継ぎ目の上で、琥珀は下で、本物の割れ目のようにきれいに止まっているし、光る口縁のおかげで、やっと部屋の向こうからでも鉢が見えます。ただ、筋はガラスの中で光っているというより、表面に描いた線に見えます。玉の近くでも縁でも同じ明るさだからです。ガラスの中の光は、離れるほど弱まるはずなんです。",
+        "en": "The crack holds. White stops above the seam and amber below, clean as a real fracture, and the lit lip finally carries the bowl across the room. But the veins look drawn on rather than glowing inside the glass, because they're equally bright near the bead and at the rim; light in glass should fall off with distance."
+      },
+      "titleProposal": {
+        "ja": "光はひびで止まる",
+        "en": "Light Stops at the Crack"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "結果を見て、三人とも同じものを見ていました。二つの循環、看護師さんの言う二つのプローブです。それをガラス工芸家さんが本当に持ちこたえていると言うひびが隔てています。予報士さんの題はその両方を一度に言い表しているので、「二つの循環、一筋のひび」に決めましょう。かすかな霜の輪、均一な筋、光の減衰がないことは次の評議会に託します。皆さん、ありがとうございました。",
+        "en": "All three of you saw the same thing in the result: two circulations, the Nurse's two probes, held apart by a crack the Glass Artist says truly holds. The Forecaster's title names both at once, so let's settle on \"Two Circulations, One Crack.\" The faint thaw rings, the even veins and the missing falloff go to the next council. Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全員一致：二つの脈は交わらずに体全体へ広がる。白い筋が粒のリズムを光る縁まで運び、琥珀色が芽の拍のずれを足と霜の解けた輪まで運ぶ。どちらも継ぎ目でくっきり止まる。渦巻きの目が開き、冷たい星がいくつか現れる。",
+      "en": "Unanimous: the two pulses spread through the body without crossing. White veins carry the bead's rhythm up to a lit rim. Amber carries the stub's off-beat down to the foot and into frost-thaw rings. Both stop sharply at the seam. The spiral's eye opens to a few cold stars."
+    },
+    "keep": {
+      "ja": "二つの別々の脈と、夜より暗い継ぎ目。何も渡らない。三つの不揃いで半減する輪を持つ粒が一番明るいまま。琥珀色の芽と拍のずれた輪。ひび割れた緑の器、かすがい、五つのしずく、根、目盛り、霜の平原。薄暗い渦巻きの形。暗いシルエットの子牛。",
+      "en": "Two separate pulses with the darker-than-night seam, nothing crossing. The bead with 3 uneven halving rings stays brightest. The amber stub and its off-rhythm ring. The crazed green bowl, staples, five drops, root, ticks, frost plain. The spiral's shape, still dim. The calf as a dark silhouette."
+    },
+    "change": {
+      "ja": "十数本以上の白い筋が粒からひびを通って口縁まで走り、口縁でも粒の三分の一の明るさを保つ。粒の輪と同じ間隔の帯で光る。縁は粒の半分の明るさの白い線になり、同じ間隔で鋭い点が並ぶ。子牛に細い逆光の縁取り。芽の拍のずれで並ぶ琥珀色の帯が下へ走り、高台が光る。平原に二つの解けた霜の輪。両色とも継ぎ目でくっきり止まる。渦巻きの目に、粒より暗い鋭い星がいくつか。",
+      "en": "Over a dozen white veins run from the bead through the crazing to the lip, still a third of the bead's brightness there, lit in bands spaced like the bead's rings. The rim becomes a white line at half the bead's brightness with sharp points at the same spacing. The calf gets a thin backlit edge. Amber bands in the stub's off-beat run down to a glowing foot ring. Two thaw rings sit on the plain. Both colours stop sharply at the seam. A few pin-sharp stars, dimmer than the bead, appear in the spiral's eye."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Generation 58: let the two pulses perfuse the bowl, each on its own side of the seam.\n\nPRESERVE everything in the current image: the dim hooked spiral, the near-black night, the frost-speckled plain, the crazed green bowl, the iron staples, the black calf, the pale root, the five amber drops, the ticks. Keep the frost-white bead, with its 3 uneven, halving rings, as the single brightest point. Keep the amber stub and its faint off-rhythm ring, and keep the darker-than-night seam between them.\n\nABOVE THE SEAM: draw 12-20 branching white hairline veins that follow the glaze crazing from the bead up to the bowl's lip. They start at the bead's brightness and fall to about 1/3 of it at the lip, never fainter. Do not light them evenly. Brighten them in bands whose spacing repeats the bead's three uneven ring radii, like a wave caught mid-travel. The whole upper rim becomes one continuous white line at about 50% of the bead's brightness, with small, sharp, brighter points along it at the same uneven spacing. The calf stays black, with only a thin white backlit edge where it touches the lit rim.\n\nBELOW THE SEAM: amber veins run from the stub down the lower bowl in bands spaced to the stub's off-beat, which must differ visibly from the bead's spacing. The foot ring glows amber.\n\nSEAM: both colours stop with a hard edge. No glow, blur or bleed into the dark band.\n\nPLAIN: nothing glows outside the glass. Directly under the foot, leave a bare dark frost-free patch. Around it, draw two flattened elliptical rings at the stub's off-beat spacing, the outer one about 1.5 bowl-widths across. Each ring is a finger-thick band where frost density drops to 1/3, with full frost outside.\n\nSKY: keep the spiral dim. In its dark eye, add 4-7 pin-sharp, haloless, cold-white stars, all dimmer than the bead."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "釉薬のひび割れに沿って最小コストの経路を探す処理を加えた。粒から口縁へ枝分かれする白い細い筋を18本走らせ、粒の輪と同じ1:2.2:1.4の間隔で明るい帯を置き、口縁では約三分の一の明るさまで落とした。芽からは琥珀色の筋を9本、光る高台へ向けて均等なずれた拍で流した。どちらの色も継ぎ目でくっきり切れる。口縁は粒の半分の明るさの白い線になり、粒の間隔で鋭い点が並ぶ。子牛には細い逆光の縁取りを付けた。高台の下は霜のない暗い地面のままにし、その周りで霜が薄くなる楕円の輪を二つ置いた。渦巻きの目には針のように鋭い冷たい星を六つ加えた。古いコメントはサイズ制限に収めるため短くした。",
+      "en": "Added a least-cost path search that walks the glaze crazing: 18 branching white hairline veins run from the bead to the lip, banded at the bead's 1:2.2:1.4 ring spacing and fading to about a third. Nine amber veins run from the stub to a glowing foot ring, banded at an even off-beat. Both are cut hard at the seam. The lip became a half-bright white line with sharp points at the bead's spacing. The calf got a thin backlit edge, the frost thins in two elliptical thaw rings around a bare patch under the foot, and six pin-sharp cold stars sit in the spiral's eye. Old comments were shortened to stay under the size limit."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "Rendering failed: TypeError: veins(...) is not a function\n    at Module.draw (https://render.local/artwork.js:975:175)\n    at https://render.local/:24:20\nConsole:\n[warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒い夜空に薄暗い鉤状の渦巻きがあり、その下の暗く霜の散る平原に、ひび割れた深緑の器が置かれている。小さくとても明るい霜白の粒から、細い白い筋が釉薬のひびを枝分かれしながら口縁まで登る。口縁は細い白い楕円で縁取られ、小さく鋭い光点が並ぶ。黒い継ぎ目の下では、小さな琥珀色の芽から細い琥珀色の筋が釉のかかっていない下部を下り、高台の光る琥珀色の線へ届く。奥の縁には黒い子牛がかすかな白い輪郭をまとって伏せ、器の足元を霜の薄い二つの輪が囲み、渦巻きの暗い中心には小さな冷たい星がいくつか灯る。",
+    "en": "A crazed dark-green bowl sits on a dark frost-speckled plain under a dim hooked spiral in a near-black sky. Fine white veins branch through the glaze crackle from a small, very bright frost-white bead up to the lip, which is traced as a thin white ellipse dotted with tiny sharp points. Below a black seam, thin amber veins run from a small amber stub down the unglazed lower bowl to a glowing amber line at the foot. A black calf lies on the far rim with a faint white edge, two faint rings of thinner frost surround the bowl's base, and a few tiny cold stars sit in the dark center of the spiral."
+  },
+  "minutes": {
+    "ja": "第58世代評議会：気象予報士（放射霜）、新生児集中治療室の夜勤看護師、ガラス工芸家（バーナーワークのとんぼ玉）。予報士は継ぎ目を逆転層のふたと読み、平原が脈に応えることを求めた。看護師は灌流、つまり体がリズムに合わせて赤らむことを求めた。工芸家は、光はひびを伝うと語った。対立点は、体全体が赤らめば継ぎ目に橋が架かること。看護師の「二つのプローブ」案で解決した。上は白、下は琥珀色で、それぞれ自分のリズムを持ち、どちらも継ぎ目でくっきり止まる。全員一致。残したもの：渡られない継ぎ目、一番明るい粒、芽、器、暗い子牛、薄暗い渦巻き。変えたもの：粒から光る縁へ白い筋、光る高台へ琥珀色の筋、霜に解けた輪、渦巻きの目に冷たい星。心残り：霜の輪がほとんど見えない。筋が均一に光り、リズムの帯も距離による減衰もないため、描いただけに見える。題「二つの循環、一筋のひび」。",
+    "en": "Gen 58 council: Weather Forecaster (radiation frost), NICU night Nurse, Glass Artist (flameworked beads). The Forecaster read the seam as an inversion lid and wanted the plain to answer the pulse. The Nurse wanted perfusion, the body flushing in rhythm. The Glass Artist said light travels along cracks. Conflict: a whole-body flush would bridge the seam. It was resolved with the Nurse's two-probe split: white above, amber below, each with its own rhythm, both stopping sharply at the seam. Unanimous. Kept: uncrossed seam, bead brightest, stub, bowl, dark calf, dim spiral. Changed: white veins run from the bead to a lit rim; amber veins run to a glowing foot; thaw rings sit in the frost; cold stars appear in the spiral's eye. Regrets: the thaw rings barely show. The veins are evenly lit, with no rhythm bands and no falloff, so they look drawn on. Title: \"Two Circulations, One Crack\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

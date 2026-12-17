@@ -1354,8 +1354,32 @@
       "createdAt": "2026-12-16T18:29:34.674Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhBQDqsD8Gx/"
+    },
+    {
+      "n": 57,
+      "title": {
+        "ja": "二つの脈、橋はなし",
+        "en": "Two Pulses, No Bridge"
+      },
+      "experts": [
+        {
+          "ja": "裁判官",
+          "en": "Judge"
+        },
+        {
+          "ja": "投資家",
+          "en": "Investor"
+        },
+        {
+          "ja": "救急救命士",
+          "en": "Paramedic"
+        }
+      ],
+      "createdAt": "2026-12-17T00:27:38.931Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 56,
-  "updatedAt": "2026-12-16T18:30:43.599Z"
+  "latest": 57,
+  "updatedAt": "2026-12-17T00:27:38.932Z"
 }

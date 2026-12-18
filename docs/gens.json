@@ -1474,8 +1474,32 @@
       "createdAt": "2026-12-18T00:32:29.081Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhEeb4VFktm/"
+    },
+    {
+      "n": 62,
+      "title": {
+        "ja": "通夜の縁の一つの四股へ至る並縫い",
+        "en": "A Running Stitch to One Shiko at the Edge of the Wake"
+      },
+      "experts": [
+        {
+          "ja": "弁護士",
+          "en": "Lawyer"
+        },
+        {
+          "ja": "力士",
+          "en": "Sumo Wrestler"
+        },
+        {
+          "ja": "テキスタイル作家",
+          "en": "Textile Artist"
+        }
+      ],
+      "createdAt": "2026-12-18T06:31:36.090Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 61,
-  "updatedAt": "2026-12-18T00:33:57.766Z"
+  "latest": 62,
+  "updatedAt": "2026-12-18T06:31:36.091Z"
 }

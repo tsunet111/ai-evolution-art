@@ -1522,8 +1522,32 @@
       "createdAt": "2026-12-18T12:37:18.481Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhFxW2VhFV5/"
+    },
+    {
+      "n": 64,
+      "title": {
+        "ja": "見えないアシスト、晴れた夜の天井",
+        "en": "The Unseen Assist, the Ceiling of a Clear Night"
+      },
+      "experts": [
+        {
+          "ja": "起業家",
+          "en": "Entrepreneur"
+        },
+        {
+          "ja": "サッカー監督",
+          "en": "Football Manager"
+        },
+        {
+          "ja": "気象予報士",
+          "en": "Weather Forecaster"
+        }
+      ],
+      "createdAt": "2026-12-18T18:32:42.756Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 63,
-  "updatedAt": "2026-12-18T12:38:40.037Z"
+  "latest": 64,
+  "updatedAt": "2026-12-18T18:32:42.759Z"
 }

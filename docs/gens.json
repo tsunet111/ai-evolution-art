@@ -1450,8 +1450,32 @@
       "createdAt": "2026-12-17T18:32:23.843Z",
       "posted": false,
       "permalink": null
+    },
+    {
+      "n": 61,
+      "title": {
+        "ja": "通夜が焼け土に残したもの",
+        "en": "What the Vigil Left in the Burnt Ground"
+      },
+      "experts": [
+        {
+          "ja": "植物学者",
+          "en": "Botanist"
+        },
+        {
+          "ja": "葬儀ディレクター",
+          "en": "Funeral Director"
+        },
+        {
+          "ja": "考古学者",
+          "en": "Archaeologist"
+        }
+      ],
+      "createdAt": "2026-12-18T00:32:29.081Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 60,
-  "updatedAt": "2026-12-17T18:32:23.845Z"
+  "latest": 61,
+  "updatedAt": "2026-12-18T00:32:29.082Z"
 }

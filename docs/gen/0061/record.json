@@ -1,0 +1,419 @@
+{
+  "generation": 61,
+  "createdAt": "2026-12-18T00:32:29.081Z",
+  "seed": 2028220495,
+  "imageHash": "cce9b8f0fca5b4a7a70a3220d1e725ed94120b5e09c3a9d6a934ebd0bd7aa55b",
+  "title": {
+    "ja": "通夜が焼け土に残したもの",
+    "en": "What the Vigil Left in the Burnt Ground"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "植物学者",
+        "en": "Botanist"
+      },
+      "specialty": {
+        "ja": "種子休眠と発芽の生理学",
+        "en": "Seed dormancy and germination physiology"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "葬儀ディレクター",
+        "en": "Funeral Director"
+      },
+      "specialty": {
+        "ja": "通夜と夜伽の設営",
+        "en": "Overnight wake and vigil arrangement"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "考古学者",
+        "en": "Archaeologist"
+      },
+      "specialty": {
+        "ja": "炉跡と被熱土層の層位学",
+        "en": "Hearth features and burnt-soil stratigraphy"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそお集まりくださいました。植物学者さん、葬儀ディレクターさん、考古学者さん、よろしくお願いします。前回の評議会は、ひび割れた器の下半分を内側から灯し、そばに小さな常夜灯を置いて、七つの冷たい足跡をその光の中へ導くと決めました。今日は、この作品を第61世代へどう進化させるかを決めます。まずは自己紹介と、最初に目に入ったものを聞かせてください。",
+        "en": "Welcome, everyone: our Botanist, our Funeral Director, and our Archaeologist. Last time, the council lit the cracked bowl's lower wall from within, set a small night lamp beside it, and led seven cold footprints into its light. Today we decide how this work evolves into Generation 61. Please introduce yourselves, and tell us what you see first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は種がいつ目を覚ますかを研究しています。最初に目に入ったのは器ではなく、その後ろで闇にほとんど溶けている細い緑の芽と、霜の上に置かれた温かい琥珀色の高台です。種にとってこれは発芽の合図なんです。冷たい野原の中の、ひとつの熱だまり。高台の下のひび割れを白い根に変えて、霜を抜けて常夜灯の光だまりへ伸ばしたい。そしてあの芽に、琥珀の光を受ける葉を一枚ひらかせたい。熱はただ受けとめられるだけでなく、使われるべきだと思います。",
+        "en": "I study how seeds decide to wake. What I see first isn't the bowl but that thin green sprig rising behind it, half-lost in the dark, and a warm amber foot sitting on frost. To a seed, that is a germination cue: a pocket of heat in a cold field. I'd let the cracks beneath the foot become pale roots, threading down through the frost toward the lantern pool, and give the sprig one unfurling leaf that catches the amber. The heat shouldn't just be received. It should be used."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は通夜の設営をしています。夜明けまで誰かが線香と灯明を絶やさず見守る、あの一晩です。この絵には、もう通夜が整っているように見えます。器はまだ温もりを残した骨壺、小さなランタンは灯明、七つの足跡は弔問に来た人たち。縁で休む黒い子牛は寝ずの番でしょう。ただ、体は外側から内へ、ゆっくり冷えていくもので、硬い帯のようには冷めません。琥珀色は上へ向かってやわらかく薄れさせ、ランタンからは一筋の細い煙を渦巻きへ立ちのぼらせたい。植物学者さん、根は留まろうとしますが、通夜は手放すことを教える場です。その葉に、両方ができますか。",
+        "en": "I arrange overnight wakes, where someone must keep the vigil light burning until dawn. I see a wake already set: the bowl as an urn still holding warmth, the little lantern as the vigil flame, seven mourners' prints arriving. The calf on the rim is the one keeping watch. But a body cools from the edges inward, softly, never in a hard band. Let the amber fade gently upward, and give the lantern one thin thread of smoke rising toward the spiral. Botanist, roots hold on; a wake teaches letting go. Can your leaf do both?"
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "炉跡を掘っています。熱は、それが土に残したもので読みます。あの黒い継ぎ目は層の境界、琥珀の帯は被熱して赤化した層、七つの足跡はラエトリの火山灰に残ったような足跡列に見えます。でも本物の火は、その下の土を焼くんです。画面の下端に沿って断面を切りたい。上に霜、その下、高台の真下に赤く酸化したレンズ状の層があって、横に向かって薄れていく。植物学者さんの根も、ディレクターさんの煙も、どちらも痕跡です。根はその焼けた層へ下ろしましょう。発掘で見つかる場所に。",
+        "en": "I excavate hearths, and I read heat by what it leaves in the ground. That black seam is a stratigraphic boundary, the amber band a fire-reddened layer, and those seven prints a trackway, like Laetoli ash. But a real fire bakes the soil beneath it. I'd cut a section face along the bottom edge: frost on top, then a reddened, oxidised lens directly under the foot, fading sideways. Botanist, your roots and the Director's smoke are both traces. Let the roots grow down into that burnt lens, where they'd be found."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "植物学者さん、葬儀ディレクターさんから本質的な問いが出ています。根はしがみつくもの、通夜は手放すもの。あなたの望む芽吹きは、冷えていく別れの場面の中に収まりますか、それとも逆らいますか。それから考古学者さんは、根の行き先として焼けた土の層を差し出しました。受け取りますか。",
+        "en": "Botanist, the Funeral Director put a real question to you: roots hold on, a wake lets go. Can the growth you want sit inside a scene of cooling and farewell, or does it pull against it? And the Archaeologist offered your roots a place in the burnt lens. Would you take it?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "引っぱり合うことはないと思います。山火事の多い土地の種の多くは、焼けたあとにしか目を覚まさない。その引き金はしばしば煙そのもの、カリキンという物質なんです。だから葬儀ディレクターさん、その一筋の煙こそが合図です。霜の上を低く流れて、芽に触れさせてください。考古学者さん、焼けた土の層、喜んでいただきます。灰の多いあの層こそ、そういう芽生えが根を張る場所です。手放すことについては、芽生えの最初の二枚、子葉は自分を使い切って、本葉がひらくころに枯れていく。両方描きましょう。黄ばんで落ちていく二枚の子葉と、ひらいていく一枚の緑の葉を。",
+        "en": "It doesn't pull against it. Many fire-country seeds only wake after a burn, and the trigger is often smoke itself: compounds called karrikins. So, Director, your thread of smoke is the cue. Let it drift low over the frost and touch the sprig. And yes, Archaeologist, I'll take the burnt lens; that ash-rich layer is exactly where those seedlings root. As for letting go: a seedling's first two leaves, the cotyledons, spend themselves and wither as the true leaf opens. Show both: two yellowing seed-leaves dropping, one green leaf unfolding."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ディレクターさん、植物学者さんはあなたの煙を受け取りつつ、向きを変えました。あなたは渦へ昇る煙を、彼女は低く漂って芽を起こす煙を望んでいます。通夜の煙はどちらへ向かうべきでしょう。それと、通夜の場に芽生えがあることは、別れを敬うことになりますか、それとも急かすことになりますか。",
+        "en": "Director, the Botanist has taken your smoke and bent it: you wanted it rising toward the spiral, she wants it drifting low to wake the sprig. Which way must the vigil smoke go? And does a seedling at a wake honour the farewell, or rush past it?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "両方です、順番に。夜中の三時、冷えた部屋では、線香の煙は手のひらひとつ分まっすぐ昇り、それから冷えて折れ、低く溜まっていきます。だからランタンから細い一本の筋として立ちのぼらせ、途中で崩れて、霜の上を平らに漂い、芽まで届くようにしたい。昇っていくのが別れで、低く残るのが残されたものです。芽生えは、小さくあるかぎり通夜への礼を失いません。しおれていく二枚の子葉は、そのまま供花です。植物学者さん、本葉はランタンの炎より小さくしてください。灯明より目立っていいものは、通夜にはありません。",
+        "en": "Both, in order. In a cold room at 3 a.m., incense smoke climbs straight for a hand's height, then cools, bends and settles low. So let it rise as one thin vertical thread from the lantern, break, and drift flat across the frost until it reaches the sprig. The rising is the farewell; the settling is what stays behind. And a seedling honours a wake if it stays small. Those two withering seed-leaves are the funeral flowers. Botanist, keep the true leaf smaller than the lantern flame. No one should outshine the vigil."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "考古学者さん、ひとつ食い違いがありそうです。ディレクターさんは琥珀色が上へ柔らかく消えていくことを望んでいますが、あなたはあの帯を焼けた層として読みました。層には境目があります。器の光は柔らかくすべきですか、それとも輪郭を残すべきですか。それと具体的に、下端に入れる断面はどれくらいの深さと幅ですか。細い一筋ですか、それとも地中をしっかり覗く窓ですか。",
+        "en": "Archaeologist, a possible tension: the Director wants the amber to fade softly upward, but you read that band as a burnt layer, and layers have edges. Should the bowl's glow be soft or bounded? And concretely, how deep and how wide is your section cut along the bottom: a sliver, or a real window into the ground?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "器についてはディレクターさんが正しい。焼いた土は熱をグラデーションで抱えるので、琥珀は上へやわらかく消えていけばいい。輪郭を持つのは地面のほうです。私が断面を切ってきたどの炉跡でも、焼けたレンズ層は上端がくっきりしていて、そこに火があった。下端はぼやけていて、熱が染み込んだ跡です。だから細い筋じゃなく、ちゃんとした窓にしたい。画面の下150ピクセル、幅およそ600、まっすぐ垂直に切った断面。霜の表皮、その下に灰色の灰の線、高台の真下に赤いレンズ層が下へ薄れていき、植物学者さんの根がそこへ入り込んでいく。",
+        "en": "The Director is right about the bowl: fired clay holds heat as a gradient, so let the amber fade softly upward. Edges belong to the ground. In every hearth I've sectioned, the burnt lens has a sharp top, where the fire sat, and a blurred base, where heat seeped down. So a real window, not a sliver: the bottom 150 pixels, about 600 wide, a clean vertical cut. Frost crust, then a grey ash line, then the red lens under the foot, fading downward, with the Botanist's roots threading into it."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "方向がまとまってきました。柔らかく消える琥珀色、昇ってから低く漂う煙、灯より小さな芽、焼けた層に根が伸びる断面の窓。植物学者さん、前回の評議会は、足跡が薄く均一すぎたこと、灯の光だまりが小さすぎたことを悔やんでいました。あなたの芽吹きはそのどちらかに関わりますか。また、場所を空けるために絵から何かを手放すべきでしょうか。",
+        "en": "We're converging: soft amber, smoke that rises then settles, a seedling smaller than the flame, a section window with roots in the burnt lens. Botanist, last council's regrets were faint, even footprints and a too-small lantern pool. Does your growth touch either, and is there anything the picture should lose to make room?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、ディレクターさん、炎より小さく、賛成です。前回の二つの心残りにも関わります。土の上の霜は、重みがかかった場所をそのまま残すんです。足跡は霜の殻を押し固めて、そこだけ黒く湿って解ける。だから足跡ひとつひとつを、霜の結晶に縁どられた黒く濡れたくぼみにして、熱に近づくほどくっきりさせたい。それから常夜灯の光だまりを芽生えの場所まで広げて、葉が灯に照らされる側になるように。場所を空けるために、器の後ろの背の高い芽は消しましょう。代わりに芽生えを地面に根づかせて、考古学者さんの断面に根が見えるようにします。",
+        "en": "Yes, Director, smaller than the flame, agreed. It touches both regrets. Frost sitting on soil shows exactly where weight pressed it: a footprint compacts the crust and thaws darker. So each print should be a dark, wet hollow ringed with frost crystals, sharper the nearer it gets to the warmth. And widen the lantern pool until it reaches the seedling's spot, so the leaf is lit by the vigil, not competing with it. To make room, lose that tall sprig behind the bowl. The seedling replaces it, rooted in the ground where the Archaeologist's section can show it."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ディレクターさん、まとめる前に確認させてください。考古学者さんはあなたの通夜の下の地面に本格的な断面の窓を開けたいと言い、植物学者さんは弔問者の足跡を暗く湿ったくぼみにしたいと言っています。通夜の下で大地を切り開くことに違和感はありませんか。これだけは譲れない、という点はありますか。",
+        "en": "Director, before we settle: the Archaeologist wants to cut a real window into the ground beneath your wake, and the Botanist wants your mourners' prints as dark wet hollows. Does opening the earth under a vigil sit right with you, or is there one thing you would not accept?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "土を開くのは私の仕事でもあります。埋葬はいつも、きれいな掘り口から始まりますから。濡れた窪みの足跡も正直でいい。弔問客が残すのは光ではなく重みです。ただ、ひとつだけ譲れないことがあります。器の足元が掘り崩されたようには決して見せないこと。断面は高台の手前に、墓穴の壁のように立てて、器はその上の割れていない霜にきちんと座っていてほしい。崩れも、こぼれもなしで。それから子牛は縁で起きたまま、輪郭の温もりも残してください。皆さんが掘ったり育てたりしている間も、誰かが寝ずの番をしていなければなりません。",
+        "en": "Opening the earth is my trade; every burial starts with a clean cut. The wet hollows are honest too: mourners leave weight, not light. One thing I won't accept: the bowl must never look undermined. The section is a face in front of the foot, like a grave wall, and the bowl still rests on unbroken frost above it. Nothing slumps, nothing spills. And the calf stays awake on the rim, outline kept warm. Someone must keep the watch while the rest of you dig and grow."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございます。結論が見えてきたと思います。草案です。残すもの：器、継ぎ目、白い脈と縁、渦、星、霜の平原、常夜灯、そして縁で目を覚ましている温かな輪郭の子牛。器は途切れない霜の上に据えたまま。変えるもの：琥珀色を上へ柔らかく消えるグラデーションに。灯から煙を一筋、まっすぐ昇ってから低く漂い、芽に届くように。背後の高い若枝を外し、小さな芽生えに。しおれていく二枚の子葉と、灯の炎より小さな本葉一枚。足跡は霜に縁どられた暗く湿ったくぼみに、温もりに近いほどくっきりと。灯の光だまりを芽の場所まで広げる。画面下端に断面の窓を開け、霜の表層、灰の線、足元の下の赤い焼土層、そこへ伸びる根を見せる。受け入れるか、修正をお願いします。",
+        "en": "Thank you all; I think we've landed. Here is the draft. Keep: the bowl, seam, veins and rim, the spiral, stars and frost plain, the lantern, and the calf awake on the rim with its warm outline, the bowl resting on unbroken frost. Change: soften the amber into a gentle upward fade; add a smoke thread that rises then settles low to the seedling; replace the tall sprig with a small seedling, two withering seed-leaves and one true leaf smaller than the flame; make the prints dark wet hollows, sharper near the warmth; widen the lantern pool; cut a section window along the bottom with frost, ash line, red lens and roots. Please accept or amend."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。変更ではなく、職人さんへの補足をひとつ。芽生えは広げた光だまりの中、高台と常夜灯のあいだ、断面の窓の真上に立たせてください。そうすれば根が霜と灰の線を抜けて、赤い層の上のほうで止まるのがそのまま見えます。根は細く、白っぽく、枝分かれして、ひび割れより太くしないこと。それからディレクターさん、わかっています。器の下の霜を持ち上げたり割ったりはさせません。",
+        "en": "I accept. One clarification for the craftsman, not a change: the seedling should stand inside the widened pool, between the foot and the lantern, directly above the section window, so its roots visibly continue down through the frost and ash line and stop in the top of the red lens. Fine, pale, branching, never thicker than the cracks. And Director, I hear you: nothing it does will lift or crack the bowl's frost."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。植物学者さん、霜を割らずにいてくださってありがとうございます。職人さんへ、変更ではなく煙についてひとつだけ。ランタンから途切れない一本の筋として出て、少しだけ昇ってから折れ、芽のそばに降りるころには消えかけるほど細くしてください。通夜の煙は雲にはなりません。誰かが一晩じゅう絶やさずにいる、一本の線です。これで、通夜の支度は整いました。",
+        "en": "I accept. Thank you, Botanist, for keeping the frost whole. One note for the craftsman on the smoke, not a change: it should leave the lantern as a single unbroken thread, climb only a little before it bends, and thin almost to nothing as it settles by the seedling. Vigil smoke is never a cloud; it is one line someone keeps alive all night. With that, the wake is set."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。断面について職人さんへの補足で、変更ではありません。赤いレンズ層は、話した通り上端がくっきり、下端がぼやけていて、高台の真下、だいたい高台と同じ幅にあって、横へ行くにつれ薄れて普通の暗い土になります。七つの足跡は断面でも霜の表皮の小さなくぼみとして見えるように。踏み固められて、その下が暗くなっている。ディレクターさんの墓壁の決まりは守ります。断面は高台の手前に立っていて、その上は何ひとつ動きません。",
+        "en": "I accept. One note for the craftsman on the section, not a change: the red lens has a sharp top and a blurred base, as we agreed, and it sits directly under the foot, about as wide as the foot, then thins sideways into plain dark soil. The seven prints should show in the cut as small dips in the frost crust, compacted, darker beneath. Director, your grave-wall rule holds: the cut face stands in front of the foot, and nothing above it moves."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも受け入れてくださったので、草案のまま決定とし、皆さんの職人向けの補足を加えます。芽は足元と灯のあいだに立ち、細い根は赤い焼土層の上端で止まる。煙は途切れない一本の糸として少し昇り、折れて、消え入るほど細くなる。赤い層は足元の真下に足と同じほどの幅で、足跡は断面に小さなくぼみとして現れる。全員一致の決定です。ありがとうございました。",
+        "en": "All three accept, so the draft stands, with your three craftsman's notes folded in: the seedling stands between foot and lantern, its fine roots stopping at the top of the red lens; the smoke is one unbroken thread that climbs a little, bends and thins to nothing; the red lens is foot-wide under the foot, and the prints show as dips in the cut. The decision is unanimous. Thank you."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。かすかな渦巻く空の下、暗い霜の平原に、黒い継ぎ目と白い脈と明るい粒をもつ深緑の貫入の器が置かれ、足元が琥珀色に灯り、その光は上へ柔らかく消えていく。遠い縁には温かな細い輪郭の黒い子牛が横たわる。右手の小さな灯が広い光だまりをつくり、そこに黄ばんだ小さな芽生えが立ち、灯から昇った一筋の煙が折れて芽へと降りていく。左からは七つの暗く湿った足跡が近づき、光に近いほどくっきりしている。画面下端には器の下の断面が開き、足跡にへこんだ薄い霜の表層、灰色の線、足元の真下で暗い土へとぼやけていく赤橙の焼土層、そしてそこまで届く芽の細く淡い根が見える。",
+        "en": "Done. On a dark frost plain under a faint spiral sky, a crazed dark-green bowl with a black seam, white veins and a bright bead glows amber at its foot, the light fading softly upward; a black calf lies on its far rim with a thin warm outline. To the right a small lantern lights a widened pool where a tiny yellowing seedling stands, and a thin smoke thread rises from the lantern, bends over and settles down onto it, while seven dark wet footprints approach from the left, growing sharper near the light. Along the bottom, a clean section cut beneath the bowl reveals a thin frost crust dented by the prints, a grey ash line, a red-orange burnt lens directly under the foot fading into dark soil, and the seedling's fine pale roots reaching down to touch it."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "正直に言うと、望んだものの半分です。断面の焼けた層は美しくて、本当に発芽の床に見えますし、煙もちゃんと地面へ降りている。でも私の芽生えと根は、探さないと見つからないほど小さい。まだ植物というより約束です。通夜にはそれがふさわしいのかもしれませんね。次の世代で育てばいい。",
+        "en": "Honestly, half of what I hoped. The burnt lens in the section is beautiful, a real germination bed, and the smoke does bend down to the ground, but my seedling and its roots are almost too small to find; it reads as a promise, not yet a plant. Perhaps that's right for a wake, and next time it can grow."
+      },
+      "titleProposal": {
+        "ja": "通夜の煙が起こしたもの",
+        "en": "What the Vigil Smoke Woke"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "おおむね望んだとおりです。琥珀色は体が冷えていくようにやわらかく薄れ、断面はきれいな墓穴の壁のように立ち、その上で器は乱されずに座っています。心残りは煙です。息づく一筋ではなく、硬く曲がった針金のように見えるので、通夜は守られてはいても、まだ生きた灯にはなりきっていません。",
+        "en": "Mostly, yes: the amber now cools softly the way a body does, and the section stands like a clean grave wall with the bowl seated, undisturbed, above it. My regret is the smoke; it reads as a stiff hooked wire, not a breathing thread, so the vigil feels tended but not quite alive."
+      },
+      "titleProposal": {
+        "ja": "焼け土の上で守られる通夜",
+        "en": "The Vigil Kept Above the Burnt Ground"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "おおむね望んだ通りです。断面はきれいに切れていて、灰の線もまっすぐ通っていて、レンズ層は高台の真下で上端がくっきり、下端がぼやけている。炉跡の断面はまさにああ見えます。心残りは形で、平たいレンズじゃなく、逆さにした炎みたいに下へ尖ってしまっている。それに足跡が表皮のくぼみとしてほとんど見えないですね。",
+        "en": "Largely yes: the cut is clean, the ash line runs true, and the lens sits right under the foot with a sharp top and a blurred base, exactly how a hearth reads in section. My regret is its shape, which tapers to a point like a flame turned upside down instead of a flat lens, and the prints barely show as dips in the crust."
+      },
+      "titleProposal": {
+        "ja": "通夜が土に残したもの",
+        "en": "What the Wake Left in the Ground"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "仕上がりを見ると、目を引くのは上の通夜と下の焼けた土で、芽はまだ約束にとどまっています。そこで考古学者さんの言葉の形に、ディレクターさんの「焼け土」を合わせます。植物学者さんの「目覚め」は、これから訪れるものとしてその中に含まれています。第61世代の題は「通夜が焼け土に残したもの」です。お三方、ありがとうございました。",
+        "en": "Looking at the result, what holds the eye is the vigil above and the burnt ground below, with the seedling still only a promise. So I'll join the Archaeologist's shape with the Director's burnt ground, and the Botanist's waking stays inside it as what may yet come. Generation 61 is titled \"What the Vigil Left in the Burnt Ground\". Thank you, all three."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "常夜灯の場面は、芽吹きをはらむ通夜になる。器の熱は柔らかく消え、通夜の煙は昇ってから小さな芽に降り、弔問者の足跡は霜に暗く沈み、足元の下の断面には芽の根が届く焼けた土の層が現れる。",
+      "en": "The night-lamp scene becomes a wake that also germinates: the bowl's heat fades softly, vigil smoke rises then settles onto a small seedling, mourners' prints press dark into the frost, and a section cut beneath the foot reveals the burnt lens where the seedling's roots arrive."
+    },
+    "keep": {
+      "ja": "黒い継ぎ目、白い脈、明るい粒、星形の縁をもつ深緑の貫入の器。渦、星、霜の平原。右手前の常夜灯。縁で目を覚まし温かな輪郭を保つ黒い子牛。途切れない霜の上に崩れず据えられた器。",
+      "en": "The dark green crazed bowl with black seam, white veins, bright bead and star-pointed rim; spiral, stars and frost plain; the lantern front right; the black calf awake on the rim with its warm outline; the bowl resting intact on unbroken frost."
+    },
+    "change": {
+      "ja": "硬い帯のない、上へ柔らかく消える琥珀色。灯から一筋の煙が少し昇り、折れて低く芽へ降りる。高い若枝を、足元と灯のあいだの小さな芽生え（しおれる子葉二枚、炎より小さな本葉一枚）に置き換える。足跡は霜に縁どられた暗く湿ったくぼみに、温もりに近いほどくっきりと。灯の光だまりを広げる。足元の下に垂直な断面の窓を開き、霜の表層、灰の線、足幅ほどの赤い焼土層、芽の細い根を見せる。",
+      "en": "Soft upward amber fade with no hard band; one thin smoke thread rising briefly from the lantern, bending and settling low to the seedling; tall sprig replaced by a small seedling (two withering seed-leaves, one true leaf smaller than the flame) between foot and lantern; prints as dark wet frost-ringed hollows, sharper near the warmth; widened lantern pool; a vertical section window below the foot showing frost crust, ash line, a foot-wide red lens and the seedling's fine roots."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 60; preserve everything not listed. KEEP exactly: the dark green crazed bowl, black seam, white branching veins, bright bead, star-pointed rim, the hooked spiral, cold stars, frost-speckled plain, the lantern front right, and the black calf on the far rim with its thin warm outline. The bowl must look intact and resting on unbroken frost: nothing slumps, lifts or spills.\n\nCHANGES:\n1. Bowl glow: remove the hard top edge of the amber band. Amber (near-white at foot) fades smoothly upward into the dim green below the seam; keep the dark crack shadows.\n2. Remove the tall green sprig behind the bowl.\n3. Seedling: in the frost between the bowl foot and the lantern, a tiny seedling: two yellowing, drooping seed-leaves and one small unfolding green true leaf, smaller than the lantern flame, lit warm by the lantern.\n4. Lantern pool: widen it so it clearly reaches and lights the seedling.\n5. Smoke: one thin, unbroken pale line leaves the lantern top, climbs straight a short distance, bends, then drifts flat and low over the frost to the seedling, thinning almost to nothing. Never a cloud.\n6. Footprints: the seven prints become dark, wet, compacted hollows ringed with bright frost crystals, faint far left, progressively sharper and darker nearer the warm pool.\n7. Section window: a clean vertical cut face along the bottom of the canvas, about 600 px wide, centred under the bowl, from just below the foot to the bottom edge (roughly the bottom 120-150 px). Layers: thin frost crust on top (prints appear as small compacted dips, darker beneath), a thin grey ash line, then a red-orange oxidised lens directly under the foot, about foot-wide, sharp top, blurred base fading down and thinning sideways into plain dark soil. Fine, pale, branching roots descend from the seedling through crust and ash and stop at the top of the red lens; never thicker than the bowl's cracks."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "松の若枝とかすかな供えの皿を取り除き（容量を空けるため）、器の硬い琥珀の帯を、ほの暗い緑へ柔らかく消えていくグラデーションに置き換え、灯の光だまりを広げた。七つの足跡は湿った暗いくぼみに描き直し、左奥ではぼやけて淡く、温もりの近くでは霜の結晶に縁どられてくっきりさせた。足元と灯のあいだに小さな芽生え、灯から昇って折れ曲がり芽に降りる一筋の煙、足元の下に幅600pxの断面（足跡の踏み固められたくぼみを含む霜の表層、灰の線、赤い焼土層、その上端で止まる細く淡い根）を加えた。",
+      "en": "Removed the pine sprig and the faint offering dish (to make room), replaced the bowl's hard amber band with a ramp that fades softly up into the dim green, widened the lantern pool, and redrew the seven prints as wet dark hollows: blurred and faint on the far left, sharp and ringed with frost crystals near the warmth. Added a tiny seedling between the foot and the lantern, a single smoke thread that rises from the lantern, bends and settles onto it, and a 600 px section cut under the foot showing frost crust with the prints' compacted dips, an ash line, a red burnt lens and fine pale roots that stop at its top."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "Rendering failed: ReferenceError: DD is not defined\n    at Module.draw (https://render.local/artwork.js:728:42)\n    at https://render.local/:24:20\nConsole:\n[warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "かすかな渦巻く空の下、暗い霜の平原に、黒い継ぎ目と白い脈と明るい粒をもつ深緑の貫入の器が置かれ、足元が琥珀色に灯り、その光は上へ柔らかく消えていく。遠い縁には温かな細い輪郭の黒い子牛が横たわる。右手の小さな灯が広い光だまりをつくり、そこに黄ばんだ小さな芽生えが立ち、灯から昇った一筋の煙が折れて芽へと降りていく。左からは七つの暗く湿った足跡が近づき、光に近いほどくっきりしている。画面下端には器の下の断面が開き、足跡にへこんだ薄い霜の表層、灰色の線、足元の真下で暗い土へとぼやけていく赤橙の焼土層、そしてそこまで届く芽の細く淡い根が見える。",
+    "en": "On a dark frost plain under a faint spiral sky, a crazed dark-green bowl with a black seam, white veins and a bright bead glows amber at its foot, the light fading softly upward; a black calf lies on its far rim with a thin warm outline. To the right a small lantern lights a widened pool where a tiny yellowing seedling stands, and a thin smoke thread rises from the lantern, bends over and settles down onto it, while seven dark wet footprints approach from the left, growing sharper near the light. Along the bottom, a clean section cut beneath the bowl reveals a thin frost crust dented by the prints, a grey ash line, a red-orange burnt lens directly under the foot fading into dark soil, and the seedling's fine pale roots reaching down to touch it."
+  },
+  "minutes": {
+    "ja": "第61世代評議会：植物学者（発芽）、葬儀ディレクター（通夜）、考古学者（炉跡の土層）。植物学者は温かな足元を発芽の合図と見た。ディレクターは通夜を見て、熱が柔らかく冷めることと通夜の煙を求めた。考古学者は焼けた土の断面を求めた。対立：根はしがみつき通夜は手放す（しおれる子葉二枚と炎より小さな本葉一枚で解決）、煙は昇るか低く漂うか（昇ってから芽に降りる）、通夜の下を掘ること（器を乱さない条件で合意）。全員一致。残したもの：器、継ぎ目、脈、縁、子牛、灯、渦、霜。変えたもの：琥珀色の柔らかな減衰、若枝を芽生えに、煙の糸、湿った足跡のくぼみ、広い光だまり、灰の線・赤い焼土層・根を見せる下端の断面。悔い：芽が小さすぎ、煙が針金のように硬く、焼土層が平たくなく尖り、足跡が断面にほぼ出ていない。題「通夜が焼け土に残したもの」。",
+    "en": "Council: Botanist (germination), Funeral Director (vigils), Archaeologist (hearth soils). The Botanist saw the warm foot as a germination cue; the Director saw a wake, wanting soft cooling and vigil smoke; the Archaeologist wanted a section cut through burnt soil. Conflicts: roots hold on vs a wake lets go (solved: two withering seed-leaves, one true leaf smaller than the flame); smoke rising vs low (rises, then settles on the seedling); digging under a vigil (allowed if the bowl stays undisturbed). Unanimous. Kept: bowl, seam, veins, rim, calf, lantern, spiral, frost. Changed: soft amber fade; sprig replaced by seedling; smoke thread; prints as wet hollows; wider pool; bottom section with ash line, red lens, roots. Regrets: seedling too small, smoke stiff as wire, lens pointed not flat, prints barely dent the cut. Title: \"What the Vigil Left in the Burnt Ground\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

@@ -1,0 +1,455 @@
+{
+  "generation": 63,
+  "createdAt": "2026-12-18T12:37:18.481Z",
+  "seed": 3601014635,
+  "imageHash": "f7ddaf2e7726566688ef3546524d3bb0a192568977d8378cf02198bb28002c57",
+  "title": {
+    "ja": "一つの踏み込み、締めすぎた一つの裂け目",
+    "en": "One Footfall, One Tear Held Too Tight"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "複雑系科学者",
+        "en": "Complexity Scientist"
+      },
+      "specialty": {
+        "ja": "自己組織化臨界と雪崩ダイナミクス",
+        "en": "Self-organized criticality and avalanche dynamics"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "テキスタイル作家",
+        "en": "Textile Artist"
+      },
+      "specialty": {
+        "ja": "襤褸の継ぎと刺し子のかがり",
+        "en": "Boro patching and sashiko darning"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "禅僧",
+        "en": "Zen Monk"
+      },
+      "specialty": {
+        "ja": "臨済宗の公案修行と経行",
+        "en": "Rinzai koan practice and kinhin"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。複雑系科学者の方、テキスタイル作家の方、そして禅僧の方です。前回の評議会は全員一致で、散らばった足跡を一本の縫い目の引きずり線に変え、その先を一つの四股の踏み跡で終わらせ、枯れゆく苗を「癒すのではなく封じる」糸で結びました。今日は、この作品を第63世代へどう進化させるかを決めます。まずは、お一人ずつ簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Complexity Scientist, our Textile Artist, and our Zen Monk. Last time, the council unanimously turned scattered footprints into one stitched drag line ending in a single shiko stamp, binding the dying seedling with thread that seals rather than heals. Today we decide how this work evolves into Generation 63. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は砂山を研究しています。積み上がって、たった一粒で雪崩が起きる系です。この絵はまさにそれで、器、子牛、灯籠、渦、糸と、六十二世代分が下の三分の一に固まった砂山です。左端の小さな四股の足跡は、それを崩すはずの一粒なのに、何も反応していない。そこで提案です。足跡から本物の雪崩を起こしましょう。霜の上をべき乗則の大きさで亀裂が枝分かれしていく。無数の髪の毛ほどのひび、いくつかの中くらいの分岐、そしてたった一本だけ、器の足元まで届く大きな亀裂です。",
+        "en": "I study sandpiles: systems that pile up until one grain triggers an avalanche. This image is exactly that, a sixty-two-generation sandpile of bowl, calf, lantern, spiral and thread, all huddled in the bottom third, and that tiny shiko stamp at the left is the grain that should have tipped it, yet nothing responds. I propose the stamp releases a real avalanche: cracks branching through the frost in power-law sizes, countless hairlines, a few medium forks, and exactly one large fracture that reaches the bowl's foot."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は擦り切れた布を繕う仕事をしています。襤褸の継ぎ当てと刺し子のかがりです。この霜は枠に張った布に見えて、四股の足跡はそこに押し付けられた重みです。科学者さんの雪崩には納得します。布も同じように壊れるんです。細かい糸切れがたくさん、ほつれがいくつか、そして本物の裂け目が一本。ただ、布は裂けると織り目を引っ張るので、その大きな裂け目に沿って霜が足跡の方へ縮んで寄るはずです。そして裂け目が椀の高台に届くところだけ、白い刺し子の十字で密にかがって閉じたい。そこだけ、見てわかるくらいきつく締めて。",
+        "en": "I mend worn cloth: boro patches, sashiko darning. I read this frost as fabric stretched over a frame, and the stamp as a weight pressed into it. Our scientist's avalanche makes sense to me, because cloth fails the same way: many tiny thread breaks, a few runs, one real tear. But a cloth tear also pulls the weave, so the frost should pucker toward the stamp along that one big rip. And where the rip reaches the bowl's foot, I'd darn it shut with dense white sashiko cross-stitch. Only there, and visibly too tight."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "臨済の系譜で公案に坐っている者です。六十二世代分のものが下の方に詰め込まれていて、その上に広い空が使われないまま残っている。そして四股の一踏みは、まだ誰にも聞こえていない。雪崩には賛成です。ただ、私たちの修行では本当の突破は何かを足すのではなく、取り去るものです。ひびが霜を剥がして黒い地面がのぞくようにし、一本の大きな亀裂で糸が切れて、苗の結び目がほどけて垂れる。テキスタイル作家さんは裂け目をきつく繕いたいとおっしゃいますが、ようやく何かが割れて開くその瞬間に、なぜ繕うのでしょう。",
+        "en": "I sit with koans in the Rinzai line. I see sixty-two generations of clutter crowded below a vast, unused sky, and one stamp that has not yet been heard. I accept the avalanche, but in my practice a real breakthrough takes things away. Let the cracks shed frost so black ground shows through, and let the one large fracture snap the thread so the seedling's knot hangs open. Our Textile Artist wants to darn the tear tight. Why mend at the very moment something finally breaks open?"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "早くも明確な対立が出ましたね。テキスタイル作家さん、禅僧さんから直接の問いです。ついに何かが破れ開くその瞬間に、なぜ繕うのか。鉢の足元のきつい刺し子は雪崩に逆らうものですか、それとも雪崩を完成させるものですか。そして、糸が切れて結び目がほどけるという案をどう受け止めますか。",
+        "en": "A clear disagreement already. Our Textile Artist, the Monk asks you directly: why mend at the very moment something finally breaks open? Does the tight darn at the bowl's foot fight the avalanche, or complete it? And what do you make of his snapped thread and open knot?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "襤褸のかがりは、裂け目をなかったことにはしません。記録するんです。継ぎ当ては、布がどこで破れたかをはっきり示す。でも糸が切れるという点は和尚さんに納得させられましたし、それでかがりの材料ができます。大きな亀裂で苗を縛った糸が切れ、結び目がほどけて垂れる。そしてその解けた糸が亀裂を伝って下り、椀の高台を縫いとめる。一本の糸が、ある場所でほどけ、別の場所で留める。それから、亀裂から霜がはがれて黒い地面が見えるのも賛成です。私のかがりはその一つの裂け目だけを渡って、縮むほどきつく引き絞られています。",
+        "en": "In boro, a darn never undoes a break; it records it. The patch shows exactly where the cloth failed. But the Monk has convinced me about the snapped thread, and it gives me the darn's material. Let the big fracture snap the seedling's binding, the knot hang open, and that freed thread travel down the crack to stitch the bowl's foot. One thread, released in one place, holding in another. And yes, let the cracks shed frost to black ground; my darn crosses only that one gap, and it's pulled so tight it puckers."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "テキスタイル作家さんは、苗のところで解き放たれ、鉢の足元で留まる一本の糸を提案されました。複雑系科学者さん、きつい刺し子で終わる連鎖は、本物の雪崩としてまだ成り立ちますか、それとも勢いを殺してしまいますか。具体的に、ひび割れはどこまで走るべきでしょう。あの空っぽの空まで届くものはありますか。",
+        "en": "So the Textile Artist now offers one thread, freed at the seedling and holding at the bowl's foot. Our Complexity Scientist, does a cascade that ends in a tight darn still behave like a real avalanche to you, or does it dampen it? And concretely: how far should the cracks run, and should anything reach that empty sky?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "かがりは雪崩を弱めるのではなく、完成させます。砂山の雪崩は、応力をどこか別の場所に移すことで止まる。目に見えて締めすぎたかがりはまさにそれで、新しく溜め込まれた張力、次の雪崩の仕込みなんです。だから系は臨界のまま保たれる。そこが私の望むところです。具体的には、細いひびは霜の端まで全方向に届き、遠くなるほどまばらに。器まで届くのは大きな亀裂一本だけ。スケールフリーなら、一番大きなスケールにも一度は触れなければならない。だから細いひびが一本だけ地平線を越えて、空の渦の輪を一か所だけ途切れさせる。空にはそれ以上何も足しません。",
+        "en": "The darn doesn't dampen it, it completes it. In a sandpile, an avalanche ends by moving stress somewhere else, and a darn pulled visibly too tight is exactly that: new stored tension, the next avalanche loaded. So the system stays critical, which is what I want. Concretely, hairlines should reach every edge of the frost, getting sparser with distance, and only the one big fracture reaches the bowl. Scale-free means it must touch the largest scale once: one hairline crosses the horizon and breaks the spiral's ring in a single gap. Nothing more up there."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "禅僧さん、二点お聞きします。科学者さんは、きつすぎる刺し子を「次の雪崩の装填」と呼びました。解放ではなく緊張が残るわけです。それを受け入れられますか。そして、一本の細いひびが地平線を越えて螺旋の輪を断ち切る、あの空っぽの空に初めて入る印です。それは突破でしょうか、それとも雑多さが上へ這い上がることでしょうか。",
+        "en": "Our Monk, two things for you. The Scientist calls the too-tight darn 'the next avalanche loaded', so tension remains rather than release. Can you accept that? And he wants one hairline to cross the horizon and break the spiral's ring, the first mark in that empty sky. Is that a breakthrough, or clutter climbing upward?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "緊張が残ることは受け入れます。私たちの修行では、そこで修行が終わってしまう悟りは悟りではありません。次の公案はもう待っているんです。苗のところでほどけた一本の糸が、碗の足元で締めている。良い公案だと思います。ただ、空のほうは話が別です。一か所だけ途切れた渦の輪は、開いた円相、筆が閉じずに残す円です。それなら突破になります。ただし、そのひびは欠けとして描くことが条件です。光らせず、輝かせず、輪がそこで途切れているだけ。光ったら、それはただの雑物です。",
+        "en": "I accept the tension. In our practice, an awakening that ends practice was not an awakening, and the next koan is already waiting. One thread freed at the seedling and holding at the foot is a good koan. The sky is a different matter. A spiral ring with one gap is an open ensō, the circle the brush leaves unclosed. That is a breakthrough, but only if the hairline is drawn as an absence: no glow, no light, just a break where the ring stops. If it shines, it is clutter."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "方向がまとまってきました。踏み跡から雪崩が走り、霜が剥がれて黒い地面が覗き、苗で解かれた糸が鉢の足元を繕い、螺旋は光らない切れ目として開いたまま。前回の評議会は、踏み跡が軽すぎ、襞が緩すぎたと悔やんでいました。テキスタイル作家さん、あなたの引き攣れでそれは解決しますか。具体的に、踏み跡の深さと、霜が引かれる方向を教えてください。",
+        "en": "We're converging: avalanche from the stamp, frost shed to black ground, thread freed at the seedling to darn the bowl's foot, and the spiral left open as an unlit gap. The last council regretted a stamp too light and pleats too slack. Textile Artist, does your pucker fix that? Concretely, how deep is the stamp now, and which way does the frost pull?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "直せます。今は霜が両端から引かれているからです。ギャザーの糸を両側から引き絞るように。四股の足跡は平原でいちばん暗く、いちばん深い跡にしたい。踵が深く沈み込んで、周りの霜が分厚く盛り上がって縁になるくらいに。ひだはそこから細く鋭く放射状に広がり、踵の近くではぎゅっと詰まって、離れるほど平らにほどけていく。そして一本の大きな亀裂に沿っては、布が逆方向、締めすぎたかがりの方へ引かれる。だから足跡と高台の間に、霜のぴんと張った尾根が一本走ります。それと、和尚さんの光らない切れ目は正しいと思います。目を落とした一針は、決して光りませんから。",
+        "en": "Yes, because now the frost is pulled from two ends, like a gathering thread drawn from both sides. The stamp should be the darkest, deepest mark on the plain, the heel sunk so far the frost rolls up around it in a thick raised lip. Pleats radiate from it narrow and sharp, packed tight near the heel and flattening out with distance. Then along the one big fracture the cloth pulls the other way, toward the over-tight darn, so a taut ridge of frost runs between stamp and foot. And the Monk's unlit gap is right: a dropped stitch never shines."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "禅僧さん、まとめる前に最後の確認です。冒頭で、本当の突破は何かを取り去ると仰いました。けれど今、盛り上がった縁、鋭い襞、張った畝と、足すものが増えています。剥がれる霜とほどける結び目のほかに、あの混み合った下三分の一から消すべきものはありますか。名指ししていただくか、この案で十分に取り去れているとお答えください。",
+        "en": "Monk, one last check before we settle. You opened by saying a breakthrough takes things away, yet we're now adding a raised lip, sharp pleats and a taut ridge. Beyond the shed frost and the open knot, does anything in that crowded bottom third need to go? Name it, or tell us the plan already removes enough."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "二つ、消すべきものがあります。一つは塩の弧です。塩は取組の前に土俵を清めるもの。四股が踏まれた時点で役目は終わっています。あの明るい点線の弧は、踵から目を逸らすだけです。もう一つは、四股の後ろに続く並縫いの引きずり跡です。左端から薄れていって、踵に届く最後の数針だけが残るようにしたい。ここまで来た道は、もう後ろにあるんです。そうすれば、盛り上がった縁も、ひだも、張った稜線も雑物ではなくなる。たった一歩の踏み込みと、その代償になります。",
+        "en": "Two things should go. First, the salt arc. Salt purifies the ring before the bout; once the stamp has landed, its work is done, and that bright dotted curve only pulls the eye away from the heel. Second, the stitched drag line behind the stamp. Let it fade from the far left until only its last few stitches reach the heel. The path that brought you is already behind you. Then the lip, the pleats and the ridge are not clutter. They are the one footfall and what it costs."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "禅僧さんは、塩の弧を消し、縫い目の引きずり線を最後の数針だけ残して薄れさせる案です。複雑系科学者さん、砂山には粒と、積み上がってきた履歴が必要なはずです。塩と道筋の大半を失うことは、あなたの雪崩を弱めますか、それとも際立たせますか。決定に向けて、それぞれ賛否を手短にお願いします。",
+        "en": "The Monk would remove the salt arc and fade the stitched drag line to its last few stitches. Complexity Scientist, a sandpile needs its grains and its history of loading. Does losing the salt and most of the path weaken your avalanche, or sharpen it? A quick yes or no on each, please, so we can move toward a decision."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "どちらも賛成です。そしてどちらも鋭くなります。塩の弧は投げたものの軌跡、なめらかな放物線一本で、雪崩とは関係ない。雪崩は粒から隣の粒へ、局所的に崩れて伝わるものです。切りましょう。引きずった線も同じです。臨界にある系は、歴史を道筋として残すのではなく、今の状態に溜まった応力として持っている。テキスタイル作家さんのひだと張った稜線が、その記憶です。だから縫い目は左から消していい。ただ、最後の数針はかかとに近づくほど間隔を詰めてください。解放の直前に負荷が締まっていく、その様子として。",
+        "en": "Yes to both, and both sharpen it. The salt arc is a ballistic throw, one smooth parabola; it has nothing to do with an avalanche, which moves by local toppling from grain to neighbour. Cut it. The drag line too: a critical system doesn't keep its history as a path, it keeps it as stored stress in its present state. The Textile Artist's pleats and taut ridge are that memory. So fade the stitches from the left, but let the last few sit closer and closer together as they reach the heel, the loading tightening just before release."
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "テキスタイル作家さん、あの並縫いは前回のテキスタイル作家の仕事でした。お二人は、それを左から薄れさせ、踵に近づくほど最後の数針を詰め、塩の弧は消す案です。全員一致でまとめられるよう、同意いただけますか。最後の条件があれば、今どうぞ。",
+        "en": "Textile Artist, that running stitch was your predecessor's work. The other two would fade it from the left, tightening its last few stitches toward the heel, and cut the salt arc. Can you agree, so we can close with a unanimous plan? Any final condition, say it now."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。踵に向かって針目が詰まっていくのは、まさにギャザーの糸を引き絞る直前の姿です。科学者さんのおかげで、前任者の並縫いにふさわしい終わり方ができました。塩は切りましょう。条件を一つだけ。糸をほどいても、針穴は残ります。縫い目が消えていくところには、霜の上に小さな暗い針穴の列だけをかすかに残してください。糸も光もなしで。和尚さんの渦の切れ目と同じ「不在」です。そうすれば平原は道を背負わずに、道を覚えていられる。それで私は乗ります。満場一致で。",
+        "en": "I agree, and tightening stitches toward the heel is exactly how a gathering thread looks just before you pull it, so the Scientist has given my predecessor's line its proper ending. Cut the salt. One condition: when a stitch is unpicked, the needle holes stay. Where the line fades, leave a faint row of tiny dark pricks in the frost, no thread, no light. It's the same absence as the Monk's gap in the spiral, so the whole plain remembers the path without carrying it. With that, I'm in. Unanimous from me."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございます。着地点が見えたと思います。案を読み上げます。鉢、仔牛、灯籠、地層の断面、螺旋の空、黄ばんでいく苗は残します。一つの四股の踏み跡がついに雪崩を起こします。べき乗則のひび割れが霜を剥がして黒い地面を覗かせ、一本の大きな亀裂が鉢の足元へ届き、解かれた糸がそこをきつく繕い、螺旋には光らない切れ目が一つ開きます。塩は消え、道筋は針穴へと薄れます。お一人ずつ、承認か修正をお願いします。",
+        "en": "Thank you all; I think we've landed. Here is the draft. We keep the bowl, calf, lantern, ground section, the spiral sky and the yellowing seedling. The single stamp finally releases an avalanche: power-law cracks shedding frost to black ground, one large fracture to the bowl's foot, its tension darned tight with the freed thread, and one unlit gap opening the spiral. The salt goes; the path fades to needle holes. Please each accept or amend."
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。ただ一点だけ修正を。職人さんが雪崩の原動力を落とさないよう、溜まった応力を計画に書き込んでください。足跡は平原で一番暗く深い跡で、盛り上がった縁と詰まったひだを持つ。足跡からかがった器の足元まで、霜の張った稜線が走る。苗の結び目はほどけて垂れ下がる。残った最後の縫い目は、かかとに近づくほど詰まっていく。そして亀裂はべき乗則に見えること。端まで届く無数の細いひび、いくつかの分岐、そしてちょうど一本の大きな亀裂。これがなければ、雪崩ではなくただの飾りです。",
+        "en": "I accept, with one amendment so the craftsman doesn't lose what drives the cascade: write the stored stress into the plan. The stamp is the darkest, deepest mark with its raised lip and tight pleats, a taut frost ridge runs from stamp to the darned foot, the seedling's knot hangs open, and the last surviving stitches crowd closer toward the heel. And the cracks must read as power law: countless hairlines to every edge, a few forks, exactly one large fracture. Without those, it's decoration, not an avalanche."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。科学者さんの修正も歓迎します。縁もひだも尾根も、そこに応力が宿っているのですから。職人さんへの確認を一つだけ。新しい要求ではありません。かがりの糸は、苗から外れたのと同じ淡い糸だとはっきりわかるように、大きな亀裂を伝う一本の続いた線にしてください。そして十字の針目は、高台のまわりの霜が縮むほどきつく引き絞ってほしい。途中で糸の色が変わったり切れたりすると、一本の糸がほどけて留めるという話が消えてしまいます。",
+        "en": "I accept, and I welcome the Scientist's amendment, since the lip, pleats and ridge are where the stress lives. Just one clarification for the craftsman, not a new demand: the darn must visibly be the same pale thread that left the seedling, one continuous line running down the big fracture, and its cross-stitches pulled so tight the frost puckers around the bowl's foot. If the thread changes colour or breaks on the way, the story of one thread released and holding is lost."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 22,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。お二人の補足も含めて。職人さんに一言だけ、草案にもう含まれていることですが、取り去ったものは取り去ったままにしてください。渦の切れ目も、針穴も、霜が落ちた黒い地面も、ほどけた結び目も、すべて欠けです。どれも光らせず、輪郭も付けない。重みを持つのは糸と四股だけです。そこさえ守ってもらえれば、霜の野には一歩の踏み込みとその代償が残り、空は開いたままでいられます。",
+        "en": "I accept, along with both clarifications. One word for the craftsman, which the draft already implies: everything we removed must stay removed. The gap in the spiral, the needle holes, the black ground where the frost falls away, and the open knot are all absences. None of them glows, and none of them is outlined. Only the thread and the stamp carry weight. If the craftsman keeps that, the plain will hold one footfall and its cost, and the sky will stay open."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 23,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございます。評議会は全員一致で案を承認しました。三つの補足はいずれも案を強めるものです。蓄えられた応力を計画に明記すること、繕いの糸は苗から離れたのと同じ淡い一本の糸として途切れず見えること、そして取り去ったものはすべて光らず縁取られない欠落のままであること。第63世代では、ひとつの踏み込みがついに雪崩を解き放ち、それが解いた糸が新たな場所で張力を受け止めます。",
+        "en": "Thank you. The council has accepted the draft unanimously, with three clarifications that all strengthen it: the stored stress must be written into the plan, the darn must visibly be the same continuous pale thread that left the seedling, and every removal stays an unlit, unoutlined absence. Generation 63: one footfall finally releases its avalanche, and the thread it frees holds the tension somewhere new."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。夜の霜の平原とかすかな螺旋の空の下、琥珀色に光る足元を持つ貫入の深緑の鉢が置かれ、縁には黒い仔牛、右に小さな灯籠があり、その下に灰の層と赤いレンズを持つ地面の断面がある。断面の左端には明るい霜の縁を持つ深い黒い踏み跡があり、鋭い襞と細い黒いひびの群れが霜の上を四方の端へと広がる。一本の大きな亀裂が手前を鉢の足元まで走り、そこで黄ばんだ苗のほどけた結び目から伸びる淡い糸が、きつい白い十字刺しでそれを綴じている。左からはかすかな縫い目の線が薄れて小さな暗い針穴になり、一本の細いひびが地平線を越えて、螺旋の鉤の輪に小さな暗い切れ目を残す。",
+        "en": "Done. A dark green crazed bowl with a glowing amber foot sits on a night frost plain under a faint spiral sky, a black calf on its rim and a small lantern to its right, above a cut-away ground section with an ash layer and a red lens. At the left end of the section a deep black footprint with a bright frost lip radiates sharp pleats and a spray of hairline black cracks across the frost toward every edge. One larger fracture runs along the front to the bowl's foot, where a pale thread from the yellowing seedling's undone knot stitches it shut with a tight white zigzag of cross-stitches. A faint stitched line fades out from the left into tiny dark holes, and one hairline rises past the horizon to leave a small dark gap in the spiral's ring of hooks."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "望んだものの半分です。足跡はようやく引き金に見えるし、きつく締めたかがりは、応力が解放されたのではなく移されたように確かに見える。でも亀裂は左に固まった、ほぼ同じ長さの細いひびの短い扇で、端まで届くべき乗則にはなっていない。次の評議会には、雪崩を本当のスケールまで育ててほしい。",
+        "en": "Half of what I hoped: the stamp finally reads as the trigger and the tight darn really does look like stress moved rather than released, but the cracks are a short fan of near-equal hairlines huddled at the left, not a power law reaching every edge, so the next council should let the avalanche grow its true scale."
+      },
+      "titleProposal": {
+        "ja": "器の足元にかがられた雪崩",
+        "en": "The Avalanche Darned at the Bowl's Foot"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "四股はやっと重みを持ちましたし、高台にかがりもあります。でもリボンの切れ端のように平らに置かれているだけで、霜を引き寄せて縮ませてはいない。ほどけた結び目からそこまで、一本の淡い糸を目で追うこともできません。繕いはあるけれど、まだ張りが見えないんです。",
+        "en": "The stamp finally carries weight, and there is a darn at the foot, but it lies flat like a strip of ribbon rather than pulling the frost into a pucker, and I can't follow one continuous pale thread from the open knot down to it; the mend is there, but you can't see the tension yet."
+      },
+      "titleProposal": {
+        "ja": "ほどけた一本の糸、締めすぎた一つの裂け目",
+        "en": "One Thread Unknotted, One Tear Held Too Tight"
+      }
+    },
+    {
+      "turn": 26,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "塩が消えて、霜の野は静かになりました。渦の切れ目はほとんど見えません。欠けとしてはそれで正しいし、長く坐って見る人だけが見つけられる。ただ、四股の霜の縁が周りの何よりも明るく光っていて、一歩がまだ自分を主張しています。ただ踏まれた、というだけになっていない。次の評議会で、そこを暗くしてやればいいと思います。",
+        "en": "The salt is gone and the plain is quieter. The gap in the spiral is almost invisible, which is right for an absence, and it rewards a viewer who sits long enough to find it. But the stamp's frost lip glows brighter than anything around it, so the footfall still announces itself instead of simply having happened. The next council can let it go dark."
+      },
+      "titleProposal": {
+        "ja": "一つの踏み込み、糸は他所で締まる",
+        "en": "One Footfall, and the Thread Holds Elsewhere"
+      }
+    },
+    {
+      "turn": 27,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "率直な評価をありがとうございました。三つの題はどれも、一つの踏み込み、一つの破れ、そして別の場所での締めつけを名指ししています。禅僧さんの書き出しとテキスタイル作家さんの結びを合わせ、「一つの踏み込み、締めすぎた一つの裂け目」を提案します。踏み跡も、解放ではなく移された科学者さんの応力も、きつすぎる繕いも、すべて含んでいます。第63世代はこの題とします。",
+        "en": "Thank you for your honest verdicts. All three titles name one footfall, a break, and a hold somewhere else. I propose joining the Monk's opening with the Textile Artist's ending: 'One Footfall, One Tear Held Too Tight'. It keeps the stamp, the Scientist's stress moved rather than released, and the over-tight darn. Generation 63 is so titled."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全員一致:四股の踏み跡がべき乗則のひび割れの雪崩を起こし、霜が剥がれて黒い地面が覗く。一本の大きな亀裂が苗の糸を断ち、その糸が亀裂を伝って鉢の足元をきつすぎるほどに繕う。螺旋には光らない切れ目が一つ開く。塩の弧は消え、引きずり線は針穴へと薄れる。",
+      "en": "Unanimous: the shiko stamp releases a power-law avalanche of cracks that shed frost to black ground; one large fracture snaps the seedling's thread, which runs down the fracture to darn the bowl's foot too tight; one unlit gap opens the spiral; the salt arc is cut and the drag line fades to needle holes."
+    },
+    "keep": {
+      "ja": "足元が琥珀色に光る貫入の深緑の鉢、縁の黒い仔牛、灯籠、灰の層を持つ地面の断面、かすかな螺旋の空、夜の霜の平原、黄ばんでいく苗(枯れゆくまま)。",
+      "en": "The crazed dark green bowl with amber-glowing foot, black calf on the rim, lantern, cut-away ground section with ash layer, faint spiral sky, night frost plain, yellowing seedling (still dying)."
+    },
+    "change": {
+      "ja": "踏み跡を最も暗く深い印にし、厚く盛り上がった霜の縁と密で鋭い襞をつける。べき乗則のひび割れ(端まで届く無数の細いひび、いくつかの分岐、鉢の足元へ届く大きな亀裂ただ一本)が霜を剥がし黒い地面を見せる。亀裂が苗の縛りを断ち、結び目はほどけて垂れ、同じ淡い糸が途切れず亀裂を下って足元で白い刺し子の十字刺しの繕いとなり、きつすぎて霜を引き攣らせる。踏み跡から足元まで張った霜の畝が走る。一本の細いひびが地平線を越え、螺旋の輪を光のない切れ目で一か所断つ。塩の弧は削除。引きずり線は左から薄れ、最後の数針は踵へ向かって詰まり、あとには小さな暗い針穴だけが残る。",
+      "en": "Stamp becomes the darkest, deepest mark with a thick raised frost lip and tight sharp pleats; power-law cracks (countless hairlines to every edge, a few forks, exactly one large fracture to the bowl's foot) shed frost to black ground; the fracture snaps the seedling's binding, knot hangs open, and the same pale thread runs continuously down the fracture into a dense, over-tight white sashiko cross-stitch darn at the foot, puckering the frost; a taut frost ridge runs from stamp to foot; one hairline crosses the horizon and breaks the spiral ring in one unlit gap; salt arc removed; drag line fades from the left, last stitches crowding toward the heel, leaving only tiny dark needle holes."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 62; preserve unchanged: the crazed dark green bowl with amber-glowing foot, the black calf on its rim, the lantern, the cut-away ground section with its ash layer and crack, the faint spiral sky, the frost plain, and the yellowing seedling (do not heal it).\n\n1. STAMP: Make the shiko footprint at the left end of the ground section the darkest, deepest mark on the plain. Surround it with a thick raised frost lip (bright upper edge, shadowed inner side). Radiate narrow, sharp pleats from it, tightly packed near the heel, flattening and widening with distance.\n\n2. AVALANCHE: From the stamp, grow branching cracks with power-law size distribution (e.g. recursive branching, lengths drawn from a Pareto distribution): hundreds of fine hairlines reaching every edge of the frost, sparser with distance; a few medium forks; exactly ONE large fracture running to the bowl's foot. Along cracks the frost is removed so pure black ground shows. No glow or outlines on cracks.\n\n3. THREAD: The large fracture snaps the lantern-smoke thread binding the seedling; the knot hangs open, ends loose. The same pale thread, unbroken and the same colour, runs down along the fracture to the bowl's foot and darns the fracture there with dense white sashiko cross-stitches, visibly over-tight: the frost puckers into small gathers around it. A taut raised frost ridge runs between stamp and foot along the fracture.\n\n4. SKY: One hairline crosses the horizon and continues up to break the spiral's ring at a single point: a clean gap where the ring simply stops. Pure absence, no light. Add nothing else to the sky.\n\n5. REMOVE the white salt arc completely.\n\n6. DRAG LINE: Fade the stitched line from the far left; its last few stitches crowd closer together toward the heel. Where it has faded, leave only a faint row of tiny dark needle holes in the frost: no thread, no light.\n\nAll absences (gap, holes, black ground, open knot) stay unlit and unoutlined; only the thread and the stamp carry weight."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "四股の踏み跡を、鋭く密な襞と盛り上がった霜の縁に囲まれた黒い穴にした。そこから約800本のパレート分布の長さで再帰的に枝分かれするひびを純黒で刻み、鉢の足元と苗へ向かう太い亀裂を一本、地平線を越えて螺旋の輪に光のない柔らかな切れ目を開ける細いひびを一本加えた。苗の縛りはほどけた結び目として垂れ、その糸は亀裂を伝って張った霜の畝の下、足元で引き攣る密な白い十字刺しの繕いとなる。塩の弧と古い足元のひびは消し、引きずり線は左から薄れて暗い針穴だけを残し、最後の針目は踵へ詰まる。",
+      "en": "The shiko stamp became a black pit ringed by a raised frost lip with sharp, tight pleats; from it ~800 recursively branching cracks with Pareto-distributed lengths are masked to pure black, plus one wide fracture along the front to the bowl's foot and the seedling, and one hairline that climbs over the horizon to cut a soft unlit gap in the spiral's ring. The seedling's binding now hangs as an open knot, its thread runs along the fracture into a dense, puckering white cross-stitch darn at the foot beneath a taut frost ridge; the salt arc and old foot cracks are gone, and the drag line fades from the left into dark needle holes as its last stitches crowd the heel."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "夜の霜の平原とかすかな螺旋の空の下、琥珀色に光る足元を持つ貫入の深緑の鉢が置かれ、縁には黒い仔牛、右に小さな灯籠があり、その下に灰の層と赤いレンズを持つ地面の断面がある。断面の左端には明るい霜の縁を持つ深い黒い踏み跡があり、鋭い襞と細い黒いひびの群れが霜の上を四方の端へと広がる。一本の大きな亀裂が手前を鉢の足元まで走り、そこで黄ばんだ苗のほどけた結び目から伸びる淡い糸が、きつい白い十字刺しでそれを綴じている。左からはかすかな縫い目の線が薄れて小さな暗い針穴になり、一本の細いひびが地平線を越えて、螺旋の鉤の輪に小さな暗い切れ目を残す。",
+    "en": "A dark green crazed bowl with a glowing amber foot sits on a night frost plain under a faint spiral sky, a black calf on its rim and a small lantern to its right, above a cut-away ground section with an ash layer and a red lens. At the left end of the section a deep black footprint with a bright frost lip radiates sharp pleats and a spray of hairline black cracks across the frost toward every edge. One larger fracture runs along the front to the bowl's foot, where a pale thread from the yellowing seedling's undone knot stitches it shut with a tight white zigzag of cross-stitches. A faint stitched line fades out from the left into tiny dark holes, and one hairline rises past the horizon to leave a small dark gap in the spiral's ring of hooks."
+  },
+  "minutes": {
+    "ja": "評議会:複雑系科学者(雪崩)、テキスタイル作家(襤褸・刺し子)、禅僧(公案)。科学者は踏み跡が何も崩さない混んだ砂山を、作家は重みのかかった布を、禅僧は空っぽの空の下の雑多さを見た。対立:繕うか破れを開いたままにするか(解決:切れた苗の糸が繕いとなる。一方で解かれ、他所できつく締まり、次の雪崩を装填する)、空への印(螺旋の光らない切れ目、開いた円相のみ)、足すか削るか(塩の弧を削除、引きずり線は針穴へ薄れる)。全員一致。残す:鉢、仔牛、灯籠、断面、螺旋、霜、枯れゆく苗。変更:深い踏み跡と霜の縁・襞、細いひび、鉢の足元で繕われた一本の亀裂、ほどけた結び目、螺旋の切れ目。悔い:ひびが短く均一で端に届かない、繕いが平たく糸が一続きに見えない、縁が明るすぎる。題:「一つの踏み込み、締めすぎた一つの裂け目」。",
+    "en": "Council: Complexity Scientist (avalanches), Textile Artist (boro, sashiko), Zen Monk (koans). The Scientist saw a crowded sandpile whose stamp tipped nothing; the Artist, cloth under weight; the Monk, clutter under an empty sky. Conflicts: darning vs letting the break open (solved: the snapped seedling thread becomes the darn, freed in one place, held too tight in another, the next avalanche loaded); a mark in the sky (only an unlit gap in the spiral, an open enso); adding vs removing (salt arc cut, drag line faded to needle holes). Unanimous. Kept: bowl, calf, lantern, section, spiral, frost, dying seedling. Changed: deep stamp with frost lip and pleats, hairline cracks, one fracture darned at the bowl's foot, knot opened, spiral gap. Regrets: cracks short and uniform, not to the edges; darn flat, thread not continuous; lip glows too bright. Title: \"One Footfall, One Tear Held Too Tight\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

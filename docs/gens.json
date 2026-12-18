@@ -1498,8 +1498,32 @@
       "createdAt": "2026-12-18T06:31:36.090Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhFHf5YnVKV/"
+    },
+    {
+      "n": 63,
+      "title": {
+        "ja": "一つの踏み込み、締めすぎた一つの裂け目",
+        "en": "One Footfall, One Tear Held Too Tight"
+      },
+      "experts": [
+        {
+          "ja": "複雑系科学者",
+          "en": "Complexity Scientist"
+        },
+        {
+          "ja": "テキスタイル作家",
+          "en": "Textile Artist"
+        },
+        {
+          "ja": "禅僧",
+          "en": "Zen Monk"
+        }
+      ],
+      "createdAt": "2026-12-18T12:37:18.481Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 62,
-  "updatedAt": "2026-12-18T06:32:48.255Z"
+  "latest": 63,
+  "updatedAt": "2026-12-18T12:37:18.482Z"
 }

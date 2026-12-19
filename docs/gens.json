@@ -1570,8 +1570,32 @@
       "createdAt": "2026-12-19T00:29:12.549Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhHC2epBJH3/"
+    },
+    {
+      "n": 66,
+      "title": {
+        "ja": "ひとり生まれ、空を閉じるための捨て駒",
+        "en": "Born Clear, Thrown Away to Close the Sky"
+      },
+      "experts": [
+        {
+          "ja": "マラソンランナー",
+          "en": "Marathon Runner"
+        },
+        {
+          "ja": "助産師",
+          "en": "Midwife"
+        },
+        {
+          "ja": "プロ棋士",
+          "en": "Professional Shogi Player"
+        }
+      ],
+      "createdAt": "2026-12-19T06:29:03.448Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 65,
-  "updatedAt": "2026-12-19T00:30:39.450Z"
+  "latest": 66,
+  "updatedAt": "2026-12-19T06:29:03.449Z"
 }

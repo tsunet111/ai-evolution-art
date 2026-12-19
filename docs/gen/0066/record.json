@@ -1,0 +1,405 @@
+{
+  "generation": 66,
+  "createdAt": "2026-12-19T06:29:03.448Z",
+  "seed": 380649543,
+  "imageHash": "3c20cfd42c6366052c98ea15ee3d8a1434a835a07eb19b00feee9b08578d055a",
+  "title": {
+    "ja": "ひとり生まれ、空を閉じるための捨て駒",
+    "en": "Born Clear, Thrown Away to Close the Sky"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "マラソンランナー",
+        "en": "Marathon Runner"
+      },
+      "specialty": {
+        "ja": "30キロ以降のペース配分",
+        "en": "Late-race pacing past 30K"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "助産師",
+        "en": "Midwife"
+      },
+      "specialty": {
+        "ja": "分娩第二期と排臨・発露",
+        "en": "Second-stage labour and crowning"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "プロ棋士",
+        "en": "Professional Shogi Player"
+      },
+      "specialty": {
+        "ja": "詰将棋と囲い崩しの終盤",
+        "en": "Endgame tsume and castle-breaking attacks"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。マラソンランナーさん、助産師さん、そしてプロ棋士さんです。前回の評議会は、器の高台を横切るかがり糸を、整った織り目がほどけて一つの輪になる形にし、そこで光る綿毛が冷えていく残像を湯気に乗せて昇らせると決めました。今日は、これを第66世代へどう育てるかを決めます。まずはお一人ずつ自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Marathon Runner, our Midwife, and our Professional Shogi Player. Last time, the council turned the darn across the bowl's foot into a neat weave that comes loose into one open loop, where a glowing down feather releases cooling ghosts up the steam. Today we decide how this grows into Generation 66. Please introduce yourselves first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は30キロの壁がくる最後の12キロを生きているランナーです。このかがり縫いはレースに見えます。序盤は詰まった均等な織り目、ゴールでフォームが崩れて一つのゆるい輪になる。でも羽の残像の間隔がばらばらで、ペースがないんです。最初は等間隔のスプリット標識のように並べて、霧の蓋の下で壁にぶつかって詰まり、遅くなるようにしたい。それと、空の大きな暗い螺旋は誰も走っていないトラックです。最後の残像に、その最初の一周を踏ませてあげたい。",
+        "en": "I'm the runner who lives in the last twelve kilometres, where the wall hits. To me this darn is a race: tight, even weave at the start, then form unravelling into one loose loop at the finish. But the feather's ghosts are spaced randomly, so they have no pace. I'd space them like split markers, even at first, then bunching and slowing under the fog lid where they hit the wall. And that huge dim spiral in the sky is a track nobody runs. Let the last ghost reach its first lap."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "助産師で、いきみの段階、児頭が見えてくる数分間を専門にしています。あのゆるんだループは、私には開いた産道に見えるんです。光る綿毛は発露の瞬間。でも、まだ誰も生まれていない。前回の議事録にも、最初の羽根が分身たちに紛れてしまったとありましたよね。それって第一呼吸のない出産と同じなんです。だから、羽根を一枚だけ、はっきりループの外へ抜けさせたい。ひとりで、明るく、残りが続く前に間をおいて。ランナーさん、ペース配分の発想はいいと思います。ただ陣痛は逆で、間隔がだんだん詰まって、そのあとに休みが来るんです。",
+        "en": "I'm a midwife who works the pushing stage, the minutes when the head crowns. That loose loop reads to me as a dilated opening, and the glowing down is crowning, but nobody has been born yet. Last council said the first feather is lost among its ghosts. That is a birth with no first breath. I'd let one feather clearly clear the loop, alone and bright, with a pause before the rest. Runner, I like your pacing, but labour runs the other way: intervals shorten, then comes the rest."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "プロ棋士で、専門は終盤、囲いを崩して詰ますことです。あの締まった3x3の織り目は穴熊で、ほどけた輪は崩れた端ですね。ただ羽の残像は漂っているだけで、手損ばかり。詰将棋では一手一手が王手でなければいけません。助産師さんの、はっきりした最初の一枚には賛成です。それが初手の王手。そこから残像の一つひとつが、霧の中にうっすら見える9x9の升目に着地して、包囲を詰め、蓋の下で詰みになる。ランナーさん、あの空の渦は玉の逃げ道ですよ。",
+        "en": "I'm a shogi professional; my trade is the endgame, breaking castles into mate. That tight 3x3 weave is an anaguma castle, and the loose loop is the breach. But the feather's ghosts drift like idle moves, all tempo wasted. In a tsume every move must be forcing. Midwife, I agree with your one clear first feather: that is the first check. Then each ghost should land on a visible point of a faint 9x9 grid in the fog, closing in, ending in mate under the lid. Runner, your spiral is the king's escape route."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ランナーさん、助産師さんは、あなたのペースは逆だと言っています。彼女の間隔は縮まってから休む、あなたのは壁で遅くなって詰まる。そして棋士さんは残像をすべて盤の目に置きたい。残像は実際どちらのリズムで進むべきでしょう？それは彼の盤の上でも成り立ちますか？",
+        "en": "Runner, the Midwife says your pacing runs backwards: her intervals shorten and then rest, while yours slow and bunch at the wall. And our Shogi Player wants every ghost pinned to a grid point. Which rhythm should the ghosts actually follow, and can it live on his grid?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "助産師さんの方向には譲ります。うまく走ったマラソンも最後は間隔が詰まる、つまりラストスパートですから。まず一枚の羽が集団を抜け出すランナーのように一人で輪を抜け、はっきりした間を置く。残りは一歩ごとに間隔を縮めて続く。グリッドも賛成です、あれはキロ表示の標識。ペースは何マス飛ばすかで見せる。三つ、二つ、一つ、そして隣へ。棋士さんの詰みが私のゴールです。ただ、途中で崩れた残像を一つ、グリッドから外れて青く凍ったまま残してほしい。どのレースにも必ずそういう一人がいます。",
+        "en": "I'll concede the Midwife's direction, because a well-run marathon also ends with shortening gaps: that's the kick. So, one feather breaks clear of the loop alone, like a runner leaving the pack, then a visible pause. The rest follow with gaps shrinking each step. The grid works for me: those are kilometre markers. Pace is how many points you skip, three, then two, then one, then adjacent. Shogi Player, your mate is my finish line. But keep one ghost that faltered, frozen blue off the grid. Every race has one."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "棋士さん、あなたは全ての手が王手であるべきだと言いましたが、ランナーさんは盤の外で青く凍りつく、つまずいた残像を一つ残したいそうです。それは削るべき無駄手ですか、それとも詰みに必要な一手ですか？そして三つ、二つ、一つ、隣と飛ばす間隔は、迫ってくる王手に見えますか？",
+        "en": "Shogi Player, you said every move must be forcing, yet the Runner now wants one ghost that falters, frozen blue off the grid. Is that a wasted move you'd cut, or does a mate need it? And the skipping pattern, three, two, one, adjacent: does that read as checks closing in?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "ランナーさん、その凍った残像は残します。ただし無駄手としてではなく。美しい詰将棋には必ず捨て駒があります。玉を逃がさないために、わざと取らせる駒です。だから青く凍った残像は適当に漂わせず、空の渦の入口にぴたりと置いて、さっき言った逃げ道を塞ぐ。失われた一枚が、詰みを作るんです。それから、三つ、二つ、一つ、隣、という間隔はまさに王手が絞られていく形です。最後の残像は、蓋の下の暗い空の一点に触れる。そこが玉です。描かずに、囲むだけで見せる。",
+        "en": "Runner, I keep your faltered ghost, but not as waste. The most beautiful tsume all contain a sute-goma, a piece thrown away so the king cannot escape. So put the frozen blue ghost not drifting randomly, but sitting exactly in the mouth of the sky spiral, sealing the escape route I mentioned. Lost, yet it makes the mate. And yes, three, two, one, adjacent reads as checks tightening. The last ghost should touch one dark empty point under the lid: that is the king, never drawn, only surrounded."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "助産師さん、あなたの出産の物語は詰みになってしまいました。最後は蓋の下の、囲まれた空っぽの一点で終わり、王は描かれません。それは出産の結末としてふさわしいですか？そしてあなたの言う休みは、最後の残像の後ですか、それとも最初の羽根が輪を抜けた後ですか？",
+        "en": "Midwife, your birth has turned into a mate: the story now ends on an empty, surrounded point under the lid, a king never drawn. Is that the outcome a birth should have? And where does your rest come, after the last ghost, or after that first feather clears the loop?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "休みは、最初の羽根がループを抜けた直後に来ます。頭が出たら、体が続く前に、すべてが一呼吸止まるんです。だからループの上にはっきりした空白を置いて、それから間隔の詰まっていく分身たち。それに、囲まれた空っぽの一点って、私たちが赤ちゃんを受け止めるときの形なんですよ。何もない空間を囲む手の輪。でも、暗いままじゃだめです。誰も触れていないその一点に、器の足と同じ琥珀色の、かすかな温かい脈動をひとつ。産声みたいに。棋士さんの捨てられた青い分身は、私は受け入れます。あれは胎盤です。子が生きるために手放されるもの。",
+        "en": "The rest comes right after the first feather clears the loop. When the head is born, everything stops for a breath before the body follows. So a clear empty gap above the loop, then the shortening ghosts. And an empty, surrounded point is how we receive a baby: a ring of hands around a space. But it cannot stay dark. Give that untouched point one faint warm pulse, the amber of the foot, like a first cry. Shogi Player, your thrown-away blue ghost I accept: it's the placenta, given up so the child lives."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "棋士さん、助産師さんは王の一点を、産声のようにかすかな琥珀色で光らせたいそうです。あなたは王は描かず囲むだけと言いました。温かな脈動はあなたの詰みを壊しますか、それとも受け入れられますか？もう一つ実際的な点です。前回は織り目が小さすぎて読めないのが心残りでした。9×9の盤にも同じ危険はありませんか？",
+        "en": "Shogi Player, the Midwife wants your king's point to glow faintly amber, a first cry. You said the king is never drawn, only surrounded. Does a warm pulse break your mate, or can you accept it? And one practical thing: last council regretted the weave was too small to read. Does your 9x9 grid risk the same?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "その光、受け入れます。将棋では玉は取られません。片方が頭を下げて終わるだけで、玉は盤の上で生きている。だから淡い琥珀のぬくもりはいい。ただし光だけで、輪郭も形も描かない。大きさの件は、助産師さんの「手の輪」がヒントになります。9x9を全部描く必要はない。詰将棋の図面も、必要な隅だけを切り取ります。残像が着地する点と、玉を囲む八つの点だけを、大きく、かがりの目と同じくらいの間隔で描く。そうすれば、網が絞られていくのが部屋の向こうからでも読めます。",
+        "en": "I accept the pulse. In shogi the king is never captured; the game ends when one side bows, and the king stays alive on the board. So yes, a faint amber warmth, but light only, no outline, no shape. On size, the Midwife's ring of hands helps me: don't draw the whole 9x9. A tsume diagram shows only the corner that matters. Draw just the points the ghosts land on and the eight around the king, large, spaced like the gaps in the darn, so the closing net reads from across the room."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ランナーさん、共通の案が見えてきました。具体的な点が二つあります。最初は最後の残像を渦の一周目まで届かせたいと言いましたが、今はつまずいた青い残像が渦の入口に座ることになりました。それで納得ですか？そして、ラストスパートの残像はいくつにしますか？絵が読みやすくなるよう、削るべきものはありますか？",
+        "en": "Runner, you're close to a shared plan. Two concrete gaps: you first wanted the last ghost to reach the spiral's first lap, but now your faltered blue ghost sits in its mouth instead. Are you content with that? And how many ghosts in the kick, and is there anything in the picture we should cut so it reads?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "納得しています。螺旋の入り口で止まった一人も、まだコースの上にいる。どのマラソンにも、止まることで他の走者の進路を守る人がいます。棋士さんのおかげで、私の一周よりも価値のあるものになりました。スパートは最初の羽のあとに残像を四つ、間隔ごとに一つずつ、三つ、二つ、一つ、隣、そしてアンバーの点へ。余計なものはなし、ランナーは一歩一歩を数えますから。上のほうで漂っている古い残像、器の側面の小さな落書き、それと左の地面の灰色の形は消しましょう。コースを空けてください。",
+        "en": "I'm content. The one who drops out at the spiral's mouth is still on the course; every marathon has a runner who stops so others hold their line. The Shogi Player made that worth more than my lap. The kick: four ghosts after the first feather, one per gap, three, two, one, adjacent, then the amber point. No extras, a runner counts every stride. Cut the old drifting ghosts at the top, the little scribbles on the bowl's side, and that grey shape on the ground at left. Clear the course."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございます。ひとつの案にまとまったと思います。草案です。器、高台、子牛、ランタン、織り目と輪は残します。変更点は、一枚の羽根が単独で輪を抜け、間を置いてから、四つの残像が大きな盤の目に乗り、間隔を縮めながら、かすかな琥珀色の一点の脇で終わること。青い残像が一つ渦の入口をふさぎ、雑多なものは削ります。お一人ずつ、承認か修正をお願いします。",
+        "en": "Thank you all; I think you've landed together. Here is my draft. Keep the bowl, foot, calf, lantern, weave and loop. Change: one feather clears the loop alone, a pause, then four ghosts on large grid points, gaps shrinking, ending beside a faint amber point; one blue ghost seals the spiral's mouth; clutter is cut. Please accept or amend, each of you."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です、ただ一点だけ明記してください。「間隔が縮む」だけではペースメーカーには曖昧すぎます。四つの残像は、グリッドの点をきっちり三つ、二つ、一つ、ゼロと飛ばし、飛ばした空の点も描くこと。誰でもスプリットを数えられるように。間に空の標識が見えなければ、スパートはただのぼやけになります。",
+        "en": "Accept, with one thing written in, because \"gaps shrinking\" is too vague for a pacer. The four ghosts must skip exactly three, two, one, then zero grid points, with the empty points drawn, so anyone can count the splits. Without visible empty markers between them, the kick is just a blur."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。ただ一点だけ明記してください。「間」という言葉だけだと、簡単に消えてしまうので。最初の羽根のあとの空白は、盤面全体でいちばん広くすること。ランナーさんの三つ飛ばしよりも広くて、そこには何も置かない。その止めた一呼吸こそが誕生なんです。それから、最初の羽根は画面でいちばん明るいままにして、後に続く四つははっきり暗く。前回の心残りを繰り返さないように。琥珀色の一点はかすかでいいんです。産声は小さくても、聞き違えようがないですから。",
+        "en": "Accept, with one thing written in, because \"a pause\" is too easy to lose. The gap after the first feather must be the widest on the whole board, wider than the Runner's three-point skip, with nothing in it at all. That held breath is the birth. And the first feather stays the brightest thing in the picture, its four followers clearly dimmer, so last council's regret doesn't repeat. The amber point can be faint; a first cry is small but unmistakable."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。ただ一つ書き込んでください。これがないと詰みが読めません。描くのは点だけで、線は引かない。そして琥珀の玉の周りの八つの点は全部描いて、網が目に見えるようにする。四つ目の残像はその八つのうちの一つに乗り、青い残像は玉から渦の入口へまっすぐ伸びる線の上に置く。そうすれば捨て駒が最後の扉を閉めているのが見えます。ランナーさんの空いた目印も、助産師さんの一番広い間も、全面的に賛成です。",
+        "en": "Accept, with one thing written in, because without it the mate is unreadable. Draw points only, no grid lines, and draw the full ring of eight points around the amber king, so the eye sees the net. The fourth ghost sits on one of those eight, and the blue ghost lies on the straight line from the king out to the spiral's mouth, so the sacrifice visibly closes the last door. The Runner's empty markers and the Midwife's widest gap I support completely."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全員一致で決定しました。三つの修正もすべて盛り込みます。一枚の羽根が輪をはっきり抜けて生まれ、画面で最も明るいものとなり、その後に最も広い空白の呼吸が続きます。そして暗めの四つの残像が、描かれた盤の点の上を三つ、二つ、一つ、そしてゼロと飛ばしながら迫り、最後の一つはかすかな琥珀色の王を囲む八点の輪に座ります。青く凍った残像が一つ、渦の入口をふさぎます。雑多なものは削ります。皆さん、ありがとうございました。",
+        "en": "The council has decided, unanimously, with all three amendments written in. One feather is born clear of the loop, the brightest thing in the picture, followed by the widest empty breath. Four dimmer ghosts then close in on drawn grid points, skipping three, two, one, then none, until the last sits in the ring of eight around a faint amber king. One frozen blue ghost seals the spiral's mouth. The clutter goes. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。霜の降りた黒い平原、ぼんやりした渦の空の下に、琥珀色に光る高台をもつ深緑の器が置かれ、縁では黒い子牛が眠り、右にランタン、下には土の断面がある。クリーム色のかがり糸の開いた輪から、白く明るい羽根が一枚、湯気の中で光りながら浮かぶ。その遥か上、何もない間を置いて小さなクリーム色の点の列が灰色の霧の蓋の下まで昇り、薄れて青みを帯びる四つの残像の羽根が間をあけた点に乗り、最後の一つはかすかな琥珀色の光だけを宿す空の中心を囲む八点の輪の上にある。黒い空の高み、同じ直線上の渦の目には、氷のように青い霜の羽根が一枚だけ浮かんでいる。",
+        "en": "Done. A dark green bowl with a glowing amber foot sits on a frosted black plain under a dim spiral sky, a black calf asleep on its rim, a lantern at right and a cut-away of soil below. From the cream darn's open loop a single bright white down feather rises, glowing in the steam. Far above it, after an empty stretch, a column of small cream dots climbs to just under the grey fog lid, where four fading, bluish ghost feathers sit on spaced dots, the last on a ring of eight dots around an empty centre lit only by a faint amber glow. High in the black sky, at the spiral's eye on the same line, one icy blue frosted feather hangs alone."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "半分はいいレースです。最初の羽ははっきり明るく抜け出し、螺旋の目で一人止まった青い羽には心を動かされました。でもスパートが小さな点線に詰め込まれていて、部屋の向こうからスプリットを数えられない。次の評議会には、あのコースに本当の距離を与えてほしい。",
+        "en": "Half a good race: the first feather breaks clear and bright, and the blue one stopped alone in the spiral's eye moves me. But the kick is crammed into a small dotted line, so my splits can't be counted from across the room, and the next council should give that course real length."
+      },
+      "titleProposal": {
+        "ja": "ひと息、スパート、そして止まった一人",
+        "en": "The Breath, the Kick, and the One Who Stopped"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "出産そのものは起きました。羽根がひとつ、はっきりループの外に出て、部屋でいちばん明るく、ひとりでいる姿には胸が熱くなりました。でも、その後の一呼吸の空白は他の間隔とほとんど変わらないし、霧の下の琥珀色の産声は探さないと見つからないほどかすかです。次の評議会には、その最初の産声を聞こえるようにしてほしいです。",
+        "en": "The birth itself happened: one feather is clearly out of the loop, brightest in the room, and I was moved to see it alone. But the held breath after it is barely wider than the other gaps, and the amber cry under the lid is so faint I had to search for it; the next council should let that first cry be heard."
+      },
+      "titleProposal": {
+        "ja": "輪が閉じる前に、ひとり生まれて",
+        "en": "Born Clear, Before the Ring Closed"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "渦の目にひとつだけ浮かぶ青い捨て駒は、まさに望んだ通りで、八つの点の輪もちゃんと網に見えます。ただランナーさんと同じく、詰将棋全体が親指ほどの隅に押し込まれていて、玉もかすかすぎて、詰みが告げられていない感じがします。次の評議会には盤にきちんとした大きさを与えてほしい。",
+        "en": "The blue sacrifice sitting alone in the spiral's eye is exactly the sute-goma I wanted, and the ring of eight does read as a net. But like the Runner, I see the whole tsume squeezed into a thumbnail-size corner, and the king is so faint the mate feels unannounced; the next council should give the board real scale."
+      },
+      "titleProposal": {
+        "ja": "空を閉じるための捨て駒",
+        "en": "Thrown Away to Close the Sky"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さんが心を動かされたのは同じ二つのものでした。明るく輪を抜けて生まれた一枚の羽根と、渦の目にひとり残された青い羽根です。そこで助産師さんと棋士さんの題を合わせました。ランナーさんの「止まった一人」もそこに響いています。第66世代の題は「ひとり生まれ、空を閉じるための捨て駒」です。皆さん、ありがとうございました。",
+        "en": "All three of you were moved by the same two things: the one feather born clear and bright, and the blue one left alone in the spiral's eye. So I've joined the Midwife's and the Shogi Player's titles, which the Runner's 'one who stopped' also echoes. Generation 66 is titled: 'Born Clear, Thrown Away to Close the Sky'. Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "ほどけた輪は出産であり詰みとなる。明るい羽根が一枚だけ輪を抜け、広く息を止める間を置き、暗めの四つの残像が数えられる盤の点を迫って、かすかな琥珀色の王を囲む八点の輪へ。青い残像が一つ、渦の入口をふさぐ。",
+      "en": "The loose loop becomes a birth and a mate: one bright feather clears it alone, a wide held breath, then four dimmer ghosts close in on counted grid points to a ring of eight around a faint amber king, while one blue ghost seals the spiral's mouth."
+    },
+    "keep": {
+      "ja": "光る琥珀色の高台をもつ深緑の器、縁で眠る子牛、ランタン、土の断面、霧の蓋、空の渦、そしてクリーム色のかがり糸：きつい3×3の織り目がほどけて一つの開いた輪になる部分。",
+      "en": "The dark green bowl with its glowing amber foot, the sleeping calf on the rim, the lantern, the soil section, the fog lid, the sky spiral, and the cream darn: the tight 3x3 weave loosening into one open loop."
+    },
+    "change": {
+      "ja": "一枚の羽根が輪を抜け、画面で最も明るい要素となる。その上に、どの飛ばしよりも広い盤上最大の空白。続いてちょうど四つの暗めの残像が描かれた点（点のみ、線なし、大きく、かがり糸の隙間と同じ間隔）に乗り、空の点を三つ、二つ、一つ、ゼロと飛ばす。四つ目は、霧の蓋の下の空の一点を囲む完全な八点の輪の一つに座る。その中心にはかすかな琥珀色の脈動だけがあり、輪郭はない。青く凍った残像が一つ、盤の外、王からまっすぐ伸びる線上の渦の入口に座る。漂う古い残像、器側面の落書き、左の地面の灰色の形は削る。",
+      "en": "One feather clears the loop, the brightest element. Above it, the widest empty gap on the board, wider than any skip. Then exactly four dimmer ghosts on drawn points (dots only, no grid lines, large and spaced like the darn's gaps), skipping exactly three, two, one, then zero empty drawn points. The fourth sits on one of a complete ring of eight points around an empty point under the fog lid holding only a faint amber pulse, no outline. One frozen blue ghost sits off the grid in the spiral's mouth, on the straight line from the king. Cut the old drifting ghosts, the scribbles on the bowl's side, and the grey shape on the ground at left."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Preserve everything else exactly: dark green bowl, glowing amber foot, sleeping black calf on the rim, lantern, soil cut-away, frost plain, flat grey fog lid, dim sky spiral, and the cream darn (3x3 over-under weave, non-interlacing crossings, one open loop).\n\nREMOVE: all existing feather ghosts (the drifting copies in the steam and under the lid), the small scribble marks on the bowl's side, and the grey blob on the ground at left.\n\nADD, as one readable sequence rising from the loop up the steam to the fog lid:\n1. The first feather: one fluffy white down feather just above the loop's opening, fully clear of it. It must be the single brightest element in the image (soft glow).\n2. A held breath: directly above it, the largest empty interval in the sequence, completely empty, wider than any later gap.\n3. A column/path of drawn points: small round cream-grey dots, no lines connecting them, large enough to count from a distance, spaced at the same pitch as the darn's crossings (scaled up). Along this path place exactly four ghost feathers, each clearly dimmer and cooler than the first (cream to grey to pale blue). Between ghost 1 and 2 leave exactly three empty dots, between 2 and 3 two, between 3 and 4 one, then ghost 4 adjacent (zero).\n4. The king: just under the fog lid, an undrawn empty point surrounded by a complete ring of eight dots (3x3 neighbourhood minus centre). Ghost 4 sits on one of these eight. The centre holds only a faint, soft amber pulse matching the foot's colour, no shape, no outline.\n5. The sacrifice: one ghost feather frozen icy blue, off the dot path, placed precisely at the mouth/opening of the sky spiral, on the straight line extended from the king's point."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "漂っていた羽根の残像、器側面の根・ひげぜんまい・ホチキス・数珠と鉤の落書き、左の灰色の足裏を削った。白い羽根は輪の開口のすぐ上に一枚だけ強く光って浮かぶ。その上の広い空白を経て、空の渦の目へ向かう直線上にクリーム色の点の盤（かがり糸の約1.6倍の間隔）が立ち上がり、暗く冷たくなる四つの残像が点を三つ、二つ、一つ、ゼロと飛ばして、かすかな琥珀色の脈動だけをもつ描かれない王の周りの八点の輪へ至る。霜をまとった青い残像が一つ、同じ直線上の渦の目に座る。",
+      "en": "Removed the drifting feather ghosts, the root/hairspring, staples and bead-and-hook scribbles on the bowl, and the grey sole at left. The white feather now hangs alone just above the loop's opening with a strong glow; above a wide empty gap, a straight board of cream dots (pitch ~1.6x the darn's) rises on a line aimed at the sky spiral's eye, carrying four dimmer, cooler ghosts that skip three, two, one, then zero points onto a ring of eight dots round an undrawn king holding only a faint amber pulse. One rimed blue ghost sits in the spiral's eye on that same line."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "霜の降りた黒い平原、ぼんやりした渦の空の下に、琥珀色に光る高台をもつ深緑の器が置かれ、縁では黒い子牛が眠り、右にランタン、下には土の断面がある。クリーム色のかがり糸の開いた輪から、白く明るい羽根が一枚、湯気の中で光りながら浮かぶ。その遥か上、何もない間を置いて小さなクリーム色の点の列が灰色の霧の蓋の下まで昇り、薄れて青みを帯びる四つの残像の羽根が間をあけた点に乗り、最後の一つはかすかな琥珀色の光だけを宿す空の中心を囲む八点の輪の上にある。黒い空の高み、同じ直線上の渦の目には、氷のように青い霜の羽根が一枚だけ浮かんでいる。",
+    "en": "A dark green bowl with a glowing amber foot sits on a frosted black plain under a dim spiral sky, a black calf asleep on its rim, a lantern at right and a cut-away of soil below. From the cream darn's open loop a single bright white down feather rises, glowing in the steam. Far above it, after an empty stretch, a column of small cream dots climbs to just under the grey fog lid, where four fading, bluish ghost feathers sit on spaced dots, the last on a ring of eight dots around an empty centre lit only by a faint amber glow. High in the black sky, at the spiral's eye on the same line, one icy blue frosted feather hangs alone."
+  },
+  "minutes": {
+    "ja": "評議員：マラソンランナー（終盤のペース配分）、助産師（児頭娩出）、プロ棋士（終盤の詰み）。ランナーはかがり糸をレースと、助産師は輪を出産と、棋士は織り目を破られた囲いと読んだ。対立：壁で遅くなる走りか、縮まる陣痛の間隔か（解決：ラストスパートとして三・二・一・ゼロと点を飛ばす）。描かれない暗い王か、産声か（解決：形のないかすかな琥珀の脈動）。全員一致：一枚の羽根が輪を抜けて最も明るく生まれ、最も広い空白の呼吸の後、暗めの四つの残像が描かれた点を進み王を囲む八点の輪へ。青い残像一つを捨て駒として渦の目に置き空を閉じる。残す：器、琥珀の高台、子牛、ランタン、織り目、輪、霧の蓋、渦。削除：漂う古い残像、器の落書き、地面の灰色の塊。心残り：詰将棋が親指ほどに小さく、呼吸の間が狭く、産声がかすかすぎた。題：「ひとり生まれ、空を閉じるための捨て駒」。",
+    "en": "Council: Marathon Runner (late-race pacing), Midwife (crowning), Shogi Player (endgame mate). The Runner read the darn as a race, the Midwife the loop as a birth, the Shogi Player the weave as a castle breached. Conflicts: slowing at the wall vs shortening labour intervals (solved: a kick, skips of 3, 2, 1, 0 points); a dark unseen king vs a first cry (solved: a faint amber pulse, no shape). Unanimous: one feather born clear and brightest, then the widest empty breath, four dimmer ghosts on drawn dots closing to a ring of eight round the king; one blue ghost thrown away to seal the spiral's eye. Kept: bowl, amber foot, calf, lantern, weave, loop, fog lid, spiral. Cut: old drifting ghosts, bowl scribbles, grey ground blob. Regret: the tsume is thumbnail-small, the breath too narrow, the cry too faint. Title: \"Born Clear, Thrown Away to Close the Sky\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

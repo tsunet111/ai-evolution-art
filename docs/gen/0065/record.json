@@ -1,0 +1,405 @@
+{
+  "generation": 65,
+  "createdAt": "2026-12-19T00:29:12.549Z",
+  "seed": 935195656,
+  "imageHash": "ec0f7b9c28e246b8eb70c2b2bf541c244c6d9a83a70b051e457438aa9235e31f",
+  "title": {
+    "ja": "フックもなく、交差もなく、ぬくもりがこぼれたところ",
+    "en": "No Hooks, No Crossings, Where the Warmth Slipped Out"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "保育士",
+        "en": "Nursery Teacher"
+      },
+      "specialty": {
+        "ja": "乳幼児の午睡と寝かしつけ",
+        "en": "Toddler naptime and settling routines"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "鳥類学者",
+        "en": "Ornithologist"
+      },
+      "specialty": {
+        "ja": "鳥類の体温調節と羽毛の微細構造",
+        "en": "Avian thermoregulation and feather microstructure"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "数学者",
+        "en": "Mathematician"
+      },
+      "specialty": {
+        "ja": "結び目理論と組みひも群",
+        "en": "Knot theory and braid groups"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。保育士さん、鳥類学者さん、数学者さんです。前回の評議会は、器の光る底から湯気を立ちのぼらせ、低い蓋の下で霧の棚へと平たく広げることにしました。ただ、その原因である融けた跡と破れたかがり縫いがほとんど見えない、という悔いも残しています。今日は、これを第65世代へどう進化させるかを決めます。まずは自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Nursery Teacher, our Ornithologist, and our Mathematician. Last time, the council sent steam rising from the bowl's glowing foot, flattening into a fog shelf under a low lid, though they regretted that its cause, the thaw and burst darn, barely shows. Today we decide how this becomes Generation 65. Please introduce yourselves first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "保育士です。午後はいつも一、二歳児の寝かしつけをしています。私にはこれがお昼寝の部屋に見えるんです。黒い子牛は温かい縁でうとうとしていて、ランタンは小さな常夜灯、光るお椀の足はみんなが寄り添う暖房器具。でも子どもなら「なんで煙が出てるの？」と聞くはずで、この絵はそれに答えていません。子どもは足跡をたどって原因を理解します。だから、お椀の足のところで繕い目を破れた手袋みたいにぱっくり開かせて、糸の端をくるんと丸めて、湯気がちゃんとその穴から出ているのが見えるようにしたいです。",
+        "en": "I'm a nursery teacher who spends her afternoons getting one- and two-year-olds to sleep. To me this is a nap room. The black calf has dozed off on the warm rim, the lantern is the little night-light, and the bowl's glowing foot is the radiator everyone huddles against. But a toddler would ask 'why is it smoking?' and nothing here answers. Children understand cause by following a trail. So I'd make the darn burst open like a torn mitten right at the foot, with the thread ends curling, so the steam visibly comes out of that hole."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は霜の夜を鳥がどう生き延びるかを研究しています。まず、空のあのフック付きの螺旋は、私には小羽枝に見えるんです。羽を閉じ合わせる小さな鉤ですね。それに、こんな夜は温かい場所に小鳥が寄ってきてねぐらにします。破れた手袋の案に乗っかって、破れた繕いのところにミソサザイを膨らんだ姿で寄り添わせたいです。丸まった糸の端に綿羽が引っかかって、湯気の中へ舞い上がっていく。上がっていく羽毛を見れば空気がどっちへ動いているか分かります。幼児は跡をたどるもので、霜の上の足跡を読むときの私も同じなんですよ。",
+        "en": "I study how birds survive frost nights. First, that hooked spiral in the sky reads to me as barbules, the little hooklets that zip a feather shut. And on a night like this, any warm spot draws a small bird to roost. I'd build on the torn mitten idea: put a wren fluffed up against the burst darn, with a down feather snagged on the curling thread ends, lifting into the steam. A rising feather shows which way the air moves. Toddlers follow a trail, and so do I when I read frost tracks."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "結び目と組みひもを研究しています。繕い目というのは織られた格子で、交差が全部「上・下」と交互になっているから持ちこたえるんです。今、器のひびの周りの糸は交差が読み取れない絡まりで、だから何かが目に見えて「破れる」ことができない。足元の繕い目を、上下の交差がはっきりした格子として描き、それが崩れていく様子を見せたい。交差が一つずつ反転して、最後はほどけた輪、つまり自明な結び目になる。ミソサザイの羽毛が引っかかるなら、最後に残った交差に引っかかるべきです。それで原因が読めるようになります。",
+        "en": "I work on knots and braids. A darn is a woven lattice: every crossing over-under, which is why it holds. Right now the threads around the bowl's crack are a tangle with no readable crossings, so nothing can visibly 'burst'. I'd draw the darn at the foot as a clear grid of over-under crossings, then show it failing: crossings flipping one by one until it's an unknot, one loose loop. And the wren's feather, if it snags, should snag on the last surviving crossing. That's the cause, legible."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "足元のかがり縫いがはっきり壊れるべきだという点では皆さん一致していますが、壊れ方は違いますね。ぎざぎざに破れた手袋と、きれいな格子がほどけて一つの輪になるのとでは、別の絵です。保育士さん、幼い子が「煙はあそこから出てる」と本当に読み取れるのはどちらでしょう？それに、ミソサザイまで加えると、足元が混み合いすぎませんか？",
+        "en": "You all agree the darn at the foot must visibly fail, but not on how. A ragged torn mitten and a clean grid that unknots into one loop are different pictures. Teacher, which one would a toddler actually read as 'that's where the smoke comes from'? And with a wren added too, is the foot getting crowded?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "正直、子どもが読むのは網目じゃなくて「穴」です。でも数学者さんの話は使えます。子どもは「前」と「後」が両方見えると分かるんです。だから足の左側にはきちんとした上下の交差を少し残して、右に行くほどほどけて、最後は大きなだらんとした一つの輪になって、その隙間から湯気が出る。それが「あっ」の瞬間です。ただ、そこにミソサザイまで置くと多すぎます。鳥は置かずに羽根だけにして、最後の交差に引っかかってふわっと浮いている、それで十分だと思います。",
+        "en": "Honestly, a toddler reads a hole, not a grid. But the Mathematician gave me something I can use: children get 'before and after' when they can see both. So keep a small patch of neat over-under crossings on the left of the foot, and let them come undone toward the right into one big floppy loop, and the steam comes out of that gap. That's the 'uh-oh' moment. The wren too, though, is one thing too many. Let's drop the bird and just keep its feather, caught on the last crossing and lifting."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "鳥類学者さん、保育士さんはミソサザイを外して、羽根だけを残すと言いました。羽根一枚で物語を担えますか、それとも鳥が必要ですか？羽根を残すなら、その動きで、あの隙間の上の空気について何を見せるべきでしょう？",
+        "en": "Ornithologist, the Teacher just cut your wren and kept only its feather. Can a lone feather carry the story, or does it need the bird? And if the feather stays, what exactly should its motion show about the air above that gap?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "ミソサザイは諦めます。でもその代わり、羽は風切羽じゃなくて綿羽にしてください。綿羽には小鉤がなくて閉じ合わさらない。数学者さんのほどけた一つの輪とまったく同じです。一方で空の螺旋は鉤を持ったまま。ふわっとした綿羽なら、誰が見ても「ここに温かい何かがいた」と分かります。動きは、同じ羽を三、四回、薄れていく残像で描きます。最後の交差から引きはがされ、湯気の中をまっすぐ速く昇り、蓋の下で止まって、霧の棚に沿って横へ流れていく。その軌跡一本で、上昇気流と逆転層の両方が描けます。",
+        "en": "I'll give up the wren, but then the feather must be down, not a flight feather. Down has no hooklets, it can't zip shut, exactly like the Mathematician's unknotted loop, while the sky spiral keeps its hooks. A wisp of down is unmistakably 'something warm was here'. For motion, show the same feather three or four times as fading ghosts: tugging free from the last crossing, rising straight and fast in the steam, then stalling under the lid and drifting sideways along the fog shelf. That path draws the thermal and the inversion in one line."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "数学者さん、あなたは羽根が最後に残った交差に引っかかっていてほしいと言いました。ところが鳥類学者さんは、羽根が抜け出して、軌跡に沿って残像として繰り返される案です。それでも原因として読めますか、それとも「前と後」がぼやけますか？それから、壊れ方が読み取れるには、左側にきれいな交差をいくつ残すべきでしょう？",
+        "en": "Mathematician, you wanted the feather snagged on the last surviving crossing. Now the Ornithologist has it tugging free and repeated as ghosts along a path. Does that still read as cause, or does it blur your before-and-after? And how many neat crossings should survive on the left for the failure to be legible?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "残像はむしろ助けになります。あれは時間をパラメータにした経路で、数列は初項が原点にあれば原因として読めるんです。だから最初の一番くっきりした羽毛は、最後の交差にまだ触れていないといけない。残りは鳥類学者さんの経路に沿って薄れていけばいい。交差の数は三掛け三の九つ。一つの交差が完全に囲まれる最小の織りだからです。その隣に、交差が目に見えて反転した、両方の糸が上に来てしまっている移行の列を置いて、そこからだらんとした輪へ。それに、フックのない綿羽と、交差のない自明な結び目。同じ事実が二度言われているのが素敵です。",
+        "en": "The ghosts help, actually. They're a path with a time parameter, and a sequence reads as cause if its first term sits on the origin. So the first, sharpest feather must still touch the last crossing; the rest fade along the Ornithologist's route. For the crossings: a three-by-three patch, nine, because that's the smallest weave with one crossing fully surrounded. Then a transition column where crossings are visibly flipped, both strands over, then the floppy loop. And I love it: down without hooklets, an unknot without crossings. Same fact twice."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "方向がまとまってきましたね。ただ前回の評議会の悔いは、融けた跡とかがり縫いがほとんど見えなかったことでした。保育士さん、この織り目と輪と羽根の軌跡は、部屋の向こうから子どもが気づけるには、どのくらいの大きさと明るさが必要でしょう？そのために、足元で暗くしたり外したりすべきものはありますか？",
+        "en": "You're converging. But last council's regret was that the thaw and darn barely showed. Teacher, how big and bright must this weave, loop and feather trail be for a child to spot from across the room? And to make room, should anything near the foot be dimmed or cut?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "絵本の鉄則は、指さしてほしいものをその周りで一番大きく、一番明るくすることです。だから網目はお椀の足の幅いっぱいに、子どもの指でなぞれるくらい太いクリーム色の糸で。最初の羽根は絵の中で一番白く、ランタンより白く。数学者さんの九つの交差は大賛成ですが、声に出して数えられるくらい一つ一つを太くしてください。場所を空けるために、お椀の胴の白いひび割れの落書きみたいな線と、足の左にある点と棒の小さな列は消しましょう。ランタンは残してください。あれは常夜灯ですから。",
+        "en": "Picture-book rule: the thing you point at must be the biggest, brightest object near it. So the weave should span the whole width of the foot, in thick cream thread a toddler's finger could trace, and the first feather should be the whitest thing in the picture, whiter than the lantern. I love the Mathematician's nine crossings, just make each one fat enough to count aloud. To make room, cut that scribble of white crack lines on the bowl's belly and the little column of dots and bars left of the foot. Keep the lantern; it's the night-light."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "鳥類学者さん、保育士さんは最初の羽根をランタンより白くし、器の胴のひび割れの線を消したいそうです。まぶしいほど白い羽根でも、霜の夜らしさは保てますか？それとも綿羽は琥珀色の底の光だけで照らすべきでしょうか？ひび割れを失うことにも納得できますか？",
+        "en": "Ornithologist, the Teacher wants the first feather whiter than the lantern and the crack scribbles on the bowl cut. Does a glaring white feather still feel like a frost night to you, or should the down be lit only by the amber foot? And are you comfortable losing the cracks?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "綿羽は半透明で、熱源の上にかざすと内側から光って、縁が輝くんです。だから最初の羽をいちばん明るくするのは賛成。ただし光らせるのは下からの琥珀色の高台の光で。芯は白、まわりに温かい光の輪。熱に近いからランタンより明るい、という理屈が立ちます。そこから残像は昇るにつれて冷えていく。クリーム色から灰色、霜の青へ。蓋の下で止まった最後の一枚には、縁に樹氷をつけてください。それで霜の夜になるし、子どもにも見える温度の下がり方になります。ひび割れの落書きは消していいです。あれは雑音で、羽じゃありません。",
+        "en": "Down is translucent; held over a heat source it glows from inside, rim-lit. So yes, let the first feather be the brightest thing, but lit by the amber foot from below: a white core with a warm halo, brighter than the lantern because it's closer to the heat. Then let the ghosts cool as they rise, cream to grey to frost blue, and give the last one, stalled under the lid, a fringe of rime. That's the frost night, and a temperature drop a child can see. The crack scribbles can go; they're noise, not plumage."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。たたき台をお示しします。残すもの：鉤のらせんのある夜空、琥珀色に光る底を持つ器、眠る子牛、ランタン、湯気と霧の棚。変えるもの：器の底いっぱいに太いクリーム色のかがり縫いを渡し、左はきれいな三かける三の交差、次に裏返った交差、最後に一つのゆるんだ輪となり、その隙間から湯気が噴き出します。光る綿羽が最後の交差に触れ、その残像は昇りながら冷え、蓋の下で横へ漂い、最後の一枚には霜が付きます。胴のひび割れの線と、点と棒の列は消します。保育士さん、鳥類学者さん、数学者さん、このままでよいか、修正があるかお聞かせください。",
+        "en": "Thank you, all. Here is my draft. Keep: the night sky with its hooked spiral, the bowl with its glowing amber foot, the sleeping calf, the lantern, the steam and fog shelf. Change: a thick cream darn across the foot, neat three-by-three on the left, flipped crossings, then one floppy loop with steam pouring from the gap. A lit down feather sits on the last crossing, its ghosts cooling as they rise and drift under the lid, the last one rimed. Cut the crack scribbles and the dots-and-bars column. Teacher, Ornithologist, Mathematician: accept or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。これで良い絵本の一ページになりました。きちんとした網目、ほどけてしまう「あっ」の瞬間、そして暖かい空気の行き先を教えてくれる羽根。職人さんには大きさだけ忘れないでほしいです。網目は足の幅いっぱい、最初の羽根は画面で一番明るく。それと、子牛は起こさないでくださいね。騒ぎのすぐそばで赤ちゃんが眠っているからこそ、安心して見ていられる絵になるんです。",
+        "en": "I accept. It's a good picture-book page now: a tidy weave, the 'uh-oh' where it comes undone, and a feather that tells you where the warm air goes. I'd only ask the craftsman to remember scale: the weave spans the full width of the foot and the first feather stays the brightest thing on the page. And please don't wake the calf. A sleeping baby next to all that drama is what makes it feel safe to look at."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。条件ではなく、職人さんへの一言です。本物の綿羽として描いてください。小さな羽軸から柔らかい羽枝がばらばらにふわっと広がっていて、すべすべの羽弁はなし。羽ペンみたいに見えたら、空の螺旋との「鉤がある・ない」の対比が全部消えてしまいます。子牛については先生に同意です。騒ぎの中でも動物が眠ったままなら、危険は小さいと分かるんですよ。",
+        "en": "I accept. One note for the craftsman, not a condition: draw it as true down, a tiny quill with soft barbs radiating loose and fluffy, no smooth vane. If it looks like a quill pen, the whole hooklets-versus-no-hooklets rhyme with the sky spiral is lost. And I agree with the Teacher about the calf. Animals sleeping through a disturbance tell you the danger is small."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。職人さんへ一つだけ、好みではなく正しさの話です。きちんとした三掛け三の部分では、どの糸に沿っても交差が上、下、上と厳密に交互になっていること。下をくぐる糸には目に見える隙間を空けてください。そこに曖昧な交差が一つでもあると、反転した列と対比するものがなくなって、崩れがまた見えなくなる。それが前回の後悔でした。九つを正しく描けば、あとは見る人の目が勝手に証明してくれます。",
+        "en": "I accept. One note for the craftsman, about correctness rather than taste: in the neat three-by-three patch the crossings must strictly alternate, over, under, over, along every thread, with a visible gap where one strand passes beneath. If any crossing there is ambiguous, the flipped column has nothing to contrast with and the failure becomes invisible again, which is last council's regret. Get the nine right and the eye will do the proof itself."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方とも賛成ですので、全会一致で決定です。たたき台に皆さんの注記を加えて採用します。織り目は器の底いっぱいに渡し、上下は厳密に交互にすること。羽根はふわふわの本物の綿羽で、羽ペンのようにはしないこと。最初の羽根は画面で最も明るくすること。そして子牛は起こさず眠らせたままにすること。ありがとうございました。職人が制作し、結果を見てから題名を決めましょう。",
+        "en": "All three accept, so the decision is unanimous. We adopt the draft with your notes: the weave spans the full foot and strictly alternates over-under; the feather is true fluffy down, never a quill; it stays the brightest thing on the page; and the calf sleeps on undisturbed. Thank you all. The craftsman will build it, and we'll title it once we see the result."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。夜の霜の平原に、琥珀色に光る底を持つ深緑の器が置かれている。縁では黒い子牛が眠り、右には小さなランタンがあり、下には切り開かれた地面の断面が見える。底を横切って太いクリーム色のかがり縫いが走る。左は整った交互の三かける三の織り目、次に糸がもう交わらない交差の列、最後に一つのゆるんだ輪があり、その開口から細い湯気の柱が昇る。最後の交差には小さくふわふわした白い綿羽が光っていて、画面でいちばん明るい。その薄い写しが湯気を昇り、平らな灰色の霧の蓋の下で止まって横へ漂い、クリーム色から灰色、霜の付いた青へと冷えていく。",
+        "en": "Done. A dark green bowl with a glowing amber foot sits on a frost plain at night, a black calf asleep on its rim, a small lantern to the right and a cut-away section of soil below. Across the foot runs a thick cream darn: a tidy over-under 3x3 weave on the left, then a column of crossings that no longer interlace, then one loose loop from whose opening a thin column of steam rises. A tiny fluffy white down feather glows on the last crossing, the brightest thing in the picture. Fainter copies of it climb the steam, pause under the flat grey fog lid and drift sideways, cooling from cream to grey to a frosted blue."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "これなら子どもが指さして「ここ！」と言えます。クリーム色の小さな網目、輪っか、光る綿毛、そしてまだ眠っている子牛がいるから安心して見られる。正直に言うと、網目が足の幅いっぱいではなく半分くらいなのが心残りです。でも、たんぽぽの綿毛みたいに舞い上がる羽根は、まさに子どもが部屋の向こうまで追いかけていくものです。",
+        "en": "Now a child can point and say 'there!': the little cream weave, the loop, the glowing fluff, and the calf still asleep, so it feels safe. My honest regret is that the weave covers only half the foot, not all of it, but the down drifting up like dandelion fluff is exactly what a toddler would chase across the room."
+      },
+      "titleProposal": {
+        "ja": "ぬくもりがこぼれたところ",
+        "en": "Where the Warmth Slipped Out"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "ちゃんと綿羽に見えます。羽枝が先生の言うタンポポの綿毛みたいにばらけていて、蓋のところの最後の残像は霜がついてほとんど雪の結晶になっている。だから昇るにつれて空気が冷えていくのが見えるんです。心残りは先生と同じで、織り目が小さいこと。それに最初の羽が自分の残像の中に少し埋もれています。題は、今日二度見つけたあの事実から取りたいです。",
+        "en": "It reads as true down. The barbs splay loose like the Teacher's dandelion fluff, and the last ghost at the lid has frosted into something close to a snow crystal, so you can see the air cool as it climbs. My regret matches hers: the weave is small, and the first feather is a little lost among its own ghosts. I'd call it after the fact we found twice."
+      },
+      "titleProposal": {
+        "ja": "鉤のない綿羽",
+        "en": "Down Without Hooklets"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "数列としては成立しています。初項が最後の交差に乗っていて、残像は蓋の下で霜の結晶へと収束していく。たどれる原因です。ただ織り目が小さすぎて、九つの交差が全部交互になっているか実際には確かめられない。小さすぎて検証できない証明のようです。題は鳥類学者さんの「二度見つけた事実」を受けて、それに名前をつけます。",
+        "en": "The sequence works: its first term sits on the last crossing and the ghosts converge to a frost crystal under the lid, a cause you can follow. But the weave is so small I can't actually check that all nine crossings alternate, a proof printed too small to verify. For the title I'll take up the Ornithologist's 'fact found twice' and name it."
+      },
+      "titleProposal": {
+        "ja": "フックもなく、交差もなく",
+        "en": "No Hooks, No Crossings"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "鳥類学者さんと数学者さんは、二度見つけた同じ事実にたどり着き、数学者さんがそれに名前を付けました。保育士さんの題名は、子どもが指さす場所を言い表しています。そこで二つを合わせます。「フックもなく、交差もなく、ぬくもりがこぼれたところ」。悔いも記録します。織り目が小さすぎて確かめられず、最初の羽根が残像に紛れてしまいました。皆さん、ありがとうございました。",
+        "en": "The Ornithologist and the Mathematician both landed on the same fact found twice, and the Mathematician named it. The Teacher's title says what a child would point to. So we join them: \"No Hooks, No Crossings, Where the Warmth Slipped Out.\" The regret is recorded too: the weave is too small to check and the first feather gets lost among its ghosts. Thank you, all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全会一致：湯気の原因を見えるようにする。器の底に渡した大きなクリーム色のかがり縫いが、厳密に交互な三かける三の織り目から、裏返った交差を経て、一つのゆるんだ輪となり、その隙間から湯気が噴き出す。光る綿羽が一枚、最後の交差に触れ、冷えていくその残像が、昇って逆転層の蓋の下で止まる上昇気流を描く。ひび割れの線と点と棒の列は消し、子牛は眠ったまま。",
+      "en": "Unanimous: make the steam's cause visible. A large cream darn across the bowl's foot goes from a strict 3x3 over-under weave, through flipped crossings, to one floppy loop from whose gap the steam pours. A single glowing down feather touches the last crossing, and its cooling ghosts trace the thermal rising and stalling under the inversion lid. Crack scribbles and the dots-and-bars column are cut; the calf sleeps on."
+    },
+    "keep": {
+      "ja": "かすかな鉤のらせんと冷たい星のある黒い空、霜の平原と地平線、琥珀色に光る底を持つ深緑の器、縁で起こされずに眠る黒い子牛、常夜灯としてのランタン、地面の断面、足跡と暗い融け跡、立ちのぼり低い蓋の下で灰色の霧の棚に広がる湯気。",
+      "en": "Black sky with faint hooked spiral and cold stars; frost plain and horizon; dark green bowl with glowing amber foot; the black calf asleep on the rim, undisturbed; the lantern as night-light; ground section; footprint and dark thaw line; steam plume rising and flattening into the grey fog shelf under the low lid."
+    },
+    "change": {
+      "ja": "1) 器の底の幅いっぱいに太いクリーム色のかがり縫い。左に厳密に交互な太い交差九つの三かける三の織り目、次に裏返った交差の列、最後に一つの大きなゆるんだ輪。その隙間から湯気が噴き出す。2) 本物の綿羽を一枚（柔らかくほどけた羽枝、羽弁なし）。最後に残った交差に触れ、画面で最も明るく、白い芯が下から琥珀色に縁取られる。3) 三、四枚の薄れる残像が、湯気を昇り蓋の下で横へ漂う軌跡を描き、色はクリームから灰色、霜の青へ冷え、最後の一枚には霜が付く。4) 器の白いひび割れの線と、底の左の点と棒の列を消す。",
+      "en": "1) A thick cream darn spanning the full width of the foot: a strictly alternating 3x3 weave of nine fat crossings on the left, a column of flipped crossings, then one big floppy loop; steam pours from the gap. 2) One true down feather (soft loose barbs, no vane), touching the last surviving crossing, the brightest thing in the picture, white core rim-lit amber from below. 3) Three or four fading ghosts trace its path up the steam and sideways under the lid, cooling cream to grey to frost blue, the last one rimed. 4) Cut the white crack scribbles on the bowl and the dots-and-bars column left of the foot."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 65: make the steam's cause visible at the bowl's foot. PRESERVE everything else exactly: black sky with faint hooked spiral and stars, frost plain, horizon, dark green bowl with glowing amber foot, the black calf asleep on the rim (do not change its pose), the lantern, the cut-away ground section, footprint and dark thaw line, the steam plume and the flat grey fog shelf under the lid. CUT: the white branching crack scribbles on the bowl's belly, and the small vertical column of dots and bars just left of the foot. ADD 1, THE DARN: across the full width of the amber foot, draw a darn in thick cream thread (stroke roughly 4-6 px, clearly visible against the amber). Left third: a 3x3 weave, three horizontal and three vertical threads, nine fat crossings that strictly alternate over-under along every thread, with a small dark gap where the lower strand passes beneath. Middle: one column of crossings visibly flipped, both strands drawn on top, no gaps. Right: the threads collapse into one large slack loop with no crossings; the steam plume visibly emerges from the opening of this loop. ADD 2, THE FEATHER: one true down feather, a tiny quill with soft loose barbs radiating fluffy in all directions, no smooth vane, never pen-like. Place it touching the last surviving crossing. It must be the brightest object in the image, brighter than the lantern: white core, warm amber rim-light from below, soft glow halo. ADD 3, GHOSTS: three or four progressively fainter copies of the same feather along its path: tugging free, rising straight up inside the steam, stalling under the fog lid, drifting sideways along the shelf. Colour cools stepwise: cream, grey, frost blue; the last ghost gets a fine fringe of white rime crystals. Keep the night dark overall."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "器の白と琥珀色の脈状のひび割れ、五つの滴、測量の目盛り、砂糖の玉とその輪を消した。琥珀色の底を横切って太いクリーム色のかがり縫いを描いた。左は厳密に交互な三かける三の織り目で、下をくぐる糸には暗い隙間がある。次に両方の糸が上に描かれた裏返った交差の列があり、最後は一つのゆるんだ開いた輪になる。湯気の柱は下へ延ばして幅を広げ、その輪から噴き出すようにした。同じシードから描く綿羽を一枚、最後の交差に置いた。白い光の暈をまとい、下から琥珀色に縁取られている。同じ羽の写しを四枚（クリーム色、灰色、冷たい灰色、霜の付いた霜の青）置き、湯気を昇って蓋の下で止まり、霧の棚に沿って漂う軌跡を描いた。",
+      "en": "Cut the white and amber vein scribbles on the bowl, the five drops, the survey ticks and the sugar bead with its rings. Across the amber foot a fat cream darn now runs from a strictly alternating 3x3 weave (cased dark gaps where each strand passes under), through a flipped column with both strands on top, into one slack open loop, and the steam plume was moved down and widened so it pours from that loop. A single seeded down feather, haloed white and rim-lit amber from below, sits on the last crossing; four copies of the same feather (cream, grey, cool grey, then rimed frost blue) mark its path up the steam, stalling under the lid and drifting along the fog shelf."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "夜の霜の平原に、琥珀色に光る底を持つ深緑の器が置かれている。縁では黒い子牛が眠り、右には小さなランタンがあり、下には切り開かれた地面の断面が見える。底を横切って太いクリーム色のかがり縫いが走る。左は整った交互の三かける三の織り目、次に糸がもう交わらない交差の列、最後に一つのゆるんだ輪があり、その開口から細い湯気の柱が昇る。最後の交差には小さくふわふわした白い綿羽が光っていて、画面でいちばん明るい。その薄い写しが湯気を昇り、平らな灰色の霧の蓋の下で止まって横へ漂い、クリーム色から灰色、霜の付いた青へと冷えていく。",
+    "en": "A dark green bowl with a glowing amber foot sits on a frost plain at night, a black calf asleep on its rim, a small lantern to the right and a cut-away section of soil below. Across the foot runs a thick cream darn: a tidy over-under 3x3 weave on the left, then a column of crossings that no longer interlace, then one loose loop from whose opening a thin column of steam rises. A tiny fluffy white down feather glows on the last crossing, the brightest thing in the picture. Fainter copies of it climb the steam, pause under the flat grey fog lid and drift sideways, cooling from cream to grey to a frosted blue."
+  },
+  "minutes": {
+    "ja": "評議員：保育士（お昼寝）、鳥類学者（羽毛の微細構造）、数学者（結び目・組みひも）。保育士は、煙に見える原因のないお昼寝部屋を見た。鳥類学者は空のらせんを羽の小鉤と読み、数学者は交差の読めない糸の絡まりを見た。対立：ぎざぎざの破れか、きれいな織り目の崩壊か（解決：上下が交互の三かける三の織り目、裏返った交差、一つのゆるんだ輪へ。その隙間から湯気が出る）。ねぐらのミソサザイか、画面の混雑か（解決：鳥は外し綿羽だけ残す）。全会一致で、綿羽は最後の交差で光り、その残像は昇りながら冷えて蓋の下で霜になる。小鉤のない綿羽と、交差のない輪が響き合う。残す：器、琥珀色の底、眠る子牛、ランタン、湯気、霧の蓋、らせん。消す：ひび割れの線、点と棒の列。悔い：織り目が小さすぎて確かめられず、最初の羽根が残像に紛れた。題名：「フックもなく、交差もなく、ぬくもりがこぼれたところ」。",
+    "en": "Council: Nursery Teacher (naptime), Ornithologist (feather microstructure), Mathematician (knots, braids). The Teacher saw a nap room whose smoke had no visible cause; the Ornithologist read the sky spiral as feather hooklets; the Mathematician saw an unreadable tangle. Conflicts: ragged tear vs clean weave failing (solved: a neat 3x3 over-under weave, flipped crossings, then one loose loop releasing the steam); a roosting wren vs clutter (solved: only its down kept). Unanimous: the down glows on the last crossing, its ghosts cooling as they rise to frost under the lid, rhyming down without hooklets with an unknot. Kept: bowl, amber foot, sleeping calf, lantern, steam, fog lid, spiral. Cut: crack scribbles, dots-and-bars column. Regret: the weave is too small to verify; the first feather is lost among its ghosts. Title: \"No Hooks, No Crossings, Where the Warmth Slipped Out\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

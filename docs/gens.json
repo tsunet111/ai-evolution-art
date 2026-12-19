@@ -1594,8 +1594,32 @@
       "createdAt": "2026-12-19T06:29:03.448Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhHsI-NBVD6/"
+    },
+    {
+      "n": 67,
+      "title": {
+        "ja": "キャッチを一周して、青まであと一枠",
+        "en": "Circling the Catch, One Panel Short of the Blue"
+      },
+      "experts": [
+        {
+          "ja": "サーカス曲芸師",
+          "en": "Circus Acrobat"
+        },
+        {
+          "ja": "作曲家",
+          "en": "Composer"
+        },
+        {
+          "ja": "土木技術者",
+          "en": "Civil Engineer"
+        }
+      ],
+      "createdAt": "2026-12-19T12:30:32.669Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 66,
-  "updatedAt": "2026-12-19T06:31:24.778Z"
+  "latest": 67,
+  "updatedAt": "2026-12-19T12:30:32.670Z"
 }

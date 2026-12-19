@@ -1618,8 +1618,32 @@
       "createdAt": "2026-12-19T12:30:32.669Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhIVXmQhhGX/"
+    },
+    {
+      "n": 68,
+      "title": {
+        "ja": "十拍目で脈が戻り、その先は闇の中で数えて",
+        "en": "Pulse Returns on the Tenth Beat, Counting On in the Dark"
+      },
+      "experts": [
+        {
+          "ja": "救急救命士",
+          "en": "Paramedic"
+        },
+        {
+          "ja": "小学校教師",
+          "en": "Elementary School Teacher"
+        },
+        {
+          "ja": "占星術師",
+          "en": "Astrologer"
+        }
+      ],
+      "createdAt": "2026-12-19T18:29:11.499Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 67,
-  "updatedAt": "2026-12-19T12:31:40.771Z"
+  "latest": 68,
+  "updatedAt": "2026-12-19T18:29:11.501Z"
 }

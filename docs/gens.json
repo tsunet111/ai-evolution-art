@@ -1714,8 +1714,32 @@
       "createdAt": "2026-12-20T12:32:54.566Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhK6eYcv9V6/"
+    },
+    {
+      "n": 72,
+      "title": {
+        "ja": "根は焼けた跡をたどって探しに行き、上を向いて飲んだ",
+        "en": "The Root Went Looking Along What Burned, Then Turned Upward to Drink"
+      },
+      "experts": [
+        {
+          "ja": "植物学者",
+          "en": "Botanist"
+        },
+        {
+          "ja": "インダストリアルデザイナー",
+          "en": "Industrial Designer"
+        },
+        {
+          "ja": "林業家",
+          "en": "Forester"
+        }
+      ],
+      "createdAt": "2026-12-20T18:34:52.933Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 71,
-  "updatedAt": "2026-12-20T12:34:26.943Z"
+  "latest": 72,
+  "updatedAt": "2026-12-20T18:34:52.934Z"
 }

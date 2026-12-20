@@ -1642,8 +1642,32 @@
       "createdAt": "2026-12-19T18:29:11.499Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhI-aMJpjDt/"
+    },
+    {
+      "n": 69,
+      "title": {
+        "ja": "網の尽きるところ、最後に生存を確認、バーはまだ揺れている",
+        "en": "Where the Net Ends, Last Seen Alive, the Bar Still Swinging"
+      },
+      "experts": [
+        {
+          "ja": "倫理学者",
+          "en": "Ethicist"
+        },
+        {
+          "ja": "データサイエンティスト",
+          "en": "Data Scientist"
+        },
+        {
+          "ja": "サーカス曲芸師",
+          "en": "Circus Acrobat"
+        }
+      ],
+      "createdAt": "2026-12-20T00:29:47.018Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 68,
-  "updatedAt": "2026-12-19T18:30:20.654Z"
+  "latest": 69,
+  "updatedAt": "2026-12-20T00:29:47.019Z"
 }

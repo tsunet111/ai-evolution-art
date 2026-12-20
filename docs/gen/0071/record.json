@@ -1,0 +1,405 @@
+{
+  "generation": 71,
+  "createdAt": "2026-12-20T12:32:54.566Z",
+  "seed": 1385157171,
+  "imageHash": "14cfdf0c3c2df87781b2edd627a60574d515ddd55c8b4ab4ec8ab4f25926364e",
+  "title": {
+    "ja": "上で燃え尽き、堰で消え、粒はみな池を逆さに運ぶ",
+    "en": "Burned Down Above, Quenched at the Weir, Each Bead Carrying the Pool Upside Down"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "花火師",
+        "en": "Fireworks Maker"
+      },
+      "specialty": {
+        "ja": "割物の星掛け",
+        "en": "Star-pasting for chrysanthemum shells"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "農家",
+        "en": "Farmer"
+      },
+      "specialty": {
+        "ja": "棚田の水管理",
+        "en": "Terraced rice-paddy water management"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "光学研究者",
+        "en": "Optical Physicist"
+      },
+      "specialty": {
+        "ja": "コースティクスと液滴の屈折",
+        "en": "Caustics and droplet refraction"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "花火師さん、農家さん、光学研究者さん、ようこそお越しくださいました。前回の評議会では、ひげぜんまいから光の流れを刻んで下ろし、三日月の堰からあふれさせ、ひと粒の輝きを鉢へこぼすと決めました。今日は、この作品を第71世代へどう進化させるかを決めます。まずは自己紹介と、最初に目に留まったものを聞かせてください。",
+        "en": "Welcome to our Fireworks Maker, our Farmer, and our Optical Physicist. Last time, the council gated a measured run of light down from a hairspring to an overflowing crescent weir, with one glint spilling into the bowl. Today we decide how this work evolves into Generation 71. Please introduce yourselves, and tell us what you first see."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "菊玉の星掛けをやっています。私の目には、あのクリーム色の輪は時限導火線の火の列に見えます。等間隔で、拍ごとに少しずつ大きくなって、階段まで燃え進んでいる。でもそこで何も割れない。落ちていく部分は冷たい青い涙形で描かれていて、燃え尽きることがないんです。本物の星は落ちながら小さくなり、白から藁色、そして燠の色へと変わっていく。だから流れを柳の尾のように老いさせたい。鉢に届く最後のきらめきは残り火で、そこで待っている小さな火花に火を移す、そういう形にしたいですね。",
+        "en": "I paste stars into chrysanthemum shells. To my eye that cream loop is a time-fuse train: evenly spaced, a little bigger at each beat, and it burns right up to the staircase. But then nothing breaks. The descent is drawn as cold blue teardrops that never burn out. A real star loses size and shifts colour as it falls, from white to straw to ember. My idea is to let the stream age like a willow trail, so the glint that reaches the bowl is the last coal and lights the little spark already waiting there."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "棚田で米を作っていて、毎日水の管理をしています。この絵には立派な取水口があるのに、その下流に何も植わっていないように見えるんです。水は鉢に落ちてそのまま溜まっているだけで、周りの黒い畑はからからに乾いている。あのひびの入った鉢は、水漏れしている田んぼですよ。だったらちゃんと漏らしてやりたい。ひびから土へ暗い濡れ染みがじわっと広がって、それが残り火に届いたところに、緑の芽を一本。花火師さん、星は燃え尽きていいけど、落ちるときは水になってほしいですね。",
+        "en": "I farm terraced rice paddies, and I spend my days managing water. What I see is a beautiful intake with nothing planted downstream. The water drops into that bowl and just sits there, while the black field all around it is bone dry. That cracked bowl is a leaking paddy. I'd let it leak properly: a dark wet stain seeping from the crack into the soil, and where it reaches the ember, one green shoot. To our Fireworks Maker: let the star burn out, but let it land as water."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "光が水の中でどう曲がるか、コースティクスを研究しています。あの涙形の滴がどうも気になるんです。どれも同じように光っていて、描いたシールみたいに見える。本物の落ちる水滴は球レンズなので、あの明るい中心の火花の小さな倒立像を一つずつ抱えているはずで、落ちて離れるほどその像は小さくなります。花火師さんの、白から燠火色へ褪せていく案は正直な黒体の冷え方で、いいと思います。農家さんには、最後の一滴は水として着地させて、ひびの入った鉢の水が土の上に明るい尖った形のコースティクスを結ぶようにしたい。ちょうど芽が出るその場所にです。",
+        "en": "I study caustics, the way light bends through water. Those teardrops bother me: each one is lit identically, like a painted sticker. A real falling drop is a ball lens, so it should hold a tiny inverted image of that bright hub spark, and the image should shrink as the drop falls away. Our Fireworks Maker's white-to-ember fade is honest blackbody cooling, and I like it. For the Farmer: let the last drop land as water, and let the cracked bowl's water focus light into a bright cusp-shaped caustic on the soil, right where the shoot comes up."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "花火師さん、ここに本当の食い違いがありますね。あなたは燃え尽きて最後の火種になる星を望み、農家さんと光学研究者さんは同じ雫が水として着地し、レンズとして働くことを望んでいる。ひとつの落ちるものが、火種と水の両方になれますか。なれないなら、落ちる途中のどこで火は水に変わるのでしょう。",
+        "en": "Fireworks Maker, a real tension here: you want a star that burns down to a last coal, while the Farmer and the Physicist want that same drop to land as water and act as a lens. Can one falling thing be both ember and water? If not, where along the descent does fire become water?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "ええ、一つのものが両方になれます。星というのは芯のまわりに層を重ねて作るものですから。滴を一つずつそう掛けてください。堰より上では外側の層を燃やして落としていく。白、藁色、燠の色と、小さくなりながら。三日月の池で最後の層がジュッと消えて、細い煙がひと筋上がる。縁を越えていくのは裸の芯、透明な粒です。だから火が水に変わるのは、ちょうど堰のところ。物理学者さん、堰より下ならその粒にあなたの逆さの火花を映せます。農家さん、ひびから染み出すのはその滴です。",
+        "en": "Yes, one thing can be both, because a star is built in layers around a core. Paste each drop like that: above the weir it burns its coats off, white, then straw, then ember, shrinking. At the crescent pool the last coat quenches with one small curl of smoke, and what passes over the lip is the bare seed, a clear bead. So fire becomes water exactly at the weir. Physicist, below the weir that bead can carry your inverted spark. Farmer, that is the drop that seeps through the crack."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "光学研究者さん、その案だとあなたは何かを手放すことになります。堰より上の雫は燃える星になるので、球レンズが存在できるのは堰の下、池から鉢までの短い点線だけ。縮んでいく倒立像と集光模様に、それで足りますか。それとも、もっと上にレンズが必要ですか。",
+        "en": "Physicist, that plan costs you something: above the weir the drops become burning stars, so your ball lenses only exist below it, a short dotted line from pool to bowl. Is that enough room for your shrinking inverted spark and the caustic, or do you need the lenses higher up?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "足ります。しかも物理的に正しいんです。燃えている星は自分で光を出しているので、どのみちレンズにはなれません。屈折できるのは消火されたあとの粒だけです。堰の下に透明な粒が八つほどあればいい。池に近いものほど大きく、それぞれが今出てきたばかりの光る三日月の池を、小さく逆さまに映していて、池から離れて落ちるにつれて一粒ごとに像が縮んでいく。遠くの火花を映すより、そのほうが誠実です。ただ、終点だけは譲れません。粒がひびの入った鉢に集まったところで、その水が農家さんの芽のすぐ横の土に、鋭く明るい尖った光をひとつ落とすこと。",
+        "en": "It's enough, and physically it's correct. A burning star emits its own light, so it can't be a lens anyway; only the quenched bead can refract. Below the weir I need perhaps eight clear beads, nearest the pool largest, each holding a tiny upside-down crescent, the glowing pool it just left, shrinking bead by bead as they fall away from it. That's more honest than the distant spark. What I won't give up is the endpoint: where the beads gather in the cracked bowl, their water must throw one sharp, bright cusp of light onto the soil beside the Farmer's shoot."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "農家さん、あなたの畑の番です。あなたは乾いた土に広がる黒い湿りを求め、光学研究者さんは同じ土の上に鋭く明るい集光の尖りを求めています。暗さと明るさはそこでぶつかりませんか。それに、八粒の水で本当に土が湿り、芽が出るでしょうか。鉢にはもっと必要ですか。",
+        "en": "Farmer, your field now. You asked for a dark wet stain spreading through dry soil; the Physicist wants a sharp bright cusp on that same soil. Do darkness and brightness fight there? And is eight beads of water really enough to wet ground and raise a shoot, or does the bowl need more?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "ぶつかりませんよ。濡れた土は暗くなる、だからこそ光るんです。夜明けの水を張った田んぼを見れば、百姓なら誰でも知ってます。物理学者さんの光の尖りは、乾いた土じゃなくて、その暗い濡れ染みの上に置いてください。それと、八粒で十分です。種は洪水なんか欲しがらない、途切れずに続く一定の滴りが欲しいんです。だから最後まで等間隔で落としてほしい。大事なのは鉢がちゃんと漏れること。染みがひびから根っこみたいに扇状に下へ広がって、広がったところの残り火を冷ましていく。芽が出るのはその境目、湿り気と温もりが出会うところです。",
+        "en": "They don't fight. Wet soil is darker, and that's exactly why it shines; every farmer knows a flooded paddy at dawn. Put the Physicist's cusp right on the dark stain, not on dry ground. And eight beads is plenty. A seed doesn't want a flood, it wants a steady drip that keeps coming, so space them evenly to the very bottom. What matters is the bowl leaking: the stain fanning down through the crack like roots, cooling the ember where it spreads. The shoot comes up at that edge, where wet meets warm."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づいてきました。花火師さん、ひとつ引っかかる点があります。あなたは最後の火種で鉢の中の火花を灯したかった。でも農家さんの湿りは、その残り火を冷ましてしまいます。下で水が勝つことを受け入れられますか。それと、画面が混み合わないよう、今の絵から一つ削るなら何ですか。",
+        "en": "We're close. Fireworks Maker, one snag: you wanted the last coal to light the spark waiting in the bowl, but the Farmer's stain now cools that ember. Can you live with water winning down there? And to keep this from crowding, what one thing in the current picture would you cut?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "それで構いません。花火大会が終わったら、いつも筒に水をかけるんです。本当の終わり方はそれですから。私の火の仕事は堰で終わり、あの煙のひと筋が別れの挨拶です。だから切るなら、鉢の中にある小さな白い火花の開花ですね。もう燃えているものは何もそこへ届かない。火のつけようがないのに開く星なんて、私の目には嘘です。土の下の燠は鈍いぬくもりとして残してください。そうすれば農家さんの染みには冷ます相手があり、芽には感じるぬくもりがあります。",
+        "en": "I can live with it. At the end of every show we put water on the mortars. That's how a display really finishes. My fire's job ends at the weir and the smoke curl is its goodbye. So what I'd cut is that little white spark burst sitting inside the bowl. Nothing burning reaches it any more, and a star that bursts with nothing lighting it is a lie to my eye. Keep the ember under the soil as dull warmth, so the Farmer's stain has something to cool and the shoot has something to feel."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "光学研究者さん、鉢の中の火花が消え、残り火もほのかな温もりだけになると、集光模様には焦点を結ぶ光源が必要です。その尖りの光はどこから来るのでしょう。手短にお願いします。そのあとで決めにいけそうです。",
+        "en": "Physicist, with the spark burst gone and the ember only dull warmth, a caustic still needs a light to focus. Where does the light for your cusp come from? Briefly, and then I think we can settle this."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "上の、光る三日月の池からです。画面の下のほうでいちばん明るいのはあれですし、粒がもうその像を下へ運んでいるので、光は水と同じ道をたどります。あとは鉢の湾曲した内壁がやってくれる。コーヒーカップの底に出る、あの典型的なコースティクスです。冷たい青白い尖りになります。農家さんに賛成で、濡れた染みの上に置いてください。暗く湿った土のほうがくっきり見えますから。火花の破裂を外すのも歓迎です。鉢の中に自分で光る星があったら、コースティクスがかき消されてしまうので。",
+        "en": "From the glowing crescent pool above. It's the brightest thing low in the picture, and the beads already carry its image down, so the light travels the same path as the water. The curved inner wall of the bowl does the rest: it's the classic coffee-cup caustic, a cold blue-white cusp. And I agree with the Farmer: put it on the wet stain, because dark wet ground gives it contrast. I'd also welcome cutting the spark burst. A self-lit star inside the bowl would wash the caustic out."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。草案です。残すもの：点の輪、階段、ひげぜんまいと爪、三日月の池、ひびの入った鉢、そして土の下のほのかな温もりとしての残り火。変えるもの：堰より上の雫は星として燃えて老い、堰で消えて透明な粒になる。八粒のレンズの粒が等間隔で鉢へ落ちる。鉢から湿りが漏れ、そこに青白い集光の尖りと芽が出る。鉢の中の火花は削る。承認か、修正か、お聞かせください。",
+        "en": "Thank you all. Here is my draft. Keep: the dot loop, staircase, hairspring and pallet, the crescent pool, the cracked bowl, and the ember as dull warmth under the soil. Change: drops age as stars above the weir and quench there into clear beads; eight even lens-beads fall to the bowl; the bowl leaks a wet stain where a shoot rises under a blue-white cusp; the spark burst goes. Accept or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "修正をひとつ。小さいけれど大事なことです。燃える順番を書いておいてください。星は落ちながら小さくなり、白、藁色、燠の色と変わって、池のすぐ上で一番小さく、一番赤くなる。それから、最後の層が消える三日月から細い煙をひと筋だけ立ててください。煙がないと、星から粒への変化が消えたんじゃなく、フィルムを切ったように見えてしまう。ほかは喜んで受け入れます。火花の開花がなくなることも含めて。",
+        "en": "Amend, one small thing that matters. Write down the burn order: each star shrinks as it falls and goes white, then straw, then ember, with the smallest and reddest right above the pool. And keep the one thin curl of smoke rising from the crescent where the last coat quenches. Without the smoke, the change from star to bead looks like a cut in the film, not a quench. Everything else I accept gladly, including losing the spark burst."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "修正付きで賛成です。花火師さんの煙も賛成します。水の行き先を書いておいてください。染みは必ずひびそのものから始まって、土の層を扇状に下へ広がり、届いたところを暗くして残り火を鈍らせる。芽は濡れた真ん中じゃなく、湿りと温もりが出会うちょうど境目から出る。芽は一本、小さな葉が二枚、それだけ。それと八粒は最後まで等間隔に。一定の滴りが作物を育てるんで、詰まって一気に流れたら種が流されちまいます。",
+        "en": "Amend, and I'll accept the Fireworks Maker's smoke too. Write down where the water goes. The stain must start at the crack itself and fan downward through the soil strip, darkening it and dulling the ember wherever it reaches. The shoot rises exactly at the edge where wet meets warm, not in the middle of the wet. One shoot, two small leaves, nothing more. And keep the eight beads evenly spaced all the way down. A steady drip raises a crop; a crowded gush just washes the seed away."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "修正付きで賛成です。お二人の修正もどちらも受け入れます。私のは光学の部分です。透明な粒の一つ一つが、出てきた池の小さな逆さの三日月を抱えていて、落ちるにつれて一粒ごとにその像が縮んでいくこと。それから、尖りはただのぼんやりした光じゃありません。細くて鋭い明るい曲線が一点に折れ込んでいく形で、冷たい青白さで、濡れた暗い染みの上に、先端を芽のほうへ向けて置くこと。柔らかいにじみで描いたら、水に曲げられた光じゃなくて、ただのランプに見えてしまいます。",
+        "en": "Amend, and I accept both of the others' amendments. Mine is the optics. Each clear bead holds a tiny inverted crescent, the pool it left, and that image shrinks bead by bead as they fall. And the cusp is not just a glow. It is a sharp, thin, bright curve folding to a point, cold blue-white, lying on the dark wet stain with its tip toward the shoot. If it's drawn as a soft blob, it reads as a lamp, not as light bent by water."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの修正はすべて両立するので、全会一致で決定です。堰より上では雫が星のように白から藁色、熾火の色へと燃え尽き、池でひと筋の煙とともに消えます。その下では、八粒の透明な粒が等間隔に、縮んでいく倒立した三日月を宿して鉢へ落ちます。鉢からは黒い湿りが下へ漏れ、その上に鋭い青白い集光の尖りが横たわり、湿りと温もりの境に芽がひとつ出ます。鉢の中の火花は削ります。ありがとうございました。",
+        "en": "All three amendments fit together, so the decision is unanimous. Above the weir the drops burn down like stars, white to straw to ember, and quench at the pool with one curl of smoke. Below, eight even clear beads carry shrinking inverted crescents to the bowl. The bowl leaks a dark stain downward, a sharp blue-white cusp lies on it, and one shoot rises where wet meets warm. The spark burst goes. Thank you."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い夜の情景。クリーム色の点の大きな輪が空を巡り、青く照らされた階段、ひげぜんまいの棒、爪の腕へと降りてくる。そこから燃える星の列が地平線の小さな光る三日月の池へ降りていく。星は白から熾火の色へ、縮みながら赤らんでいき、池からは細い煙がひと筋巻き上がる。池の下では、それぞれに小さな逆さの三日月を宿した八つの透明な粒が、まっすぐ一列に、ひびの入った緑の鉢へ落ちていく。鉢の奥の縁には黒い子牛が休み、近くにランタンとクリーム色の結び目がある。鉢の下の土の断面には鈍い橙の残り火があり、鉢のひびから黒く湿った染みが根のように土の中へ広がっている。染みの上の鋭い青白い光の尖りが、二枚葉の小さな緑の芽ひとつを指している。",
+        "en": "Done. A dark night scene: a large cream dot loop curls through the sky down to a blue-lit staircase, a hairspring bar and a pallet arm. From there a column of burning stars descends to a small glowing crescent pool at the horizon; the stars shrink and redden from white to ember, and a thin curl of smoke rises from the pool. Below the pool, eight clear beads, each holding a tiny upside-down crescent, fall in a straight line into a cracked green bowl, where a black calf rests on the far rim and a lantern and a cream knot stand nearby. Under the bowl, a cut-away soil strip holds a dull orange ember; a dark wet stain spreads from the bowl's crack through the soil like roots, and a sharp blue-white cusp of light on the stain points at one small green shoot with two leaves."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "燃え方は本物に見えます。星が白から藁色、最後の赤い燠へと小さくなっていって、池の上の細い煙で、火が切られたんじゃなく消されたんだと分かる。心残りは、土の中の芽と光の尖りが小さすぎて探さないと見つからないこと。結末がしっかり着地せず、ささやくだけで終わっています。",
+        "en": "The burn reads truly: the stars shrink from white through straw to the last red coals, and the thin smoke above the pool tells you the fire was put out, not just cut. My regret is that the shoot and its cusp down in the soil are so small you have to hunt for them, so the ending whispers where it should land."
+      },
+      "titleProposal": {
+        "ja": "上で燃え尽き、堰で消え、下で芽吹く",
+        "en": "Burned Down Above, Quenched at the Weir, a Shoot Below"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "滴り方はいいですね。八粒が等間隔で、どっと流れない。火もちゃんと消えるべきところで消えてる。ただ花火師さんと同じで、染みが薄すぎて濡れた土と乾いた土の区別がほとんどつかないし、あの芽は膝をついて探さないと見つからない。次の季節にはちゃんと立ち上がってもらわないと。",
+        "en": "The drip is right: eight even beads, no gush, and the fire finally goes out where it should. But I agree with the Fireworks Maker, the stain is so faint I can barely tell wet soil from dry, and that shoot is a seed I'd have to kneel down to find; next season it needs to stand up."
+      },
+      "titleProposal": {
+        "ja": "堰で消され、湿りと温もりの境に蒔かれる",
+        "en": "Quenched at the Weir, Sown Where Wet Meets Warm"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "粒は期待以上でした。一つ一つが本当に小さな逆さの三日月を抱えていて、落ちるにつれて縮んでいく。水がレンズとして働いているのが見えます。でも地面については、お二人に賛成です。私の尖った光は細い線が二本あるだけで、集まって折れ込んだ光というより引っかき傷に見えてしまう。結末は光学的には正しいけれど、ほとんど見えていません。",
+        "en": "The beads came out better than I hoped: each one really does hold a little upside-down crescent, shrinking as it falls, so you can see the water acting as a lens. But I agree with both of you about the ground. My cusp is two thin strokes you'd mistake for a scratch, not a focused fold of light, so the ending is optically true but almost invisible."
+      },
+      "titleProposal": {
+        "ja": "堰で消え、粒はみな池を逆さに運ぶ",
+        "en": "Quenched at the Weir, Each Bead Carrying the Pool Upside Down"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題名はどれも「堰で消える」を共有しています。そして皆さんが一致して、燃え尽きと粒が最もはっきり現れたと言い、芽はまだささやき声だと認めました。そこで花火師さんの始まりと光学研究者さんの結びをつなぎます。第71世代の題名は「上で燃え尽き、堰で消え、粒はみな池を逆さに運ぶ」です。お三方、ありがとうございました。",
+        "en": "All three titles share the quench at the weir, and you all agreed the burn and the beads are what came through most clearly, while the shoot still whispers. So I join the Fireworks Maker's opening to the Physicist's ending. Generation 71 is titled: \"Burned Down Above, Quenched at the Weir, Each Bead Carrying the Pool Upside Down.\" Thank you, all three."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "堰で火は水に変わる。落ちる星は燃え尽きて透明なレンズの粒となり、漏れる鉢へ一定の間隔で滴り、集められた光とひとつの芽が湿りと温もりの境で出会う。",
+      "en": "Fire becomes water at the weir: falling stars burn out and quench into clear lens-beads that drip steadily into a leaking bowl, where focused light and a single shoot meet at the edge of wet and warm."
+    },
+    "keep": {
+      "ja": "クリーム色の点の輪とその拍、階段状の網、ひげぜんまいの棒と爪、光る三日月の池、ひびの入った緑の鉢、子牛、ランタン、結び目、そして土の下の残り火(ほのかな温もりとして)。",
+      "en": "The cream dot loop and its beats, the staircase net, hairspring bar and pallet arm, the glowing crescent pool, the cracked green bowl, the calf, lantern, knot, and the ember under the soil, now only a dull warmth."
+    },
+    "change": {
+      "ja": "堰より上の雫は星として燃え、白から藁色、熾火の色へと縮みながら変わり、池のすぐ上で最も小さく赤くなり、そこからひと筋の細い煙が立つ。その下では八粒の透明な粒が底まで等間隔に落ち、それぞれが粒ごとに縮む小さな倒立した三日月を宿す。黒い湿りがひびから土へ扇状に広がり、残り火を鈍らせる。湿りの上には鋭く細い青白い尖りの集光模様が横たわり、その先は湿りと温もりの境に出た二枚葉の芽ひとつに向く。鉢の中の火花は削る。",
+      "en": "Drops above the weir burn as stars, shrinking and shifting white to straw to ember, smallest and reddest just above the pool, where one thin curl of smoke rises. Below, eight clear beads fall evenly spaced to the bottom, each holding a tiny inverted crescent that shrinks bead by bead. A dark wet stain fans down from the crack through the soil, dulling the ember. A sharp thin blue-white cusp caustic lies on the stain, tip toward one shoot with two small leaves at the wet/warm edge. The spark burst in the bowl is cut."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Preserve the whole composition: cream dot loop with its ten beats, the blue-white staircase net, hairspring bar, pallet arm, glowing crescent pool at the horizon, cracked green bowl, resting calf, light bands, lantern, knot, soil strip. 1) Descending teardrops between the pallet arm and the crescent pool become burning firework stars: round, not teardrop, each smaller than the one above, colour interpolated from white (top) through straw yellow to dull ember red (just above the pool), with soft glow shrinking accordingly. Remove the crowding; keep spacing even. 2) From the crescent pool rise one thin, faint grey curl of smoke (a single wisp, not haze). 3) Replace the dotted line below the pool with exactly eight clear, glassy beads, evenly spaced down to the bowl's water; largest nearest the pool, decreasing gradually. Each bead is mostly transparent with a thin rim highlight and contains a tiny upside-down bright crescent (image of the pool), shrinking bead by bead. 4) Delete the white spark burst inside the bowl. Keep the ember beneath as a dull, low orange warmth. 5) Leak: from the crack in the bowl, a dark wet stain (darker, slightly glossy brown-black) fans downward through the soil strip in root-like branches, and where it overlaps the ember the orange is dimmed. 6) On the stain, draw one sharp, thin, bright cold blue-white cusp caustic: two curves folding to a pointed tip, crisp, not a soft blob, tip pointing toward the shoot. 7) At the edge where the stain meets the remaining warm ember, one small green shoot with two small leaves. Nothing else added."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "柱の涙形の雫は丸く燃える星になった。星は等間隔に並び、白から藁色、熾火の赤へと縮みながら移り、池のすぐ上で最も小さく赤くなる。池からはひと筋の細い煙が巻き上がる。池の下の点の列と光の粒は八つのガラスの粒に置き換え、それぞれに小さな倒立した三日月を宿した。鉢の中の火花は削り、鉢の内側の光と湯気の柱は低い橙へ鈍らせた。死んだひびからは湿った筋が流れ、わずかに艶のある黒い染みが根のように枝分かれしながら土の中へ扇状に広がり、残り火の左側を鈍らせる。その上に鋭い青白い尖りの集光模様を置き、湿りと温もりの境に新しく出た二枚葉の芽へ尖りを向けた。",
+      "en": "The teardrops in the column became round burning stars, evenly spaced and shrinking from white through straw to ember red just above the pool, with one thin curl of smoke rising from the pool. The board's dotted line and glints below the pool were replaced by eight glass beads, each holding a tiny inverted crescent, and the spark burst in the bowl was cut, with the bowl's inner glow and steam plume dulled to a low orange. A wet trickle now runs from the dead crack, and a dark, slightly glossy stain fans through the soil in root-like branches, dimming the ember's left side; on it lies a crisp blue-white cusp caustic pointing at a new two-leaved shoot at the wet/warm edge."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い夜の情景。クリーム色の点の大きな輪が空を巡り、青く照らされた階段、ひげぜんまいの棒、爪の腕へと降りてくる。そこから燃える星の列が地平線の小さな光る三日月の池へ降りていく。星は白から熾火の色へ、縮みながら赤らんでいき、池からは細い煙がひと筋巻き上がる。池の下では、それぞれに小さな逆さの三日月を宿した八つの透明な粒が、まっすぐ一列に、ひびの入った緑の鉢へ落ちていく。鉢の奥の縁には黒い子牛が休み、近くにランタンとクリーム色の結び目がある。鉢の下の土の断面には鈍い橙の残り火があり、鉢のひびから黒く湿った染みが根のように土の中へ広がっている。染みの上の鋭い青白い光の尖りが、二枚葉の小さな緑の芽ひとつを指している。",
+    "en": "A dark night scene: a large cream dot loop curls through the sky down to a blue-lit staircase, a hairspring bar and a pallet arm. From there a column of burning stars descends to a small glowing crescent pool at the horizon; the stars shrink and redden from white to ember, and a thin curl of smoke rises from the pool. Below the pool, eight clear beads, each holding a tiny upside-down crescent, fall in a straight line into a cracked green bowl, where a black calf rests on the far rim and a lantern and a cream knot stand nearby. Under the bowl, a cut-away soil strip holds a dull orange ember; a dark wet stain spreads from the bowl's crack through the soil like roots, and a sharp blue-white cusp of light on the stain points at one small green shoot with two leaves."
+  },
+  "minutes": {
+    "ja": "評議会:花火師(星掛け)、農家(棚田の水管理)、光学研究者(集光模様)。三人とも、燃え尽きない冷たい雫と、乾いた地に水を溜めるだけの鉢を見た。対立は火か水か。解決:堰より上で星は白→藁色→熾火と燃え、堰でひと筋の煙とともに消える。自ら光る星はレンズになれないので、下は透明な粒のみ。第二の対立は暗い湿りか明るい集光か。農家が「濡れた土こそ光る」と述べ、尖りは湿りの上に置かれた。全会一致:点の輪、階段、ひげぜんまい、池、鉢、ほのかな残り火を残す。縮む倒立した三日月を宿す等間隔の八粒、ひびから広がる湿り、湿りと温もりの境の二枚葉の芽を指す青白い尖り。削除:鉢の中の火花。心残り:湿り・尖り・芽が淡すぎ、結末がささやくだけ。題名「上で燃え尽き、堰で消え、粒はみな池を逆さに運ぶ」。",
+    "en": "Council: Fireworks Maker (star-pasting), Farmer (terraced paddies), Optical Physicist (caustics). All saw cold teardrops that never burned out and a bowl watering dry ground. Conflict: ember vs water. Resolved: stars burn white to straw to ember above the weir and quench there with one curl of smoke; below, only clear beads, since a self-lit star cannot be a lens. Second: dark wet stain vs bright caustic; the Farmer said wet ground shines, so the cusp lies on the stain. Unanimous: keep loop, staircase, hairspring, pool, bowl, ember as dull warmth; eight even beads with shrinking inverted crescents; stain fanning from the crack; blue-white cusp aimed at a two-leaf shoot where wet meets warm. Cut: spark burst in bowl. Regret: stain, cusp and shoot too faint, the ending whispers. Title: \"Burned Down Above, Quenched at the Weir, Each Bead Carrying the Pool Upside Down\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

@@ -1690,8 +1690,32 @@
       "createdAt": "2026-12-20T06:31:34.910Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhKRFqKwxT0/"
+    },
+    {
+      "n": 71,
+      "title": {
+        "ja": "上で燃え尽き、堰で消え、粒はみな池を逆さに運ぶ",
+        "en": "Burned Down Above, Quenched at the Weir, Each Bead Carrying the Pool Upside Down"
+      },
+      "experts": [
+        {
+          "ja": "花火師",
+          "en": "Fireworks Maker"
+        },
+        {
+          "ja": "農家",
+          "en": "Farmer"
+        },
+        {
+          "ja": "光学研究者",
+          "en": "Optical Physicist"
+        }
+      ],
+      "createdAt": "2026-12-20T12:32:54.566Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 70,
-  "updatedAt": "2026-12-20T06:32:47.117Z"
+  "latest": 71,
+  "updatedAt": "2026-12-20T12:32:54.568Z"
 }

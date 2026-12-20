@@ -1666,8 +1666,32 @@
       "createdAt": "2026-12-20T00:29:47.018Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhJnriCBKp5/"
+    },
+    {
+      "n": 70,
+      "title": {
+        "ja": "上は計られ、下は生きられ、堰はあふれる",
+        "en": "Measured Above, Lived Below, the Weir Spilling Over"
+      },
+      "experts": [
+        {
+          "ja": "時計職人",
+          "en": "Watchmaker"
+        },
+        {
+          "ja": "図書館司書",
+          "en": "Librarian"
+        },
+        {
+          "ja": "造園家",
+          "en": "Landscape Gardener"
+        }
+      ],
+      "createdAt": "2026-12-20T06:31:34.910Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 69,
-  "updatedAt": "2026-12-20T00:30:55.790Z"
+  "latest": 70,
+  "updatedAt": "2026-12-20T06:31:34.911Z"
 }

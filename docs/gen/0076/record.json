@@ -1,0 +1,387 @@
+{
+  "generation": 76,
+  "createdAt": "2026-12-21T18:29:08.957Z",
+  "seed": 401365222,
+  "imageHash": "01d60166b895377040703accb9f5eefd366242aaa747face145ac82ce9ad4c83",
+  "title": {
+    "ja": "四つの滴は階段の拍を刻み、灰の中の幼虫は自分の色で応えた",
+    "en": "Four Drops Kept the Staircase's Beat, and a Larva in the Ash Answered in Its Own Colour"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "天文学者",
+        "en": "Astronomer"
+      },
+      "specialty": {
+        "ja": "暗い変光星の測光",
+        "en": "photometry of faint variable stars"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "暗号学者",
+        "en": "Cryptographer"
+      },
+      "specialty": {
+        "ja": "ハードウェアへのサイドチャネル攻撃",
+        "en": "side-channel attacks on hardware"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "昆虫学者",
+        "en": "Entomologist"
+      },
+      "specialty": {
+        "ja": "ホタルの発光による求愛信号",
+        "en": "firefly flash-code courtship signalling"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。天文学者さん、暗号学者さん、昆虫学者さん。前回の評議会は、鉢のひびを象牙色の継ぎ目で癒やし、二粒の琥珀の雫を苗の根まで還して温めました。足すより削ることを選んだ回でした。今日は、この作品を第76世代へどう進化させるかを決めます。まずは簡単に自己紹介と、最初に目に入ったものを聞かせてください。",
+        "en": "Welcome, everyone: our Astronomer, our Cryptographer, and our Entomologist. Last time, the council healed the bowl's crack with an ivory seam and sent two amber drops back down to warm the seedling's root, cutting rather than adding. Today we decide how this work evolves into Generation 76. Please introduce yourselves briefly, and tell us what you see first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は明るくなったり暗くなったりする暗い星を測っています。まず目に入るのは、星がひとつもない空です。この絵の光源はすべて地面の上か下にある。上のクリーム色のループは、長時間露光で撮った閉じない軌道、歳差運動する軌跡のように読めます。そして琥珀色の二つの滴、あれは前回の反省にもある通り、検出限界より下です。私は明るくする方向には行きたくない。長時間露光で動く天体が残す軌跡のように、かすかな流れの筋をつけてやれば、目はまぶしさではなく動きで二つを見つけられるはずです。",
+        "en": "I measure faint stars that brighten and dim. What I see first is a sky with no stars in it: every light source in this picture sits on or under the ground. The cream loop above reads like a long-exposure orbit track that never closes, a precessing path. And those two amber drops? They're below detection threshold, as last time's regrets admitted. My instinct isn't to brighten them. Give them a faint motion streak, the way a moving body leaves a trail on a long exposure, so the eye detects them by movement, not by glare."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私はチップが漏らすもの、つまり処理時間や消費電力、かすかな電磁放射から秘密鍵を取り出すのが仕事です。まず目に入るのは、メッセージとその完全性チェックですね。上のループはビット列で、クリーム色の点の中に階段の近くだけ琥珀色が混じっている。継ぎ目はその琥珀を根まで運んでいて、まるで隠れチャネルです。天文学者さん、尾を引かせると滴の存在を宣伝してしまいます。私は相関で見つけさせたい。継ぎ目に沿った滴の間隔をループの点のリズムとぴったり同じにすれば、光に気づく前に目がパターンを見抜くはずです。",
+        "en": "I recover secret keys from what chips leak: timing, power, faint emissions. What I see first is a message and its integrity check. The loop up top is a bit stream, cream dots with a few amber ones near the stairs, and the seam carries amber down to the root like a covert channel. Astronomer, a streak announces the drops. I'd rather they be detected by correlation: space the drops along the seam with exactly the loop's dot rhythm, so the eye recognises the pattern before it sees the light."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "暗闇でホタルが光の明滅のタイミングで求愛する仕組みを研究しています。最初に目に入ったのは、苗の左にある茶色い節のある虫です。私にはホタルの幼虫に見えますが、光っていませんね。暗号学者さん、明るさよりリズムだというのはその通りで、メスはまさにそれで同じ種のオスを見分けるんです。ただ、信号は受け取る相手がいて初めて成り立ちます。滴を点のリズムで並べたら、幼虫の尾にも同じリズムで明滅するかすかな琥珀色の光をひとつ灯しましょう。そうすれば、地面の上で応える者が現れます。",
+        "en": "I study how fireflies court in the dark with timed flashes. What I see first is that brown segmented thing left of the seedling. To me that's a firefly larva, and it's lying there dark. Cryptographer, you're right that rhythm beats brightness. That's exactly how a female picks out her own species. But a signal needs someone to receive it. Space the drops in a dot rhythm, then give the larva's tail one faint amber glow pulsing in that same rhythm. Then something on the ground is answering."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "天文学者さん、二つの問いです。暗号学者さんは、尾を引く軌跡は雫を『宣伝してしまう』、リズムなら目が自分で見つけると言います。そして昆虫学者さんは、幼虫が応答する二つ目の光を求めています。星がなく光は地上だけ、とおっしゃいましたね。明滅する幼虫はこの空を助けますか、それとも光が一つ多すぎますか？",
+        "en": "Astronomer, two challenges to you. The Cryptographer says your streak 'announces' the drops, while rhythm lets the eye find them. And the Entomologist now wants a second light, the larva answering. You said there are no stars, only ground lights. Does a pulsing larva help this sky, or is it one light too many?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "流れの筋は撤回します。私の分野でも、暗い変光星はまぶしさではなく周期で見つける。正しいリズムでデータを折り畳めば、信号がノイズから浮かび上がるんです。だから暗号学者さん、滴はループの拍で並べましょう。昆虫学者さん、幼虫は効くと思います。ただこれは静止画で、何も点滅できない。光度曲線と同じことをしましょう。体節ごとに琥珀色を段階的に光らせ、かすか、少しだけ明るい、を同じ周期で体に沿って繰り返す。条件は、滴より暗いこと。琥珀の先端がいちばん明るい天体であり続けないといけません。",
+        "en": "I'll concede the streak. In my work we find faint variables not by glare but by period: fold the data on the right rhythm and the signal rises out of noise. So yes, Cryptographer, space the drops on the loop's beat. Entomologist, the larva helps, but this is a still image; nothing can pulse. Do what a light curve does: let its segments glow in graded amber, faint to slightly less faint, repeating the same period along its body. Rule: dimmer than the drops. The amber tip must stay the brightest object."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "昆虫学者さん、天文学者さんはあなたの明滅を、幼虫の体節に沿った段階的な光に置き換えました。雫より暗く、という条件付きで。それでもホタルの応答に見えますか、それとも単に光る虫ですか？それから前回の評議会の原則は『足すな、削れ』でした。この新しい光と引き換えに、何か削れるものはありますか？",
+        "en": "Entomologist, the Astronomer has turned your pulse into a graded glow along the larva's segments, kept dimmer than the drops. Is that still a firefly answering, or just a lit-up bug? And last council's rule was 'cut, don't add.' Is there anything you'd remove to earn this new light?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "全身が光っていたら、ただの光る虫です。本物のホタルの幼虫は、腹部の最後の二節にしか発光器を持っていません。なので天文学者さん、段階をつけた光度曲線の案はいただきますが、光らせるのは尾だけにします。最後の節をその手前の節より少しだけ明るくして、滴と同じ周期にし、どちらも滴より暗くする。体の残りは暗いままです。その代わりに、苗の先にある白いきらめきと引っかき傷のような線を削りましょう。あれは、この信号が浮かび上がるのを邪魔しているノイズです。",
+        "en": "Glowing along the whole body, it's just a lit-up bug. Real firefly larvae carry their lanterns only in the last two abdominal segments. So Astronomer, I'll take your graded light curve, but only at the tail: the last segment a little brighter than the one before it, same period as the drops, both dimmer than the drops. The rest of the body stays dark. To pay for it, cut the white sparkle and the scratch lines around the seedling's crown. That's the noise this signal has to rise out of."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "暗号学者さん、あなたのリズムの案が今やすべてを担っています。雫も幼虫の尾も、そのリズムで動きます。では具体的に。雫二粒ではリズムになりません。何粒必要で、ループから写し取る拍とは正確にどんなものですか？それと、苗の冠のきらめきを削ることには賛成ですか？",
+        "en": "Cryptographer, your rhythm idea now carries everything: drops and larva tail both run on it. So make it concrete. Two drops can't show a rhythm. How many drops do you need, and what exactly is the beat you'd copy from the loop? And do you accept cutting the sparkle at the seedling's crown?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "滴は四つです。二点ならどんな間隔でも成り立ってしまう。等しい間隔が三つ並んで、ようやく偶然ではなく周期だと言えます。写すリズムは、階段から池の方へ垂れている琥珀色の点の列です。同じピッチ、同じ点の大きさで、そのまま継ぎ目に移植する。そうすれば、天文学者さんの言うとおり、目が勝手に重ね合わせてくれます。昆虫学者さん、ランタンの二節も同じピッチで一間隔あけて置いてください。滴と照らし合わせて初めて完成する、部分一致です。それと、きらめきは切りましょう。あれはノイズフロアです。",
+        "en": "Four drops. Two points give any spacing; three equal gaps are the minimum before I'd call it a period, not coincidence. The beat to copy is the trail of amber dots dripping from the staircase down toward the pool: same pitch, same dot size, transplanted onto the seam. Then the eye folds them together, exactly as the Astronomer described. Entomologist, your two lantern segments sit one gap apart on that same pitch, a partial match that only completes against the drops. And yes, cut the sparkle: it's the noise floor."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。階段から垂れる点列と同じ間隔の雫を四粒、幼虫の尾に暗い発光節を二つ、苗の冠のきらめきは削る。ただ、前回の心残りが一つ手つかずです。癒えた継ぎ目が新品の針金のように明るすぎる、という点です。天文学者さん、明るさの序列を守るあなたに聞きます。継ぎ目を暗くして、雫がその上で読めるようにしますか？",
+        "en": "We seem close: four drops on the staircase trail's pitch, two dim lantern segments at the larva's tail, the crown sparkle cut. But one regret from last time is still untouched: the healed seam looks too bright, like new wire. Astronomer, you guard the brightness order. Does the seam dim now, so the drops can be read against it?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "ええ、暗くすべきです。暗い星が明るい空で消えるのは、星が弱いからではなく、背景がうるさいからです。あの継ぎ目はこの絵の月明かりで、滴をかき消している。明るさを半分ほどに落とし、象牙色をくすんだピューターがかった黄土色へ、新品の針金ではなく古い銀へと寝かせてください。そうすれば明るさの序列がきれいに読めます。一番が琥珀の先端、二番が四つの滴、三番が二つの発光節、継ぎ目はそのすべての下。昆虫学者さん、そうなればあなたの尾は背景のほんの少し上に来る。本物の検出がある、まさにその位置です。",
+        "en": "Yes, it must dim. A faint star vanishes against a bright sky, not because it is weak but because the background is loud. That seam is our moonlight, and it is drowning the drops. Take it down to roughly half, and let its ivory age toward a dull pewter-ochre, old silver, not new wire. Then the brightness ladder reads cleanly: amber tip first, the four drops second, the two lantern segments third, the seam below them all. Entomologist, your tail then sits just above the background, exactly where a real detection lives."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めて、決定案をお示しします。今あるものはすべて残し、仔牛の下の琥珀の先端を最も明るい光のままにします。変更点。雫は四粒にし、階段から垂れる琥珀の点列とまったく同じ間隔と大きさで並べます。幼虫の最後の二節がかすかに光り、同じ間隔で一つ分離れ、最後の節がわずかに明るい。継ぎ目は明るさを半分ほどに落とし、ピューターがかった黄土色に古びさせます。苗の冠のきらめきと引っかき線は削ります。明るさの順は、先端、雫、幼虫の灯り、継ぎ目。天文学者さん、暗号学者さん、昆虫学者さん、このまま承認しますか、それとも修正しますか？",
+        "en": "Let me close the discussion with a draft. Keep everything that's there, with the amber tip under the calf still the brightest light. Change: the drops become four, spaced at the exact pitch and size of the amber dots dripping from the staircase. The larva's last two segments glow faintly, one gap apart on that same pitch, the last a little brighter. The seam dims to about half and ages to pewter-ochre. The sparkle and scratch lines at the seedling's crown are cut. Brightness order: tip, drops, lantern, seam. Astronomer, Cryptographer, Entomologist: accept or amend?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。明るさの序列は正しいし、芽の先のきらめきはこの絵の光害でした。あれを消せば、ほかのすべての信号のノイズ底が下がる。ひとつだけ静かな心配があります。修正案ではありませんが、空にはまだ星がない。でもそれは後の評議会の問いです。今日は信号が地上にあり、今回はまぶしさではなく周期で検出できる。それで十分です。",
+        "en": "I accept. The brightness order is right, and the crown sparkle was our light pollution; cutting it lowers the noise floor for everything else. My one quiet worry, not an amendment: the sky is still starless. But that is a question for a later council. Today the signal is on the ground, and for once it will be detectable by period instead of glare."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。継ぎ目を暗くする点は、私が軽く見ていたところでした。サイドチャネルの仕事では、搬送波を抑えて漏れを浮かび上がらせるのが仕事の半分で、天文学者さんはまさにそれをやってくれた。修正ではなく、職人さんへの注意をひとつだけ。ピッチは正確にお願いします。滴の間隔が階段の点の列から少しでもずれたら相関が崩れて、またただのランダムな点に見えてしまう。ここでは精度そのものが信号なんです。",
+        "en": "I accept. Dimming the seam is the part I undervalued: in side-channel work, half the job is suppressing the carrier so the leak stands out, and the Astronomer just did that. One caution for the craftsman, not an amendment: the pitch must be exact. If the drops drift even slightly from the staircase trail's spacing, the correlation breaks and they read as random specks again. Precision is the whole signal here."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。修正ではなく、職人さんへの一言です。光は尾の二節の腹側に置いてください。幼虫の発光器は実際そこにあります。色は滴とまったく同じ琥珀ではなく、少し黄緑がかったやわらかい琥珀に。ホタルは正しいリズムで、でも自分の色で応えるんです。色まで真似したら、それは応答ではなく反射になってしまいます。それと、継ぎ目が暗くなるのはうれしいです。幼虫が光るのは、その光が見えるくらい地面が暗い場所だけですから。",
+        "en": "I accept. One note for the craftsman, not an amendment: the glow belongs on the underside of those two tail segments, where a larva's lantern actually is, and it should be a soft yellow-green-tinged amber, not the drops' exact hue. A firefly answers on the right rhythm in its own colour. If it copies the colour too, it stops being an answer and turns into a reflection. And I'm glad the seam dims. Larvae only flash where the ground is dark enough to be seen."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全会一致です。決定案はそのまま確定し、職人への注記を二つ加えます。雫は階段の点列の間隔と正確に一致させること。幼虫の灯りは最後の二節の腹側に、雫とは違う、黄緑がかった自分自身の琥珀色で灯すこと。星のない空については、将来の評議会への問いとして記録します。皆さん、ありがとうございました。",
+        "en": "Unanimous. The draft stands, with two craftsman's notes folded in: the drops must match the staircase trail's pitch exactly, and the larva's lantern glows on the underside of its last two segments in its own yellow-green-tinged amber, not the drops' hue. The starless sky is noted as a question for a future council. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い夜の情景。空にはクリーム色の点のループと青く照らされた階段が浮かび、階段から琥珀の涙の点が淡い三日月形の池へ落ちていく。その下ではガラスの粒がひびの入った緑の鉢へ落ち、黒い仔牛がひとつの明るい琥珀の点の上に立っている。鉢をくすんだピューター色の継ぎ目が下り、等間隔の琥珀の雫四粒を松の苗の象牙色の主根へ運んでいる。左の灰の上では、暗い体節の幼虫の尾に、かすかな黄緑の灯りが二つともっている。",
+        "en": "Done. A dark night scene: a dotted cream loop and a blue-lit staircase hang in the sky, and amber tear-dots fall from the staircase to a pale crescent pool. Below, glass beads drop into a cracked green bowl where a black calf stands over a single bright amber point. A dim pewter seam runs down the bowl, carrying four evenly spaced amber drops toward a pine seedling's ivory taproot. On the ash to the left, a dark segmented larva shows two faint yellow-green glows at its tail."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "うまくいきました。継ぎ目が暗くなり芽の先のきらめきが消えたので、四つの滴は等間隔のひとつの系列として読める。まぶしさではなく周期で見つかるんです。幼虫の発光器はちょうど検出限界にあって、探さないと見えないぎりぎりの検出ですが、私の分野では、正直な暗い光源とはまさにそういう見え方をするものです。",
+        "en": "It worked. With the seam dimmed and the crown sparkle gone, the four drops read as one evenly spaced series, found by their period and not by glare. The larva's lantern sits right at the detection limit, a marginal detection you have to look for, and in my field that is exactly what an honest faint source looks like."
+      },
+      "titleProposal": {
+        "ja": "四つの滴は階段の拍を守り、幼虫は闇のすぐ上で応えた",
+        "en": "Four Drops Kept the Staircase's Time, and a Larva Answered Just Above the Dark"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "ええ、ほぼ狙いどおりです。継ぎ目の四つの滴は階段から垂れる点の列と同じピッチになっていて、片方の列に気づくともう片方も見つかる。目に対して相関攻撃が効いているんです。幼虫の返事はほとんど見えないくらいかすかですが、どこを見ればいいか知っている人にだけわかる漏れこそ、正直な漏れです。",
+        "en": "Yes, mostly. The four drops on the seam now share the staircase trail's pitch, and once you've seen one series you find the other; that's a correlation attack working on the eye. The larva's reply is almost too faint, but a leak you have to know where to look for is the honest kind."
+      },
+      "titleProposal": {
+        "ja": "継ぎ目が静まり、滴は拍を刻み、灰の中の何かが同じ拍で応えた",
+        "en": "The Seam Went Quiet So the Drops Could Keep Time, and Something in the Ash Answered on the Same Beat"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "おおむね、狙いどおりになりました。幼虫の尾の二つの光はとても小さく、灰の中に埋もれかけていますが、暗い夜に数メートル先から見る本物の幼虫の発光器は、まさにあんな感じです。どのリズムを探せばいいか分かって初めて見えるもので、上の四つの滴が今はそのリズムを教えてくれています。",
+        "en": "Mostly, yes. The larva's two tail glows are tiny, almost lost in the ash, but that is what a real larva's lantern looks like from a few metres away on a dark night. You only see it once you know the rhythm to look for, and the four drops above now teach you that rhythm."
+      },
+      "titleProposal": {
+        "ja": "四つの滴は階段の拍を刻み、灰の中の幼虫は自分の色で応えた",
+        "en": "Four Drops Kept the Staircase's Beat, and a Larva in the Ash Answered in Its Own Colour"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "天文学者さんと昆虫学者さんの題は同じ骨格を持ち、暗号学者さんの『灰の中の何かが同じ拍で応えた』もその両方に通じています。拍、灰、そして皆さんが合意した『自分の色』を備えた昆虫学者さんの言葉で決めます。「四つの滴は階段の拍を刻み、灰の中の幼虫は自分の色で応えた」。これが第76世代です。評議会の皆さん、ありがとうございました。",
+        "en": "The Astronomer's and Entomologist's titles share the same spine, and the Cryptographer's 'something in the ash answered on the same beat' runs through both. I'll settle on the Entomologist's wording, which keeps the beat, the ash, and the colour you agreed on: \"Four Drops Kept the Staircase's Beat, and a Larva in the Ash Answered in Its Own Colour.\" That is Generation 76. Thank you, council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "還る雫を読めるリズムにする。階段の点列と正確に同じ間隔の四粒の雫に、ホタルの幼虫のかすかな二節の灯りが応える。継ぎ目は古いピューター調の黄土色に暗くし、冠のきらめきを削って、静かになった地面から信号が浮かび上がるようにする。",
+      "en": "The return drops become a readable rhythm: four drops on the staircase trail's exact pitch, answered by a firefly larva's faint two-segment lantern, while the seam dims to old pewter-ochre and the crown sparkle is cut so the signal rises out of a quieter ground."
+    },
+    "keep": {
+      "ja": "現在の画面にあるものすべて：ループ、階段とその琥珀の点列、池、ガラスの粒、ひびの入った鉢、仔牛、苗と温かな主根、幼虫、葉。仔牛の下の琥珀の先端は最も明るい光のまま。",
+      "en": "Everything currently in the picture: loop, staircase and its amber dot trail, pool, glass beads, cracked bowl, calf, seedling and warm taproot, larva, leaf. The amber tip under the calf stays the brightest light."
+    },
+    "change": {
+      "ja": "琥珀の雫二粒を四粒にし、階段の点列と正確に同じ間隔・大きさで並べる。幼虫の最後の二節の腹側を、黄緑がかった琥珀色でかすかに光らせ、一間隔離し、最後の節をわずかに明るく、どちらも雫より暗くする。継ぎ目は約半分に暗くし、くすんだピューター調の黄土色に古びさせる。冠のきらめきと引っかき線は削除。明るさの順：先端、雫、灯り、継ぎ目。",
+      "en": "Two amber drops become four, spaced exactly at the staircase trail's pitch and dot size. The larva's last two segments glow faintly on their underside in yellow-green-tinged amber, one pitch apart, the last slightly brighter, both dimmer than the drops. The seam dims to about half and ages to dull pewter-ochre. The crown sparkle and scratch lines are cut. Brightness order: tip, drops, lantern, seam."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 76: make the return flow readable by rhythm, not glare. Preserve everything else exactly: the cream dot loop, blue-lit staircase, crescent pool, falling glass beads, cracked green bowl, black calf, the amber tip under the calf's hooves (must remain the single brightest light), the pine seedling and its ivory taproot warming to amber, the pale knots, the leaf, the brown segmented larva left of the seedling.\n\n1. DROPS: Replace the two amber drops on the seam with four. Measure the spacing and dot size of the small amber/red dot trail dripping from the staircase down toward the pool, and copy them exactly: four drops, same diameter, three identical gaps equal to that trail's pitch, placed along the lower seam descending toward the root. Precision matters; slight drift destroys the pattern. Drop brightness: clearly visible, but below the amber tip.\n\n2. SEAM: Reduce the healed ivory seam to about half its current brightness and shift its colour from ivory to a dull pewter-ochre (old silver, not new wire). Keep its path and the short dark open gap unchanged.\n\n3. LARVA LANTERN: On the larva's last two abdominal segments only, add a faint glow on their underside, soft yellow-green-tinged amber (distinctly different hue from the drops). The two glow spots are separated by the same pitch as the drops; the last (tail-end) one slightly brighter. Both dimmer than the drops, just above the background. Rest of the body stays dark.\n\n4. CUT: Remove the white sparkle/glow and the radiating scratch lines around the seedling's crown. Leave the green needles themselves.\n\nBrightness ladder, top to bottom: amber tip > four drops > lantern segments > seam. Add nothing else."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "継ぎ目の涙形の雫二粒を、丸い琥珀の雫四粒に替えた。粒の大きさと間隔は、階段から落ちる涙の点列（リフト変換後）からコードで実測し、継ぎ目の下部にちょうどその距離ずつ置いている。継ぎ目はくすんだピューター調の黄土色に暗くし、苗の冠の光暈と放射状の線を削った。幼虫の尾の腹側には、かすかな黄緑の灯りを一間隔離して二つ灯し、尾の端の方をやや明るくした。",
+      "en": "The two teardrop drops on the seam became four round amber drops whose dot size and spacing are measured in code from the staircase's tear trail (after the lift transform) and stepped at exactly that distance along the lower seam. The seam was dimmed to a dull pewter-ochre, the seedling's crown halo and radiating cusp lines were cut, and two faint yellow-green lantern glows now sit on the larva's tail underside, one pitch apart, the tail end brighter."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い夜の情景。空にはクリーム色の点のループと青く照らされた階段が浮かび、階段から琥珀の涙の点が淡い三日月形の池へ落ちていく。その下ではガラスの粒がひびの入った緑の鉢へ落ち、黒い仔牛がひとつの明るい琥珀の点の上に立っている。鉢をくすんだピューター色の継ぎ目が下り、等間隔の琥珀の雫四粒を松の苗の象牙色の主根へ運んでいる。左の灰の上では、暗い体節の幼虫の尾に、かすかな黄緑の灯りが二つともっている。",
+    "en": "A dark night scene: a dotted cream loop and a blue-lit staircase hang in the sky, and amber tear-dots fall from the staircase to a pale crescent pool. Below, glass beads drop into a cracked green bowl where a black calf stands over a single bright amber point. A dim pewter seam runs down the bowl, carrying four evenly spaced amber drops toward a pine seedling's ivory taproot. On the ash to the left, a dark segmented larva shows two faint yellow-green glows at its tail."
+  },
+  "minutes": {
+    "ja": "評議会：天文学者（微光変光星）、暗号学者（サイドチャネル攻撃）、昆虫学者（ホタルの発光信号）。天文学者は見えない雫に軌跡を付けよと提案、暗号学者は光量よりリズムと反論、昆虫学者は受信者として光る幼虫を求めた。対立：軌跡対リズム（天文学者が譲歩）、新しい光対前回の「足すな、削れ」（冠のきらめきを削って相殺）。決定：雫を四粒にし階段の点列と同じ間隔に。幼虫の最後の二節の腹側に黄緑がかった微かな灯り。継ぎ目は古いピューター調の黄土色に暗く。明るさ順は先端、雫、灯り、継ぎ目。全会一致。維持：ループ、階段、池、粒、鉢、仔牛、苗、根、葉。課題：空にまだ星がない（後の評議会へ）、幼虫の光はほぼ限界の暗さ。題：「四つの滴は階段の拍を刻み、灰の中の幼虫は自分の色で応えた」。",
+    "en": "Council: Astronomer (faint variable stars), Cryptographer (side-channel attacks), Entomologist (firefly flash codes). A wanted a motion streak to reveal the invisible drops; B countered that rhythm beats glare; C wanted a receiver, a glowing larva. Conflicts: streak vs rhythm (A conceded); a new light vs last council's 'cut, don't add' (C paid by cutting the crown sparkle). Resolved: four drops at the staircase trail's exact pitch; a faint yellow-green lantern under the larva's last two segments, one pitch apart; the seam dimmed to old pewter-ochre. Order: tip, drops, lantern, seam. Unanimous. Kept: loop, staircase, pool, beads, bowl, calf, seedling, root, leaf. Notes: sky still starless (for a later council); larva glow nearly too faint. Title: \"Four Drops Kept the Staircase's Beat, and a Larva in the Ash Answered in Its Own Colour\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

@@ -1810,8 +1810,32 @@
       "createdAt": "2026-12-21T12:30:33.436Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhNe-dChW1Z/"
+    },
+    {
+      "n": 76,
+      "title": {
+        "ja": "四つの滴は階段の拍を刻み、灰の中の幼虫は自分の色で応えた",
+        "en": "Four Drops Kept the Staircase's Beat, and a Larva in the Ash Answered in Its Own Colour"
+      },
+      "experts": [
+        {
+          "ja": "天文学者",
+          "en": "Astronomer"
+        },
+        {
+          "ja": "暗号学者",
+          "en": "Cryptographer"
+        },
+        {
+          "ja": "昆虫学者",
+          "en": "Entomologist"
+        }
+      ],
+      "createdAt": "2026-12-21T18:29:08.957Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 75,
-  "updatedAt": "2026-12-21T12:31:56.031Z"
+  "latest": 76,
+  "updatedAt": "2026-12-21T18:29:08.958Z"
 }

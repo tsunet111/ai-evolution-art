@@ -1786,8 +1786,32 @@
       "createdAt": "2026-12-21T06:30:59.140Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhM11dgB8tV/"
+    },
+    {
+      "n": 75,
+      "title": {
+        "ja": "ひびは自らの後ろを癒やし、仔牛に届いたものは根まで還ってきた",
+        "en": "The Crack Healed Behind Itself, and What Reached the Calf Came Back Down to the Root"
+      },
+      "experts": [
+        {
+          "ja": "人工生命研究者",
+          "en": "Artificial Life Researcher"
+        },
+        {
+          "ja": "起業家",
+          "en": "Entrepreneur"
+        },
+        {
+          "ja": "編集者",
+          "en": "Editor"
+        }
+      ],
+      "createdAt": "2026-12-21T12:30:33.436Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 74,
-  "updatedAt": "2026-12-21T06:32:22.274Z"
+  "latest": 75,
+  "updatedAt": "2026-12-21T12:30:33.436Z"
 }

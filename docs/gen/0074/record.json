@@ -1,0 +1,387 @@
+{
+  "generation": 74,
+  "createdAt": "2026-12-21T06:30:59.140Z",
+  "seed": 4045420707,
+  "imageHash": "42a5bad7264a5dba2d38e072d46add7cf7c54246a732c8babedae1a6f89c8819",
+  "title": {
+    "ja": "ひびは重みのほうへ走り、止まった枝は残り火を抱いたままだった",
+    "en": "The Crack Ran Toward the Weight, and the Branches That Stopped Kept Their Embers"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "材料科学者",
+        "en": "Materials Scientist"
+      },
+      "specialty": {
+        "ja": "釉薬陶磁器の破壊力学",
+        "en": "Fracture mechanics of glazed ceramics"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "マーケター",
+        "en": "Marketer"
+      },
+      "specialty": {
+        "ja": "店頭での目立ち方と視線計測",
+        "en": "Retail shelf-impact and eye-tracking"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "外交官",
+        "en": "Diplomat"
+      },
+      "specialty": {
+        "ja": "係争国境をまたぐ停戦調停",
+        "en": "Ceasefire mediation across disputed borders"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそお集まりくださいました。材料科学者さん、マーケターさん、外交官さん。前回の評議会では、根と最後の一滴が出会う場所で光が生まれ、薄れていく点となって器のひびを昇っていく、と決めました。今日は、この作品が第74世代へどう進化するかを決めます。まずは、お一人ずつ簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Materials Scientist, our Marketer, and our Diplomat. Last time, the council decided that light should be born where the root meets the last falling bead and climb the bowl's crack as fading points. Today we decide how this work evolves into Generation 74. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は釉薬のかかった陶磁器がどう割れるかを研究しています。この絵のひびは、物理的には間違っているけれど美しい。定規のようにまっすぐで、光の点が等間隔に七つ、枝分かれもない。本物の亀裂は応力が集中する先端で分岐し、周りの釉薬には細かい貫入の網が走ります。しかも破壊そのものが光を出すことがある。摩擦発光と言います。だから光は割れることから生まれるべきです。ひびは昇りながら枝分かれし、新しい先端ほど明るく光り、緑の釉にかすかな貫入の網が広がっていく、そうしたいですね。",
+        "en": "I study how glazed ceramics crack. What I see is physically wrong in a beautiful way: that crack runs straight as a ruler, seven evenly spaced dots, no branching. Real fractures fork at the tip where stress concentrates, and the glaze crazes into a fine net around them. Better still, fracture itself can emit light; it's called triboluminescence. So let the light be made by the breaking: the crack should fork as it climbs, with the brightest glow at each fresh tip, and a faint craze-web spreading into the green glaze."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私はスーパーの棚で視線計測をやっています。正直に言うと、この絵で最初に目が止まるのは上のクリーム色の輪で、次が子牛です。主役のはずの琥珀の光は下のほうの小さな点で、最初の2秒では誰も気づきません。ひびが枝分かれする案はいいと思いますが、枝分かれすると視線も割れるので、勝者は一本に決めましょう。一本の枝だけをはっきり一番明るくして縁まで届かせ、輪は暗くする。そうすれば視線は下から始まって、上へ引っぱられていきます。摩擦発光で、一つの先端だけをほかより明るく光らせることはできますか？",
+        "en": "I run eye-tracking on supermarket shelves. Honestly, the first fixation here is the cream loop up top, then the calf. Our hero, the amber point, is a tiny dot near the bottom edge, and nobody sees it in the first two seconds. I like the forking crack, but a fork splits attention, so give it one winner. Let one branch burn clearly brightest and reach the rim, and dim the loop so the eye starts down low and gets pulled upward. Can triboluminescence make one tip outshine the others?"
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "係争中の国境をまたぐ停戦調停をしています。この絵には、一度も顔を合わせたことのない二つの当事者がいます。灰の線の下の苗と、縁にいる黒い子牛。子牛は光に背を向けています。二者をつなぐ経路は、あのひびしかありません。私の現場では、一本の枝がほかの枝を押しつぶす分岐は、あとで決裂する交渉なんです。だから分岐させて、一本を勝たせるのは賛成です。ただ、勝った枝は子牛の真下で縁に届いて、蹄をかすかに照らしてほしい。ほかの枝も消さないでください。静かになっても、その場に残しておくべきです。",
+        "en": "I mediate ceasefires across disputed borders. What I see is two parties who have never met: the seedling below the ash line, the black calf on the rim, back turned to the light. The crack is the only channel between them. In my work, a fork where one branch crushes the others is a talk that collapses afterward. So yes, let it fork and let one branch win, but the winner should reach the rim exactly beneath the calf, a faint glow on its hooves. The other branches shouldn't vanish. They should go quiet and stay in place."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "材料科学者さん、マーケターさんから直接の質問です。破壊による発光で、一つの先端だけを他より明るく輝かせることは物理的に可能ですか？それと外交官さんは、勝ち残った枝が子牛の真下で縁に届くことを望んでいます。実際のひびの力学でそれは成り立ちますか、それとも無理に誘導することになりますか？",
+        "en": "Materials Scientist, the Marketer asked you directly: can fracture light physically make one tip outshine the rest? And the Diplomat wants that winning branch to reach the rim right under the calf. Does real crack mechanics allow it, or is that steering the fracture?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "ええ、それはずるではありません。破壊発光はまだ走っている先端から出るもので、枝が止まればその光も止まります。実際の分岐では、ほぼ必ず一本が勝ち、他は途中で止まる。そして外交官の言うルートこそ物理的に正直です。亀裂は応力場に沿って進み、縁に乗った子牛の重みはまさに亀裂を引き寄せる荷重点です。だから勝った枝は子牛の蹄の真下の縁まで昇り、先端が一番明るく光る。止まった枝には冷めていく残り火をかすかに残す。見えるけれど静か、外交官の望んだ通りです。",
+        "en": "Yes, and it isn't cheating. Fracture light comes from the tip that is still running; when a branch arrests, its light stops. Real forks almost always end with one branch winning while the others stall. And the Diplomat's route is the honest one: cracks follow the stress field, and the calf's weight on the rim is exactly the load point that pulls the fracture toward it. So the winner climbs to the rim beneath its hooves, brightest at the tip. The stalled branches keep a faint cooling ember, visible but quiet, as the Diplomat asked."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "マーケターさん、枝分かれについては合意ができつつあります。ただ、上のループを暗くするというもう一つの提案には、まだ誰も答えていません。それに、子牛は二番目に目が行く場所だとおっしゃいました。勝った先端がその蹄の下で光ったら、視線を上へ引き上げる助けになりますか、それとも視線を子牛に奪われてしまいますか？",
+        "en": "Marketer, the fork seems agreed. But nobody has answered your other proposal: dimming the loop up top. And you said the calf is the second fixation. If the winning tip glows under its hooves, does that help your upward pull, or hand the eye back to the calf?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "子牛がシルエットのままなら、効果はあります。視線計測で言えば、蹄の下の光は受け渡しなんです。目は勝った枝を昇って、照らされた蹄に気づき、そこで次の行き先を探す。今はそれが上の輪で、輪が早く勝ちすぎている。だから輪は半分くらいに暗くして、子牛より上の雫だけを明るくしましょう。そうすれば、根、ひび、蹄、落ちる雫、池と、道がつながります。ルートは一本、入口が競合しない。外交官さん、子牛が背を向けたままだと、拒絶に見えてしまいますか？",
+        "en": "It helps, as long as the calf stays a silhouette. In eye-tracking terms the glow under the hooves is a handoff: the eye climbs the winning branch, catches the lit hooves, and then needs somewhere to go next. Right now that's the loop, and it wins too early. So yes, dim the loop to about half, and brighten only the beads above the calf, so the path continues root, crack, hooves, falling beads, pool. One route, no competing entrances. Diplomat, would a calf still turned away read as rejection?"
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "外交官さん、マーケターさんの質問はあなたへのものです。具体的に、この世代で子牛は光の方へ振り向くべきですか、それとも背を向けたままにすべきですか？それと、上のループを半分の明るさにすることは、一方の当事者を黙らせるように感じられますか？",
+        "en": "Diplomat, the Marketer's question is yours. Concretely: should the calf turn toward the light this generation, or stay turned away? And would halving the loop up top feel like one party being silenced?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "今回は子牛を完全に振り向かせないでください。交渉では、一回で立場をひっくり返した側は強要されたように見えますし、次の回で決裂します。代わりに小さな仕草をひとつだけ。体は向こうを向いたまま、頭だけを照らされた蹄のほうへ下げる。光は認めるけれど譲歩はしていない、というサインになります。ループについては、暗くするのは構いません。でも黙らせるのは駄目です。明るさを半分にして、池にいちばん近いいくつかの光だけは元の強さで残しましょう。そうすればループは負けた側ではなく、この道の行き着く先として読めます。",
+        "en": "Don't turn the calf fully this generation. In negotiations, a party that reverses its position in one round looks coerced, and the next round collapses. Give it one small gesture instead: lower its head toward the lit hooves, with the body still facing away. That says it acknowledges the light without conceding. As for the loop, dimming is fine, silencing is not. Halve it, but keep the few lights nearest the pool at full strength, so the loop reads as where the route ends, not as the party that lost."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなりまとまってきました。材料科学者さん、釉薬に広がる細かい貫入の網が計画から抜け落ちています。マーケターさんの「一本の道筋、競合する入口なし」を踏まえても残しますか？それと、止まった枝はいくつにすべきでしょう。決めるために具体的な数をお願いします。",
+        "en": "We're close. Materials Scientist, your craze-web in the glaze has dropped out of the plan. Does it stay, given the Marketer's 'one route, no competing entrances'? And how many stalled branches should there be? Please give us a concrete number so we can decide."
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "止まる枝は二本です。走る亀裂は普通、対になって分岐します。勝った枝の両脇に止まった腕が二本あれば、飾りではなく本物の分岐に見える。短くして、器の下半分に収め、それぞれ止まった先端にかすかな残り火を一つだけ。貫入の網については、釉全体に広げるのは別の入口になるというマーケターの指摘はもっともです。だから縮めます。光らない細い網を、蹄の下の勝った先端の周りだけに。子牛の荷重で実際に釉が貫入する場所です。視線の受け渡しと競うのではなく、それを縁取る役になります。",
+        "en": "Two stalled branches. A running crack typically forks in pairs, and two arrested arms either side of the winner read as a true bifurcation, not decoration. Keep them short, in the lower half of the bowl, each with one faint ember at its dead tip. On the craze-web, the Marketer is right that a net across the whole glaze is a competing entrance. So I'll shrink it: a small unlit hairline web only around the winning tip under the hooves, where the calf's load would actually craze the glaze. It frames the handoff instead of fighting it."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めて、決定案をお出しします。残すもの：ループ、階段、水たまり、落ちる雫、ひびの入った器、子牛、苗木と根、そして根と雫が出会う場所の琥珀色の光。変えるもの：ひびは昇りながら枝分かれします。勝ち残った一本の枝は、進み続ける先端が最も明るく光り、子牛の真下で縁に届いて、その蹄をかすかに照らします。その先端のまわりには、光らない細かな貫入の網を小さく入れます。止まった短い枝が二本、器の下半分に残り、それぞれ先端にかすかな残り火を一つ持ちます。子牛は体を背けたまま、照らされた蹄の方へ頭を下げます。ループは明るさを半分にしますが、水たまりに最も近いいくつかの光だけは元のまま残します。そして子牛より上の雫だけを明るくし、視線が根、ひび、蹄、雫、水たまりへと流れるようにします。皆さん、それぞれ受け入れるか、修正をお願いします。",
+        "en": "Let me close the discussion with a draft. Keep: the loop, staircase, pool, falling beads, cracked bowl, calf, seedling and root, and the amber light where root meets bead. Change: the crack forks as it climbs. One winning branch, lit brightest at its running tip, reaches the rim right beneath the calf and casts a faint glow on its hooves, with a small unlit craze-web around that tip. Two short stalled branches stay in the lower bowl, each with one faint ember. The calf lowers its head toward its lit hooves, body still turned away. The loop is halved in brightness except the few lights nearest the pool, and only the beads above the calf brighten, so the eye runs root, crack, hooves, beads, pool. Each of you, please accept or amend."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。新しい提案ではなく、職人さんへの確認を一つだけ。一直線上に等間隔で並んだ七つの点はなくしてください。勝った枝は本物の亀裂のように少し蛇行し、光は一定間隔ではなく先端に向かって集まっていくように。そうでないと、定規の横に分岐を描いただけになってしまう。それさえ守れば、光はようやく割れることそのものから生まれます。",
+        "en": "I accept. One clarification for the craftsman, not a new idea: the seven evenly spaced dots on a straight line should go. The winning branch should wander slightly as real fractures do, with light gathering toward its tip rather than sitting at fixed intervals. Otherwise we have just drawn a fork beside a ruler. With that, the light is finally made by the breaking itself."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。材料科学者さんの補足にも賛成です。等間隔の点だと、何かが起きているようには見えず、ただの進捗バーに見えてしまう。条件ではなく、結果で確認したいことが一つあります。根元の琥珀の点が、最初に目が止まる場所であり続けること。蹄の下の先端のほうが明るくなってしまうと、視線が真ん中から始まって、昇っていく流れが消えてしまいます。なので一番明るいのは根元、二番目が走る先端、輪はその両方よりずっと暗く、でお願いします。",
+        "en": "I accept, and I back the Materials Scientist's clarification: evenly spaced dots read as a progress bar, not as something happening. One thing I'll watch in the result, not a condition: the amber point at the root has to stay the first fixation. If the winning tip under the hooves ends up brighter, the eye starts in the middle and the climb is lost. So the root light is brightest, the running tip second, and the loop well below both."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。この案は良い合意がすべきことをちゃんとやっています。勝つ道は一本、止まった枝も残り火を持ったまま、ループは静かになってもまだ声がある。そして子牛は屈服せずに光を認めている。マーケターさんの順番にも賛成です。最初が根、二番目が蹄の下の先端。職人さんに一点だけお願いがあります。頭を下げるのはほんの少しにしてください。深くうなだれると服従に見えます。そうなると、描いたのは合意ではなく降伏になってしまいます。",
+        "en": "I accept. The draft does what a good settlement does: one route wins, the stalled branches keep their embers, the loop is quieter but still has a voice, and the calf acknowledges the light without surrendering. I support the Marketer's ordering, root first and the tip under the hooves second. One note for the craftsman: the head should only lower slightly. If it bows deeply, it reads as submission, and then we've written a capitulation, not an agreement."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致です。決定案を、三つの補足を加えて採択します。等間隔の点はなくし、勝ち残った枝はゆるやかに揺れながら進み、光は先端に向かって集まること。根の光が最も明るく、進む先端が二番目、ループはその両方よりずっと暗くすること。そして子牛の頭はわずかに下げるだけにして、屈服ではなく、認めるしぐさにとどめること。皆さん、ありがとうございました。",
+        "en": "The council is unanimous. We adopt the draft with three clarifications: the evenly spaced dots go, and the winning branch wanders with light gathering toward its tip; the root light stays brightest, the running tip second, the loop well below both; and the calf's head lowers only slightly, an acknowledgement, not a bow. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い夜の情景。空には明るさを落とした点のクリーム色のループと、青く照らされた階段が浮かび、小さな三日月形の水たまりへと流れ込む。そこから透明な雫が、ひびの入った緑の器へ落ちていく。器の奥の縁には黒い子牛が伏せている。画面で最も明るい点は、灰色の灰の線の下で松の苗木の象牙色の根と最後の雫が出会う場所にある。そこから細い琥珀色の破断が器を揺れながら昇り、昇るほど明るくなって、子牛の蹄の下、暗い細かなひびの網の中で光る先端に終わる。器の低いところでは短い枯れ枝が二本分かれ、それぞれの先にかすかな赤い残り火がともる。",
+        "en": "Done. A dark night scene. A dimmed cream loop of dots with a blue-lit staircase hangs in the sky and drains into a small crescent pool, from which clear beads fall toward a cracked green bowl. A black calf lies on the far rim of the bowl. A thin amber fracture climbs from the brightest point, where a pine seedling's ivory taproot meets the last bead under the grey ash line. It wanders up the bowl and grows brighter as it rises, ending in a glowing tip under the calf's hooves, inside a fine web of dark cracks. Low on the bowl, two short dead branches split off from the fracture, each ending in a faint red ember."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "ようやく本物の亀裂らしくなりました。線は蛇行し、光は走る先端に集まり、貫入の網は蹄の下のちょうど荷重点にある。正直な心残りは、止まった二本の枝が短すぎて、止まった分岐というより迷い出た赤い火花に見えること。それと、勝った枝の器の中ほどが細すぎて、ほとんど見えないことです。",
+        "en": "It finally behaves like a real fracture: the line wanders, the light gathers at the running tip, and the craze-web sits exactly at the load point under the hooves. My honest regret is that the two stalled arms are so short they read as stray red sparks rather than arrested branches, and the mid-bowl stretch of the winner is almost too thin to see."
+      },
+      "titleProposal": {
+        "ja": "重みのほうへ走ったひび",
+        "en": "The Crack That Ran Toward the Weight"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "期待の半分は叶いました。根元は今はっきり最初に目が止まる場所で、揺れる線がちゃんと視線を蹄まで引っぱっていきます。でも輪はほとんど暗くなっていないし、子牛より上の雫も明るくなっていないので、蹄のあとは視線がそのまま空へ飛んでしまいます。",
+        "en": "Half of what I hoped: the root is clearly the first fixation now and the wandering line really does pull the eye up to the hooves, but the loop barely looks dimmer and the beads above the calf didn't brighten, so after the hooves the eye still jumps straight to the sky."
+      },
+      "titleProposal": {
+        "ja": "ひびは子牛を選んだ",
+        "en": "The Crack Chose the Calf"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "経路は開きました。光はちゃんと相手側まで届いていますし、止まった枝も残り火を持ったままなので、誰も消されていません。ただ、子牛が何かを認めたようには見えません。頭は前と同じに見えます。今のところは、届けはしたけれど相手がまだ受け取りのサインをしていない、という状態です。",
+        "en": "The channel is open. The light now actually reaches the other party, and the stalled branches still hold their embers, so nobody was erased. But I can't see the calf acknowledging anything: its head looks the same as before, so for now this is a delivery the other side hasn't signed for."
+      },
+      "titleProposal": {
+        "ja": "ひびは重みのある場所へ走り、止まった枝は残り火を抱いたままだった",
+        "en": "The Crack Ran to Where the Weight Was, and the Branches That Stopped Kept Their Embers"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "二つの案は同じ核を持っています。ひびが重みのほうへ走ったということです。外交官さんはそこに、止まった枝がまだ残り火を抱いていることを加えました。これは結果を見て三人とも気づいた点です。そこで、材料科学者さんの言葉に外交官さんの後半をつなげます。第74世代のタイトルは「ひびは重みのほうへ走り、止まった枝は残り火を抱いたままだった」です。皆さん、ありがとうございました。",
+        "en": "Two of the proposals share the same core: the crack running toward the weight. The Diplomat adds the stalled branches still holding their embers, which all three of you saw in the result. So I'll join the Materials Scientist's phrase with the Diplomat's second half. Generation 74 is titled: \"The Crack Ran Toward the Weight, and the Branches That Stopped Kept Their Embers.\" Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "ひびは枝分かれし、光は割れることそのものから生まれる。勝ち残った一本の枝が子牛の真下で縁まで昇って蹄を照らし、止まった二本の枝はかすかな残り火を保つ。子牛はわずかに頭を下げ、ループは暗くして、視線が根から昇っていくようにする。",
+      "en": "The crack forks and the light is made by the breaking: one winning branch climbs to the rim beneath the calf and lights its hooves, two stalled branches keep faint embers, the calf lowers its head slightly, and the loop is dimmed so the eye climbs from the root."
+    },
+    "keep": {
+      "ja": "ループ、階段、三日月形の水たまり、落ちる雫、ひびの入った緑の器、黒い子牛のシルエット、松の苗木と根、灰の上の破片、そして根と最後の雫が出会う場所の琥珀色の光。この光は最も明るい点のまま残す。",
+      "en": "The loop, staircase, crescent pool, falling beads, cracked green bowl, black calf silhouette, pine seedling and root, the shard on the ash, and the amber light where root meets the last bead, which stays the brightest point."
+    },
+    "change": {
+      "ja": "七つの等間隔の点がついたまっすぐなひびを、枝分かれする破断に変える。ゆるやかに揺れる勝ち残りの枝は、進む先端（二番目に明るい）に向かって光が集まり、子牛の真下で縁に届いて蹄をかすかに照らす。その先端のまわりに光らない小さな貫入の網。器の下半分に止まった短い枝が二本、それぞれにかすかな残り火が一つ。子牛は体を背けたまま、わずかに頭を下げる。ループは水たまりに最も近いいくつかの光を除いて半分の明るさにし、子牛より上の雫だけを明るくする。",
+      "en": "The straight crack with seven even dots becomes a forking fracture. One wandering winning branch, light gathering toward its running tip (second brightest), reaches the rim beneath the calf and faintly lights its hooves, with a small unlit craze-web around that tip. Two short stalled branches in the lower bowl, each with one faint ember. The calf's head lowers slightly, body still turned away. The loop is halved except the few lights nearest the pool; only beads above the calf brighten."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve, do not replace. Preserve everything in the current image: the cream loop with blue-lit staircase, crescent pool, falling clear beads, cracked green bowl, black calf silhouette on the rim, pine seedling with ivory taproot through the burnt channel, grey ash line, pale shard on the ash, and the sharp amber light where the root tip meets the last bead.\n\n1. Crack: remove the straight vertical crack and its seven evenly spaced warm dots. Replace it with a fracture that starts at the amber root point and climbs the bowl wall with slight random wander (small irregular kinks, no ruler lines). In the lower half of the bowl it forks: two short stalled branches split off to either side and stop. Each dead tip carries one faint, cooling ember (dim orange-red, small). The winning branch continues upward to the rim, ending exactly beneath the calf's hooves.\n\n2. Light along the winning branch: a continuous thin glow that intensifies toward the running tip, not discrete evenly spaced points. The tip is the second-brightest point in the picture; the amber root light must remain the brightest. Cast a faint warm glow onto the calf's hooves.\n\n3. Around the winning tip only, draw a small unlit hairline craze-web (fine polygonal cracks in the green glaze, roughly the width of the calf's legs). No crazing elsewhere.\n\n4. Calf: lower its head slightly toward its lit hooves, a few degrees only, body still facing away. Not a bow.\n\n5. Loop: reduce brightness of the cream lights to about half, except the few lights nearest the pool, which stay at full strength.\n\n6. Beads: only the beads between the calf and the pool brighten modestly, so the eye runs root, crack, hooves, beads, pool. Brightness order: root > winning tip > everything else; loop well below both."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "まっすぐなひび、その暗い裂け目、七つの等間隔の点を取り除いた（灰の上の破片は残した）。代わりに、琥珀色の根の点から、シード付きの乱数で折れ曲がる破断が昇る。破断は器の下のほうで分かれ、止まった短い枝が二本、それぞれの先にかすかな赤い残り火が一つずつある。勝ち残った一本は縁を越え、内壁を昇って子牛の真下の縁に届く。その光は途切れない細い線で、先端に近づくほど明るくなり、先端は二番目に明るい点になる。先端のまわりには光らない小さな貫入の網があり、蹄にはかすかな暖かい光が当たる。子牛の頭は約6度下がった。ループの点は、水たまりに最も近い拍を除いて半分の明るさにし、子牛より上の雫だけを明るくした。",
+      "en": "Removed the straight crack, its dark gap and the seven evenly spaced dots (the shard on the ash stays). In their place is a seeded, kinked fracture rising from the amber root point. It forks low in the bowl into two short stalled branches, each ending in a dim red ember, and one winning branch climbs over the lip and up the inner wall to the rim beneath the calf. Its glow is a continuous thin line that brightens toward a second-brightest tip, ringed by a small unlit craze-web, with faint warm light on the hooves. The calf's head lowers about 6 degrees, the loop's dots are halved except the beats nearest the pool, and only the beads above the calf brighten."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い夜の情景。空には明るさを落とした点のクリーム色のループと、青く照らされた階段が浮かび、小さな三日月形の水たまりへと流れ込む。そこから透明な雫が、ひびの入った緑の器へ落ちていく。器の奥の縁には黒い子牛が伏せている。画面で最も明るい点は、灰色の灰の線の下で松の苗木の象牙色の根と最後の雫が出会う場所にある。そこから細い琥珀色の破断が器を揺れながら昇り、昇るほど明るくなって、子牛の蹄の下、暗い細かなひびの網の中で光る先端に終わる。器の低いところでは短い枯れ枝が二本分かれ、それぞれの先にかすかな赤い残り火がともる。",
+    "en": "A dark night scene. A dimmed cream loop of dots with a blue-lit staircase hangs in the sky and drains into a small crescent pool, from which clear beads fall toward a cracked green bowl. A black calf lies on the far rim of the bowl. A thin amber fracture climbs from the brightest point, where a pine seedling's ivory taproot meets the last bead under the grey ash line. It wanders up the bowl and grows brighter as it rises, ending in a glowing tip under the calf's hooves, inside a fine web of dark cracks. Low on the bowl, two short dead branches split off from the fracture, each ending in a faint red ember."
+  },
+  "minutes": {
+    "ja": "評議員：材料科学者（釉薬の破壊）、マーケター（視線計測）、外交官（停戦調停）。科学者は、まっすぐで点が等間隔のひびは不自然だと指摘した。本物の破断は枝分かれし、割れること自体が光を放つ。マーケターは根の琥珀の光が目に入らないとして、勝ち残る枝を一本に絞り、ループを暗くするよう求めた。外交官は、勝者が他を潰す合意は崩れると警告した。決着：揺れながら昇る一本の枝が、重みでひびを引き寄せる子牛の真下で縁に届き、小さな貫入の網の中で蹄を照らす。止まった二本の枝はかすかな残り火を保つ。子牛はわずかに頭を下げるが、屈服はしない。ループは半分の明るさにし、子牛より上の雫を明るくする。全会一致。維持：ループ、階段、水たまり、雫、器、子牛、苗木、根の光。悔い：止まった枝は迷い火花に見え、中ほどの枝は細すぎた。ループはほとんど暗くならず、雫も変わらず、子牛の頭も動かなかった。題「ひびは重みのほうへ走り、止まった枝は残り火を抱いたままだった」。",
+    "en": "Council: Materials Scientist (glaze fracture), Marketer (eye-tracking), Diplomat (ceasefire mediation). The Scientist called the straight, evenly dotted crack false: real fractures fork, and breaking itself can emit light. The Marketer found the amber root unseen and wanted one winning branch and a dimmer loop. The Diplomat warned that a winner crushing the rest collapses a settlement. Resolved: one wandering branch climbs to the rim under the calf, whose weight steers it, lighting the hooves inside a small craze-web; two stalled branches keep faint embers; the calf lowers its head slightly, never a bow; loop halved, beads above the calf brighter. Unanimous. Kept: loop, staircase, pool, beads, bowl, calf, seedling, root light. Regrets: stalled arms read as stray sparks, mid-branch too thin, loop barely dimmer, beads unchanged, calf's head unmoved. Title: \"The Crack Ran Toward the Weight, and the Branches That Stopped Kept Their Embers\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

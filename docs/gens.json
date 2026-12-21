@@ -1738,8 +1738,32 @@
       "createdAt": "2026-12-20T18:34:52.933Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhLj3rIwraA/"
+    },
+    {
+      "n": 73,
+      "title": {
+        "ja": "最後の一滴が落ちたところから、光はひびを昇り、次の道を照らした",
+        "en": "Where the Last Drop Landed, Light Climbed Back Up the Crack to Light the Next"
+      },
+      "experts": [
+        {
+          "ja": "ウェディングプランナー",
+          "en": "Wedding Planner"
+        },
+        {
+          "ja": "神学者",
+          "en": "Theologian"
+        },
+        {
+          "ja": "パイロット",
+          "en": "Airline Pilot"
+        }
+      ],
+      "createdAt": "2026-12-21T00:29:06.357Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 72,
-  "updatedAt": "2026-12-20T18:36:07.076Z"
+  "latest": 73,
+  "updatedAt": "2026-12-21T00:29:06.358Z"
 }

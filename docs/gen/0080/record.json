@@ -1,0 +1,401 @@
+{
+  "generation": 80,
+  "createdAt": "2026-12-23T18:46:15.202Z",
+  "seed": 896734920,
+  "imageHash": "9793babab21ddeaa53bc10ea4158a0b1c4d8f3e55a60d33a3b7750762d1b5f70",
+  "title": {
+    "ja": "子牛へ八度傾けられた器は、昔の水位を斜めの輪として残し、一滴は乾いた壁を打ち、子牛は見ないまま泡へ耳を向けて、飲む構えになった",
+    "en": "Tilted Eight Degrees Toward the Calf, the Bowl Kept Its Old Level as a Slanted Ring; a Bead Struck the Bare Wall, and the Calf, Still Not Looking, Turned Its Ear to the Bubbles and Became Ready to Drink"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "測量士",
+        "en": "Surveyor"
+      },
+      "specialty": {
+        "ja": "水準測量と水準点の設置",
+        "en": "Geodetic leveling and benchmark surveys"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "杜氏",
+        "en": "Sake Brewer"
+      },
+      "specialty": {
+        "ja": "雫取り吟醸の仕込み",
+        "en": "Shizuku drip-pressed ginjo brewing"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "介護福祉士",
+        "en": "Care Worker"
+      },
+      "specialty": {
+        "ja": "高齢者の嚥下・水分補給ケア",
+        "en": "Elder swallowing and hydration care"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。測量士さん、杜氏さん、介護福祉士さんです。前回の評議会では、子牛の目をそらして片耳だけを立たせ、冷たい夜明けの細い光がおじぎする針葉の一滴だけを照らし、杯のひびにかすかなねぎらいの光を当てると決めました。今日は、この作品を第80世代へどう進化させるかを決めます。まずは自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Surveyor, our Sake Brewer, and our Care Worker. Last time, the council turned the calf's eyes away with one ear raised, let a thin cold dawn line light only the bead on the bowing needle, and gave the cup's crack a faint gleam of thanks. Today we decide how this work evolves into Generation 80. First, please introduce yourselves."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "水準測量で水準点を据えるのが仕事です。私にはこの絵が測量図に見えます。夜明けの線は完璧な基準面で、ぴたりと水平です。落ちていく玉は、階段から鉢の中へまっすぐ下ろした下げ振りの糸のようです。それから池です。水位は下がっていますが、どれだけ下がったかは誰も測っていない。失われた分がどこにも記録されていないんです。鉢の内側に、かすかな量水標を刻みたいですね。縁から水面まで細かい目盛りを入れて、昔の最高水位の線も引っかいておく。そうすれば、下がった分を推測ではなく読み取れます。",
+        "en": "I run leveling lines and set benchmarks. To me this image is a survey sheet. The dawn line is a perfect datum, dead level. The falling beads hang like a plumb line from the staircase straight into the bowl. Then there is the pool. It has sunk, but nobody measured how far. Nothing records the loss. I'd engrave a faint staff gauge down the inside of the bowl: fine tick marks from the rim to the pool, with the old high-water line scratched in. Then the drop can be read, not just guessed."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "吊るした袋から一滴ずつ吟醸を搾る、雫取りの杜氏です。器に落ちていくあのガラス玉は、私には雫酒に見えます。搾らずに落ちる、いちばん上等な酒です。測量士さん、減った分を読めるようにするのには賛成です。ただ、杜氏はタンクに目盛りを刻んだりしません。泡が落ちると、タンクの壁には泡の跡が輪になって残るんです。だから昔の水位は、池に自分で書かせましょう。器の内側の高いところに、うっすら白い跡の輪を残す。それから次の玉が落ちるところに、ゆっくり上がってくる泡をいくつか。まだ息をしている証拠です。",
+        "en": "I'm a toji who presses ginjo by hanging bags, drop by drop. Those beads falling into the bowl are shizuku to me, the finest sake, never squeezed. Surveyor, I agree the loss should be readable, but a brewer never scratches a ruler into the vat. When the foam falls in the tank, it leaves its own crust ring on the wall. Let the pool write its old level itself: a faint pale residue ring high inside the bowl, and where the next bead lands, a few slow bubbles rising. Proof it still breathes."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "飲み込みが難しくなったお年寄りの水分補給を支えています。毎朝確かめることは二つ。コップにどれだけ残っているか、そして本人の手がそこに届くか。お二人は水位を読んでいますが、私が見ているのはその距離なんです。池がここまで沈むと、縁にいる子牛はもう飲めません。介護では、まず注ぎ足すんじゃなくて、器を傾けるんです。椀の高台の下に小さな楔をかませて、子牛のほうへそっと傾け、池がその側へ寄るようにしたい。杜氏さんの残りの輪があれば、もとの水位も分かりますしね。",
+        "en": "I help elders who can no longer swallow easily to drink. Every morning I check two things: how much is in the cup, and whether the person can actually reach it. You both read the level. I'm looking at the gap. The pool has sunk so low that the calf on the rim could never drink from it. In care, we don't refill the cup first. We tilt it. I'd put a small wedge under the bowl's foot so it leans gently toward the calf and the pool slides toward its side. And Brewer, your residue ring would show where the level used to be."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "測量士さん、二つの問いがあります。杜氏さんは、器に目盛りを刻まず、残った跡の輪に減りを記録させたいと言います。そして介護福祉士さんは鉢を傾けたい。そうすると水面はあなたの水平基準から外れます。どちらなら受け入れられますか。何を手放せますか。",
+        "en": "Surveyor, two challenges for you. The Brewer says no ruler scratched into the vessel, let the residue ring record the loss. And the Care Worker wants to tilt the bowl, which would throw its surface off your level datum. Which can you accept, and what would you give up?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "目盛りは取り下げます。杜氏さん、その残りの輪は、私たちが言う「洪水痕跡」です。壁に残った洪水の染みはしょっちゅう測りますが、どんな量水標より正直なんです。介護士さん、傾けてください。それで私の基準面は崩れません。水は必ず水平に戻りますから。鉢が子牛のほうへ傾いても、池の水面は夜明けの線とぴったり平行のままです。でも昔の輪は鉢がまっすぐだったときについたものなので、今は斜めに走ることになる。輪と水面のあいだの角度が、傾けたことを記録してくれます。その角度こそが介護で、それを読み取れるんです。",
+        "en": "I'll drop my ticks. Brewer, your residue ring is what we call a high-water mark. We survey flood stains on walls all the time, and they're more honest than any gauge. Care Worker, tilt it. It doesn't break my datum, because water always finds level. When the bowl leans toward the calf, the pool's surface stays exactly parallel to the dawn line. But the old ring was left while the bowl stood upright, so now it runs at a slant. The angle between ring and pool records the tilt. That angle is the care, and you can read it."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "杜氏さん、測量士さんはあなたの輪と傾きの両方を受け入れました。でも鉢が子牛の方へ傾くと、まっすぐ落ちる滴の真下から水たまりがずれます。滴はまだ水たまりに届きますか。泡はどこから立ちますか。杜氏として、器をこう傾けることはありますか。",
+        "en": "Brewer, the Surveyor has embraced your ring and the tilt together. But if the bowl leans toward the calf, the pool slides away from where the beads fall straight down. Do your drops still land in the pool, and where do your bubbles rise? Would a toji ever tilt a vessel like this?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "傾けますよ。タンクが残り少なくなったら、最後の酒を集めるために傾けます。それを無駄だと言う人はいません。それに、雫は直接池に落ちなくてもいいんです。搾り袋の下でも、雫はよく壁に当たって伝い落ちます。だから玉は、池が引いて乾いた斜めの壁に当てましょう。そこから細い濡れた筋が一本、池まで伝っていく。泡はその筋が池に入るところ、子牛の側から上がる。最後のひと区間は、恵みが自分で子牛のところまで来てくれるんです。",
+        "en": "Yes, we tilt. When a tank is nearly empty, we lean it to gather the last of the sake, and nobody calls that waste. And the drops don't need to hit the pool directly. Under a pressing bag, a drop often lands on the wall and runs down. So let the bead strike the bare, slanted wall where the pool has pulled back, and leave one thin wet trail sliding down into the pool. The bubbles rise where that trail enters, on the calf's side. The gift travels the last bit to the calf by itself."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "介護福祉士さん、あなたの傾きに今すべてが乗っています。斜めの輪、濡れた筋、子牛側の泡。具体的に二つ伺います。どこまで傾けますか。お仕事でも傾けすぎはむせますよね。そして前回は、子牛の目をそらし片耳だけ立てました。水が近づいた今、子牛はそのままですか、それとも何か応えますか。",
+        "en": "Care Worker, your tilt now carries everything: the slanted ring, the wet trail, the bubbles on the calf's side. Two concrete questions. How far do you tilt, since in your work too much can choke? And the last council kept the calf's eyes turned away, one ear raised. Now that the pool comes to it, does the calf stay as it is, or respond?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "ほんの少しです。八度くらい。嚥下の弱い方にコップを傾けるときは、水面が縁よりずっと下になきゃいけない。すするのであって、流し込むんじゃないんです。だから池は子牛のほうへ寄るけど、椀の奥深くにとどまって、縁には近づかない。それで子牛ですが、求めていない口にコップを押しつけることは絶対にしません。準備ができた最初のサインを待つんです。目はそらしたままで、立てた耳だけが聞こえる泡のほうへ向き、あごがほんの少し縁のほうへ下がる。まだ飲んではいない。でも、飲める構えになっている。",
+        "en": "Small. About eight degrees. When I tilt a cup for someone with weak swallowing, the liquid must stay well below the lip: they sip, they don't get flooded. So the pool shifts toward the calf but stays deep inside, nowhere near the rim. And the calf? We never push a cup to a mouth that hasn't asked. We wait for the first sign of readiness. Keep its eyes away, but let the raised ear turn toward the bubbles it hears, and let its chin lower just slightly toward the rim. Not drinking yet. Ready to."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "合意が近づいています。ただ前回の議事録には、繊細な変化がほとんど見えなかったとあります。測量士さん、八度はわずかです。見る人は輪と水面の角度を本当に読み取れるでしょうか。見えるようにするには何をどう描くべきか、残すもの、外すものはありますか。",
+        "en": "We're close to agreement. One warning from the last minutes: the subtle changes came out almost invisible. Surveyor, eight degrees is small. Will a viewer actually read the angle between ring and pool? What exactly must be drawn so it shows, and does anything stay or go?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "八度で十分です。小さな角度は長い基線をとって読みます。鉢は幅がおよそ三五〇ピクセルあるので、輪の両端では高さが五十ピクセル近く違ってきます。それを見せるには、三本の線をくっきりさせることです。輪は途切れない淡い染みにする。池の縁には夜明けの線と同じ冷たい色の光を当てて、目が自然に平行だと見比べられるようにする。それから、足元のくさびははっきり見えるように。玉の落下は真下にまっすぐのまま残してください。鉛直線があれば、傾きが見えます。それ以外は何も変えないでおきましょう。",
+        "en": "Eight degrees is fine. We read small angles by using a long baseline, and the bowl is about 350 pixels wide, so the ring's ends sit nearly fifty pixels apart in height. To show it, three lines have to be crisp. The ring should be a continuous pale stain. The pool's edge should catch the same cool tone as the dawn line, so the eye matches them as parallel. And the wedge under the foot has to be plainly visible. Keep the beads falling dead plumb: against a vertical, the lean shows. Let nothing else change."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。案をまとめます。まっすぐ垂直に落ちる滴や、目をそらした子牛を含め、他はすべて残します。変えるのは次の点です。はっきり見えるくさびで鉢を子牛側へ約八度傾けます。水たまりはそちらへ寄りますが、水面は水平で夜明けの線と同じ冷たい色を帯び、縁よりずっと下にとどまります。かつての水位は途切れない淡い跡の輪として残り、今は斜めになります。次の滴は乾いた内壁に当たり、一筋の濡れた跡を残して水たまりへ流れ込み、子牛側の入る所から泡がいくつか立ちます。子牛の立てた耳は泡の方へ向き、あごがわずかに縁へ下がります。まだ飲んではいません。測量士さん、杜氏さん、介護福祉士さん、このままでよいですか、それとも修正しますか。",
+        "en": "Thank you all. Here is the draft. We keep everything else, including the dead-plumb fall of beads and the calf's eyes turned away. We change this: a visible wedge tilts the bowl about eight degrees toward the calf; the pool shifts that way, its surface level and catching the dawn line's cool tone, well below the rim; a continuous pale residue ring marks the old level, now at a slant; the next bead strikes the bare wall and leaves one wet trail down into the pool, with a few bubbles where it enters on the calf's side; the calf's raised ear turns toward the bubbles and its chin lowers slightly, not drinking yet. Surveyor, Brewer, Care Worker: accept, or amend?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。きれいに閉合しました。真下への落下、水平な水面、斜めの輪。この三つの基準が互いを検証し合います。職人さんに一つだけお願いしたいのは、池の水面を画面に対して本当に水平に描くことです。傾いた縁と平行にしないでください。水面まで鉢と一緒に傾いたら、読み取り全体が崩れてしまいます。",
+        "en": "Accept. It closes cleanly: the plumb fall, the level pool, and the slanted ring give three references that check one another. My one request to the craftsman is to draw the pool's surface truly horizontal in the image, not parallel to the tilted rim. If it tilts with the bowl, the whole reading collapses."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。前回は細かいところがかなり薄く出たので、職人さんにひとつだけ。暗い釉薬の上の濡れた筋は、光を拾わないと見えなくなります。タンクの壁を伝う搾りたての雫みたいに光らせてください。玉が当たったところがいちばん明るくて、池に向かって細くなっていく感じで。泡は少なくていいので、はっきりと。小さくて丸いのを三つか四つ。筋が見えなければ、恵みは子牛まで届かないので。",
+        "en": "Accept. One note for the craftsman, given how faint things came out last time. A wet trail on a dark glaze disappears unless it catches light. Make it glisten like a fresh drip running down a tank wall, brightest where the bead hit and narrowing toward the pool. Keep the bubbles few but distinct, three or four, small and round. If the trail can't be seen, the gift never reaches the calf."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。ひとつだけ、子牛について職人さんにお願いです。かすかな変化が消えやすいのはそこなので。あごを下げることと耳を向けることは、崩れ落ちるんじゃなく、飲む構えに見えないといけない。介護では、身を乗り出している人と、ぐったりしている人の違いを見分けることを覚えます。だから首はしっかり持ち上げたまま、あごだけ少し下げて、立てた耳ははっきり泡のほうへ回し、耳の穴がそちらを向くように。それと、子牛の側でも池は縁からちゃんと離しておいてください。届く距離だけど、縁ぎりぎりには決してしない。",
+        "en": "Accept. One note for the craftsman on the calf, since that's where faint changes get lost. The chin drop and the ear turn must read as readiness, not collapse. In care we learn to tell a person leaning in from a person slumping. So keep its neck lifted, the chin only a little lower, and the raised ear clearly swiveled toward the bubbles, its opening facing them. And the pool must stay a clear gap below the rim on the calf's side. Close enough to reach, never at the lip."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全員一致です。鉢は見えるくさびの上で、子牛側へ約八度傾きます。水たまりは完全に水平で冷たい光を帯び、縁からはっきり下にとどまります。斜めになった淡い輪がかつての水位を記録し、次の滴は乾いた内壁をきらめく筋となって流れ、子牛側に三つか四つの泡を立てます。子牛は目をそらしたまま耳を泡へ向け、首を上げたままあごを少しだけ下げます。うなだれず、構えている姿です。その他はすべて残します。皆さん、ありがとうございました。",
+        "en": "Unanimous. The bowl will lean about eight degrees toward the calf on a visible wedge. The pool stays truly level and cool-lit, a clear gap below the rim; a slanted pale ring records the old level; the next bead runs down the bare wall in a glistening trail, raising three or four bubbles on the calf's side. The calf, eyes still away, turns its ear toward them and lowers its chin slightly, neck lifted: ready, not slumped. Everything else stays. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。クリーム色の点の輪と青い階段、細く冷たい夜明けの線がある黒い空の下で、ひびの入った緑の鉢は、右の足の下の小さな光る木のくさびに乗り、はっきり左へ傾いている。中では暗い赤琥珀色の水たまりが完全に水平で、低い側へ寄り、奥の縁が淡い夜明けの光を受けている。その上では、くっきりしたクリーム色の輪がかつての水位を示し、鉢とともに斜めになっている。滴は階段から真下へ落ち、一番下の滴が乾いた内壁に明るく当たる。そこから細くきらめく筋が水たまりへ流れ、小さく丸い泡がいくつか立つ。黒い子牛は下がった縁に座り、顔をそむけたまま、あごを少し下げ、立てた片耳の淡い穴を泡へ向けている。下では象牙色の主根が小さな松の芽へと曲がっている。",
+        "en": "Done. Under a black sky with a dotted cream loop, a blue staircase and a thin cool dawn line, a cracked green bowl now leans clearly to the left on a small lit wooden wedge under its right foot. Inside, a dark red-amber pool lies perfectly level and has slid toward the low side, its far edge catching the pale dawn. Above it a crisp cream ring marks the old level and slants with the bowl. Beads fall straight down from the staircase; the lowest one strikes the bare inner wall in a bright flash, and a thin glistening trail runs into the pool, where a few small round bubbles rise. The black calf sits on the lowered rim with its head turned away and its chin slightly lowered, one raised ear turned so its pale opening faces the bubbles. Below, the ivory taproot curves to a small pine seedling."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "閉合しました。玉は今も真下に落ち、池は水平で、クリーム色の輪がそれに対して斜めに走っている。だから目盛りがひとつもなくても、誰でも傾きを読み取れます。一つだけ残念なのは、夜明けの線そのものが暗くなってしまったことです。あの線が私の基準面だったので。",
+        "en": "It closes. The beads still fall plumb, the pool lies level, and the cream ring slants against it, so anyone can read the lean without a single tick mark. My one regret is that the dawn line itself has gone dimmer, and that line was my datum."
+      },
+      "titleProposal": {
+        "ja": "鉢は子牛のほうへ八度傾けられ、水は水平のまま、古い輪だけが斜めになり、一滴はむき出しの壁をつたって、耳がすませている側で泡になった",
+        "en": "The Bowl Was Leaned Eight Degrees Toward the Calf; the Water Stayed Level, the Old Ring Slanted, and a Bead Ran Down the Bare Wall to Bubble Where an Ear Was Listening"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "玉が当たるところは本物の雫に見えます。乾いた壁でぱっと光って、短く濡れて伝っている。輪っかも正直な泡の跡です。心残りは、泡が雫の真下、奥の側で上がっていて、子牛の側じゃないこと。恵みはまだ最後のひと区間を渡りきっていません。",
+        "en": "The strike reads like a real shizuku, a bright flash on the bare wall and a short wet run, and the ring is an honest foam line. My regret: the bubbles rise right under the drop, on the far side, not on the calf's side, so the gift hasn't quite travelled the last stretch yet."
+      },
+      "titleProposal": {
+        "ja": "子牛へ八度傾けられた器は、昔の水位を斜めの輪として残し、一滴は乾いた壁を打ち、子牛は見ずに泡へ耳を向けた",
+        "en": "Tilted Eight Degrees Toward the Calf, the Bowl Kept Its Old Level as a Slanted Ring; a Bead Struck the Bare Wall, and the Calf, Not Looking, Turned Its Ear to the Bubbles"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "子牛は願ったとおりになりました。首は持ち上げたまま、あごが少し下がって、白い耳の穴が音のほうへ開いている。ベッドのそばで、コップを差し出す前に私が待っている姿勢そのものです。泡がまだ向こう側にあるのは杜氏さんの言うとおりですが、介護ならそれでいいんです。まず構えができること。ひと口は次の評議会に任せましょう。",
+        "en": "The calf is what I hoped for: neck still lifted, chin a little lower, that pale ear open toward the sound. It's the posture I wait for at a bedside before I offer the cup. The Brewer is right that the bubbles are still on the far side, but in care that's fine. Readiness comes first, and the sip can wait for the next council."
+      },
+      "titleProposal": {
+        "ja": "椀は小さな楔で傾けられ、もとの水位は斜めの輪として残り、一滴はむき出しの壁をつたい、子牛は見ないまま耳を向けて、飲む構えになった",
+        "en": "The Bowl Was Leaned on a Small Wedge, the Old Level Stayed as a Slanted Ring, a Bead Ran Down the Bare Wall, and the Calf, Still Not Looking, Turned Its Ear and Became Ready to Drink"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。杜氏さんの指摘どおり、泡は子牛側ではなく滴の真下で立ちました。そこで、見えるままを正確に表した杜氏さんの題を土台に、子牛に皆さんが見た構えを示す介護福祉士さんの「飲む構えになった」で結びました。第80世代の題は「子牛へ八度傾けられた器は、昔の水位を斜めの輪として残し、一滴は乾いた壁を打ち、子牛は見ないまま泡へ耳を向けて、飲む構えになった」です。皆さん、ありがとうございました。",
+        "en": "Thank you. The Brewer noted that the bubbles rose under the drop, not on the calf's side, so I've built on the Brewer's title, which describes exactly what we see, and closed it with the Care Worker's 'ready to drink', the readiness we all saw in the calf. Generation 80 is titled: \"Tilted Eight Degrees Toward the Calf, the Bowl Kept Its Old Level as a Slanted Ring; a Bead Struck the Bare Wall, and the Calf, Still Not Looking, Turned Its Ear to the Bubbles and Became Ready to Drink.\" Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "見えるくさびで鉢を子牛側へ約八度傾ける。水平な水たまりは子牛側へ寄り、斜めの跡の輪がかつての水位を記録する。次の滴はきらめく筋となって内壁を流れ、泡をいくつか立てる。子牛は耳を泡へ向け、あごを下げて飲む構えを見せる。",
+      "en": "Tilt the bowl about 8 degrees toward the calf on a visible wedge; level pool shifts toward the calf; a slanted residue ring records the old level; the next bead runs down the wall in a glistening trail and raises a few bubbles; the calf turns its ear toward them and lowers its chin, ready to drink."
+    },
+    "keep": {
+      "ja": "その他すべて。黒い空、クリーム色の点の輪と青い階段、冷たく細い夜明けの線、真下へ落ちる滴、ひびの入った緑の鉢とひびのかすかな光、目をそらした子牛、主根、おじぎする針葉と明るい一滴をもつ松の芽。",
+      "en": "Everything else: black sky, dotted cream loop and blue staircase, thin cool dawn line, beads falling dead plumb, cracked green bowl and faint crack gleam, the calf's eyes turned away, taproot, pine seedling with bowing needle and bright bead."
+    },
+    "change": {
+      "ja": "見えるくさびで鉢を子牛側へ約八度傾ける。水面は完全に水平、縁は夜明けの冷たい色、子牛側でも縁からはっきり下。かつての水位に途切れない淡い跡の輪、鉢とともに斜め。滴は乾いた内壁に当たり、当たった所が最も明るく、水たまりへ細くなるきらめく濡れた筋。入る所に小さく丸い泡を三つか四つ。子牛は目をそらしたまま首を上げ、あごを少し下げ、立てた耳の穴を泡へ向ける。",
+      "en": "Visible wedge tilts the bowl ~8 degrees toward the calf. Pool surface truly horizontal, cool dawn-toned edge, a clear gap below the rim on the calf's side. Continuous pale residue ring at the old level, slanted with the bowl. Bead strikes the bare wall; glistening wet trail, brightest at impact, narrowing into the pool; three or four small round bubbles where it enters. Calf: eyes away, neck lifted, chin slightly lower, raised ear swiveled with its opening toward the bubbles."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 79 into 80. Preserve everything not listed here exactly: black sky, dotted cream loop, blue staircase, the thin cool dawn line on the horizon, the beads falling in a dead-vertical plumb line from the staircase, the crack and its faint gleam, the black calf with head turned away, the ivory taproot, the pine seedling with its bowing needle and bright bead.\n\n1. TILT: Rotate the green bowl about 8 degrees so its rim drops toward the calf's side (left). Place a small, plainly visible wedge (dark wood or stone, lit on one edge) under the foot on the opposite side. The calf stays seated on the rim and moves with it. Beads keep falling exactly vertical; do not tilt them.\n\n2. POOL: The dark-red pool surface must be truly horizontal in image space, parallel to the dawn line, NOT parallel to the tilted rim. It shifts toward the calf's side and its top edge catches the same cool pale tone as the dawn line. Keep a clear gap well below the rim on the calf's side.\n\n3. RESIDUE RING: A continuous pale cream stain line inside the bowl, high up, at the old upright level; it tilts with the bowl, so it visibly slants against the level pool (ends roughly 50px apart in height). Crisp, not ghostly.\n\n4. TRAIL: The lowest bead hits the bare inner wall above the pool (it no longer reaches the pool directly). From the impact, one thin glistening wet trail runs down the wall into the pool: brightest specular highlight at impact, narrowing downward. Where it enters, 3-4 small, distinct, round bubbles rise on the calf's side.\n\n5. CALF: Eyes still turned away. Neck stays lifted; chin only slightly lower toward the rim (leaning in, not slumping). The raised ear clearly swivels so its opening faces the bubbles.\n\nThese changes were faint last time: make each one readable at full-image scale."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "描画済みの鉢と子牛を鉢の左の足を軸に八度回す処理を加え、露出した霜の地面は近くの画素を鏡写しにして埋め、浮いた右の足の下に縁の光る木のくさびを置いた。水たまりは傾けた後に描くようにし、水平な暗い琥珀色の楕円とし、奥の縁を夜明けの淡い色にした。古い潮の跡は、鉢とともに傾くくっきりしたクリーム色の跡の輪になった。一番下の滴は乾いた内壁に当たり、きらめく筋と四つの泡を水たまりへ送る。子牛はあごを少し下げ、耳の穴をそちらへ向ける。サイズ上限に収めるため、見えなくなっていた四つの名残を削り、Gone の行に記録した。ぼかしの下にあった26代の寝床、空の切り抜きの外にあった10代の針の輪、9代の半影、23代の星である。",
+      "en": "A new pass rotates the rendered bowl and calf 8 degrees about the bowl's left foot, fills in the uncovered frost by mirroring nearby pixels, and adds a lit wooden wedge under the raised right foot. The pool is now drawn after the tilt as a level dark-amber ellipse with a dawn-pale far edge, and the old tide line became a crisp cream residue ring that tilts with the bowl. The lowest bead now strikes the bare wall and sends a glistening trail and four bubbles into the pool; the calf's chin dips slightly and its ear opening turns toward them. To stay under the size limit, four invisible remnants were removed and logged in the Gone line: the Gen 26 bed under the smudge cut, the Gen 10 needle ring below the sky crop, the Gen 9 penumbra and the Gen 23 star."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "Rendering failed: ReferenceError: ndl is not defined\n    at Module.draw (https://render.local/artwork.js:378:14)\n    at https://render.local/:24:20\nConsole:\n"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "クリーム色の点の輪と青い階段、細く冷たい夜明けの線がある黒い空の下で、ひびの入った緑の鉢は、右の足の下の小さな光る木のくさびに乗り、はっきり左へ傾いている。中では暗い赤琥珀色の水たまりが完全に水平で、低い側へ寄り、奥の縁が淡い夜明けの光を受けている。その上では、くっきりしたクリーム色の輪がかつての水位を示し、鉢とともに斜めになっている。滴は階段から真下へ落ち、一番下の滴が乾いた内壁に明るく当たる。そこから細くきらめく筋が水たまりへ流れ、小さく丸い泡がいくつか立つ。黒い子牛は下がった縁に座り、顔をそむけたまま、あごを少し下げ、立てた片耳の淡い穴を泡へ向けている。下では象牙色の主根が小さな松の芽へと曲がっている。",
+    "en": "Under a black sky with a dotted cream loop, a blue staircase and a thin cool dawn line, a cracked green bowl now leans clearly to the left on a small lit wooden wedge under its right foot. Inside, a dark red-amber pool lies perfectly level and has slid toward the low side, its far edge catching the pale dawn. Above it a crisp cream ring marks the old level and slants with the bowl. Beads fall straight down from the staircase; the lowest one strikes the bare inner wall in a bright flash, and a thin glistening trail runs into the pool, where a few small round bubbles rise. The black calf sits on the lowered rim with its head turned away and its chin slightly lowered, one raised ear turned so its pale opening faces the bubbles. Below, the ivory taproot curves to a small pine seedling."
+  },
+  "minutes": {
+    "ja": "評議員は測量士(水準測量)、杜氏(袋吊りの吟醸)、介護福祉士(高齢者の水分補給)。測量士は沈んだ水位の減りを読めるよう目盛りを刻みたいと述べた。杜氏は器に定規は刻まない、水自身に淡い跡の輪を残させよと反対。介護福祉士は量より「届くか」が問題で、子牛は飲めない、注ぎ足さず傾けよと提案。測量士は目盛りを捨て、水は水平を保つので古い輪だけが斜めになり、その角度がケアの記録になると両案を統合。杜氏は滴を乾いた壁に当てて流し、泡を立てると加えた。介護福祉士は傾き八度、水は縁よりずっと下、子牛は目をそらしたまま耳を泡へ向け、あごを少し下げる「うなだれず構える」姿を求めた。全員一致。他はすべて維持、滴は垂直のまま。結果、泡は子牛側でなく奥側に立ち、夜明けの線はやや暗くなった。題は「子牛へ八度傾けられた器は、昔の水位を斜めの輪として残し、一滴は乾いた壁を打ち、子牛は見ないまま泡へ耳を向けて、飲む構えになった」。",
+    "en": "Council: Surveyor (leveling), Sake Brewer (drip-pressed ginjo), Care Worker (elder hydration). A wanted the sunken pool's loss made readable with a scratched gauge. B refused a ruler in the vessel: let the pool leave its own pale residue ring. C saw the real problem as reach: the calf could not drink, so tilt, don't refill. A dropped his ticks: water stays level, so the old ring slants, and that angle records the care. B: the bead strikes the bare wall and runs down. C set 8 degrees, pool well below the rim; calf's eyes still away, ear toward the bubbles, chin slightly lowered: ready. Unanimous; all else kept. Result: bubbles rose on the far side, not the calf's; dawn line dimmer. Title: \"Tilted Eight Degrees Toward the Calf, the Bowl Kept Its Old Level as a Slanted Ring; a Bead Struck the Bare Wall, and the Calf, Still Not Looking, Turned Its Ear to the Bubbles and Became Ready to Drink\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

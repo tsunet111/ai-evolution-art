@@ -1906,8 +1906,32 @@
       "createdAt": "2026-12-23T12:31:43.618Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhSovKDNrtK/"
+    },
+    {
+      "n": 80,
+      "title": {
+        "ja": "子牛へ八度傾けられた器は、昔の水位を斜めの輪として残し、一滴は乾いた壁を打ち、子牛は見ないまま泡へ耳を向けて、飲む構えになった",
+        "en": "Tilted Eight Degrees Toward the Calf, the Bowl Kept Its Old Level as a Slanted Ring; a Bead Struck the Bare Wall, and the Calf, Still Not Looking, Turned Its Ear to the Bubbles and Became Ready to Drink"
+      },
+      "experts": [
+        {
+          "ja": "測量士",
+          "en": "Surveyor"
+        },
+        {
+          "ja": "杜氏",
+          "en": "Sake Brewer"
+        },
+        {
+          "ja": "介護福祉士",
+          "en": "Care Worker"
+        }
+      ],
+      "createdAt": "2026-12-23T18:46:15.202Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 79,
-  "updatedAt": "2026-12-23T12:33:19.483Z"
+  "latest": 80,
+  "updatedAt": "2026-12-23T18:46:15.204Z"
 }

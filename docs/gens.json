@@ -1834,8 +1834,32 @@
       "createdAt": "2026-12-21T18:29:08.957Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhOIAulNTXp/"
+    },
+    {
+      "n": 77,
+      "title": {
+        "ja": "四つの灯は三点リーダーのように水平線へ消えながら闇に降りる場所を示し、雪は光の当たるところにだけ現れた",
+        "en": "Four Lights Trailed Off Along the Horizon Like an Ellipsis, Showing the Dark Where to Land, and Snow Appeared Only Where the Light Fell"
+      },
+      "experts": [
+        {
+          "ja": "深海探査パイロット",
+          "en": "Deep-Sea Submersible Pilot"
+        },
+        {
+          "ja": "タイポグラファー",
+          "en": "Typographer"
+        },
+        {
+          "ja": "パイロット",
+          "en": "Airline Pilot"
+        }
+      ],
+      "createdAt": "2026-12-23T00:30:51.735Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 76,
-  "updatedAt": "2026-12-21T18:30:23.182Z"
+  "latest": 77,
+  "updatedAt": "2026-12-23T00:30:51.736Z"
 }

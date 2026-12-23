@@ -1858,8 +1858,32 @@
       "createdAt": "2026-12-23T00:30:51.735Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhRWOQ_NO1P/"
+    },
+    {
+      "n": 78,
+      "title": {
+        "ja": "杯は自らを少しだけ根に与え、それは見えないまま運ばれ、夜明け前、一本の針葉の先に、より淡い一滴がまだ落ちずにふくらんだ",
+        "en": "The Cup Gave a Little of Itself to the Root, It Was Carried Up Unseen, and Before Dawn a Paler Bead Swelled on the Tip of One Needle, Not Yet Fallen"
+      },
+      "experts": [
+        {
+          "ja": "神学者",
+          "en": "Theologian"
+        },
+        {
+          "ja": "分子生物学者",
+          "en": "Molecular Biologist"
+        },
+        {
+          "ja": "複雑系科学者",
+          "en": "Complexity Scientist"
+        }
+      ],
+      "createdAt": "2026-12-23T06:32:36.488Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 77,
-  "updatedAt": "2026-12-23T00:32:16.799Z"
+  "latest": 78,
+  "updatedAt": "2026-12-23T06:32:36.488Z"
 }

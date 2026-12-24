@@ -2002,8 +2002,32 @@
       "createdAt": "2026-12-24T12:27:44.760Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhVNC23hpxY/"
+    },
+    {
+      "n": 84,
+      "title": {
+        "ja": "子牛は落ちるビーズに背を向け、かつて針葉があった場所へ頭を下げた。贈り物は窪みの中で緑のまま、先だけが茶色くなったが、それが残した隙間はまだ指させないほど小さい——礼は言われたが、失われたものはまだ見えにくい",
+        "en": "The Calf Turned Its Back on the Falling Beads and Bowed to Where a Needle Used to Be; the Gift Lay Green in Its Hollow, Browning Only at the Tip, but the Gap It Left Was Still Too Small to Point To: Thanked, Though the Loss Is Still Hard to See"
+      },
+      "experts": [
+        {
+          "ja": "倫理学者",
+          "en": "Ethicist"
+        },
+        {
+          "ja": "小学校教師",
+          "en": "Elementary School Teacher"
+        },
+        {
+          "ja": "落語家",
+          "en": "Rakugo Storyteller"
+        }
+      ],
+      "createdAt": "2026-12-24T18:45:41.415Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 83,
-  "updatedAt": "2026-12-24T12:29:04.771Z"
+  "latest": 84,
+  "updatedAt": "2026-12-24T18:45:41.416Z"
 }

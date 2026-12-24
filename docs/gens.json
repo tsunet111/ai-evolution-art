@@ -1978,8 +1978,32 @@
       "createdAt": "2026-12-24T06:32:01.974Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhUkWC1tvEv/"
+    },
+    {
+      "n": 83,
+      "title": {
+        "ja": "針葉は自らの重みで押した窪みに落ち着き、子牛の胸の灯は消えた。その目が返した緑は見つからないほど淡く、受け取られたが、まだ礼は言われていない",
+        "en": "The Needle Came to Rest in a Hollow Pressed by Its Own Weight and the Lamp at the Calf's Chest Went Out; Its Eye Gave Back a Green Too Faint to Find: Received, but Not Yet Thanked"
+      },
+      "experts": [
+        {
+          "ja": "海洋生物学者",
+          "en": "Marine Biologist"
+        },
+        {
+          "ja": "ホテルコンシェルジュ",
+          "en": "Hotel Concierge"
+        },
+        {
+          "ja": "図書館司書",
+          "en": "Librarian"
+        }
+      ],
+      "createdAt": "2026-12-24T12:27:44.760Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 82,
-  "updatedAt": "2026-12-24T06:33:27.417Z"
+  "latest": 83,
+  "updatedAt": "2026-12-24T12:27:44.761Z"
 }

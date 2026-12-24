@@ -1930,8 +1930,32 @@
       "createdAt": "2026-12-23T18:46:15.202Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhTTlAqpx0j/"
+    },
+    {
+      "n": 81,
+      "title": {
+        "ja": "泡はひとつ跡もなく子牛の器から消えて松の葉先に現れ、子牛は見ないまま耳を向けただけで、曲がり角の下では膨らんだ白い二股が闇の中で先に飲んでいた",
+        "en": "A Bubble Vanished from the Calf's Bowl Without a Trace and Reappeared on the Pine's Needle Tip; the Calf, Still Not Looking, Only Turned Its Ear, and Under the Bend a Swollen Pale Fork Drank First in the Dark"
+      },
+      "experts": [
+        {
+          "ja": "菌類学者",
+          "en": "Mycologist"
+        },
+        {
+          "ja": "マジシャン",
+          "en": "Magician"
+        },
+        {
+          "ja": "落語家",
+          "en": "Rakugo Storyteller"
+        }
+      ],
+      "createdAt": "2026-12-24T00:29:34.682Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 80,
-  "updatedAt": "2026-12-23T18:47:43.602Z"
+  "latest": 81,
+  "updatedAt": "2026-12-24T00:29:34.683Z"
 }

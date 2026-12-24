@@ -1,0 +1,401 @@
+{
+  "generation": 81,
+  "createdAt": "2026-12-24T00:29:34.682Z",
+  "seed": 1364719184,
+  "imageHash": "d58da8ea0d03aff53cfc70264959cb371ea53ecaf5ed60ac2cdf1fd99eb30c37",
+  "title": {
+    "ja": "泡はひとつ跡もなく子牛の器から消えて松の葉先に現れ、子牛は見ないまま耳を向けただけで、曲がり角の下では膨らんだ白い二股が闇の中で先に飲んでいた",
+    "en": "A Bubble Vanished from the Calf's Bowl Without a Trace and Reappeared on the Pine's Needle Tip; the Calf, Still Not Looking, Only Turned Its Ear, and Under the Bend a Swollen Pale Fork Drank First in the Dark"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "菌類学者",
+        "en": "Mycologist"
+      },
+      "specialty": {
+        "ja": "マツの外生菌根共生",
+        "en": "Ectomycorrhizal symbiosis of pines"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "マジシャン",
+        "en": "Magician"
+      },
+      "specialty": {
+        "ja": "クロースアップのミスディレクションと移動現象",
+        "en": "Close-up misdirection and transposition effects"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "落語家",
+        "en": "Rakugo Storyteller"
+      },
+      "specialty": {
+        "ja": "江戸古典落語・サゲの間",
+        "en": "Edo classical rakugo, punchline timing"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそお集まりくださいました。菌類学者さん、マジシャンさん、そして落語家さん。前回の評議会は、器を子牛の方へ八度傾け、昔の水位を斜めの輪として残し、子牛は目をそらしたまま泡の方へ耳を向ける、と決めました。今日は、これを第81世代へどう進化させるかを決めます。まずはお一人ずつ、簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Mycologist, our Magician, and our Rakugo Storyteller. Last time, the council tilted the bowl eight degrees toward the calf, so the old level stays as a slanted ring and the calf, still looking away, turned its ear to the bubbles. Today we decide how this grows into Generation 81. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私はマツの根が生きるのに欠かせない菌を研究しています。皆さんは子牛と器を見ていますが、私は下を見ます。あの松の芽生えには長い象牙色の主根がありますが、根毛はむき出しで、相棒がいません。野生なら、ああいう芽生えは飢えてしまいます。ところが器のひびからは、もう細く濡れた筋が根まで伝っていて、まるで菌糸のようです。その染み出しを根の先の淡い白い菌鞘に変えて、細い糸を何本か、芽生えの根毛に向かって伸ばし始めさせたいですね。",
+        "en": "I study the fungi that pine roots cannot live without. Everyone watches the calf and the bowl, but I look down. That pine seedling has a long ivory taproot with bare, naked root hairs, and no partner. In the wild, a pine seedling like that starves. And yet the bowl already has a thin wet trail running down its crack to the root, almost like a hypha. I'd let that seep become a faint white fungal mantle on the root tip, with a few fine threads starting to reach toward the seedling's root hairs."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "クロースアップ・マジシャンです。専門はミスディレクションと移動現象。私にはこの絵が、トリックの途中に見えます。子牛はよそを向き、観客の目は光る一滴を追う。本当のタネである濡れた筋は、誰も見ていない割れ目を伝って下りている。菌類学者さん、根の話はすごくいい。でも菌糸を全部描いたら、タネ明かしになってしまう。私の案は移動現象です。向こう側に浮いた迷子の泡がひとつ、池から消えて、まったく同じ淡い泡が地下の根の先に現れる。その間の道筋は見せないまま。",
+        "en": "Close-up magician, misdirection and transpositions. To me this picture is a trick halfway through. The calf looks away, the eye follows the bright bead, and the real method, that wet trail, runs down the crack where nobody is looking. Mycologist, I love your root, but if we draw every thread we've exposed the method. My idea is a transposition: the stray bubble on the far side vanishes from the pool, and the very same pale bubble shows up underground, caught at the root tip, with the path between them left unseen."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "江戸の古典落語をやっております、私の芸はサゲ、つまりオチの間です。この絵は、長い長いマクラと仕込みで、まだオチが来てない。子牛のために器を傾けた、子牛は耳を立てて待ってる…ところが実際に飲んじまうのは、誰も呼んでない松の苗。これがオチですよ。マジシャンさん、あなたに賛成です。落語じゃ蕎麦は見せない、客の頭の中ですするんです。だから菌糸は描かない。苗の葉先に水がひと粒きらっと光るだけ。子牛はそっぽを向いたまま、何も知らない。",
+        "en": "Rakugo storyteller, classical Edo pieces, and my craft is the sage, the punchline. To me this picture is a long setup with no payoff yet. We tilted the bowl for the calf, the calf waits, ear cocked... and the one who actually drinks is the pine seedling nobody invited. That's the ochi. Magician, I'm with you: in rakugo we never show the noodles, the audience slurps them. So no threads. Just one bead of water glinting at the seedling's needle tip, and the calf, still turned away, oblivious."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "菌類学者さん、マジシャンさんも落語家さんも、菌糸は見せるなと言っています。でもあなたにとっては、その相棒こそが核心ですよね。菌の覆いが見えないままで、松が水を飲んで生きていけるのか。それとも隠すと嘘の話になってしまいますか？",
+        "en": "Mycologist, both the Magician and the Storyteller want your threads hidden. But to you the fungal partner is the whole point. Can a pine drink and survive without its mantle being visible, or does hiding it tell a false story?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "正直に言うと、糸を隠すほうが本当の話なんです。菌糸は土の中では見えません。私たちはいつも痕跡でしか知らない。だからマジシャン、糸は譲ります。でも指紋をひとつだけ残させてください。マツの菌根は根の先がとても独特で、短く膨らんで、小さなYの字に二股に分かれ、白く包まれています。移ってきた泡がたどり着く根の先を、まさにその形にしてほしい。菌類学者なら一目で相棒だと分かるし、他の人には不思議な白い二股にしか見えません。そして落語家さん、針葉の先の一滴が正直なオチになります。先に飲んだのは菌だった、と。",
+        "en": "Honestly, hiding the threads is the true story. Mycelium is invisible in soil; we only ever know it by its signs. So I'll concede the threads, Magician. But leave one fingerprint: pine mycorrhizae make a very particular root tip, short, swollen, forked like a little Y, sheathed white. Make the tip where your transposed bubble lands look exactly like that. A mycologist would recognize the partner instantly; everyone else just sees a strange pale fork. And Storyteller, your bead on the needle then becomes the honest punchline: the fungus drank first."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "マジシャンさん、いま種明かしが三つ重なっています。器から消える泡、白く二股に分かれた根の先に現れる同じ泡、そして針葉の先の一滴。マジックの世界では、決め所が二つ同時にあっても成立しますか？それとも、どれかを削るべきでしょうか？",
+        "en": "Magician, we now have three reveals stacked: the bubble vanishing from the pool, the same bubble at a forked white root tip, and a bead on the needle. In your craft, does a trick survive two payoffs at once, or does one of them have to go?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "同じ瞬間に決め所が二つあると、互いに殺し合います。驚けるのは一度だけですから。でも手順としてなら、消失、出現、そしてキッカーと重ねられる。だから私自身の案を削ります。根の先に泡は置かない。向こう側の迷子の泡が池からただ消えて、小さな空白だけが残る。それが落語家さんの、松葉の先の一滴として現れる。これが決め所です。菌類学者さんの白いY字の根先は、光らせず暗いまま。テーブルに置き忘れたギミックみたいに、二度見た人だけが気づく。",
+        "en": "Two payoffs in one moment kill each other; the eye can only be surprised once. But a routine can carry a vanish, then a reappearance, then a kicker. So let's cut my own idea: no bubble sitting at the root. The stray bubble simply vanishes from the pool, leaving a small empty gap. It reappears as the Storyteller's bead on the needle tip, that's the reveal. And the Mycologist's pale Y-fork stays dim and unlit, like the gimmick left lying on the table, only for those who look twice."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "落語家さん、マジシャンさんがオチをあなたに託しました。泡が消えて、針葉の先に一滴が現れる。さて、間の取り方です。子牛はまったく気づかないままでいいのか、それとも良いオチには、だまされた側のほんの小さな反応が要りますか？それと、その一滴はどのくらい光らせるべきでしょう？",
+        "en": "Storyteller, the Magician has handed you the punchline: the bubble vanishes, the bead appears on the needle. Now the timing. Does the calf stay completely oblivious, or does a good ochi need one small reaction from the one who was fooled? And how bright should that bead be?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "落語じゃ、間抜けは最後までオチに気づかない。気づくのはお客です。子牛が振り向いたら、オチを説明しちまって死ぬ。でも上手い噺家は小さな「ん?」をひとつ入れる。だから子牛はそっぽを向いたまま、立てた耳だけが泡から数度、苗の方へくるっと向く。何か聞こえた、でも見てない。水滴は小さく静かに、器の壁で光ったあの閃きより暗く、夜明けの冷たい光の針の先くらい。叫べばただのギャグ、ささやけばオチです。マジシャンさん、池の空いた隙間はごく地味にしておきましょう。",
+        "en": "In rakugo the fool never gets the joke, the audience does. If the calf turns, the ochi is explained and dies. But a good teller gives one tiny 'huh?', so: the calf stays turned away, and only its raised ear swivels a few degrees off the bubbles, toward the seedling. It hears something, sees nothing. The bead must be small and quiet, dimmer than the flash on the bowl wall, a pinprick of cool dawn light. If it shouts, it's a gag; if it whispers, it's an ochi. Magician, your empty gap in the pool stays very plain."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなりまとまってきました。泡が消えて素っ気ない隙間が残り、針葉の先に控えめな一滴、子牛の耳だけが苗の方へ向き、あなたのY字の根は暗いまま。菌類学者さん、光らせなくても納得できますか？それと具体的に、そのY字は根のどこに、どのくらいの大きさで置きますか？",
+        "en": "We seem close: bubble vanishes leaving a plain gap, a quiet bead on the needle tip, the calf's ear swivels toward the seedling, and your Y-fork stays dim. Mycologist, can you accept it unlit? And make it concrete: where exactly on the root does that fork sit, and how big?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "光らせないのが正解です。菌は暗闇に棲むもので、光ったら嘘になります。ただ生物学的に一点だけ直させてください。マツは主根の先には菌根を作りません、短い側根にだけです。だから、器の下の曲がり角近く、濡れた筋が降りてくるあたりに垂れている細い根のうち一番右のものを、長さ十五ピクセルほどのずんぐりした側根に替えて、先を膨らんだYの字にしてください。色はつやのない生成り、土をかぶった根と同じくすんだ調子で、ハイライトはなし。マジシャンの手順も落語家さんの耳も受け入れます。賛成です。",
+        "en": "Unlit is correct; fungi live in the dark, a glow would be a lie. One biological fix, though: pines don't form mycorrhizae on the main taproot tip, only on short side roots. So take the rightmost of those thin hanging rootlets, near the bend under the bowl, where the wet trail comes down, and replace it with a stubby lateral about fifteen pixels long ending in a swollen Y, matte off-white, the same dull tone as the soil-dusted root. No highlight. I accept the Magician's routine and the Storyteller's ear; I'm in."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めて、決定案をお示しします。傾いた器、斜めの輪、壁に当たる一滴の閃き、濡れた筋など、すべて残します。変えるのは控えめな四点です。向こう側の迷い泡が器から消え、素っ気ない隙間が残る。苗の針葉の先に、壁の閃きより控えめな、夜明けの冷たい光の小さな一滴が現れる。子牛は顔をそむけたまま、立てた耳だけを数度、苗の方へ向ける。そして、曲がり角の下にあるいちばん右の細根を、光らない、くすんだ白の短いY字の根に替える。菌糸は描かない。菌類学者さん、マジシャンさん、落語家さん、このままでよいか、修正があればお願いします。",
+        "en": "Let me close here with a draft. Keep everything, including the tilted bowl, the slanted ring, the flash on the wall and the wet trail. Change four quiet things: the stray far-side bubble vanishes from the pool, leaving a plain gap; a tiny, dim bead of cool dawn light appears at the seedling's needle tip, quieter than the wall flash; the calf stays turned away, but its raised ear swivels a few degrees toward the seedling; and the rightmost rootlet under the bend becomes a stubby, unlit, matte off-white Y-fork, no threads drawn. Mycologist, Magician, Storyteller: accept or amend?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。修正ではなく職人さんへの一言だけ。二股は細い根毛を割っただけのものではなく、十五ピクセルほどの短く膨らんだ形にしてください。膨らんでいるからこそ、折れた根ではなく菌根になるんです。あとは、相棒は本来いるべき暗闇にいさせてあげましょう。",
+        "en": "Accept. One note for the craftsman, not an amendment: the fork should be short and swollen, about fifteen pixels, not a thin hair split in two. Swollen is what makes it a mycorrhiza rather than a broken root. Otherwise, let the partner stay in the dark where it belongs."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。修正ではなく職人さんへのメモをひとつ。空白は本当に何もないように見せてください。泡の跡の輪も、波紋も、輪郭も残さない。痕跡の残る消失は、ただの隠し場所です。そして松葉の一滴は、消えた泡と同じ大きさに。目の鋭い人だけが二つを結びつけられるように。それで手順は完成です。",
+        "en": "Accept. One note for the craftsman, not an amendment: the empty gap must truly look empty, with no ghost circle, no ripple, no outline of where the bubble was. A vanish that leaves a trace is just a hiding place. And keep the bead the same size as the vanished bubble, so a sharp eye can match them. That is the whole routine."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。職人さんへ間のことでひとつだけ。耳が向くのはほんの数度、苗に真っ直ぐは向けない。頭と目は今のまま一切動かさない。「ん?」は半拍であって、ちゃんと見ちゃいけない。それと、今回はほかに何も明るくしない、賑やかにしない。オチは静かな客席でこそ決まります。水滴は小声で言う最後の一言みたいにそこに置いて、笑うのはお客に任せましょう。",
+        "en": "Accept. One note for the craftsman on timing: the ear turns only a few degrees, never fully onto the seedling, the head and eyes stay exactly where they are. The 'huh?' must be half a beat, not a full look. And nothing else in the frame gets brighter or busier this time; an ochi lands in a quiet hall. Let the bead sit there like the last line, spoken softly, and let the audience laugh on their own."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全員一致です。第81世代では、迷い泡が水面から跡形もなく消え、同じ大きさの一滴が、壁の閃きより控えめに、松の針葉の先に静かに現れます。子牛は顔をそむけたまま、耳だけが数度、苗の方へ向きます。曲がり角の下では、いちばん右の細根が、短くふくらんだ光らないY字の根に替わります。ほかは何も明るくせず、にぎやかにもしません。皆さん、ありがとうございました。",
+        "en": "Unanimous. Generation 81: the stray bubble vanishes from the pool without a trace, and a bead of the same size appears quietly at a pine needle tip, dimmer than the wall flash. The calf stays turned away; only its ear swivels a few degrees toward the seedling. Under the bend, a short, swollen, unlit Y-fork root replaces the rightmost rootlet. Nothing else gets brighter or busier. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：失敗、作り直し",
+        "en": "Attempt 2: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。黒い夜空を背に、傾いた深緑の器が光る楔の上に載っている。器には斜めのクリーム色の輪の下で水平に保たれた赤琥珀色の水面がある。上には点線のクリーム色の輪と小さな青い階段が浮かび、ガラスの滴が夜明けの線を越えて器の内壁に落ちる。そこには明るい閃きがあり、濡れた筋が水面の縁のいくつかの泡まで伝っている。向こう側の縁には黒い子牛が伏せ、立てた耳が左の小さな松の苗の方へわずかに傾いている。苗の針葉の一本の先には、かすかな青白い一滴がひとつ宿っている。地中では苗の長い象牙色の主根がU字を描いて器の方へ曲がり、その曲がり角の近くで、短い側根が一本、小さくふくらんだ淡いY字の分かれ目で終わっている。",
+        "en": "Done. A tilted dark-green bowl sits on a lit wedge against a black night sky, holding a level red-amber pool under a slanted cream ring; a dotted cream loop and a small blue staircase hang above, dropping glass beads down past a dawn line onto the bowl's bare inner wall, where a bright flash and a wet trail run down to a few bubbles at the pool's edge. A black calf rests on the far rim, its raised ear angled slightly toward a tiny pine seedling on the left, and one faint blue-white bead now hangs at the tip of one of the seedling's needles. Below ground, the seedling's long ivory taproot curves in a U toward the bowl; under it, near the bend, one short side root ends in a small swollen pale fork."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "うまくいきました。曲がり角の下に、ほとんどの人が見過ごす小さく膨らんだ白い二股があって、私にはマツの短根が相棒に包まれた姿にはっきり見えます。想像より少し丸くて、キノコの原基のようでもありますが、それは許せる、むしろ正直な偶然です。",
+        "en": "It worked: under the bend there is a small swollen pale fork that most eyes will pass over, and to me it reads clearly as a pine's short root wrapped by its partner. It's a touch rounder than I imagined, almost like a mushroom primordium, but that's a forgivable and rather truthful accident."
+      },
+      "titleProposal": {
+        "ja": "泡は子牛の器から跡もなく消えて松の針葉に一滴として掛かり、子牛は耳を向けただけで、曲がり角の下では膨らんだ白い二股が闇の中で先に飲んでいた",
+        "en": "The Bubble Left the Calf's Bowl Without a Trace and Hung as a Bead on the Pine's Needle; the Calf Only Turned Its Ear, and Under the Bend a Swollen Pale Fork Drank First in the Dark"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "本物のトリックとして成立しています。池の泡はほとんど同じに見えて、誰も数えたりしない。後になって松葉の一滴に気づき、どうやってそこへ、と首をかしげる。ひとつだけ心残りは、一滴が思ったより少し光っていること。でも子牛の耳がその瞬間を見事に売ってくれています。",
+        "en": "It works as a real trick: the pool's bubbles look almost the same, nobody counts them, and only afterwards do you notice the bead on the needle and wonder how it got there. My one regret is that the bead glints a little more than I'd like, but the calf's ear sells the moment perfectly."
+      },
+      "titleProposal": {
+        "ja": "泡はひとつ跡もなく器から消えて松葉の先に現れ、子牛はよそを向いたまま何かを聞き、闇の相棒が先に飲んでいた",
+        "en": "A Bubble Vanished from the Pool Without a Trace and Reappeared on a Pine Needle; the Calf, Still Turned Away, Heard Something, and the Partner in the Dark Drank First"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "ささやくようなオチになりました。子牛が飲むのを探して、二度目に見たときやっと葉先の小さな滴に気づいて、ああ苗が先に飲んじまったか、となる。耳の「ん?」は小さすぎて見逃す人も多いでしょうが、落語でいちばんの笑いは、帰り道に一拍遅れて来るもんです。",
+        "en": "It landed as a whispered ochi: you look for the calf drinking, and only on the second pass do you catch the little bead on the needle and realize the seedling got there first. If anything, the ear's 'huh?' is so small most people will miss it, but in rakugo the best laugh often comes a beat late, on the way home."
+      },
+      "titleProposal": {
+        "ja": "子牛のために傾けた器から泡がひとつ黙って消え、松の葉先にそっと現れた。子牛は見ないまま耳だけ動かし、土の下では白い二股が秘密を守っている",
+        "en": "The Bowl Was Tilted for the Calf, but the Bubble Quietly Vanished and Reappeared on the Pine's Needle Tip; the Calf, Still Not Looking, Only Twitched Its Ear, and Underground a Pale Fork Kept Its Secret"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題はどれも同じ物語を語っているので、ひとつにまとめました。マジシャンさんの跡のない消失と再出現、落語家さんの見ないままの子牛、菌類学者さんの闇の中で先に飲んだ膨らんだ白い二股です。第81世代の題は「泡はひとつ跡もなく子牛の器から消えて松の葉先に現れ、子牛は見ないまま耳を向けただけで、曲がり角の下では膨らんだ白い二股が闇の中で先に飲んでいた」。皆さん、ありがとうございました。",
+        "en": "All three titles share the same story, so I've combined them: the Magician's trace-less vanish and reappearance, the Storyteller's calf still not looking, and the Mycologist's swollen pale fork drinking first in the dark. Generation 81 is titled: \"A Bubble Vanished from the Calf's Bowl Without a Trace and Reappeared on the Pine's Needle Tip; the Calf, Still Not Looking, Only Turned Its Ear, and Under the Bend a Swollen Pale Fork Drank First in the Dark.\" Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "消失と再出現。水面の向こう側の泡が消え、同じ大きさの控えめな一滴として松の針葉の先に現れる。子牛は耳だけが苗の方へ半ば向く。曲がり角の下に、暗くふくらんだY字の菌根の根先が現れ、菌糸は描かない。",
+      "en": "Vanish and reappearance: the far-side bubble disappears from the pool and reappears as a quiet, same-sized bead on a pine needle tip; the calf's ear alone half-turns toward the seedling; a dim, swollen Y-fork mycorrhizal root tip appears under the bend, with no threads drawn."
+    },
+    "keep": {
+      "ja": "第80世代のすべて。黒い空、点線のクリーム色の輪、青い階段と落ちる滴、夜明けの線、楔の上で八度傾いた器、水平な赤琥珀色の水面、斜めのクリーム色の輪、乾いた壁の閃きと割れ目を伝う濡れた筋、黒い子牛の頭と目の位置はそのまま、象牙色の主根と松の苗。全体の明るさと密度も変えない。",
+      "en": "Everything in Generation 80: black sky, dotted cream loop, blue staircase and falling beads, dawn line, the bowl tilted eight degrees on its wedge, level red-amber pool, slanted cream ring, the flash on the bare wall and the wet trail down the crack, the black calf's head and eyes exactly as they are, the ivory taproot and pine seedling. Overall brightness and density unchanged."
+    },
+    "change": {
+      "ja": "1) 向こう側の迷い泡が消え、本当に空の隙間が残る。影の輪も波紋も輪郭も残さない。2) 消えた泡と同じ大きさの一滴が松の針葉の一本の先に宿る。壁の閃きより暗い、夜明けの冷たい光の点。3) 子牛は立てた耳だけが泡から数度ずれて苗の方へ向く。完全には向けない。頭と目はそのまま。4) 器の下の曲がり角近くのいちばん右の垂れ根を、約15ピクセルの短い側根に替え、先端を短くふくらんだY字にする。くすんだ白、光らせず、ハイライトなし、菌糸なし。",
+      "en": "1) The stray far-side bubble vanishes, leaving a truly empty gap: no ghost circle, ripple or outline. 2) A single bead the same size as the vanished bubble sits at one pine needle tip: a pinprick of cool dawn light, dimmer than the wall flash. 3) Only the calf's raised ear swivels a few degrees off the bubbles toward the seedling, never fully; head and eyes unchanged. 4) The rightmost hanging rootlet near the bend under the bowl becomes a stubby side root (~15 px) ending in a short, swollen Y-fork, matte off-white, unlit, no highlight, no threads."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 80 with four small, quiet edits; preserve everything else exactly (composition, palette, black sky, dotted cream loop, blue staircase, falling beads, dawn line, bowl tilted 8 degrees on its lit wedge, level red-amber pool, slanted cream old-level ring, bright flash on the bare inner wall, wet trail down the crack, calf pose, ivory taproot, pine seedling). Nothing else may get brighter or busier.\n\n1) VANISH: Remove the small stray round bubble(s) rising on the far side of the pool (away from the calf). The spot must look genuinely empty: plain pool surface, no ghost circle, no ripple, no outline, no residue.\n\n2) REAPPEARANCE: Add one tiny bead at the tip of a single pine needle of the seedling, the same diameter as the vanished bubble so the two can be matched. Colour: cool pale dawn blue-white, like the dawn line. Brightness: clearly lower than the flash on the bowl wall; a soft pinprick, minimal or no glow halo. Only one bead.\n\n3) EAR: The calf's head, eyes, chin and body stay exactly where they are. Only the raised ear rotates a few degrees (about 10-15) away from the bubbles toward the seedling on the left, so its pale opening angles partly toward the seedling but never faces it fully.\n\n4) MYCORRHIZA: Under the bowl, near the taproot's bend where the wet trail descends, replace the rightmost thin hanging rootlet with a stubby lateral root about 15 px long ending in a short, swollen Y-fork (two plump rounded lobes, noticeably thicker than the root hairs, not a thin split hair). Colour: matte, dull off-white matching the soil-dusted taproot tone. No highlight, no glow, no fungal threads or mantle drawn. It should read as a strange pale fork only to someone looking twice."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "池の向こう側でいちばん大きな泡（半径3.4）を消し、以前の溢液のしずくを、ちょうど同じ半径の、暗く冷たい青白い一滴に替えて、うなずく松の針葉の先に吊るした。ハローはほとんど付けていない。子牛は立てた耳（と淡い耳の内側）だけを、付け根を軸に苗の方へ12度回した。曲がり角近くのいちばん右の垂れ根は、15ピクセルの短い根になり、先端がふくらんだ二つのくすんだ白い裂片で終わる。ハイライトも菌糸もない。サイズ上限に収めるため、コメント前のセミコロンをいくつか削った。",
+      "en": "Removed the largest far-side bubble (r 3.4) from the pool and replaced the old guttation drop with a single dim, cool blue-white bead of exactly that radius hanging from the nodding pine needle, with almost no halo. Rotated only the calf's raised ear (and its pale opening) 12 degrees about its base toward the seedling. The rightmost hanging rootlet near the bend became a 15 px stub ending in two plump, matte off-white lobes, with no highlight and no threads; a few comment semicolons were trimmed to stay under the size limit."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "The code is 60196 bytes; the limit is 60000."
+      },
+      {
+        "attempt": 2,
+        "ok": false,
+        "problem": "The code is 60004 bytes; the limit is 60000."
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "黒い夜空を背に、傾いた深緑の器が光る楔の上に載っている。器には斜めのクリーム色の輪の下で水平に保たれた赤琥珀色の水面がある。上には点線のクリーム色の輪と小さな青い階段が浮かび、ガラスの滴が夜明けの線を越えて器の内壁に落ちる。そこには明るい閃きがあり、濡れた筋が水面の縁のいくつかの泡まで伝っている。向こう側の縁には黒い子牛が伏せ、立てた耳が左の小さな松の苗の方へわずかに傾いている。苗の針葉の一本の先には、かすかな青白い一滴がひとつ宿っている。地中では苗の長い象牙色の主根がU字を描いて器の方へ曲がり、その曲がり角の近くで、短い側根が一本、小さくふくらんだ淡いY字の分かれ目で終わっている。",
+    "en": "A tilted dark-green bowl sits on a lit wedge against a black night sky, holding a level red-amber pool under a slanted cream ring; a dotted cream loop and a small blue staircase hang above, dropping glass beads down past a dawn line onto the bowl's bare inner wall, where a bright flash and a wet trail run down to a few bubbles at the pool's edge. A black calf rests on the far rim, its raised ear angled slightly toward a tiny pine seedling on the left, and one faint blue-white bead now hangs at the tip of one of the seedling's needles. Below ground, the seedling's long ivory taproot curves in a U toward the bowl; under it, near the bend, one short side root ends in a small swollen pale fork."
+  },
+  "minutes": {
+    "ja": "菌類学者（松の菌根）、マジシャン（ミスディレクション）、落語家（オチ）。Aは苗の裸の根は菌の相棒なしでは飢えると見て、白い菌套と菌糸を提案。Bは「演技の途中の手品」、糸を描けば種が割れる、泡を移し替えようと返した。Cは招かれざる苗が先に飲むのがオチ、蕎麦は見せないと同調。Aは糸を譲り、印として膨らんだY字の側根だけを残した。Bは「決め所が二つでは共倒れ」と自案の根の泡を削った。全員一致：向こう側の泡が跡なく消え、同じ大きさの控えめな一滴が針葉の先に。子牛は耳だけ数度苗へ。曲がり角の下に光らない白いY字。他は維持。結果：一滴はやや光りすぎ、二股は原基のように丸い。題「泡はひとつ跡もなく子牛の器から消えて松の葉先に現れ、子牛は見ないまま耳を向けただけで、曲がり角の下では膨らんだ白い二股が闇の中で先に飲んでいた」。",
+    "en": "Mycologist (pine fungi), Magician (misdirection), Rakugo teller (punchlines). A saw the seedling's naked root starving without a fungal partner; wanted a white mantle and threads. B: a trick mid-routine; threads expose the method, transpose a bubble instead. C: the payoff is the uninvited seedling drinking first; never show the noodles. A conceded the threads but kept one sign: a swollen Y-fork side root. B cut his root bubble: two payoffs clash. Unanimous: far bubble vanishes with no trace; same-size dim bead on a needle tip; only the calf's ear turns a few degrees; unlit pale Y-fork under the bend. All else kept. Result: bead a bit bright; fork round as a primordium. Title: \"A Bubble Vanished from the Calf's Bowl Without a Trace and Reappeared on the Pine's Needle Tip; the Calf, Still Not Looking, Only Turned Its Ear, and Under the Bend a Swollen Pale Fork Drank First in the Dark\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

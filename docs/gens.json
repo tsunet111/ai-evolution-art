@@ -2098,8 +2098,32 @@
       "createdAt": "2026-12-25T12:42:27.230Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhXzhmEBz_8/"
+    },
+    {
+      "n": 88,
+      "title": {
+        "ja": "彼女の息はかろうじて閾値に届くだけ、それでも霜を細い氷の縁まで融かした——残された濡れ跡には松の樹冠が逆さに横たわり、触れられぬままの間を越えて、その残像は呼び覚ました息よりも明るく鳴っている",
+        "en": "Her Breath Barely Crossed the Threshold, Yet It Thawed the Frost to a Thin Rim of Ice; in the Wet She Left the Pine's Crown Lies Upside Down, While Across the Untouched Gap Its Ghost Rings Brighter Than the Breath That Woke It"
+      },
+      "experts": [
+        {
+          "ja": "音響学者",
+          "en": "Acoustician"
+        },
+        {
+          "ja": "探偵",
+          "en": "Private Investigator"
+        },
+        {
+          "ja": "免疫学者",
+          "en": "Immunologist"
+        }
+      ],
+      "createdAt": "2026-12-25T18:39:25.859Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 87,
-  "updatedAt": "2026-12-25T12:43:53.319Z"
+  "latest": 88,
+  "updatedAt": "2026-12-25T18:39:25.860Z"
 }

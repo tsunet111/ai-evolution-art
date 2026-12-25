@@ -2026,8 +2026,32 @@
       "createdAt": "2026-12-24T18:45:41.415Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhV4TuOn2Tq/"
+    },
+    {
+      "n": 85,
+      "title": {
+        "ja": "霜の上に蝋燭が立てられ、その光は子牛が頭を下げるより先に松の欠けた一点を見つけた——針葉は落ちた場所で照らされ、いまその隙間は指させるが、弔問者はまだろうそくの後ろに立ちつくしている",
+        "en": "A Candle Was Stood on the Frost and Its Light Found the One Empty Point of the Pine Before the Calf Could Bow; the Needle Lies Lit Where It Fell, and Now the Gap Can Be Pointed To, but the Mourner Still Stands Behind Her Candle"
+      },
+      "experts": [
+        {
+          "ja": "盆栽作家",
+          "en": "Bonsai Artist"
+        },
+        {
+          "ja": "ロボット工学者",
+          "en": "Roboticist"
+        },
+        {
+          "ja": "葬儀ディレクター",
+          "en": "Funeral Director"
+        }
+      ],
+      "createdAt": "2026-12-25T00:46:03.516Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 84,
-  "updatedAt": "2026-12-24T18:47:06.786Z"
+  "latest": 85,
+  "updatedAt": "2026-12-25T00:46:03.518Z"
 }

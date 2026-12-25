@@ -1,0 +1,401 @@
+{
+  "generation": 87,
+  "createdAt": "2026-12-25T12:42:27.230Z",
+  "seed": 3283355025,
+  "imageHash": "e4b6fd5d4af9da28dfaf8b7bd529062aa5d7de49f9a2f050087259fddb29506a",
+  "title": {
+    "ja": "腰から先に、子牛は礼から立ち上がり、松は彼女を迎えに身を傾ける淡い二度摺りで応えた——彼女の息と樹冠のあいだ、間合いは空いたまま、炎から目を通り針葉へ至る線は今も保たれている",
+    "en": "Haunches First, the Calf Rose From Her Bow, and the Pine Answered With a Faint Second Impression Leaning Down to Meet Her; Between Her Breath and Its Crown the Ma-ai Stays Empty, and the Line From Flame Through Eye to Needle Still Holds"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "柔道家",
+        "en": "Judoka"
+      },
+      "specialty": {
+        "ja": "講道館柔道・形と礼法",
+        "en": "Kodokan judo, kata and etiquette"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "獣医師",
+        "en": "Veterinarian"
+      },
+      "specialty": {
+        "ja": "牛の臨床・子牛の健康と福祉",
+        "en": "Bovine practice, calf health and welfare"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "版画家",
+        "en": "Printmaker"
+      },
+      "specialty": {
+        "ja": "木版画（主版と見当）",
+        "en": "Mokuhanga woodblock, key-block and registration"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。柔道家さん、獣医師さん、そして版画家さんです。前回の評議会では、黒い子牛が松に向かって頭を下げ、ろうそくの炎から彼女の目を通り、暗い隙間を越えて落ちた針葉まで、一本のまっすぐな線がつながりました。今日は、この作品を第87世代へどう進化させるかを決めます。まずは自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Judoka, our Veterinarian, and our Printmaker. Last time, the council had the black calf bow toward the pine, so that one straight line now runs from the candle flame through her eye and across the dark gap to a fallen needle. Today we decide how this work evolves into Generation 87. Please introduce yourselves first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "柔道家です。形と礼法、つまりお辞儀の作法を教えています。いい座礼ですね。背中は水平で頭は低く、それでも目は線を捉えている。残心があります。ただ、道場では礼は一方通行じゃない。礼はやり取りで、相手が礼を返すまで誰も畳に上がりません。松はまだ彼女に返していない。私の案は、松の小さな樹冠を、同じ温かい線に沿って少しだけ彼女の方へ傾けることです。深いお辞儀ではなく、受けたという合図だけ。それで二人は始められる。",
+        "en": "Judoka, I teach kata and reigi, the etiquette of the bow. I see a good zarei: her back is level and her head is low, and her eye still holds the line. That is zanshin. But in the dojo a bow is never one-sided. Rei is an exchange, and no one steps onto the tatami until the partner bows back. The pine hasn't answered her. My idea is to tilt its little crown slightly toward her along that same warm line. Not a full bow, just an acknowledgment, so the two can begin."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "獣医師です。牛の臨床、主に子牛を診ています。正直に言うと、最初に見て少し心配になりました。横たわって頭を低く動かさず、鼻先が地面に近い。しかも肩のすぐそばで火が燃えている。往診でこれを見たら、具合が悪いか元気のない子だと思います。それに牛の目は頭の横についているので、まっすぐ前を見据えたりはしません。先生のおっしゃる『返礼』には賛成ですが、生きている証にしたいんです。霜の上に彼女の吐く息を見せましょう。鼻からかすかに白い息が暖かい線に沿って流れていき、それが届いたところで松の葉がそっと揺れる、という形で。",
+        "en": "Veterinarian, cattle practice, mostly calves. Honestly, my first reading worries me. A calf lying down, head low and still, muzzle near the ground, and a live flame at her shoulder: on a farm call that looks like a sick or depressed animal. Also, a cow's eyes are on the side of her head, so she wouldn't sight straight ahead. Judo-sensei, I like the reply, but I'd make it vital. Show her breath on the frost, a faint pale plume drifting from her nostrils along the warm line, and let the pine's needles stir where it reaches them."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "版画家、木版です。主版を彫り、見当を合わせるのが仕事です。私には、子牛は木目のない平らな墨のベタ版一枚に見えますし、あの暖かい線はごく細く彫った輪郭線一本です。お二人とも「返事」が欲しいとおっしゃる。賛成です。ただ版画では、返事というのは二度目の摺りなんです。松を描き直すのではなく、樹冠をもう一度、淡く、彼女のほうへ数ミリ見当をずらして摺る。それから先生、彼女の息は空摺りにしましょう。墨を置かずに紙だけを浮かせて、ろうそくの斜めの光だけがそれを拾うように。",
+        "en": "Printmaker, Japanese woodblock: I cut key blocks and set the kento. To me the calf is one flat sumi block with no grain, and the warm line is a single keyline cut very fine. Both of you want an answer, and I agree. But in printing, an answer is a second impression. Don't redraw the pine. Print its crown a second time, faint and a few millimetres off-register toward her. And Doctor, make her breath karazuri, a blind emboss with no ink, raised paper that only her candle's raking light catches."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "先生、二つ問いかけさせてください。先生が見事な座礼と見る姿を、獣医師さんは病気の子牛と見ています。白い息を見せるだけで生きていると伝わるでしょうか、それとも体そのものを変える必要がありますか。もう一つ、版画家さんは松を傾けず、そのまま残して、少しずれた淡い樹冠を二度目に刷る案です。それは礼を返したことになりますか。",
+        "en": "Sensei, two challenges for you. The Doctor sees a sick calf where you see a proper zarei. Is visible breath enough to show she is alive, or does her body itself need to change? And the Printmaker would leave the pine untouched and print a faint, off-register second crown instead of tilting it. Does that count as a bow in return?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "息だけでは足りない、という先生の指摘は正しい。病んだ体は崩れ落ちますが、礼をしている体はいつでも立てる。座礼では重心が膝の上にあって、一瞬で立ち上がれます。そこで先生、健康な子牛はどう立ち上がりますか。後ろからだと思うんですが。だったら腰を少し持ち上げて、後ろ足の蹄を一つ体の下に踏ませる。立てる体だと見えるように。息も残しましょう。二つ目の樹冠については、その影が線に沿って下へ、彼女の方へずれているなら受け入れます。それなら松が頭を下げたと読める。それは礼です。",
+        "en": "The Doctor is right that breath isn't enough. A sick body collapses, but a bowing body is ready to stand. In zarei the weight sits over the knees and you can rise in an instant. So Doctor, how does a healthy calf get up? Hind end first, I think. Then lift her haunches a little, with one hind hoof planted under her, so we can see she could rise. Keep the breath too. As for the second crown, I accept it if the ghost is offset down and toward her along the line. Then it reads as the pine's head lowering, and that is a bow."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "獣医師さん、先生から直接の質問です。健康な子牛は後ろ脚から立ち上がるのでしょうか。腰を少し上げて片方の後ろ蹄を体の下につけば、病気には見えなくなりますか。それから、目は頭の横にあるとおっしゃいましたね。頭が動けば、炎から目を通って針葉に至る線が切れるかもしれません。そこは気になりますか。",
+        "en": "Doctor, the Sensei is asking you directly: does a healthy calf rise hind end first, and would raised haunches with one hoof planted be enough to stop it reading as sick? Also, you said her eye sits on the side of her head. If her head moves, the line from flame through eye to needle could break. Does that worry you?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、先生。健康な子牛は頭を前に振り出して、後ろ足から立ち上がります。その途中で一瞬、前膝をついたまま腰が高く上がる。それこそ先生の座礼の、半分立ち上がった姿なんです。だから腰を上げて、後ろ足は両方とも蹄をしっかりつけ、前足は膝で折ったままにしましょう。それから片耳を松のほうへ前に向けてください。耳が立って前を向いていれば、病気じゃないと分かります。目のことは心配していません。牛は地面を見るときに頭を下げるので、頭は今の位置のままにしておけば線は保たれます。版画家さん、息を空摺りにするのは賛成です。ろうそくの光がちゃんと拾ってくれるなら。",
+        "en": "Yes, Sensei. A healthy calf lunges forward, rises hind end first, and for a moment rests on her front knees with her haunches high. That is your zarei, halfway up. So raise the haunches, put both hind hooves planted, and keep the front legs folded at the knee. Add one ear tipped forward toward the pine: alert ears tell me she isn't sick. The eye doesn't worry me. Cattle lower their heads to bring the ground into view, so leave the head exactly where it is and the line holds. Printmaker, blind-embossed breath is fine, as long as the candle catches it."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "版画家さん、変更が増えてきました。腰を上げる、後ろ蹄を踏みしめる、耳を前に向ける、息を空摺りにする、そして下へ彼女の側へずらした淡い樹冠。子牛は一枚の平らな墨版だとおっしゃいました。腰を上げるのは主版を彫り直すことになります。それは一つ多すぎませんか。それに、獣医師さんは生きている証として息が必要なのに、本当に見えない空摺りでいいのでしょうか。",
+        "en": "Printmaker, the list is growing: raised haunches, planted hind hooves, a forward ear, embossed breath, and a ghost crown offset down toward her. You called the calf one flat sumi block. Raising her haunches means recutting that key block. Is that one change too many? And should the breath really be invisible, when the Doctor needs it to show she is alive?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "いいえ、多すぎません。腰も、後ろ足の蹄も、耳も、同じ主版を一度彫り直すだけのことですから。版画家が版を彫り直すのは下絵が間違っていたときで、先生がそれを示してくれました。あの輪郭は倒れ込んだ体を描いていたんです。だからシルエットを一度だけ彫り直して、腰を高く、後ろの蹄を地に着け、片耳を前へ刻む。それに息も見えないわけではありません。空摺りは斜めの光が当たれば浮かびます。ろうそく側の鼻先だけに淡い光沢を拾わせて、線に沿って流れながら消えていくようにしましょう。摺りは全部で三度、主版と息と松の影の樹冠。それ以上は足しません。",
+        "en": "No, it isn't too many, because haunches, hooves and ear are all one recut of the same key block. A printer recuts a block when the drawing was wrong, and the Doctor has shown me it was: the outline described a collapse. So we recut the silhouette once, with haunches high, hind hooves planted, and one ear notched forward. The breath isn't invisible either. Karazuri shows wherever light rakes across it, so let the candle side catch a pale sheen at her nostril that fades as it drifts along the line. That makes three impressions in all: key block, breath, ghost crown. No more."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づいてきました。一つだけ残っています、獣医師さん。最初は、息が届いたところで松の葉が揺れるようにしたいとおっしゃいました。版画家さんは三つの摺りまでとしているので、葉は揺れず、息も松に届く前に消えます。それで納得できますか。それとも、やり取りになるには息が淡い樹冠に触れる必要がありますか。",
+        "en": "We are close. One open point, Doctor: you first wanted the pine's needles to stir where her breath reaches them. The Printmaker caps it at three impressions, so no stirring, and the breath fades before the pine. Can you accept that? Or must the breath touch the ghost crown for this to be an exchange?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "受け入れられます。松葉が揺れるというのは私の希望であって、医学的に必要なことではありません。必要なのは生きている証で、鼻先のかすかな白い息がそれを示してくれます。牛同士が挨拶するときは、首を伸ばして互いに息を吹きかけ合いますが、ほとんど触れ合わないんです。だから息はゴーストの樹冠の手前で消えるようにして、樹冠のほうが下へ傾いてそれを迎える。二つの間に残る小さな暗い隙間こそが挨拶そのもので、前回の評議会が望んだとおり、隙間に印をつけないままにできます。三つの摺り。それで満足です。",
+        "en": "I can accept it. Stirring needles was my wish, not a clinical need. What I need is proof of life, and a pale breath at her nostril does that. When cattle greet, they stretch their necks and breathe toward each other, and they almost never touch. So let the breath fade just short of the ghost crown, and let the crown lean down to meet it. The small dark space left between them is the greeting itself, and it keeps the gap unmarked, as last time's council wanted. Three impressions. I'm satisfied."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。素案です。残すもの：場面全体、下げた頭と目の位置はそのまま、ろうそく、元の松、そして炎から針葉までの閉じた暖かい線と、印のない隙間。変えるもの、摺りは三つだけです。一つ目、子牛の輪郭を彫り直し、腰を上げ、両方の後ろ蹄を踏みしめ、前脚は折ったまま、片耳を前に向ける。二つ目、鼻先に空摺りの淡い息。ろうそくの光を受け、線に沿って流れ、松の手前で消える。三つ目、松の樹冠の淡い二度摺りを、下へ彼女の側へずらし、息と樹冠のあいだに小さな暗い間を残す。先生、獣医師さん、版画家さん、このままでよいですか、それとも修正がありますか。",
+        "en": "Thank you. Here is my draft. Keep: the whole scene, her lowered head and eye exactly where they are, the candle, the original pine, and the closed warm line from flame to needle with the gap unmarked. Change, in three impressions only: first, recut her silhouette with haunches raised, both hind hooves planted, front legs still folded, and one ear tipped forward. Second, a pale embossed breath at her nostril, caught by the candle, fading along the line just short of the pine. Third, a faint ghost of the pine's crown, offset down and toward her, leaving a small dark space between breath and crown. Sensei, Doctor, Printmaker: do you accept, or would you amend?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。先生の言う半分立ち上がった子牛は、私が求めたものより良い。あれはまさに、礼の中で体が立つ準備のできた瞬間です。そして息と樹冠のあいだの暗い隙間は、私たちが間合いと呼ぶもの、組む前の二人の正しい距離です。職人さんに一つだけ。腰は上げていいが、頭と目は1ピクセルも動かさないでください。線がずれたら、礼が崩れます。",
+        "en": "I accept. The Doctor's half-risen calf is better than what I asked for: that is exactly the moment in a bow when the body is ready to stand. And the dark space between breath and crown is what we call ma-ai, the right distance between two partners before they engage. One thing for the craftsman: her hips can rise, but her head and eye must not move by a single pixel. If the line shifts, the bow is broken."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。修正ではなく、職人さんへの解剖学的な注意を一つだけ。子牛の後ろ足は飛節で後ろ向きに曲がるので、地面についた後ろ足は逆向きの膝のような角度にして、蹄はお腹の下に来るようにしてください。人がひざまずくように後ろへ投げ出す形ではありません。それと、腰が上がったときに炎が毛に触れないように。先生の言う間合いは、健康な牛同士の挨拶で私が見ているものそのものです。",
+        "en": "I accept. One anatomical note for the craftsman, not an amendment: a calf's hind leg bends backward at the hock, so the planted hind legs should angle like a reversed knee, with the hooves under her belly, not out behind like a person kneeling. And when her hips rise, keep the flame clear of her coat. Sensei's ma-ai is exactly what I see in a healthy greeting between cattle."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。修正ではなく、見当について職人さんに一つだけお願いがあります。影の樹冠は、松の版そのものをもう一度摺ったものにしてください。同じ八つの先端、同じ大きさで、ずらして淡くするだけ。描き直したら、もう残響ではなくなります。息には輪郭線を一切つけず、ろうそく側に光沢が浮かぶだけに。それから先生の決まりは、版画家の決まりでもあります。見当は動かさない。目と炎と針葉はぴたりと合わせたままにして、線が閉じたままになるように。",
+        "en": "I accept. I have one note for the craftsman on registration, not an amendment. The ghost crown has to be the pine's own block printed again, the same eight points at the same size, just shifted and faint. If it's redrawn, it stops being an echo. The breath should have no outline at all, only a sheen on the candle side. And Sensei's rule is a printer's rule too: the kento holds. Her eye, the flame and the needle stay exactly registered, so the line still closes."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。全員一致で決定です。場面と閉じた線は、ぴたりと見当を合わせたまま残します。子牛は立ち上がりかけた健康な姿に彫り直し、空摺りの息は、彼女の方へ下がる松の樹冠の淡いずれ摺りの手前で消えます。そのあいだの暗い間合いには何も置きません。皆さんの注意点は職人に伝えます。目は動かさない、飛節は後ろへ曲げる、炎は毛に触れさせない、こだまは松自身の版で摺る、息に輪郭は付けない、です。",
+        "en": "Thank you all. The decision is unanimous. We keep the scene and the closed line exactly registered. The calf is recut as a healthy calf halfway up, with an embossed breath fading short of a faint, off-register echo of the pine's crown that leans down toward her. The dark ma-ai between them stays empty. Your notes go to the craftsman: the eye does not move, the hocks bend backward, the flame stays clear of her coat, the echo uses the pine's own block, and the breath has no outline."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い霜の上で、平らな黒い子牛が腰から立ち上がりかけている。腰は持ち上がり、後ろ脚は飛節で後ろへ曲がり、前脚はまだ折ったまま。垂れた首の下の窪みで白いろうそくが燃え、細い暖かな線がその炎から彼女の目を通り、八つの先端をもつ小さな松の空いた隙間を抜けて、落ちた緑の針葉へ届く。鼻先から淡い息の光沢が流れ、松の手前の何もない暗がりで消える。松の樹冠には淡くずれたもう一つの摺りが重なり、彼女の方へ下がっている。上には、ビーズの輪、階段、落ちる青いビーズ、琥珀色の液をたたえたひびの入った緑の鉢、象牙色の主根がそのまま残る。",
+        "en": "Done. On dark frost, a flat black calf rises haunches-first. Her rump is lifted, her hind legs bend backward at the hock, and her forelegs are still folded. A white candle burns in the hollow under her bowed neck, and a thin warm line runs from its flame through her eye and the small eight-pointed pine's empty slot to a fallen green needle. A faint sheen of breath leaves her muzzle and fades out in empty dark, just short of the pine, whose crown is echoed by a pale off-register ghost leaning down toward her. Above, the bead loop, the staircase, the falling blue beads and the cracked green bowl with its amber pool and ivory taproot remain."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "体は今度こそ正しい。腰が高く、飛節が決まっていて、崩れではなく、いつでも立てる礼として読めます。ただ正直に言うと、この大きさだと息も松の影の樹冠も淡すぎて、そのあいだの間合いはほとんど見えないくらい静かです。それでも受け入れます。空いていることこそが大事なので。",
+        "en": "Her body is right now. The haunches are high and the hocks are set, so she reads as a bow that can stand up at any moment, not a collapse. I'll be honest, though: at this size the breath and the pine's ghost crown are so faint that the ma-ai between them is almost too quiet to see. I can still accept it, because the empty space is the point."
+      },
+      "titleProposal": {
+        "ja": "礼から半ば立ち上がった子牛は松へ息を向け、写された樹冠は彼女を迎えに身を傾ける——二つのあいだの間合いは空いたまま、炎から目を通り針葉へ至る線は今も保たれている",
+        "en": "Halfway Up From Her Bow, the Calf Breathes Toward the Pine, and Its Echoed Crown Leans Down to Meet Her; Between Them the Ma-ai Stays Empty, and the Line From Flame Through Eye to Needle Still Holds"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "往診でこの子を見たら、もう心配せずに通り過ぎます。腰が上がり、飛節が決まり、前足はまだ膝をついている。起立不能ではなく、立ち上がろうとしている健康な子牛です。先生と同じく息はほとんど見つけられず、呼吸数は数えられませんが、生きている証は今や姿勢そのものにあって、間合いは静かなままでいい、と受け入れます。",
+        "en": "On a farm call I would now walk past her without worry: rump up, hocks set, forelegs still on the knee, that is a healthy calf getting up, not a downer. Like Sensei, I can barely find the breath, so I can't count her respirations, but I accept that the proof of life now lives in her posture and the ma-ai stays quiet."
+      },
+      "titleProposal": {
+        "ja": "腰から先に、子牛は礼のまま立ち上がる——かすかな息は間合いの中で消え、応えて身をかがめる松の幻の樹冠には、わずかに届かない",
+        "en": "Haunches First, the Calf Rises Into Her Bow; Her Faint Breath Fades in the Ma-ai, Just Short of the Pine's Ghost Crown Leaning Down to Answer"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "主版の彫り直しは誠実な仕事です。霜を背に腰がすっきり上がっていますし、見当も保たれていて、線は今も目を通って閉じています。ただ、新しく足した二度の摺りは圧が弱すぎました。息も影の樹冠もほとんど紙から浮いていません。何もない間合いは正しいのですが、バレンにもう少し重みが要ったと認めます。",
+        "en": "The recut key block is honest work. Her rump rises cleanly against the frost and the registration held, because the line still closes through her eye. But the two new impressions were pressed too lightly. The breath and the ghost crown barely lift off the paper, so I'll admit the baren needed more weight, even though the empty ma-ai is right."
+      },
+      "titleProposal": {
+        "ja": "子牛は礼から腰を先に起こし、松は淡い二度摺りで応えた——彼女の息と傾く樹冠のあいだ、間合いは摺られぬまま",
+        "en": "The Calf Rose Haunches-First from Her Bow, and the Pine Answered with a Faint Second Impression; Between Her Breath and Its Leaning Crown, the Ma-ai Stays Unprinted"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも同じ点で一致しています。腰から先に立ち上がること、松が淡く応えること、間合いが空いたままであること。そこで皆さんの案を合わせました。書き出しは獣医師さんから、淡い二度摺りは版画家さんから、今も保たれる線は先生からいただきました。第87世代の題は次の通りです。皆さん、ありがとうございました。これで閉会します。",
+        "en": "All three of you agree on the same things: she rises haunches first, the pine answers faintly, and the ma-ai stays empty. So I have combined your proposals. The opening comes from the Doctor, the faint second impression from the Printmaker, and the line that still holds from the Sensei. Generation 87 is titled as follows. Thank you all, and the meeting is closed."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全員一致。松が子牛の礼に応える。子牛は立ち上がりかけた健康な姿に彫り直され、息は松へ流れ、松の樹冠の淡いずれ摺りが彼女の方へ下がる。両者のあいだには何もない暗い間合いが残る。線は閉じたまま。",
+      "en": "Unanimous. The pine answers the calf's bow: she is recut as a healthy calf halfway up, her breath drifts toward the pine, and a faint off-register echo of the pine's crown lowers toward her, leaving an empty dark ma-ai between them. The line stays closed."
+    },
+    "keep": {
+      "ja": "場面全体（ビーズの輪、階段、落ちる青いビーズ、赤琥珀の液をたたえたひびの入った緑の鉢、象牙色の主根、霜）。子牛の頭と目は今の位置のまま。白いろうそくと暖かな縁取り。元の松はそのまま。炎から目を通って落ちた針葉までの閉じた暖かい線は見当を完全に保ち、隙間には印を付けない。",
+      "en": "The whole scene (bead loop, staircase, falling blue beads, cracked green bowl with red-amber pool, ivory taproot, frost). The calf's head and eye exactly where they are; the white taper and its warm rim; the original pine as it is; the closed warm line from flame through her eye to the fallen needle, perfectly registered, with the gap left unmarked."
+    },
+    "change": {
+      "ja": "摺りはちょうど三つ。(1) 子牛の輪郭を一度だけ彫り直す：腰を上げ、両後ろ蹄を腹の下に踏みしめ、飛節は後ろへ曲げる。前脚は折ったまま、片耳を松へ向けて前に。炎は毛に触れさせない。(2) 輪郭のない空摺りの息：ろうそく側の鼻先の淡い光沢が線に沿って薄れ、松の手前で消える。(3) 松自身の樹冠を同じ八つの先端・同じ大きさで淡く二度摺りし、線に沿って下へ彼女の側へずらす。息と樹冠のあいだには何もない暗い間を残す。",
+      "en": "Exactly three impressions: (1) the calf's silhouette recut once: haunches raised, both hind hooves planted under her belly with hocks bending backward, front legs still folded, one ear tipped forward toward the pine, flame kept clear of her coat; (2) an outline-less embossed breath, a pale sheen at her nostril on the candle side, fading along the line just short of the pine; (3) the pine's own crown printed again, same eight points and size, faint, offset down and toward her along the line, leaving an empty dark space between breath and crown."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 86; do not replace it. PRESERVE everything: bead loop and staircase in the sky, falling blue beads, cracked green bowl with red-amber pool, ivory U-shaped taproot, frost, the small eight-pointed pine as it is, the fallen needle in its dark ring, the white taper and the warm rim it casts. HARD RULE: the calf's head, muzzle and eye must not move a single pixel, and the flame, eye and needle stay exactly where they are, so the thin warm line from flame through eye through the pine's dark slot to the needle remains straight, closed and unchanged. The gap stays unmarked. Make exactly three additions. (1) RECUT THE CALF SILHOUETTE (same flat black, same warm rim): raise her haunches clearly higher than her level back so the spine slopes up toward the rear; show both hind legs planted with hooves tucked under her belly, each hind leg bending backward at the hock like a reversed knee (not kneeling like a person); front legs remain folded at the knee; add one ear tipped forward toward the pine. She should read as a healthy calf halfway through rising, not a collapsed one. Keep the flame clear of her coat; if needed, extend only the rim light. (2) BREATH: no outline, no fill colour. A very faint pale sheen (blind-emboss look: subtle highlight on the candle-facing side, slight shadow on the other) starts at her nostril and drifts rightward along the warm line, widening and fading to nothing well before the pine. (3) GHOST CROWN: duplicate the pine's own crown exactly (same eight points, same size and shape), at roughly 15-25% opacity, shifted a few pixels down and toward the calf along the line's direction, like an off-register second print of the pine bowing. Between the end of the breath and the ghost crown leave a small, clearly empty dark space. Add nothing else."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "子牛の輪郭を彫り直した。腰は背より高く上がり、両後ろ脚は蹄を腹の下に踏みしめ、飛節は後ろへ曲がる。前脚は折ったまま。首は弧を描き、炎は胸の前の何もない窪みで燃える。暖かな縁取りの光はその窪みまで届くようにした。前へ倒した片耳を加え、鼻先からは輪郭のない淡い空摺りの息を流した。松の樹冠は不透明度20%で、下へ、彼女の側へずらしてもう一度摺った。頭、目、炎、針葉、閉じた光線の位置は一切変えていない。",
+      "en": "I recut the calf's silhouette: her rump is now higher than her back, both hind legs stand with hooves under her belly and hocks bent backward, her forelegs stay folded, and her neck arches so the flame burns in a clear hollow in front of her chest. The warm rim light now reaches into that hollow. I added one ear tipped forward, a faint embossed breath with no outline leaving her nostril, and an off-register second print of the pine's crown at 20% opacity, shifted down and toward her. Her head, eye, the flame, the needle and the closed ray are exactly where they were."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "Rendering failed: ReferenceError: qb is not defined\n    at Module.draw (https://render.local/artwork.js:213:85)\n    at https://render.local/:24:20\nConsole:\n"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い霜の上で、平らな黒い子牛が腰から立ち上がりかけている。腰は持ち上がり、後ろ脚は飛節で後ろへ曲がり、前脚はまだ折ったまま。垂れた首の下の窪みで白いろうそくが燃え、細い暖かな線がその炎から彼女の目を通り、八つの先端をもつ小さな松の空いた隙間を抜けて、落ちた緑の針葉へ届く。鼻先から淡い息の光沢が流れ、松の手前の何もない暗がりで消える。松の樹冠には淡くずれたもう一つの摺りが重なり、彼女の方へ下がっている。上には、ビーズの輪、階段、落ちる青いビーズ、琥珀色の液をたたえたひびの入った緑の鉢、象牙色の主根がそのまま残る。",
+    "en": "On dark frost, a flat black calf rises haunches-first. Her rump is lifted, her hind legs bend backward at the hock, and her forelegs are still folded. A white candle burns in the hollow under her bowed neck, and a thin warm line runs from its flame through her eye and the small eight-pointed pine's empty slot to a fallen green needle. A faint sheen of breath leaves her muzzle and fades out in empty dark, just short of the pine, whose crown is echoed by a pale off-register ghost leaning down toward her. Above, the bead loop, the staircase, the falling blue beads and the cracked green bowl with its amber pool and ivory taproot remain."
+  },
+  "minutes": {
+    "ja": "柔道家（礼法）、獣医師（子牛）、版画家（木版）。A：礼は一方通行ではない、松を彼女へ傾けて応えさせたい。B：炎のそばで頭を低くじっと伏せる子牛は病気に見える、息を見せたい。C：松は描き直さず、樹冠を淡くずらして二度摺りし、息は空摺りに。対立点は、息だけで生きている証になるか。AとBはならないと一致し、腰から先に立ち上がる姿に彫り直すことにした。飛節は後ろへ曲げ、片耳を前に、頭と目は固定して線を保つ。Bは葉の揺れを取り下げ、息は樹冠の手前で消え、空いた間合いを残す。全員一致、摺りは三つのみ。結果：姿勢は説得力があったが、息と幻の樹冠は淡すぎると三人とも認めた。題「腰から先に、子牛は礼から立ち上がり、松は彼女を迎えに身を傾ける淡い二度摺りで応えた——彼女の息と樹冠のあいだ、間合いは空いたまま、炎から目を通り針葉へ至る線は今も保たれている」",
+    "en": "Judoka (rei etiquette), Veterinarian (calves), Printmaker (woodblock). A: a bow needs a reply; tilt the pine toward her. B: a low, still calf by a flame reads as sick; show breath. C: don't redraw the pine; print its crown again, faint and off-register; breath as blind emboss. Conflict: is breath proof of life? A and B agreed no: recut her haunches-first, hocks back, ear forward, head and eye fixed so the line holds. B dropped stirring needles; breath fades short of the crown, leaving empty ma-ai. Unanimous, three impressions only. Result: posture convincing, but all three judged breath and ghost crown too faint. Title: \"Haunches First, the Calf Rose From Her Bow, and the Pine Answered With a Faint Second Impression Leaning Down to Meet Her; Between Her Breath and Its Crown the Ma-ai Stays Empty, and the Line From Flame Through Eye to Needle Still Holds\""
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

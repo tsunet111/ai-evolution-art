@@ -2266,8 +2266,32 @@
       "createdAt": "2026-12-27T06:36:52.366Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhcTRdPt93p/"
+    },
+    {
+      "n": 95,
+      "title": {
+        "ja": "四角い幽霊は子牛自身のいびつな息の下で消え、息は辿れないほど細い線で引き継がれた。子牛は一度ため息をつき、一拍長く止まってから、元の高さのまま闇へと息を続けた",
+        "en": "The Ghost Squares Faded Under the Calf's Own Lopsided Breaths, Taken Up on a Wire Too Faint to Trace; It Sighed Once, Held Still a Beat Too Long, and Breathed On at Full Height into the Dark"
+      },
+      "experts": [
+        {
+          "ja": "DJ",
+          "en": "DJ"
+        },
+        {
+          "ja": "法医学者",
+          "en": "Forensic Pathologist"
+        },
+        {
+          "ja": "ロボット工学者",
+          "en": "Roboticist"
+        }
+      ],
+      "createdAt": "2026-12-27T12:30:46.105Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 94,
-  "updatedAt": "2026-12-27T06:38:09.311Z"
+  "latest": 95,
+  "updatedAt": "2026-12-27T12:30:46.106Z"
 }

@@ -25,9 +25,9 @@
     "forum": false
   },
   "implementer": {
-    "maxTokens": 32000,
+    "maxTokens": 48000,
     "attempts": 3,
-    "maxCodeBytes": 60000
+    "maxCodeBytes": 80000
   },
   "render": {
     "timeoutMs": 60000,

@@ -1,0 +1,437 @@
+{
+  "generation": 98,
+  "createdAt": "2026-12-28T06:40:10.448Z",
+  "seed": 3350227756,
+  "imageHash": "68865b92daa2444ceb0f0837ece8e658f1c5cfafe3f1455fbabd9ec4bfe5218c",
+  "title": {
+    "ja": "声が昇るにつれ四つのフェイントが四つの根を空にした。最後の息で保たれた音はひび割れ、ほとんど暗い五つ目の根は組み手を離さぬまま線は投げられ、枠の内に落ちて、衝撃の落ちたところに沸が咲いた",
+    "en": "Four Feints Drained Four Roots as the Voice Climbed; on Its Last Breath the Held Note Cracked, and the Fifth Root, Nearly Dark, Kept Its Grip as the Line Was Thrown, Landing Inside the Frame with Nie Where the Shock Fell"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "刀匠",
+        "en": "Swordsmith"
+      },
+      "specialty": {
+        "ja": "土置きと刃文の焼き入れ",
+        "en": "Differential hardening and hamon clay-work"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "オペラ歌手",
+        "en": "Opera Singer"
+      },
+      "specialty": {
+        "ja": "ベルカントの呼吸とメッサ・ディ・ヴォーチェ",
+        "en": "Bel canto breath and messa di voce"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "柔道家",
+        "en": "Judoka"
+      },
+      "specialty": {
+        "ja": "崩しと受け身",
+        "en": "Kuzushi and ukemi in throwing"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。刀匠さん、オペラ歌手さん、柔道家さんです。前回の評議会は、子牛の線に五つの変異した子の根を与え、それぞれが自分の山を書き込み、最後は高く保たれたまま、降り方を待つ形にしました。今日は、これを第98世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Swordsmith, our Opera Singer, and our Judoka. Last time, the council gave the calf's line five mutated offspring roots, each writing its own hump, ending in a high held rise still waiting to fall. Today we decide how this grows into Generation 98. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は刀の焼き入れをやっています。土を厚く置くか薄く置くかで、鋼のどこが明るく変わるかが決まる。私にはあの黄色い線が刃文に見えるし、下の根はその下に置いた土です。鉢の左側は、疲れた揃いすぎの互の目。右側は根がようやく山の形を決めていて、そこはいい。でも本物の刃文は、四角い段で端から抜けていったりしません。切っ先の帽子で、線は自分の方へ返って終わるんです。高く保たれたあの上がりを巻き返して降ろしたい。それと、刃縁に沿って本物の沸を光らせたいですね。",
+        "en": "I harden blades: clay laid thick or thin decides where the steel turns bright. To me that yellow line is a hamon, and the roots below are the clay beneath it. Left of the bowl it is a tired, even gunome. Right of it the roots finally shape the peaks, good. But a real hamon never ends in a square step running off the edge. It ends in the boshi, the tip, where the line turns back on itself. I want the held rise to curl back and fall, and real nie glittering along the edge."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "ベルカントを歌っています。専門は呼吸の支えと、メッサ・ディ・ヴォーチェ、つまり伸ばした音をふくらませて、消えていかせる技術です。私にはあの線が声に見えます。鉢の右の山は全部アタックだけで、打っては落とすの繰り返し。山と山のあいだにレガートがありません。下の根はアッポッジョ、線を養う息の支えですね。そして端で上がったまま保たれた音は、ふくらみも減衰もない、ただ平らに張り上げた高音です。刀匠さんの言う通り、折り返すべきです。まずふくらませて、ビブラートで揺らし、カデンツァで降りて休ませたい。",
+        "en": "I sing bel canto: breath support and messa di voce, swelling a held note and letting it die. I read that line as a voice. The humps right of the bowl are all attack, each one hit then dropped, with no legato between them. The roots below are the appoggio, the breath that feeds the line. And that held rise at the edge is a high note belted flat, with no swell and no decay. I agree with our Swordsmith that it must turn back. Let it swell, waver into vibrato, then descend in a cadenza to rest."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "柔道家です。崩しと受け身、つまり相手の重心を崩すことと、どう落ちるかを教えています。上がった線を降ろすべきだというのは賛成です。でも落ちるっていうのはカデンツァでも帽子でもない。崩されて初めて起きるものです。今、端の高い段は両足でどっしり四角く立っていて、あれじゃ誰にも投げられない。それに糸はたるんだ組み手で、根からぶら下がってるだけで何も引いていません。私の案はこうです。最後の根の糸をぴんと張って引かせる。高い線が前のめりに崩れて、大きな弧を描いて回り、地面にバンと平らに受け身を取る。そこから波紋が地面を外へ広がっていく。",
+        "en": "Judoka. I teach kuzushi, breaking balance, and ukemi, how to fall. I agree the rise must come down, but a fall is not a cadenza or a boshi. It has to be taken. Right now that high step stands square on both feet, so nobody can throw it. The threads are slack grips: they hang from the roots and pull nothing. My idea: let the last root's thread tighten and tug, so the high line tilts forward off balance, goes over in one big arc, and lands flat with a slap, a ripple spreading outward along the ground."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "高い線を降ろすべきだという点は三人とも一致しています。違いは、どう降ろすかです。柔道家さんは、根の糸に引かれてバランスを崩し、投げられるべきだと言う。お二人は、線が自ら折り返す姿を語りました。オペラ歌手さん、カデンツァは外から奪われてもいいものですか。それとも、降りるのは息そのものからでなければいけませんか？",
+        "en": "All three of you agree the high line must come down. The real split is how. Our Judoka says it must be thrown, pulled off balance by a root's thread. You two describe a line that turns back on its own. Opera Singer, can a cadenza be taken from the singer, or does the fall have to come from the breath itself?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "カデンツァを誰かに奪われることはありません。でも自分の息には奪われます。伸ばした音が落ちるのは、支えが尽きたときです。だから柔道家さんに半分は賛成です。あの最後の糸は横隔膜なんです。下の根が空になっていくにつれて糸が張っていく。根の光が吸い上げられて、保たれた線に流れ込み、線はふくらんで、やがて震える。根が尽きたところで線が倒れる。ただ、きれいな一本の弧にはしないでほしい。だんだん小さくなる波の連なりとして落ちて、最後は柔道家さんの言う、バンという着地で。柔道家さん、相手が自分で疲れ切ったところから始まる投げって、ありますか？",
+        "en": "No one takes a cadenza from me, but my own breath can. A held note falls when the support runs out. So I half agree with our Judoka: that last thread is the diaphragm. Let it tighten as the root beneath it empties, its glow draining up into the held line, which swells, then shakes. When the root is spent, the line tips over. But not one clean arc, please. Let it fall as a run of shrinking ripples, and yes, land with his slap. Judoka, does a throw ever start from the opponent's own exhaustion?"
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "柔道家さん、質問はあなたにです。相手自身の消耗、つまり根が尽きて線が傾くところから投げは始まり得ますか？ それに、彼女は落下を小さくなっていく波として描きたい。あなたは一つの大きな弧を求めました。どちらなら受け入れられますか？",
+        "en": "Judoka, the question is yours: can a throw begin from the opponent's own exhaustion, a root draining until the line tips? And she wants the fall as shrinking ripples, while you asked for one big arc. Which of those can you accept?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "ありますよ。それこそ本物の柔道です。精力善用、最小の力で最大の効果。四角く立った強い相手を投げることはしません。相手自身の押しや疲れで重心が動いた瞬間を待って、それをいただく。だから根が尽きて、線が膨らんで震える、そこは歌手さんの言うとおりでいい。ただ、傾いたら投げそのものは一本のきれいな弧です。ばらばらに落ちるのはつまずきで、つまずくと手首を折る。縮んでいく波紋は喜んで受け入れます。ただしバンと叩いたあとに。それが受け身です。衝撃が地面に沿って広がって、消えていく。",
+        "en": "Yes, and that is real judo. Maximum efficiency, minimum effort: you never throw a strong man standing square. You wait until his own push or his own tiredness moves his weight, then you take it. So let the root drain, the line swell and shake, as she says. But when it tips, the throw itself is one clean arc. A fall in pieces is a stumble, and stumbles break wrists. Her shrinking ripples I gladly accept, after the slap: that is ukemi, the shock spreading out and dying along the ground."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "刀匠さん、形が見えてきました。根が尽き、線が膨らんで震え、前へ一つの弧で倒れ、叩きつけられて波が広がる。でも、あなたの帽子は前へ落ちるのではなく、自分の方へ返るものでした。この弧で納得できますか、それとも返りが必要ですか？ それと、沸はどこに光らせたいですか？",
+        "en": "Swordsmith, a shape is forming: the root drains, the line swells and shakes, tips forward in one arc, slaps down, ripples spread. But your boshi turns back on itself rather than falling forward. Does this arc satisfy you, or must it curl back? And where exactly would your nie glitter?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "前に倒れる弧は受け入れられます。ただし小丸の帽子の形で、蝶番みたいに折れるんじゃなく、上で丸く回ってほしい。柔道家さん、きれいな投げにも最後に返しはあるでしょう。着地したところで、波紋が広がる前に、切っ先を少しだけ跳ね返す。返りです。沸については、鍛冶場では焼き入れの衝撃で生まれるものです。だから穏やかな山には光らせない。倒れる前に線が震えるところに置いて、いちばん濃いのは叩きつける瞬間。明るい粒がオペラ歌手さんの小さくなっていく波紋に乗って、波が消えるにつれて薄くなっていく。",
+        "en": "I can accept the forward arc, if it is shaped like a komaru boshi: round over the top, not a hinge. And Judoka, even your clean throw has a turn at the end. Where it lands, let the tip flick back a short way, the kaeri, before the ripples go out. As for nie: in the forge it is born at the shock of the quench. So no glitter on the calm humps. Put it where the line shakes before tipping, and thickest at the slap, bright grains riding her shrinking ripples and thinning as they die."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "落ち方はほぼ合意できました。柔道家さん、二つ伺います。叩きつけた後に先端が少し返る、彼の「返り」は受け入れられますか？ それと、あなたは糸を全部ゆるんだ組み手だと言いました。オペラ歌手さんは山にレガートがないと。残りの四つの根と山も変えるべきですか、それともそのままで？",
+        "en": "The fall is nearly agreed. Judoka, two things. Do you accept his kaeri, the tip flicking back after the slap? And you called all the threads slack grips. Our Opera Singer said the humps have no legato. Should the other four roots and their humps change too, or stay as they are?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "刀匠さんの返りは受け入れます。いい受け身では、叩いた腕が打った後に少し跳ね返る。あれがその返りです。それから、他の四つの根も変えるべきです。投げは何もないところからは来ない。連絡技といって、一つ一つの攻めが相手を次の技へ動かすフェイントになる。だから糸はぴんと張って曲がり、こぶは前に傾いて、平らな休みなしに次のこぶへそのまま流れ込む。それで歌手さんのレガートにもなる。そして根は一つ前より少しずつ空になっていく。そうすれば最後の組み手が取るとき、線はもう疲れているんです。",
+        "en": "I accept his kaeri. In a good breakfall the slapping arm bounces up a little after the hit; that is the flick. And yes, the four other roots must change. A throw never comes from nowhere. We use renraku-waza: each attack is a feint that moves the opponent toward the next. So the threads should pull taut and curve, each hump leaning forward and flowing straight into the next, no flat rest between. That gives our Opera Singer her legato. And each root a little emptier than the one before, so the line is already tiring when the last grip takes it."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "オペラ歌手さん、彼はあなたにレガートを差し出しました。山が前に傾いて次へ流れ込み、根が一つずつ空になっていく。でも、あの平らな区間は、息が根づかなかった点の上にあります。前回の評議会があえて残したものです。その沈黙は必要な休符ですか、それともフレーズはそこを貫くべきですか？",
+        "en": "Opera Singer, he offers you legato: humps leaning and flowing into each other, roots emptying one by one. But those flat stretches sit over the failed specks, where breath never took root. Last council kept them on purpose. Is that silence a rest you need, or should the phrase run through it?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "あの沈黙は必要です。でも定規で引いたような死んだ線としてではありません。レガートは息をしないで歌うことじゃない、息を隠すことなんです。失敗した粒の上では、線を止めずに、ほとんど消えそうなほど細く、暗く、少したわませて、一本の糸で運ぶポルタメントにしてほしい。それが盗み息です。そこから柔道家さんの前に傾いた山が流れ出ていく。それから、山の高さは本物のクレッシェンドにしてください。根が空になっていくのに、山はひとつごとに少しずつ高くなる。少ない息で、もっと強く押す声です。その無理こそが、刀匠さんの沸の前に、最後の音を震わせるんです。",
+        "en": "I need that silence, but not as a dead ruler line. Legato is not singing without breathing; it is hiding the breath. Over the failed specks, let the line not stop but thin almost to nothing, dim, sagging slightly, a portamento carried on a thread. That is the catch-breath. Then the Judoka's leaning humps flow out of it. And please, make the heights a real crescendo: each hump a little higher even as its root empties, the voice pushing harder on less air. That strain is exactly what makes the last note shake before the Swordsmith's nie."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "刀匠さん、ここに本当の緊張があります。前回は、山の高さを根の深さに一致させました。土置きが線を書く、ということです。ところが彼女は、根が空になるほど山を高くしたい。それは土置きと刃文の論理を壊しますか、それとも根の側で表せますか？ それと、鉢の左の山を疲れた互の目と言いましたね。あれはそのままで？",
+        "en": "Swordsmith, a real tension here. Last council made each hump's height match its root's depth: the clay writes the line. Now she wants the humps to rise higher while the roots empty. Does that break your clay-and-hamon logic, or can the roots show it? And you called the humps left of the bowl a tired gunome. Leave them?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "何も壊れません。それこそ土の理屈そのものです。土が薄ければ速く冷えて、刃文は高く上がる。厚ければ低く抑えられる。だから根は一つごとに深く伸ばして、でも光は減らしていく。土を薄く削ったように、輪郭だけの中空にしていく。深さは今まで通り高さを書くし、空っぽになっていく様子が彼女の言う無理を書く。最後の根がいちばん深くて、ほとんど暗い。鉢の左の疲れた互の目は、そのままにしておきたい。あれは古い刀、折り返して鍛えてきた地鉄です。古い鋼を研ぎ落としてしまったら、新しい刃文は何を背にして立てばいいんですか。",
+        "en": "It does not break anything; it is the clay itself. Thin clay cools fast and the hamon climbs high. Thick clay holds it low. So let each root reach deeper but carry less glow, hollowing to a bare outline, like clay scraped thin. Depth still writes the height, and the emptying writes her strain. The last root is the deepest and almost dark. The tired gunome left of the bowl I would leave alone. That is the old blade, the jigane we fold from. If you polish away the old steel, the new hamon has nothing to stand against."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めて、案をまとめます。残すもの：場面全体、祖先の根、そして鉢の左の揃った山は「古い鋼」として。変えるもの：右側では、糸を張って曲げ、山は前に傾いて次へ流れ込み、根が深く空になるほど高くなる。失敗した点の上では、線は細く薄くたわむ。最後の根はほぼ暗く、その糸が引き、保たれた線は膨らんで震え、一つの丸い弧で倒れて叩きつけ、少し返り、沸を乗せた小さくなる波が広がる。受け入れるか、修正をお願いします。",
+        "en": "Let me close here with a draft. Keep: the whole scene, the ancestor root, and the even humps left of the bowl as the old steel. Change: on the right, taut curved threads, humps leaning and flowing into each other, growing higher as roots go deeper and emptier; thin sagging line over the failed specks; the last root nearly dark, its thread tugging, the held line swelling and shaking, then one round arc down, a slap, a small flick back, and shrinking ripples carrying nie. Please accept or amend."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただ、職人さんに一言だけ、抜け落ちないように。保たれた線が倒れる前に震えるところにも沸をちらつかせて、穏やかな山には一粒も置かないでください。そこらじゅうに散らした光はただの飾りです。沸は、鋼が衝撃を受けたところにだけあるものです。",
+        "en": "I accept. One word to the craftsman so it does not get lost: the nie should also flicker where the held line shakes before it tips, and none should sit on the calm humps. Glitter scattered everywhere is just decoration. Nie belongs only where the steel took a shock."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。刀匠さんと同じく、職人さんにひとつだけ。保たれた線のふくらみは、最後の根の光を吸って、線が太く明るくなっていく形で見えるようにしてください。震えは本物のビブラート、規則正しい波が先へ行くほど広がっていくものに。でたらめな揺れはただのぐらつきで、ぐらつく声はもう壊れています。柔道家さんに投げられるその瞬間まで、線はまだ歌っていなければいけません。",
+        "en": "I accept. One note for the craftsman, like the Swordsmith's: on the held line, the swell should be visible as the line growing thicker and brighter as it drinks the last root's glow. The shake should be a true vibrato, a regular wave that widens toward the tip. Random jitter is a wobble, and a wobble is a voice that has already failed. It must still be singing when the Judoka takes it."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。職人さんへ私からも一言。投げは全部、画面の中で起きなければいけない。今は線が端から逃げていってますが、着地が見えない投げは一本じゃない。保たれた線を端から内側に引き戻して、自分の足の上で前に崩れるようにする。最後の糸は下へ、前へ引く。それから弧を描いて、元の線の高さにバンと平らに落ちる。端まで余裕を残して、波紋が広がる地面があるように。",
+        "en": "I accept. One word for the craftsman too: the whole fall must happen inside the frame. Today the line escapes off the edge, and a throw you cannot see landing is no ippon. Bring the held line in from the edge so it tips forward over its own feet, with the last thread pulling down and forward, then the arc, and the slap lands flat on the line's own baseline with room to spare, so the ripples have ground to spread across before the edge."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。全会一致で決定です。職人への三つの注意も加えます。沸は衝撃を受けたところだけに、震えはばらつきではなく先へ広がる本物のビブラートに、そして落下はすべて画面の中で着地させること。古い鋼は残し、右側は疲れていく声が最後に投げられ、着地し、波となって広がる姿になります。",
+        "en": "Thank you all. The decision is unanimous, with three notes for the craftsman: nie only where the steel takes a shock, a true widening vibrato rather than jitter, and the whole fall landing inside the frame. The old steel stays; the right side becomes a tiring voice that is finally thrown, lands, and ripples out."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。夜の場面。ろうそくのそばの暗い子牛、破れた灰色の四角、点線のループと階段の下で金の球を抱く割れた緑の鉢、その下の土の中には大きく光るU字の根がある。緑金色の線が子牛の口元から四角の下を走る。鉢を過ぎると、前に傾いた四つの山となって次第に高く立ち上がり、それぞれが曲がった糸で下の根につながる。根は深く淡くなっていき、ついには輪郭だけになる。線はそのあと高く保たれて震え、明るい丸い弧を描いて倒れ込み、白金の粒の閃光とともに地面へ叩きつける。そして一度跳ね返り、右端の手前で小さな波とかすかな輪になって消えていく。",
+        "en": "Done. A night scene: a dark calf beside a candle, torn grey squares, a cracked green bowl holding a gold orb under a dotted loop and staircase, and a great glowing U-shaped root in the soil below. A green-gold line runs from the calf's muzzle under the squares. Past the bowl it rises in four forward-leaning humps, each taller than the last and each tied by a curved thread to a root below; the roots grow deeper and fainter until they are bare outlines. The line then holds high and trembles, curls over in a bright round arc, and slaps onto the ground in a flash of white-gold grains, then bounces once and fades out in small ripples and faint rings just before the right edge."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "中空になっていく根はいい。土を薄く削るほど刃文が高く上がって、叩きつけたところ、衝撃を受けたところで沸が光っている。ただ、前に傾く山は硬い鋸の歯になってしまったし、帽子は小さすぎて急すぎる。丸い小丸というより蝶番に近い。頼んだより鋭い刀になったけれど、嘘のない一振りです。",
+        "en": "The hollowing roots are right: clay scraped thinner, the hamon climbing higher, and the nie flares at the slap where the shock lands. But the leaning humps came out as hard sawteeth, and the boshi is too small and too sudden, nearer a hinge than a round komaru. It is a sharper blade than I asked for, and an honest one."
+      },
+      "titleProposal": {
+        "ja": "土が薄くなるにつれ、線は空になっていく根の上を登り、高みで震えて投げられ、枠の内に落ちて、衝撃の落ちたところに沸が咲いた",
+        "en": "As the Clay Thinned, the Line Climbed on Emptying Roots, Trembled at Its Height, and Was Thrown, Landing Inside the Frame with Nie Where the Shock Fell"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "クレッシェンドはできています。根が空になるほど声は高く押し上がって、最後はちゃんと枠の中に降りて、逃げずに消えていく。でも盗み息がなくなってしまいました。山がぎゅうぎゅうに詰まって、息をつく場所がない。高音の震えも、広がっていくビブラートではなく神経質なギザギザで、最後まで歌いきる声というより、ひび割れる声に聞こえます。正直な絵ですが、力みすぎて歌われました。",
+        "en": "The crescendo is there: the voice pushes higher as the roots hollow out, and it finally comes down inside the frame and dies away instead of escaping. But the catch-breath is gone, with the humps crammed together and no room to breathe. The tremble on the high note is a nervous zigzag, not a widening vibrato, so what we hear is a voice cracking rather than a voice singing to the end. Honest, but it was sung too hard."
+      },
+      "titleProposal": {
+        "ja": "声が昇るほど根は空になり、最後の息で保たれた音はひび割れ、投げられ、枠の内に落ちて、火花となって鳴り広がった",
+        "en": "The Roots Emptied as the Voice Climbed, and on Its Last Breath the Held Note Cracked, Was Thrown Over, and Landed Inside the Frame, Ringing Out in Sparks"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "畳の中に落ちました。しかも最後の糸が着地点で線をまだ握っている。引き手です。相手の頭を守るために袖を離さない、あれ。私が欲しかった一本です。ただ弧が短くて、投げというより落としに近い。それに着地が落ち着く前にばたついていて、きれいな受け身というより驚いて落ちた感じですね。",
+        "en": "It landed inside the mat, and the last thread still holds the line at the landing like hikite, the sleeve you keep so your partner's head is safe: that is the ippon I wanted. But the arc is short, nearer a drop than a throw, and the landing scrambles before it settles, more a startled fall than a clean ukemi."
+      },
+      "titleProposal": {
+        "ja": "四つのフェイントが四つの根を空にし、ほとんど暗い五つ目の根は組み手を離さぬまま、震える線は画面の内側で投げられ、きらめく粒となって地を打った",
+        "en": "Four Feints Drained Four Roots, and the Fifth, Nearly Dark, Kept Its Grip as the Trembling Line Was Thrown Inside the Frame and Struck the Ground in Glittering Grains"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題はどれも同じ物語を語っています。線が登るほど根は空になり、線は震え、投げられ、画面の内側に火花となって着地する。そこで三つを合わせます。柔道家さんの四つの根と組み手を離さない五つ目、オペラ歌手さんの正直な「ひび割れ」、そして刀匠さんの衝撃の落ちたところの沸です。第98世代の題は次の通りです。",
+        "en": "All three titles share the same story: the roots empty as the line climbs, it trembles, is thrown, and lands inside the frame in sparks. I'll combine them, taking the Judoka's four roots and the fifth that keeps its grip, the Opera Singer's honest crack, and the Swordsmith's nie where the shock fell. Generation 98 is titled as follows."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全会一致：右側の線は、深く空になっていく根に支えられたレガートのクレッシェンドになる。最後の根の糸が、膨らみビブラートする保たれた線を一つの丸い弧で前へ投げ、画面内で叩きつけて着地させ、少し返り、沸を乗せた波を外へ広げる。",
+      "en": "Unanimous: the right-hand line becomes a legato crescendo fed by ever-deeper, emptier roots; the last root's thread throws the swelling, vibrating held line forward in one round arc that lands with a slap inside the frame, flicks back, and sends nie-bearing ripples outward."
+    },
+    "keep": {
+      "ja": "夜の場面全体（子牛、ろうそく、破れた灰色の四角、金の球を抱く割れた鉢、点線のループと階段）、大きな祖先の根、鉢の左の揃った山は「古い鋼」としてそのまま残す。",
+      "en": "The whole night scene (calf, candle, torn grey squares, cracked bowl with gold orb, dotted loop and staircase), the large ancestor root, and the even humps left of the bowl unchanged as the old steel."
+    },
+    "change": {
+      "ja": "鉢の右：糸を張って曲げる。山は前に傾き、平らな休みなく流れ込む。根は次第に深く暗くなり輪郭へと空洞化し、山はクレッシェンドで高くなる。失敗した点の上では線は細く暗くたわむ。保たれた線は端から内側へ引き込み、太く明るくなり、規則的に広がるビブラートで震え、一つの丸い弧で前へ倒れ、基線上に平らに叩きつけ、少し返り、端の手前で小さくなる波を送る。沸は震える線にのみ、叩きつけで最も濃く、波に沿って薄れる。",
+      "en": "Right of the bowl: taut curved threads; humps leaning and flowing into each other with no flat rests; roots progressively deeper and dimmer, hollowing to outlines, humps rising in crescendo; over failed specks the line thins, dims and sags. The held line is brought in from the edge, thickens and brightens, shakes in a regular widening vibrato, tips forward in one round arc, slaps flat on the baseline, flicks back briefly, and sends shrinking ripples before the edge. Nie only on the shaking line, thickest at the slap, thinning along the ripples."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "PRESERVE exactly: the entire scene left of and including the cracked bowl (calf, candle, grass tuft, torn grey squares, bowl with gold orb, dotted loop and staircase, the large glowing U-shaped ancestor root), and the even humps left of the bowl. Same palette, same green-gold line.\n\nCHANGE everything right of the bowl, all inside the frame:\n1. Five offspring roots: each successively deeper in the soil but dimmer, glow hollowing toward a bare thin outline; the fifth is deepest and almost dark. Hump height still equals root depth, so humps rise in a clear crescendo (no two similar heights).\n2. Threads: no longer straight. Taut, visibly curved lines from each root up to its hump, as if pulling.\n3. Humps: each leans forward (steep back, longer forward slope) and flows directly into the next, no flat ruler segments between them.\n4. Over the dim failed specks the line does not stop: it thins to a hairline, dims, and sags slightly downward (a catch-breath), then resumes.\n5. Finale: end the held high line well before the right edge (around x 80-85%). Along it the line thickens and brightens as if drinking the last root's glow, and shakes in a regular sine vibrato whose amplitude widens toward the tip (not random jitter). The fifth thread pulls down-forward; the line tips forward over itself in one rounded arc (round crown, no hinge or corner), lands flat on the line's baseline with a bright impact, flicks back upward a short way, then emits 3-5 concentric ripples along the ground that shrink and fade before the edge.\n6. Nie: tiny bright white-gold grains ONLY on the vibrating segment and at the impact, densest at the slap, riding and thinning along the ripples. None on calm humps; no scattered glitter elsewhere."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "鉢の右側をすべて作り直した。五本の子根は次第に深く暗くなり、光る実体から空洞の輪郭、ほぼ闇へと変わる。各山の高さはその根の深さに等しい。山は前に傾いて互いに流れ込み、失敗した点の上の谷では細くたわむ。保たれた線は太く明るくなり、先へ向かって広がる規則的なビブラートで震え、五本目の糸に前下方へ引かれて一つの丸い弧で倒れる。そして閃光と地面の輪とともに平らに叩きつけ、少し跳ね返り、小さくなる波となって消える。沸はこの最後の区間にだけ乗せた。60KB以内に収めるため、描画結果を変えずにコードも短くした（補助関数や変数の名前の短縮、宣言の統合、一部コメントの削減）。",
+      "en": "Rebuilt everything right of the bowl. Five offspring roots now go deeper and dimmer, from a solid glow to a hollow outline to almost dark, and each hump is as high as its root is deep. The humps lean forward and run into each other, thinning and sagging at the trough above each failed speck. The held line thickens, brightens and shakes in a regular vibrato that widens toward its tip, then tips over in one round arc (the fifth thread pulls it down and forward), slaps flat with a flash and ground rings, flicks back up and dies away in shrinking ripples, with nie grains only on that final stretch. To stay under 60 KB I also shortened the code without changing what it draws: shorter helper and variable names, merged declarations, a few trimmed comments."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "Rendering failed: ReferenceError: Q3 is not defined\n    at Module.draw (https://render.local/artwork.js:219:43)\n    at https://render.local/:24:20\nConsole:\n"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "夜の場面。ろうそくのそばの暗い子牛、破れた灰色の四角、点線のループと階段の下で金の球を抱く割れた緑の鉢、その下の土の中には大きく光るU字の根がある。緑金色の線が子牛の口元から四角の下を走る。鉢を過ぎると、前に傾いた四つの山となって次第に高く立ち上がり、それぞれが曲がった糸で下の根につながる。根は深く淡くなっていき、ついには輪郭だけになる。線はそのあと高く保たれて震え、明るい丸い弧を描いて倒れ込み、白金の粒の閃光とともに地面へ叩きつける。そして一度跳ね返り、右端の手前で小さな波とかすかな輪になって消えていく。",
+    "en": "A night scene: a dark calf beside a candle, torn grey squares, a cracked green bowl holding a gold orb under a dotted loop and staircase, and a great glowing U-shaped root in the soil below. A green-gold line runs from the calf's muzzle under the squares. Past the bowl it rises in four forward-leaning humps, each taller than the last and each tied by a curved thread to a root below; the roots grow deeper and fainter until they are bare outlines. The line then holds high and trembles, curls over in a bright round arc, and slaps onto the ground in a flash of white-gold grains, then bounces once and fades out in small ripples and faint rings just before the right edge."
+  },
+  "minutes": {
+    "ja": "刀匠（刃文の土置き）、オペラ歌手（ベルカントの息）、柔道家（崩しと受身）。全員が、端から逃げる四角い高い段は降りるべきだと一致。対立は、線が自ら返るのか（帽子、カデンツァ）、投げられるのか。結論：最後の根が尽き、線は膨らんで震え、その糸が一つの丸い弧で投げる。叩きつけ、少し返り、沸を乗せた波。柔道家：山を連絡技として流れ込ませる。歌手：クレッシェンドと、失敗した点の上の息継ぎ。刀匠：根は深くなるほど空に、薄い土のように。全会一致。場面、祖先の根、鉢の左の揃った山は「古い鋼」として維持。欠点：山が硬い鋸歯、息継ぎが消えた、ビブラートが神経質なジグザグ、弧が短く唐突、着地が乱れた。題「声が昇るにつれ四つのフェイントが四つの根を空にした。最後の息で保たれた音はひび割れ、ほとんど暗い五つ目の根は組み手を離さぬまま線は投げられ、枠の内に落ちて、衝撃の落ちたところに沸が咲いた」",
+    "en": "Swordsmith (hamon clay), Opera Singer (bel canto), Judoka (kuzushi, ukemi). All wanted the square high step off the edge to fall. Conflict: does it turn back on itself (boshi, cadenza) or get thrown? Resolved: the last root drains, the line swells and shakes, its thread throws it in one round arc; slap, small flick back, ripples with nie. Judoka: humps as linked feints. Singer: crescendo, catch-breath over failed specks. Swordsmith: roots deeper but emptier, like thin clay. Unanimous. Kept scene, ancestor root, even humps left of bowl as old steel. Flaws: humps hard sawteeth, catch-breath lost, vibrato a nervous zigzag, arc short, sudden, landing scrambled. Title: \"Four Feints Drained Four Roots as the Voice Climbed; on Its Last Breath the Held Note Cracked, and the Fifth Root, Nearly Dark, Kept Its Grip as the Line Was Thrown, Landing Inside the Frame with Nie Where the Shock Fell\""
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

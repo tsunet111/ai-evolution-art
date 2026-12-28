@@ -1,0 +1,387 @@
+{
+  "generation": 97,
+  "createdAt": "2026-12-28T00:32:42.406Z",
+  "seed": 2469603299,
+  "imageHash": "71659930f9231a68145320c7db743319d191d60857258dfb92465aadb6db17d7",
+  "title": {
+    "ja": "祖先の根は五つの変異した子を生み、子はそれぞれ自分の鍵を子牛の線に書き込んで、揃えられた拍を破った。息が根づかなかったところで線は書かれぬまま残り、端で線は高く上がって保たれ、どう降りればいいか教えられるのをまだ待っている",
+    "en": "The Ancestor's Root Bore Five Mutated Children, and Each Wrote Its Own Key into the Calf's Line, Breaking Its Drilled Time; Where Breaths Failed to Take Root the Line Stayed Unwritten, and at the Edge It Rose and Held, Still Waiting to Be Told How to Fall"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "人工生命研究者",
+        "en": "Artificial Life Researcher"
+      },
+      "specialty": {
+        "ja": "オートポイエーシスと開放的進化",
+        "en": "Autopoiesis and open-ended evolution"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "暗号学者",
+        "en": "Cryptographer"
+      },
+      "specialty": {
+        "ja": "ストリーム暗号と乱数性の解析",
+        "en": "Stream ciphers and randomness analysis"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "バレエダンサー",
+        "en": "Ballet Dancer"
+      },
+      "specialty": {
+        "ja": "クラシックバレエの音楽性とフレージング",
+        "en": "Classical ballet musicality and phrasing"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。人工生命研究者の方、暗号学者の方、そしてバレエダンサーの方です。前回の評議会では、子牛自身の緑金色の息の線が灰色のプリントを破り、近い息が根を養って口元の草として戻ってくる形に決めました。今日は、これを第97世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Artificial Life Researcher, our Cryptographer, and our Ballet Dancer. Last time, the council had the calf's own green-gold breath line tear through the grey worksheet, with its nearest breaths feeding a root that returns as grass at its mouth. Today we decide how this grows into Generation 97. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "専門はオートポイエーシス、つまり自分で自分を作り出すシステムと、開放的進化です。この絵に見えるのは、ループがひとつだけ閉じた代謝系です。口元から線へ、根へ、そして草へ。細胞ではあるけれど、孤独な細胞ですね。それに鉢を過ぎると、線が完全な正弦波になってしまう。私の分野では、完璧な周期性は死んだ振動子の特徴です。生きたリズムは揺らぐものです。提案です。根に届かずに遠くへ漂った粒子を、落ちた場所に根付かせて、それぞれ小さな根を伸ばさせたい。そして根ごとに、真上の線の拍が少しずつ変わる。ループはひとつではなく、子孫が生まれるんです。",
+        "en": "I study autopoiesis, systems that build themselves, and open-ended evolution. What I see is a metabolism with one closed loop: muzzle, line, root, grass. That's a cell, but a lonely one. And past the bowl the line goes perfectly sinusoidal. In my field, perfect periodicity is the signature of a dead oscillator. Living rhythms jitter. My idea: let the far-drifting particles that missed the root take hold where they land and sprout small roots of their own, each one slightly varying the beat of the line above it. Not one loop. Offspring."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "専門はストリーム暗号と乱数性の検定です。器の右側に見えるのは繰り返し鍵ですね。同じ山、同じ周期、同じ高さ。短いヴィジュネル鍵のようなもので、暗号解読者なら数秒で破れます。死んでいるというAさんの指摘はその通りですが、ランダムな揺らぎを足しても解決にはなりません。ノイズは安っぽい。古典的な解決法はオートキー、つまり平文が自分自身の鍵になる方式です。落ちた粒子の着地点が、次の山の高さと間隔を決めるようにしましょう。線は予測不能になりますが、その理由はあくまで自分自身の履歴です。Aさん、あなたの言う子孫の根は、その記憶を受け継ぐんでしょうか？",
+        "en": "I work on stream ciphers and testing randomness. Right of the bowl I see a repeating key: identical humps, same period, same height. Any cryptanalyst breaks that in seconds, like a short Vigenère key. A is right that it's dead, but random jitter isn't the cure either. Noise is cheap. The classic fix is an autokey: the message feeds its own key. So let each fallen particle's landing spot set the height and spacing of the next hump. The line becomes unpredictable, but only because of its own history. A, would your offspring roots carry that memory?"
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "バレエダンサーです。専門は音楽性、体がカウントをどうフレーズにするかです。子牛の近くの山は不揃いで、ソロのように生きています。でも鉢を過ぎるとメトロノームに合わせて揃えられたコール・ド・バレエになる。同じ跳躍、同じ着地で、誰も呼吸していない。Bさんのオートキーは、実際のダンサーのやり方そのものです。私たちは直前の着地からタイミングをもらう。ただ、そこにフレージングを。上がる前に小さなプリエ、柔らかい着地、そして一度だけ、線がほとんど平らなまま宙に留まってから落ちるバランスを。",
+        "en": "I'm a ballet dancer; my craft is musicality, how a body phrases a count. Near the calf the humps are alive, uneven, like a solo. Past the bowl they become a corps de ballet drilled to a metronome: same jump, same landing, nobody breathing. B, your autokey is how dancers really work. We take our timing from the last landing. But give it phrasing: a small plié before each rise, a soft landing, and one held balance where the line hovers almost flat before it falls."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、Bさんから直接の質問です。あなたの子孫の根は記憶を受け継ぐのでしょうか。それに、ここには本当の分かれ道があります。あなたの案は根とループを増やしますが、BさんとCさんは、自分の着地から拍を整える一本の線を保とうとしています。子孫たちはそれぞれ自分の息の線を持つのですか。それとも、みな子牛の一本の線に戻っていくのですか。",
+        "en": "A, B asked you directly: would your offspring roots carry memory? And there's a real fork here. Your idea multiplies roots and loops, while B and C keep one line that tunes itself from its own landings. Do your offspring each get their own breath line, or do they all feed back into the calf's single line?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、記憶を受け継ぎます。Bさんの自動鍵方式こそ、私に欠けていた仕組みです。遺伝というのは、世代をまたいだ自動鍵にすぎませんから。なので、新しい線は増やしません。線が分かれたら別々の生き物になってしまうし、それはまた別の絵です。線は一本のまま。ただ、遠くの粒子が落ちた場所に小さな根が芽生えて、その根が次の山の高さと間隔を決めるんです。線が自分の子どもたちに書かれていく。Cさんの「バランスで止まる瞬間」も合います。新しい根が途切れるところに置けば、線はそこで宙に浮いたまま、着地の知らせで落ち方が決まるのを待つことになります。",
+        "en": "Yes, they carry memory, and B's autokey is the mechanism I was missing. Heredity is just an autokey across generations. So no new lines; separate lines would be separate organisms, and that's a different picture. One line, but where a far particle lands, a small root sprouts, and that root sets the height and spacing of the next hump. The line is written by its own children. C's held balance fits too: put it where the new roots run out, so the line hovers there, waiting for a landing to tell it how to fall."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、Aさんはあなたのオートキーをそのまま取り入れました。でも、隠された鍵はそもそも見えないものです。見る人には、根が山の形を決めたことは分かりません。暗号学者として、根と山のつながりを見えるようにすべきですか。それとも、リズムがもう機械的ではないと感じさせるだけでいいですか。具体的に、見る人には何が見えるのでしょう。",
+        "en": "B, A has adopted your autokey wholesale. But a hidden key is invisible by design. A viewer can't see that a root set a hump. As a cryptographer, should the link between each root and its hump be visible, or should people only feel that the rhythm is no longer drilled? Concretely, what would they see?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "ケルクホフスの原理です。仕組みは公開し、秘密にするのは鍵だけ。だから配線は見せましょう。小さな根から一本ずつ、髪の毛ほどの緑金色の糸がまっすぐ上に伸びて、その根が決める山につながる。根の長さが山の高さと一致していて、深い根なら高い山になる。隠れたままなのは、粒子がなぜそこに落ちたかだけです。それにCさんのバランスにも意味が生まれます。ちょうど糸が一本も届いていない場所に置くんです。その平らな区間は、次の鍵ビットを待っている線、まだ書かれていないことが目に見える場所になります。",
+        "en": "Kerckhoffs's principle: the mechanism should be public, only the key is secret. So show the wiring. Each small root sends one hair-thin green-gold thread straight up to the hump it sets, and the root's length matches the hump's height, so a deep root gives a tall rise. What stays hidden is why a particle landed where it did. And C's held balance gets meaning: it sits exactly where no thread arrives. That flat stretch is the line waiting for its next key bit, visibly unwritten."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、あなたに問いかけです。Bさんは、それぞれの根から山へまっすぐ細い糸を伸ばしたいと言っています。ダンサーの目には、それは自分のタイミングを見つける身体に見えますか。それとも、糸で操られるマリオネット、また訓練された動きに見えますか。それと、プリエと保ったバランスは具体的にどこに置きますか。",
+        "en": "C, a challenge for you. B wants a thin thread from each root straight up to its hump. To a dancer's eye, does that read as a body finding its own timing, or as a marionette on strings, drilled again? And where exactly do your plié and held balance go?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "上からの糸ならマリオネットです。でも下からの糸は床で、跳躍はどれも床を押すところから始まる。だからBさんの糸は受け入れます。ただ二つ変えたい。まず、ぴんと張った直線にしないこと。背骨みたいに、少しだけしならせてほしい。それから、糸をつなぐのは山の頂点じゃなくてプリエ。上がる直前に基準線より少し沈む小さなくぼみがあって、糸はそこに届く。そこが押す瞬間です。そして最後の糸を過ぎたら、線は一度だけ上がって、高く平らなまま留まる。ルルヴェのバランスのように、まだ待っているんです。",
+        "en": "Strings from above make a marionette. Strings from below are the floor, and every jump starts by pushing into the floor. So I accept B's threads, with two changes. First, they shouldn't be taut and straight. Let each one curve slightly, like a spine. Second, tie them to the plié, not the peak: a small dip below the baseline just before each rise, where the thread arrives. That's the push. Then, past the last thread, the line rises once and holds there, high and flat, like a relevé balance, still waiting."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。一本の線、子孫の根、プリエに届く曲がった糸、そして最後に保たれるバランス。Aさん、具体的にしましょう。子孫の根はいくつで、それぞれ違いを持たせるべきですか。それと、子牛の口元にある元の根と草のループはそのまま残しますか。",
+        "en": "We're converging: one line, offspring roots, curved threads arriving at a plié, a held balance at the end. A, let's make it concrete. How many offspring roots, and should they differ from each other? And does the original root and grass loop at the calf's mouth stay as it is?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "子孫は五つ、鉢の右側に。ひとつとして同じにはしません。突然変異のない遺伝は、ただのコピーですから。どれも親の根のU字を小さく写したものですが、少しずつ変異させます。ひとつは深く、ひとつは二股に、ひとつは発育不全、ひとつは横に曲がって、遠くなるほど淡くなる。そうすればBさんのルールで、山も自然に五通りになります。それから、落ちたけれど根付けなかった粒子もいくつか、かすかな点として残したい。選択も目に見えるべきです。子牛のループはそのまま残します。あれは祖先で、ほかはすべてそこから生まれたんです。Cさんのルルヴェは、五つ目の根の先に。",
+        "en": "Five offspring, right of the bowl, and no two identical, because heredity without mutation is just photocopying. Each one is a smaller copy of the parent root's U-shape, but mutated: one deeper, one forked, one stunted, one bent sideways, getting fainter with distance. B's rule then gives five different humps for free. Add a few particles that landed and failed to root, just dim specks. Selection has to be visible too. The calf's loop stays exactly as it is. It's the ancestor; everything else descends from it. C's relevé goes past the fifth root."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めて、案を出します。場面全体と、祖先としての子牛のループは残します。変えるのは器の右側の機械的な山です。変異した五つの子孫の根を置き、それぞれ曲がった糸でプリエにつなぎ、そこから山の形が決まります。最後は保たれたルルヴェです。皆さん、受け入れますか。それとも修正がありますか。",
+        "en": "Let me close and propose a draft. Keep the whole scene and the calf's loop as the ancestor. Change the drilled humps right of the bowl: five mutated offspring roots, each tied by a curved thread to a plié that sets its hump, then a held relevé. Does each of you accept, or what would you amend?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただ、ひとつだけ欠かせない修正があります。失敗も残してください。根と根のあいだに落ちて根付けなかった粒子をいくつか、根も糸もない、かすかな点として。それがないと、五つ全部が成功していることになって、それは進化ではなく設計です。そしてその点の上の線は基線のまま、書かれずに残す。どの着地が拍を生んで、どれが生まなかったのか、見えるようにしたいんです。",
+        "en": "I accept, with one amendment I consider essential: keep the failures. A few particles land between the roots and don't take, just dim specks with no root and no thread. Without them, five perfect successes is design, not evolution. And the line above those specks should stay at baseline, unwritten, so you can see which landings made a beat and which didn't."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。Aさんの言う失敗も、暗号として理にかなっています。使われない着地はヌル文字のようなもので、パターンを偽造しにくくしてくれる。私がどうしても入れたい修正は一つ、規則を厳密に、一貫させることです。山の高さは必ず根の深さと一致させ、山と山の間隔は着地点どうしの間隔と一致させる。職人さんが高さを目分量で決めたら、糸はただの飾り、鍵のない錠前になってしまいます。深い根が一番高い山を、発育不全の根が一番低い山を作る。例外はなしです。",
+        "en": "I accept, and A's failures are good cryptography too: unused landings are like null characters, and they make the pattern harder to fake. My one essential amendment is that the rule must be strict and consistent. Each hump's height must match its root's depth, and the gap between humps must match the gap between landings. If the craftsman picks the heights by eye, the threads are decoration, a lock with no key behind it. The deep root makes the tallest hump, the stunted root the smallest, with no exceptions."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。Aさんの失敗を残す案も嬉しい。レッスンでも、失敗したステップから目が学ぶことがありますから。ただ、各山の形について一つだけ必須の修正を。ダンサーは速く上がって、足裏を転がしながらゆっくり降りる。だから山はプリエから急に上がって、長くて柔らかい坂で降りてほしい。そうしないと、Bさんの厳密なルールでも、大きさが違うだけの同じ跳躍になってしまう。それとルルヴェは、どの山よりも高く、画面の端まで平らなまま保つこと。降ろさないでください。",
+        "en": "I accept, and I'm glad to keep A's failures. In class the missed steps teach the eye too. My essential amendment is about the shape of each hump. A dancer rises fast and lands slowly, rolling down through the foot. So each hump should climb steeply out of its plié and come down with a longer, softer slope. Otherwise B's strict rule still gives us identical jumps, only different sizes. And the relevé must stay higher than every hump and flat all the way to the edge. Don't bring it down."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。三つの修正をすべて取り入れ、全会一致で決定します。場面と、祖先としての子牛のループは残します。器の右側では、変異した五つの子孫の根が、曲がった糸と厳密な規則で線を書きます。どの山も速く上がってゆっくり降ります。根づかなかった着地の上では線は書かれずに残り、最後は高いルルヴェが端まで保たれます。",
+        "en": "Thank you all. The decision is unanimous, with all three amendments adopted. Keep the scene and the calf's loop as the ancestor. Right of the bowl, five mutated offspring roots write the line through curved threads and a strict rule. Each hump rises fast and lands slowly, failed landings leave the line unwritten, and a high relevé holds to the edge."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。夜の場面。黒い子牛がろうそくのそばで水を飲み、その口元から緑金色の線が出て、破れた灰色の四角の下で不揃いな山を描き、点線のループと階段の下にある、光る金の球を抱いたひび割れた緑の器の前を通る。地下では大きく光るU字の根が、子牛の口元の草の房へ戻っている。器の右側では、形の異なる五つの小さな光る子孫の根が暗い土の中に下がり、右へ行くほど淡くなる。それぞれが細く曲がった糸で線の小さなくぼみにつながり、その直後に線は鋭い山を描く。山の高さはその根の深さに比例する。根の間の土の上にはかすかな点があり、その上の線は平らなまま。右端で線は一度だけ最も高い位置まで上がり、まっすぐ画面の外へ続く。",
+        "en": "Done. A night scene: a dark calf drinks beside a candle while a green-gold line leaves its muzzle, makes uneven humps under torn grey squares, and passes a cracked green bowl holding a glowing gold orb beneath a dotted loop and staircase; below, a large glowing U-shaped root runs back to a grass tuft at the calf's mouth. Right of the bowl, five small glowing offspring roots of different shapes hang in the dark soil, growing fainter to the right, each joined by a thin curved thread to a small dip in the line, after which the line rises in a sharp hump whose height matches that root's depth. Dim specks lie on the soil between the roots where the line stays flat, and at the far right the line steps up once to its highest level and runs straight off the edge."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "思っていたよりうまくいきました。五つの小さな根は、ちゃんと大きなU字から変異して生まれた子どもたちに見えるし、その上の線もようやく、叩き込まれた拍ではなく受け継がれたリズムを持っています。心残りは、根付けなかった着地がほとんど見えないこと。選択がかろうじてしか表れていない。それは次の世代への宿題です。",
+        "en": "It worked better than I feared: the five little roots really read as a brood, mutated copies of the big U, and the line above them finally has a heritable rhythm instead of a drilled one. My regret is that the failed landings are almost invisible, so selection is barely there; that's the debt for next generation."
+      },
+      "titleProposal": {
+        "ja": "祖先の根は五つの変異した子を生み、子はそれぞれ自分の拍を子牛の線へ押し上げた。息が落ちて根付かなかったところで線は書かれぬまま残り、最後の子の先で線は高く上がって留まり、まだ生まれていない鍵を待っている",
+        "en": "The Ancestor's Root Bore Five Mutated Children, and Each One Pushed Up Its Own Beat into the Calf's Line; Where Breaths Fell and Failed to Take, the Line Stayed Unwritten, and Past the Last Child It Rose and Held, Waiting for a Key Not Yet Born"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "繰り返し鍵は破れました。器の右側では間隔が一つとして同じではなく、最初の深い根はちゃんと高い山を作っているので、規則を目で確かめられます。ただ、五つの山の高さが近すぎて対応関係を自信を持って読み取れないし、糸はまっすぐな針金のように垂れています。暗号は本物ですが、まだかすかですね。",
+        "en": "The repeating key is broken: no two gaps right of the bowl match, and the deep first root really does give a tall rise, so the rule can be checked by eye. But the five heights are too close to each other to read the mapping with confidence, and the threads hang like straight wires, so the cipher is real but still faint."
+      },
+      "titleProposal": {
+        "ja": "子牛の根から生まれた五つの変異した子が暗い土に根づき、線に自分たちの鍵を書き込んで、揃えられた拍を破った。根づけなかった息の上では線は書かれぬまま残り、端で線は高く上がって留まり、次を待っている",
+        "en": "Five Mutated Offspring of the Calf's Root Took Hold in the Dark Soil and Wrote the Line Their Own Key, Breaking Its Drilled Time; Where Breaths Failed to Root the Line Stayed Unwritten, and at the Edge It Rose and Held, Waiting for the Next"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "跳躍は今、ちゃんと生きていると思います。どれも小さなプリエから押し出して、鋭く上がって、少し柔らかく降りる。同じものは二つとない。でも最後のルルヴェは四角い段差で、足裏を通って体が上がるというより、スイッチが入ったみたい。保ってはいるけれど、まだ呼吸していません。",
+        "en": "The jumps work for me now. Each one pushes out of its little plié, attacks, and comes down a bit more softly, and no two match. But the relevé at the end is a square step, like a switch flipping, not a body rising through the foot. It holds, but it doesn't breathe yet."
+      },
+      "titleProposal": {
+        "ja": "子牛が植えたおぼえのない五つの小さな根が暗い床を押して、その線を書いた。跳躍の高さはひとつずつ違う。根づかなかったところで線は平らなままで、端では一度上がって保たれ、どう降りればいいか教えられるのをまだ待っている",
+        "en": "Five Small Roots the Calf Never Planted Pushed Off the Dark Floor and Wrote Its Line, Each Jump Its Own Height; Where Nothing Took Root the Line Stayed Flat, and at the Edge It Rose and Held, Still Waiting to Be Told How to Fall"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。三つの案を織り合わせました。Aさんの祖先と変異した子、Bさんの揃えられた拍を破る自分たちの鍵、そしてCさんの、どう降りればいいか教えられるのをまだ待っているという結びです。第97世代のタイトルは「祖先の根は五つの変異した子を生み、子はそれぞれ自分の鍵を子牛の線に書き込んで、揃えられた拍を破った。息が根づかなかったところで線は書かれぬまま残り、端で線は高く上がって保たれ、どう降りればいいか教えられるのをまだ待っている」です。",
+        "en": "Thank you. I've woven your three proposals together: A's ancestor and mutated children, B's own key breaking the drilled time, and C's ending, still waiting to be told how to fall. Generation 97 is titled: \"The Ancestor's Root Bore Five Mutated Children, and Each Wrote Its Own Key into the Calf's Line, Breaking Its Drilled Time; Where Breaths Failed to Take Root the Line Stayed Unwritten, and at the Edge It Rose and Held, Still Waiting to Be Told How to Fall.\""
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "線は自らの子孫によって書かれるものになる。変異した五つの根が、曲がった糸でそれぞれプリエにつながり、厳密な規則で山を決める。根づかなかった着地の上は書かれないまま残り、最後に高いルルヴェが待つ。",
+      "en": "The line becomes written by its own offspring: five mutated roots, each linked by a curved thread to a plié, set the humps by a strict rule; failed landings stay unwritten; a high relevé waits at the end."
+    },
+    "keep": {
+      "ja": "夜の場面全体（子牛、ろうそく、金の球のあるひび割れた器、点線のループと階段、破れた灰色の四角）と、祖先としての子牛のループをそのまま残す。口元からの緑金色の線、子牛の近くの不揃いな山、光るU字の根へ沈む粒子、口元の草へ戻る道。",
+      "en": "The whole night scene (calf, candle, cracked bowl with gold orb, dotted loop and staircase, torn grey squares) and the calf's loop unchanged as the ancestor: green-gold line from the muzzle, uneven humps near the calf, particles sinking to the glowing U-root, path back to the grass at its mouth."
+    },
+    "change": {
+      "ja": "器の右側の同じ形の正弦波をやめる。親のU字の根を小さく写した五つの変異体（深い、枝分かれ、発育不良、横に曲がった、もう一つ）が地下に芽生え、遠いほど淡くなる。それぞれから細く曲がった緑金色の糸が一本、山の直前のプリエのくぼみへ伸びる。厳密な規則として、山の高さは根の深さに比例し、山の間隔は着地点の間隔に等しい。どの山も急に上がり、長くやわらかな坂で降りる。根の間には根づかなかった着地のかすかな点があり、その上の線は基線のまま平らに残る。五つ目の根の先で、線は一度だけ、どの山よりも高いルルヴェまで上がり、端まで平らに保たれる。",
+      "en": "Right of the bowl, the identical sine humps end. Five small mutated copies of the parent U-root (deeper, forked, stunted, bent sideways, one more) sprout below ground, fainter with distance. Each sends one thin curved green-gold thread up to a plié dip just before its hump. Strict rule: hump height is proportional to root depth, and hump spacing equals landing spacing. Each hump climbs steeply and descends in a longer, softer slope. Dim specks of failed landings lie between roots, with the line flat at baseline above them. Past the fifth root the line rises once to a relevé higher than every hump and stays flat to the edge."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Preserve everything left of and including the bowl exactly: night scene, calf, candle, cracked green bowl with gold orb, dotted loop and staircase above, the four torn grey squares, the calf's green-gold line with its uneven humps near the calf, falling particles, the glowing U-shaped root, the path back to the grass tuft at the muzzle. This loop is the ancestor; do not alter it.\n\nRight of the bowl, remove the identical sine humps and the drifting particle columns. Replace with this system:\n\n1. Below ground, five small offspring roots, each a smaller copy of the parent U-root, mutated: (1) deeper, (2) forked, (3) stunted and shallow, (4) bent sideways, (5) a fifth distinct variation. Space them unevenly. Each is fainter than the last with distance, same green-gold glow with bead lights.\n\n2. Between roots, 3-5 dim green-gold specks on the soil surface: failed landings, no root, no thread.\n\n3. From each root, one hair-thin, slightly curved (spine-like, not taut) green-gold thread rises to the line, meeting it at a small plié dip just below the baseline.\n\n4. Strict rule, compute it in code, never by eye: each hump's height = k x its root's depth (deepest root = tallest hump, stunted = smallest); the horizontal gap between humps = the gap between their roots. Each hump starts immediately after its plié.\n\n5. Hump shape is asymmetric: steep rise out of the plié, longer soft descent (roughly 1:2 rise-to-fall width).\n\n6. Above failed specks and wherever no thread arrives, the line runs flat on the baseline.\n\n7. Past the fifth root, the line rises once to a relevé higher than every hump and stays perfectly flat to the right edge. Never bring it down."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "器の右側にあった同じ形の正弦波と漂う粒子の列を取り除き、地下に親のU字の根を小さく写した五つの変異体（深い、枝分かれ、発育不良、横に曲がった、波打つ）を育てた。遠いものほど淡く、それぞれが髪の毛ほど細く曲がった糸を線のプリエのくぼみへ伸ばしている。山の高さは各根の深さを測ってk倍した値で、山の間隔は根の間隔に等しい。どの山も9pxで急に上がり、26pxのやわらかな坂で降りる。根づかなかった着地の点は平らな区間の下にあり、どの山よりも高いルルヴェが端まで平らに続く。祖先のループには手を加えず（根の光も残した）、サイズ制限に収めるため古い細かなコメントを一部削った。",
+      "en": "Removed the identical sine humps and drifting particle columns right of the bowl and grew five mutated miniature copies of the parent U-root (deeper, forked, stunted, bent, wavy) below ground, each fainter, each sending a hair-thin curved thread to a plié dip in the line. Hump heights are computed as k times each root's measured depth and hump spacing equals root spacing, with steep 9px rises and 26px soft falls; failed-landing specks sit under flat stretches and a relevé higher than any hump runs flat to the edge. The ancestor loop is untouched (its root lights are kept), and some minor old comments were pruned to stay under the size limit."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "夜の場面。黒い子牛がろうそくのそばで水を飲み、その口元から緑金色の線が出て、破れた灰色の四角の下で不揃いな山を描き、点線のループと階段の下にある、光る金の球を抱いたひび割れた緑の器の前を通る。地下では大きく光るU字の根が、子牛の口元の草の房へ戻っている。器の右側では、形の異なる五つの小さな光る子孫の根が暗い土の中に下がり、右へ行くほど淡くなる。それぞれが細く曲がった糸で線の小さなくぼみにつながり、その直後に線は鋭い山を描く。山の高さはその根の深さに比例する。根の間の土の上にはかすかな点があり、その上の線は平らなまま。右端で線は一度だけ最も高い位置まで上がり、まっすぐ画面の外へ続く。",
+    "en": "A night scene: a dark calf drinks beside a candle while a green-gold line leaves its muzzle, makes uneven humps under torn grey squares, and passes a cracked green bowl holding a glowing gold orb beneath a dotted loop and staircase; below, a large glowing U-shaped root runs back to a grass tuft at the calf's mouth. Right of the bowl, five small glowing offspring roots of different shapes hang in the dark soil, growing fainter to the right, each joined by a thin curved thread to a small dip in the line, after which the line rises in a sharp hump whose height matches that root's depth. Dim specks lie on the soil between the roots where the line stays flat, and at the far right the line steps up once to its highest level and runs straight off the edge."
+  },
+  "minutes": {
+    "ja": "人工生命研究者（オートポイエーシス）、暗号学者（乱数検定）、バレエダンサー（音楽性とフレージング）。三人とも、器の右側の均一な山を死んだもの、機械的な短い鍵と見た。Aは遠い粒子から子孫の根を、Bは着地が次の山を決めるオートキーを、Cはプリエ、やわらかな着地、保たれたバランスを提案。争点は、線を増やすか一本か（子が書く一本の線に）、鍵を隠すか見せるか（糸で見せる）、糸は操り人形か（下から伸びる曲がった糸がプリエに届く）。全会一致。場面と祖先としての子牛のループを維持。変異した五つの根、深さ＝高さの規則、根づかなかった点、急な上昇、高く平らなルルヴェを追加。欠点：点が淡い、高さの差が小さい、糸がまっすぐ、ルルヴェが四角い段差。題「祖先の根は五つの変異した子を生み、子はそれぞれ自分の鍵を子牛の線に書き込んで、揃えられた拍を破った。息が根づかなかったところで線は書かれぬまま残り、端で線は高く上がって保たれ、どう降りればいいか教えられるのをまだ待っている」",
+    "en": "Artificial Life Researcher (autopoiesis), Cryptographer (randomness), Ballet Dancer (phrasing). All found the even humps right of the bowl dead, a drilled short key. A: offspring roots. B: autokey, landings set humps. C: plié, soft landing, held balance. Disputes: many lines vs one (one, written by its children); hidden vs shown key (show threads); strings as marionette (curved threads from below into a plié). Unanimous. Kept scene and calf's loop as ancestor. Added five mutated roots, height=depth, failed specks, steep rise, high flat relevé. Flaws: specks faint, heights similar, threads straight, relevé a square step. Title: \"The Ancestor's Root Bore Five Mutated Children, and Each Wrote Its Own Key into the Calf's Line, Breaking Its Drilled Time; Where Breaths Failed to Take Root the Line Stayed Unwritten, and at the Edge It Rose and Held, Still Waiting to Be Told How to Fall\""
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

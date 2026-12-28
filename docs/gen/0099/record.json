@@ -1,0 +1,437 @@
+{
+  "generation": 99,
+  "createdAt": "2026-12-28T12:31:38.146Z",
+  "seed": 1774571723,
+  "imageHash": "97d0753034403a3206bace97ca3114d3a3bc0b9d28db1d04aecbd53f16eae2eb",
+  "title": {
+    "ja": "投げられた線は宙で細くなり、落ちたところで最も明るく弾けた。その下の切り口では、光の届かぬまま、五つ目の根が赤い粘土の中で静かに成った",
+    "en": "The Thrown Line Thinned in Flight and Burst Brightest Where It Fell, and in the Cut Beneath, Untouched by Its Light, the Fifth Root Quietly Promoted in the Red Clay"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "プロ棋士",
+        "en": "Professional Shogi Player"
+      },
+      "specialty": {
+        "ja": "終盤の読みと持ち駒の打ち",
+        "en": "Endgame reading and piece drops"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "写真家",
+        "en": "Photographer"
+      },
+      "specialty": {
+        "ja": "長時間露光のライトペインティング",
+        "en": "Long-exposure night light painting"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "博物館学芸員",
+        "en": "Museum Curator"
+      },
+      "specialty": {
+        "ja": "考古資料と層位展示",
+        "en": "Archaeological finds and stratigraphic display"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。プロ棋士の方、写真家の方、そして博物館学芸員の方です。前回の評議会では、高く掲げた線を落とすと決めました。最後の根が空になり、線はひと弧で投げられて、枠の内に叩きつけられ、波紋となって広がりました。今日は、この作品を第99世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our professional shogi player, our photographer, and our museum curator. Last time, the council had the high line fall: its last root drained, and it was thrown in one arc that slapped down inside the frame and rippled out. Today we decide how this work evolves into Generation 99. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "プロ棋士です。得意は終盤、特に持ち駒をいつ打つかの判断です。この盤面は攻めが一局終わった形に見えます。四つの山はフェイントで、そのたびに根を一本ずつ差し出して、最後に投げが決まった。でも将棋では、取った駒は死んでいません。持ち駒として手の中で打たれるのを待っているんです。あの空っぽになった四つの根の輪郭は、いわば持ち駒です。99世代では、そのうちの一つを線が叩きつけられた場所にそのまま打ちたい。小さくても全体が光った新しい根を一本、波紋の下の土に差し込むように。",
+        "en": "I'm a professional shogi player, and my strength is the endgame, especially when to drop a captured piece. To me this board reads as a finished attack. Four humps were feints, each one cost a root, and the throw landed. But in shogi a captured piece isn't dead. It sits in your hand, waiting to be dropped. Those four empty root outlines are pieces in hand. For Generation 99 I'd drop one of them right where the line slapped down, as a single new root, small and fully lit, pushing into the soil under the ripples."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "夜の長時間露光、ライトペインティングを専門にしています。この線は光跡に見えますが、露出の付け方が違う。全部が同じ明るさで焼けているので、動いた感じがしないんです。本物の光跡は、光が速く動いたところ、つまり投げの部分では細く暗くなって、止まったところ、着地点では溜まってにじむ。今の着地点は光っているのに、周りを何も照らしていません。棋士さんの「打つ」案はいいと思いますが、新しい根を内側から光らせないでほしい。着地の閃光が土の上を横から舐めて、それで根が浮かび上がる、という形にしたい。",
+        "en": "I do long-exposure light painting at night. To me this line is a light trail, but it's been exposed wrong. Every segment burns at the same brightness, so nothing feels like it moved. A real trail thins and dims where the light moved fast, which is the throw, and it pools and blooms where it stopped, which is the landing. Right now the landing glows but lights nothing around it. I like your drop, Shogi Player, but don't light the new root from inside. Let the landing flash rake across the soil and catch it."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私は考古資料を扱う学芸員なので、この土の帯は発掘の断面に見えます。ただ、よく見てください。着地点の下にはもう根があるんです。かすかな五本目で、ほぼ下端まで届いています。棋士さん、そこに打つと既にある駒の上に打つことになりますよ。私はむしろ着地点を出土地点として扱いたい。波紋の下にきれいなトレンチ断面を切って、層位が見えるようにする。そこに写真家さんの閃光を斜めから当てて、暗い五本目の根を原位置のまま浮かび上がらせる。空っぽの四つの輪郭には手を付けないでください。あれは来歴そのものですから。",
+        "en": "I curate archaeological collections, so I read the soil band as an excavation section. Look closely, though: under the landing there's already a root, the faint fifth one, reaching almost to the bottom edge. Shogi Player, your drop would land on an existing piece. I'd rather treat the landing as a find-spot. Cut a clean trench section under the ripples, with visible strata, and let the Photographer's flash rake across that wall so the dim fifth root shows up in situ. Leave the four empty outlines untouched. They're the provenance."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "棋士さん、学芸員さんは、その打ち駒はすでに盤上にある駒、あのかすかな五つ目の根の上に落ちることになると言っています。そして四つの空の輪郭は来歴としてそのまま残したいと。それで打ち駒は成り立たなくなりますか。それとも、まだ意味のある升目がありますか。",
+        "en": "Shogi Player, the Curator says your drop would land on a piece already on the board, the faint fifth root, and wants the four empty outlines left alone as provenance. Does that kill your drop, or is there a square where it still makes sense?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "学芸員さんの言う通りです。駒のあるマスには打てません。反則ですから、あの案は取り下げます。四つの輪郭を持ち駒のまま残すのも賛成です。打たずに持っている駒だって、盤上に圧力をかけていますから。ただ、五本目の根を見て読みが変わりました。あの根はもう下の縁近くまで伸びていて、敵陣の奥深くまで入っている。将棋なら、そこまで進んだ駒は成ります。だから写真家さんの閃光が学芸員さんのトレンチの壁を照らしたとき、その根の先端だけが裏返って赤く光るようにしたい。成駒の字が赤いのと同じです。",
+        "en": "The Curator's right. You can't drop onto an occupied square. That's an illegal move, so I'll withdraw it. And keeping the four outlines in hand is fine with me, because an unplayed piece in hand still puts pressure on the board. But the fifth root changes my reading. It has already pushed almost to the bottom edge, which is deep in the enemy camp. In shogi a piece that gets that far promotes. So once the Photographer's flash rakes the Curator's trench wall, let only the tip of that root turn over and glow red, the way a promoted piece's characters do."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "写真家さん、あなたは根を内側からではなく、着地の閃光だけで照らしたいと言いました。いま棋士さんは、成り駒のように根の先端を赤く変えたいと言っています。斜めから当たる閃光でその赤は出せますか。それとも赤く光る先端はあなたの原則に反しますか。それと光跡そのものは、どこで細く暗くすべきでしょう。",
+        "en": "Photographer, you wanted the root lit only by the landing flash, not from inside. Now the Shogi Player wants its tip to turn red, as if promoted. Can a raking flash produce that red, or does a glowing red tip break your rule? And what about your trail itself: where exactly should it thin and dim?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "フラッシュで赤い光は作れませんが、赤い表面を見せることはできます。だから先端は光らせない。学芸員さんのトレンチの底にある、鉄分の多い濡れた粘土みたいな赤い素材にして、横からの光が届いたところだけ赤く反射し、反対側にはくっきり影が落ちるようにしたい。それなら棋士さんの「成り」も成立するし、私のルールも守れます。光跡のほうは、高いところで震えて保った後の丸い弧、あそこが一番速く動いた部分です。かすかで少し途切れた糸くらいまで細くして、地面を打つところで一気に光らせてください。",
+        "en": "A flash can't make red light, but it can show a red surface. So the tip shouldn't glow. Make it red material, like wet iron-rich clay at the bottom of the Curator's trench, and let it reflect red only where the raking light reaches it, with a hard shadow on the far side. That way the Shogi Player gets his promotion and my rule holds. On the trail, the round arc after the high trembling hold is where the light moved fastest. Thin it to a faint, slightly broken thread, then let it flare at the slap."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "学芸員さん、あなたのトレンチには多くのものが乗ってきました。地層、斜めからの閃光、硬い影、そして根の先端が成る、底の赤い鉄分の粘土層です。その赤い層は層序として筋が通りますか、それとも断面の捏造になりますか。それと、掘る範囲はどのくらいでしょう。波紋の下の細い溝ですか、それとも古い地面まで乱すものですか。",
+        "en": "Curator, your trench now has to carry a lot: strata, a raking flash, a hard shadow, and a red iron-clay layer at the bottom where the root tip promotes. Does that red layer make sense as stratigraphy, or is it a forgery in the section? And how big is the cut: a narrow slot under the ripples, or something that disturbs the old ground?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "赤い層は層位として本物です。底に水が溜まってできる鉄の集積層ですね。ただ、根の先の周りにだけ出ていたら捏造になります。層というのは断面の端から端まで続くものなので、トレンチの底を横切る一本の連続した赤い帯として描いてください。そうすれば根がそこに届いていることが演出ではなく証拠になる。掘る範囲は狭くします。壁がまっすぐなスロットで、幅は波紋の分だけ。四つの輪郭の手前で止めます。写真家さん、光は着地側から斜めに当てて、硬い影が古い地面の方へ落ちるようにしてください。",
+        "en": "The red layer is real stratigraphy, an iron pan where water collects at the base. But if it only shows up around the root tip, it's a forgery. A horizon has to run the full width of the section, so draw it as one continuous red band across the trench floor. Then the root reaching it is evidence, not staging. Keep the cut narrow: a straight-walled slot only as wide as the ripples, stopping short of the four outlines. Photographer, rake the light from the landing side so the hard shadow falls toward the old ground."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "棋士さん、学芸員さんは赤を根の先端だけでなく、トレンチの底全体に続く一本の帯にしたいと言っています。それでは成りの意味が薄れませんか。底全体が赤いなら、見る人はどうやってこの一枚の駒だけが成ったと読み取れるでしょう。",
+        "en": "Shogi Player, the Curator now wants the red as a continuous band across the whole trench floor, not just at the root tip. Doesn't that dilute your promotion? If the whole floor is red, how does a viewer still read that this one piece turned over?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "薄まりません。むしろそれで決まります。将棋盤でも、成れる場所は帯なんです。敵陣の三段が端から端まで続いている。学芸員さんの赤い層が、まさにその敵陣です。見る人は対比で成りを読み取ります。四つの空の輪郭はどれも帯の手前で止まっていて、帯に入っているのは五本目の根だけ。ただ、入るだけでは足りません。駒は裏返らないといけない。だから赤い帯の中で、根の先端を上向きに鉤のように折り返して、太くしてほしい。写真家さんの斜めの光がその鉤に当たったところだけ、まわりの帯より赤が濃く、濡れて見えるように。",
+        "en": "It doesn't dilute it. It actually fixes it. On a shogi board, the promotion zone is a band too: the last three ranks, all the way across. The Curator's red layer is that zone. A viewer reads the promotion by contrast. The four empty outlines all stop above the band, and only the fifth root crosses into it. But entering isn't enough. The piece has to turn over. So inside the red band, let the tip hook back upward and thicken. Where the Photographer's raking light catches that hook, the red should read darker and wetter than the band around it."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。いま挙がっているのは、細く途切れて叩きつけの所で燃え上がる弧、波紋の下の細いトレンチ、幅いっぱいの赤い鉄分の帯、そしてその中で上へ折り返す五つ目の根を斜めの光が捉えること。写真家さん、露出を見る立場から、これは一枚の絵になっていますか、それとも出来事が多すぎますか。見る人の目は最初にどこへ行くべきでしょう。",
+        "en": "We're close. On the table: a thinned, broken arc that flares at the slap, a narrow trench under the ripples, a full-width red iron band, and the fifth root hooking back inside it, caught by raking light. Photographer, as the one who sees the exposure: is that one picture, or too many events? What should a viewer's eye hit first?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "光源がひとつである限り、一枚の写真になります。皆さんが話したものは全部、同じ着地の閃光で照らされている。だから目はまず閃光に行って、それから光と一緒にトレンチの壁を落ちて、フックにたどり着く。つまり露出は閃光に合わせる。学芸員さんの赤い層は、大部分を露出不足にして茶色がかった黒くらいに沈め、光が届く短い範囲だけ赤く見えるようにしたい。棋士さんの濡れて暗いフックは、画面で最後のハイライトとして小さく鋭く。下のどこかが着地より明るく光ったら、それは二枚の写真になってしまいます。",
+        "en": "It's one picture, as long as there's one light source. Everything the council described is lit by the same slap, so the eye goes to the flare first, then falls with the light down the trench wall to the hook. That means exposing for the flare. Most of the red band, Curator, should sit underexposed, nearly brown-black, and only read as red within a short throw of the light. The Shogi Player's wet, dark hook should be the last highlight in the image, small and sharp. If anything below shines brighter than the slap, it's two pictures."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "学芸員さん、最後の確認です。赤い層は演出にならないよう幅いっぱいに通すべきだとおっしゃいました。写真家さんは、その大部分をほぼ茶褐色の黒に沈め、光の近くだけ赤く見せたいと言っています。大部分が暗がりにある帯を受け入れられますか。それとも断面全体で読めなければなりませんか。",
+        "en": "Curator, one last check. You insisted the red horizon run the full width so it isn't staging. The Photographer now wants most of it nearly brown-black, red only near the light. Can you accept a band that's mostly in the dark, or does it have to be legible across the whole section?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れられます。実際の発掘でも、ランプ一つで撮った断面はほとんどが暗いものです。大事なのは帯が連続していることで、明るさではありません。だから境界は残してください。上端にくっきりした線を一本、全幅に通す。粘土自体が茶黒に沈んでいるところでも見えるように。そうすれば見る人は闇の中まで層を目で追えて、フックの周りだけ描いたものじゃないとわかります。写真家さん、順番もあなたに賛成です。最初が閃光、最後がフック。その間の帯は、ただの記録です。",
+        "en": "I can accept it. In a real trench, a section photographed by one lamp is also mostly dark. What matters is that the band is continuous, not that it's bright. So keep its edges: a crisp upper boundary line running the full width, visible even where the clay itself is brown-black. That way a viewer can trace the horizon into the dark and see it isn't painted only around the hook. And Photographer, I agree with your order. The flare comes first and the hook comes last, and the band between them is just the record."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。草案です。残すもの：情景全体、来歴としての四つの空の根の輪郭、既存の五つ目の根。変えるもの：震えて保たれた後の弧を、かすかに途切れる糸に細め、叩きつけで燃え上がらせる。波紋の下に細く壁の垂直なトレンチを掘る。幅いっぱいに、上端のくっきりした赤い鉄分の帯を敷く。五つ目の根はその中で上へ折り返し、叩きつけの斜めの光だけで照らす。皆さん、受け入れますか、修正しますか。",
+        "en": "Thank you. Here is the draft. Keep the whole scene, the four empty root outlines untouched as provenance, and the existing fifth root. Change: thin the arc after the trembling hold to a faint broken thread that flares at the slap; cut a narrow straight-walled trench under the ripples; lay a full-width red iron band with a crisp upper edge; let the fifth root hook back up inside it, lit only by the slap's raking light. Do you each accept, or amend?"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成ですが、一つだけどうしても入れてほしい修正があります。原案では根が上に折り返す、とだけありますが、ただ曲がっているだけなら、行き場をなくした根にしか見えません。成駒は力が変わるんです。だから帯の中で裏返るところで、先端がはっきり太くなること。そしてその赤は、まわりの粘土より濃く、濡れて見えること。写真家さんの言う通り、小さく鋭く、画面で最後のハイライトとして。そこがないと、四つの持ち駒の輪郭も五本目の成りも局面にならず、ただの飾りになってしまいます。",
+        "en": "I accept, with one amendment I need. The draft says the root hooks back up, but a bend by itself is just a root that ran out of room. A promoted piece changes strength. So the tip has to visibly thicken as it turns over inside the band, and its red has to be darker and wetter than the clay around it. Keep it as the Photographer said: small, sharp, and the last highlight in the image. Without that, the four outlines in hand and the fifth root's promotion stop being a position and become decoration."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "棋士さんの「太くなる」には賛成です。ただ、この案には露出のことが抜けていて、それがないと絵が成り立ちません。着地の閃光を画面全体で一番明るい点にすること。椀の金の玉よりも、古いU字の根よりも明るく、新しく足すものはどれもそれに張り合わないこと。光は着地側から横に差すので、トレンチの中で照らされる縁はすべて着地のほうを向き、フックは学芸員さんの言う通り、古い地面のほうへくっきりした影をひとつ落とす。これを決定に書き込んでもらえれば、私も賛成です。",
+        "en": "I accept the Shogi Player's thickening, but the draft is missing the exposure, and without it the picture falls apart. The slap has to be the brightest point in the whole image, brighter than the bowl's orb and the old U-root, and nothing new may rival it. The light rakes from the landing side, so every lit edge in the trench faces the slap, and the hook throws one hard shadow toward the old ground, as the Curator asked. Write that into the decision, and I'm with you."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "お二人の修正は両方受け入れます。そのうえで私からも一つ。草案から層位が抜けています。赤い底しかないトレンチの壁は、断面ではなくただの箱に見えてしまう。だから赤い帯の上に、薄くてほぼ水平な層をいくつか壁に入れてください。かすかに、閃光の近くだけ照らされるように。それと保存の観点から二点。トレンチは四つの輪郭の手前で止めること。それから写真家さん、閃光を一番明るくするのは閃光自体を上げることでやってください。オーブや古いU字の根を暗くするのではなく。新しい収蔵品を引き立てるために、既存のコレクションに手を加えることはしません。",
+        "en": "I accept both amendments, with one of my own. The draft forgot the strata. A trench wall with only a red floor reads as a box, not a section. So the walls need a few thin, roughly level layers above the red band, faint and lit only near the slap. Two conservation notes as well. The trench stops short of the four outlines. And Photographer, make the slap the brightest point by raising it, not by dimming the orb or the old U-root. We don't retouch the collection to flatter a new acquisition."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致で、三つの修正をすべて取り入れました。第99世代では、投げは光跡として露光し直します。飛ぶ間は細まり、叩きつけで燃え上がって、そこが画面で最も明るい点になります。その下に、かすかな地層と幅いっぱいの赤い鉄分の帯を持つ細いトレンチ断面を掘ります。帯に入るのは五つ目の根だけで、その先端はそこで折り返し、太く暗く、濡れた赤になり、最後に斜めの光に捉えられます。皆さん、ありがとうございました。",
+        "en": "The council is unanimous, with all three amendments taken in. Generation 99: the throw is re-exposed as a light trail, thinning in flight and flaring at the slap, now the brightest point. Beneath it, a narrow trench section with faint strata and a full-width red iron band. Only the fifth root enters it, and there its tip turns over, thickens and darkens, wet red, caught last by the raking light. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。夜の情景。暗い仔牛、蝋燭、破れた灰色の四角、金の球を載せたひび割れた緑の鉢、階段のある点線のループ、地中で光る大きなU字の根がある。黄緑の線は仔牛の鼻先から四つの山を越え、右の高みで震えたあと、落ちながら細く途切れた糸になり、目もくらむ白金の閃光となって地面を叩く。閃光の真下には小さな長方形のトレンチがあり、かすかな土の層と、底に暗い赤の帯が見える。かすかな根が一本だけその帯まで降り、先端が上へ巻いて、小さく艶のある暗い赤の鉤になる。そこに極小のハイライトが一つ光る。",
+        "en": "Done. A night scene: a dark calf, a candle, torn grey squares, a cracked green bowl with a gold orb, a dotted loop with a staircase, and a great glowing U-shaped root under the ground. A yellow-green line runs from the calf's muzzle over four humps, trembles high on the right, then becomes a thin broken thread as it falls and slaps the ground in a blinding white-gold flare. Directly below the flare, a small rectangular trench shows faint soil layers and a dark red band at its bottom. One faint root reaches down into that band, where its tip curls upward into a small, glossy, dark-red hook with a single tiny highlight."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "写真家さんの狙い通り、閃光が盤面を支配していて、その下の隅で五本目の根が裏返り、小さく濡れた赤い鉤になっています。実戦の成りもこういうものです。みんなが攻めを見ている間に、端で静かに成る。一つだけ心残りなのは、トレンチが地面に切り込んだ断面ではなく、上に置いた箱に見えることです。それでも、指すべき手は指せました。",
+        "en": "The flare takes over the board, as the Photographer wanted, and down in the corner the fifth root has turned over into a small wet red hook. That's how real promotions happen, quietly at the edge while everyone watches the attack. My one regret is that the trench reads like a box set on the ground rather than a cut into it. Still, the move was made."
+      },
+      "titleProposal": {
+        "ja": "投げられた線が閃くあいだに、五本目の根は赤い段に入り、静かに成った",
+        "en": "While the Thrown Line Flared, the Fifth Root Entered the Red Rank and Quietly Promoted"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "露出の順番はうまくいきました。糸は飛ぶ途中で細くなり、着地が一番明るい点になって、赤いフックが最後の小さなハイライトになっている。でも正直に言うと、あの閃光はレンズのスターバーストで、何も照らしていません。周りの地面は灰色のままだし、トレンチには横からの光も影もない。だから棋士さんの言う通り、照らされた切り口じゃなくて、貼り付けた箱に見えてしまう。",
+        "en": "The exposure order worked: the thread thins in flight, the slap is now the brightest point, and the red hook is the last small highlight. But honestly the flare is a lens starburst that lights nothing. The ground around it stays grey and the trench gets no raking light and no shadow, so the Shogi Player is right that it reads as a box pasted on, not a lit cut."
+      },
+      "titleProposal": {
+        "ja": "投げられた線は宙で細くなり、落ちたところで最も明るく弾けた。その下の闇で、五つ目の根は鉄の粘土の中で赤く成った",
+        "en": "The Thrown Line Thinned in Flight and Burst Brightest Where It Fell, and in the Dark Beneath, the Fifth Root Turned Over Red in the Iron Clay"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "出土品はそこにあって、記録も誠実です。層があって、赤い層位があって、根の先が原位置で裏返っている。でも、お二人の言う通りです。壁が照らされず影もないので、トレンチが地面の切り口ではなく、展示室に置く展示ケースに見えてしまう。ラベルのきちんと付いた標本箱が、届かない閃光の下に置かれている、という感じです。",
+        "en": "The find is there and honestly recorded: strata, a red horizon, and the root tip turning over in situ. But my colleagues are right. With no lit wall and no shadow, the trench reads as a vitrine I'd install in a gallery, not a cut in the ground. It's a well-labelled specimen box sitting under a flash that never reaches it."
+      },
+      "titleProposal": {
+        "ja": "投げられた線は落ちたところで閃き、その下の切り口では、光の届かぬまま、五つ目の根が赤い粘土の中で裏返った",
+        "en": "The Thrown Line Flared Where It Fell, and in the Cut Beneath, Untouched by Its Light, the Fifth Root Turned Over in the Red Clay"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも同じものを見ていました。線は宙で細くなり落ちたところで弾けた。根は赤い粘土の中で成った。そして光は切り口に届かなかった。そこで題は、写真家さんの飛翔、学芸員さんの率直な「光の届かぬまま」、棋士さんの静かな成りを合わせます。第99世代の題は「投げられた線は宙で細くなり、落ちたところで最も明るく弾けた。その下の切り口では、光の届かぬまま、五つ目の根が赤い粘土の中で静かに成った」です。",
+        "en": "All three of you saw the same thing: the line thinned and burst where it fell, the root promoted in the red clay, and the light never reached the cut. So the title joins the Photographer's flight, the Curator's honest 'untouched by its light', and the Shogi Player's quiet promotion. Generation 99 is titled: \"The Thrown Line Thinned in Flight and Burst Brightest Where It Fell, and in the Cut Beneath, Untouched by Its Light, the Fifth Root Quietly Promoted in the Red Clay\"."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "投げを光跡として露光し直し、叩きつけを唯一で最も明るい光源とする。着地の下に地層のある細いトレンチを掘り、幅いっぱいの赤い鉄分集積層を通す。そこに入るのは五つ目の根だけで、成る：先端が上へ折り返し、太くなり、濡れた暗い赤になって、最後のハイライトとなる。",
+      "en": "Re-expose the throw as a light trail whose slap is the single, brightest light source; cut a narrow stratified trench under the landing with a full-width red iron-pan band, where only the fifth root enters and promotes: its tip hooks up, thickens and turns wet dark red, the last highlight."
+    },
+    "keep": {
+      "ja": "夜の情景には手を付けない：仔牛、蝋燭、破れた四角、ひび割れた鉢と金の球、点線のループと階段、大きなU字の祖先の根、線の経路と四つの山。四つの空の根の輪郭はそのまま（持ち駒・来歴）、いずれも赤い帯の上で止まる。既存のかすかな五つ目の根も残し、新しい根は打たない。球とU字の根は暗くしない。",
+      "en": "The whole night scene untouched: calf, candle, torn squares, cracked bowl and gold orb, dotted loop and staircase, great U-shaped ancestor root, the line's route and four humps. The four empty root outlines stay as they are (pieces in hand, provenance), all ending above the red band. The existing faint fifth root stays; no new root is dropped. The orb and the U-root are not dimmed."
+    },
+    "change": {
+      "ja": "震えて保たれた後の弧は、かすかにわずかに途切れた糸へ細める。叩きつけは燃え上がり、画面で最も明るい点にする（他を暗くするのではなく、それ自体を上げる）。波紋の幅だけの、壁の垂直な細いトレンチを四つの輪郭の手前で止めて掘り、かすかな水平の地層をいくつかと、上端のくっきりした幅いっぱいの赤い帯を通す。帯の大部分は茶褐色の黒で、光の近くだけ赤い。光は着地側から斜めに当て、照らされた縁は叩きつけの方を向き、硬い影は古い地面の方へ落ちる。五つ目の根は帯に入り、先端が上へ折り返して目に見えて太くなり、周りの粘土より暗く濡れた赤になる。小さく鋭い、最後のハイライト。",
+      "en": "The arc after the trembling hold thins to a faint, slightly broken thread; the slap flares and becomes the brightest point in the image (by raising it, not dimming others). A narrow straight-walled trench, as wide as the ripples and stopping short of the four outlines, with a few faint level strata and a continuous full-width red band with a crisp upper edge, mostly brown-black, red only near the light. Light rakes from the landing side: lit edges face the slap, hard shadows fall toward the old ground. The fifth root crosses into the band, its tip hooks upward, visibly thickens, and is darker, wetter red than the clay: small, sharp, the last highlight."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 98; do not replace it. PRESERVE everything: calf, candle, torn grey squares, cracked green bowl and gold orb, dotted loop and staircase, the great glowing U-shaped root, the line's route from the muzzle, the four humps and their threads, and the four empty root outlines exactly as they are. Do not dim the orb or the U-root.\n\nLINE AS LIGHT TRAIL: keep the high trembling hold. The round arc that follows (fastest motion) must thin to a faint, slightly broken thread, about a third of its current width and opacity, with small gaps. At the slap, flare it: a dense white-gold bloom that is the single brightest point in the whole image, achieved by raising its intensity, not lowering anything else. Keep the small bounce and ripples.\n\nTRENCH: directly under the ripples/landing, cut a narrow straight-walled vertical section into the soil band, only as wide as the ripples, ending well right of the four outlines. Inside, draw a few thin, faint, roughly level strata lines. Across the trench floor (near the bottom of the soil) lay one continuous red iron-pan band with a crisp, thin upper boundary line visible across the full trench width. The band's fill is mostly underexposed brown-black; it reads as red only within a short distance of the light.\n\nLIGHTING: the slap is the only light for this area. Light rakes from the landing side down the trench wall: lit edges face the slap, hard shadows fall to the left, toward the old ground.\n\nPROMOTION: the existing faint fifth root is the only root entering the red band (the four outlines stop above it). Inside the band its tip hooks back upward and visibly thickens. It does not glow: it is wet, darker-than-the-band red material, with a small sharp specular highlight on the lit side and one hard shadow behind. This is the last, smallest highlight. Eye order: flare, down the wall, hook."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "震えて保たれた後の速い弧は、元の約三分の一の太さと濃さの、かすかに途切れた糸として描き直した。叩きつけは横に伸びる光条を伴う白金の光輪に強め、画面で最も明るい点にした。着地の下には壁のまっすぐな細いトレンチを土に掘り、かすかな水平の地層と、底に沿った赤い鉄分集積層を通した。五つ目の根は帯の上端で切り、帯の中で先端が上へ折り返して太くなり、濡れた暗い赤の先端になる。小さく鋭いハイライトが一つあり、硬い影は左に落ちる。",
+      "en": "The fast arc after the trembling hold is now drawn as a faint, broken thread about a third of its old width and opacity, and the slap was raised into a white-gold bloom with a horizontal flare streak, the brightest point in the image. Under the landing, a narrow straight-walled trench was cut into the soil, with faint level strata and a red iron-pan band along its floor. The fifth root is cut off at the band's edge, and inside the band its tip hooks upward, thickening into a wet dark-red tip with one small specular highlight and a hard shadow to the left."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "Rendering failed: ReferenceError: LG is not defined\n    at Module.draw (https://render.local/artwork.js:665:19)\n    at https://render.local/:24:20\nConsole:\n[warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "夜の情景。暗い仔牛、蝋燭、破れた灰色の四角、金の球を載せたひび割れた緑の鉢、階段のある点線のループ、地中で光る大きなU字の根がある。黄緑の線は仔牛の鼻先から四つの山を越え、右の高みで震えたあと、落ちながら細く途切れた糸になり、目もくらむ白金の閃光となって地面を叩く。閃光の真下には小さな長方形のトレンチがあり、かすかな土の層と、底に暗い赤の帯が見える。かすかな根が一本だけその帯まで降り、先端が上へ巻いて、小さく艶のある暗い赤の鉤になる。そこに極小のハイライトが一つ光る。",
+    "en": "A night scene: a dark calf, a candle, torn grey squares, a cracked green bowl with a gold orb, a dotted loop with a staircase, and a great glowing U-shaped root under the ground. A yellow-green line runs from the calf's muzzle over four humps, trembles high on the right, then becomes a thin broken thread as it falls and slaps the ground in a blinding white-gold flare. Directly below the flare, a small rectangular trench shows faint soil layers and a dark red band at its bottom. One faint root reaches down into that band, where its tip curls upward into a small, glossy, dark-red hook with a single tiny highlight."
+  },
+  "minutes": {
+    "ja": "棋士（打ち駒）、夜の光跡写真家、考古学芸員。棋士は空の根を着地点に新しい根として打とうとしたが、学芸員が既に五つ目の根があり反則だと指摘。棋士は撤回し、四つの輪郭は持ち駒として残し、敵陣深くの五つ目の根を成らせると提案。写真家は光源を一つにし、投げは宙で細く、叩きつけを最も明るく、赤は光らせず粘土の色として照らせと主張。学芸員は細い地層トレンチと幅いっぱいの赤い鉄分層を求めた。全会一致。情景はすべて残し、球とU字の根は暗くしない。変更：途切れる糸、燃える叩きつけ、トレンチ、根の先端が上へ折れ太く濡れた暗赤の最後のハイライトに。欠点：閃光は周囲を照らさぬ星形、トレンチは貼り付けた箱で斜光も影もない。題「投げられた線は宙で細くなり、落ちたところで最も明るく弾けた。その下の切り口では、光の届かぬまま、五つ目の根が赤い粘土の中で静かに成った」",
+    "en": "Shogi player (piece drops), night light-painter, archaeology curator. Shogi player wanted to drop an empty root as a new lit root at the landing; curator: the faint fifth root already stood there, illegal. He withdrew: the four outlines stay as pieces in hand, and the fifth root, deep in the enemy camp, promotes. Photographer: one light source; the throw thins in flight, the slap is brightest; red must be lit clay, not glow. Curator: a narrow stratified trench with a full-width red iron band. Unanimous. Kept: orb, U-root undimmed. Changed: broken thread, brightest slap, trench, tip hooks up, thick, wet dark red, last highlight. Flaws: flare a starburst lighting nothing; trench a pasted box, unlit, no shadow. Title: \"The Thrown Line Thinned in Flight and Burst Brightest Where It Fell, and in the Cut Beneath, Untouched by Its Light, the Fifth Root Quietly Promoted in the Red Clay\""
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

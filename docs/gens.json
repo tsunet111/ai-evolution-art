@@ -2362,8 +2362,32 @@
       "createdAt": "2026-12-28T06:40:10.448Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dhe4eHZhD5K/"
+    },
+    {
+      "n": 99,
+      "title": {
+        "ja": "投げられた線は宙で細くなり、落ちたところで最も明るく弾けた。その下の切り口では、光の届かぬまま、五つ目の根が赤い粘土の中で静かに成った",
+        "en": "The Thrown Line Thinned in Flight and Burst Brightest Where It Fell, and in the Cut Beneath, Untouched by Its Light, the Fifth Root Quietly Promoted in the Red Clay"
+      },
+      "experts": [
+        {
+          "ja": "プロ棋士",
+          "en": "Professional Shogi Player"
+        },
+        {
+          "ja": "写真家",
+          "en": "Photographer"
+        },
+        {
+          "ja": "博物館学芸員",
+          "en": "Museum Curator"
+        }
+      ],
+      "createdAt": "2026-12-28T12:31:38.146Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 98,
-  "updatedAt": "2026-12-28T06:41:41.274Z"
+  "latest": 99,
+  "updatedAt": "2026-12-28T12:31:38.147Z"
 }

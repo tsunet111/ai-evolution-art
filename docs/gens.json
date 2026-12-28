@@ -2386,8 +2386,32 @@
       "createdAt": "2026-12-28T12:31:38.146Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dhfgto6QlA7/"
+    },
+    {
+      "n": 100,
+      "title": {
+        "ja": "弾けた光は腰を落として開かれた縁の金の粒となり、層ごとに淡くなった。後から刻まれた四つの傷の下、誰も触れなかった鉤は辰砂の中に座を守った",
+        "en": "The Burst Sank Its Hips into Gold Grain on the Opened Lip, Fading Layer by Layer, and Beneath the Four Later Scars, the Hook No One Touched Kept Its Seat in the Cinnabar"
+      },
+      "experts": [
+        {
+          "ja": "アーキビスト",
+          "en": "Archivist"
+        },
+        {
+          "ja": "日本画家",
+          "en": "Nihonga Painter"
+        },
+        {
+          "ja": "力士",
+          "en": "Sumo Wrestler"
+        }
+      ],
+      "createdAt": "2026-12-28T18:33:59.874Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 99,
-  "updatedAt": "2026-12-28T12:33:20.728Z"
+  "latest": 100,
+  "updatedAt": "2026-12-28T18:33:59.875Z"
 }

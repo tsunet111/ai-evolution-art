@@ -1,0 +1,455 @@
+{
+  "generation": 100,
+  "createdAt": "2026-12-28T18:33:59.874Z",
+  "seed": 1311160525,
+  "imageHash": "8540506b9c82bb3c442b7e2382654a433e408bcc48b81ba96dfedb6bf819a6bf",
+  "title": {
+    "ja": "弾けた光は腰を落として開かれた縁の金の粒となり、層ごとに淡くなった。後から刻まれた四つの傷の下、誰も触れなかった鉤は辰砂の中に座を守った",
+    "en": "The Burst Sank Its Hips into Gold Grain on the Opened Lip, Fading Layer by Layer, and Beneath the Four Later Scars, the Hook No One Touched Kept Its Seat in the Cinnabar"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "アーキビスト",
+        "en": "Archivist"
+      },
+      "specialty": {
+        "ja": "記録の評価選別と来歴",
+        "en": "Appraisal and provenance of layered records"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "日本画家",
+        "en": "Nihonga Painter"
+      },
+      "specialty": {
+        "ja": "岩絵具と砂子蒔き",
+        "en": "Mineral pigments and gold-dust sprinkling"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "力士",
+        "en": "Sumo Wrestler"
+      },
+      "specialty": {
+        "ja": "押し相撲と土俵の足さばき",
+        "en": "Oshi-zumo pushing and dohyo footwork"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそ。アーキビストの方、日本画家の方、そして力士の方。前回の評議会は、投げられた線を落ちた場所で最も明るく弾けさせ、その下に赤い粘土の切り口を開いて、五つ目の根を静かに成らせました。今日は、この作品を第100世代へどう進化させるかを決めます。まずは自己紹介と、最初に目に入ったものを聞かせてください。",
+        "en": "Welcome, our Archivist, our Nihonga painter, and our sumo wrestler. Last time the council let the thrown line burst brightest where it fell, and cut a red-clay trench beneath where the fifth root quietly promoted. Today we decide how this work grows into Generation 100. Please introduce yourselves, and tell us what you first see."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は記録の評価選別をしています。何を残し、何を手放し、どんな原秩序で保存するかを決める仕事です。この絵には九十九回分の受け入れ資料が一つの棚に積まれています。子牛、蝋燭、椀、階段の輪。どれも残されていて、一つも選別されていない。右下の試掘坑だけが、自分は記録だと認めている場所です。ただ、封をされた箱のままで、どこからも光が入っていない。百代目の節目なら、何も捨てずに箱を開けたい。閃光の光を切り口に落として、土の層の一枚一枚を年代のわかる地層として読めるようにする。一番古いものが一番下です。",
+        "en": "I appraise records: what to keep, what to let go, and in what original order. I see a fonds of ninety-nine accessions piled on one shelf: calf, candle, bowl, staircase loop, each kept, none weeded out. The trench on the right is the only place that admits it is a record. It is a sealed box, though, and nothing lights it. For a centenary I would leave things in and open the box: let the flare's light fall into the cut, so each soil layer is legible as a dated stratum, oldest at the bottom."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "岩絵具を膠で溶き、砂子を蒔く者です。あの閃光はレンズのフレア、写真の光で、絵描きの光ではありません。日本画では光は物質です。表面に載って光を拾う金です。光を切り口に入れるというアーキビストさんの考えには賛成ですが、光線としてではなく。弾けた光を金の粒に砕いて、溝の中へ舞い降りさせ、上は濃く、層ごとに薄くなるように積もらせたい。底の赤も平塗りではなく、粗い粒の辰砂にすべきです。",
+        "en": "I grind mineral pigments and sprinkle gold dust, sunago. That flare is a lens glare, a photograph's light, not a painter's. In Nihonga light is matter: gold that lies on the surface and catches. I agree with the Archivist that the light should enter the cut, but not as a beam. Let the burst break into gold grains that drift down and settle in the trench, thick near the top and thinning layer by layer. The red at the bottom should be coarse grit, shinsha cinnabar, not a smooth fill."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "わしは押し相撲で、まわしは取らん。だから重心がどこにあるかを見る。この絵は重さが全部左に乗っとる。子牛、椀、あの光る大きな根。右の小さな切り口は、俵に片足のかかとが乗って、今にも出そうな力士みたいだ。あの閃光は、立ち合い前に撒く一握りの塩に見える。画家さん、その粒は金じゃなくて白い塩にして、固く叩き締めた土の上に落としたい。それに切り口をもっと広げて、縁を俵みたいに丸めれば、自分の重さを支えられる。",
+        "en": "I push, I don't grab, so I read where the weight sits. All the weight here is on the left: calf, bowl, that big glowing root. The little trench sits right at the edge like a wrestler with one heel on the straw bales, about to go out. That flare looks to me like a handful of salt thrown before the bout. Painter, your grains I'd make white salt, not gold, landing on hard-packed clay. And widen the cut, round its lip like tawara, so it can bear its own weight."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "さっそく意見が分かれましたね。日本画家さんは弾けた光を金の粒として沈めたい。力士さんは固い粘土に白い塩を撒き、切り口を広げて縁を丸めたい。金か、塩か。そして切り口を広げると、アーキビストさんの言う読み取れる地層は崩れませんか。力士さんに直接答えてください。",
+        "en": "A real split already: Painter, you want the burst to settle as gold grains; our wrestler wants white salt on hard clay, and a wider, rounded cut. Gold or salt, and does widening the trench break the Archivist's legible strata? Answer him directly."
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "力士さん、その塩は思ったより私の絵具に近いですよ。日本画の白は胡粉、牡蠣殻を砕いた、粉っぽく艶のない白です。だから両方降らせましょう。胡粉の白は縁のまわりの固い地面に残る、土俵の塩のように。金だけが切り口に沈み、層ごとに薄くなっていく。上は艶のない白、下はきらめく金、その差で深さが分かります。溝を広げるのは賛成、縁も俵のように丸く。広い切り口ならアーキビストさんの層も長く読みやすくなる。それぞれの層が水平を保つ限りは。",
+        "en": "Sumo-san, your salt is closer to my palette than you think. Our white is gofun, ground oyster shell, chalky and matte. So let both fall: white gofun stays on the hard ground around the lip, like salt on the dohyo, and only the gold sinks into the cut, thinning layer by layer. Matte white above, glinting gold below, the difference tells you depth. Widen the trench, yes, and round its lip like tawara; a wider cut gives the Archivist longer, more legible strata, as long as each layer stays level."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "アーキビストさん、あなたの専門への問いです。金の粒が層を突き抜けて沈んでいくなら、順番に年代を読みたい地層を汚してしまいませんか。日本画家さんの、下ほど薄くなる金は記録を読みやすくするのか、ぼかすのか。そして底にある五つ目の根の赤い鉤はどうなりますか。",
+        "en": "Archivist, a challenge for your field: if gold grains sink down through the layers, doesn't that contaminate the strata you want dated in order? Does the Painter's thinning gold help you read the record, or blur it? And what happens to the fifth root's red hook at the bottom?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "金が土に混ざってしまうなら、記録は台無しです。層をまたいで移動する資料は原秩序を壊します。だから画家さん、染み込ませないでください。それぞれの層の上の面にだけ金を置く。一つの地層に一本、細い金の線です。上ほど明るく、下に行くほど淡くする。それなら汚染じゃなく、日付の印になります。力士さん、切り口は広げていいですが、線は全部水平に保ってください。赤い鉤は、一番新しい根が一番古い層にいる状態です。動かさずに、そのまま記録します。金はその一層上で止めて、鉤は暗いまま、ハイライトは一つだけ残す。",
+        "en": "If the gold is mixed through the soil, it ruins the record. Material that migrates between layers destroys original order. So, Painter, don't let it seep. Let it rest only on the top surface of each layer, as one fine gold line per stratum, bright at the top and fainter going down. That is a dated stamp, not contamination. Wrestler, widen the cut, but keep every line level. The red hook is the newest root lying in the oldest layer. We don't move it, we record it: the gold stops one layer above, and the hook stays dark with its single highlight."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "力士さん、重心の問題を出したのはあなたです。水平な金の線、縁に白い胡粉、底には暗い鉤。これで右側が土俵を割らずに済みますか。具体的に。切り口はどのくらいまで広げるべきか、そしてあの閃光自体はこのままでいいですか。",
+        "en": "Wrestler, you raised the weight problem. Level gold lines, white gofun on the lip, a dark hook at the bottom: is that enough to stop the right side stepping out? Be concrete: how wide must the cut grow, and should the flare itself stay as it is?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "それでは足りん。線や粉は飾りで、重さにはならん。今の切り口は手のひら一つ分で、額縁に押しつけられとる。画面の三分の一くらいに広げて、最後のジグザグの下から始めて、右端の手前でしっかり一歩止める。かかとを俵の内側に入れるんだ。深さも、左の大きな根と同じくらいまで掘る。それから閃光。あのトゲは膝を伸ばして突っ立った力士だ。腰を落とさせろ。低く横に広い光にして、縁を上から押さえつける。アーキビストさんの一番上の線が最初にその光を受ける。",
+        "en": "Not enough. Lines and powder are decoration, not weight. Right now the cut is a hand's width, jammed against the frame. Make it about a third of the canvas, starting under the last zigzags and stopping a good step short of the right edge, so the heel is inside the bales. Deeper too, as deep as the big root on the left sits. And the flare: those spikes stand up tall like a wrestler with straight knees. Sink its hips. Flatten it into a low, wide glow pressing down on the lip, Archivist's top line catching it first."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "大きな一手ですね。切り口をキャンバスの三分の一まで広げ、左の根と同じ深さに。閃光は低く平たい光に沈める。日本画家さん、押しつぶした光からでも撒く金は生まれますか。そしてそこまで大きな切り口は、まだこの作品から育ったものと言えますか、それとも別の絵になってしまいますか。",
+        "en": "That's a big move: a trench a third of the canvas wide, as deep as the left root, and a flare flattened into a low glow. Painter, does a squashed glow still give you gold to sprinkle? And is a cut that large still growing out of this work, or does it become a new picture?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "低く潰した光のほうが、あの棘より私には合います。日本画にはその形があるんです。すやり霞、屏風に横に長く引く金の霞です。閃光は縁に載る一本の低い金の帯になり、アーキビストさんの水平な線はその下の、薄れていく残響になる。今の箱から左へ切り口を広げ、鉤はその場に残し、ジグザグの下に垂れている四本の糸を断面で見せるなら、新しい絵ではありません。力士さん、三分の一で結構。ただ右端には暗い間を残してください。",
+        "en": "A flattened glow suits me better than the spikes. We have a form for it: suyari-gasumi, the long horizontal band of gold haze laid across a screen. So the flare becomes one low gold band resting on the lip, and the Archivist's level lines below are its fainter echoes. That is not a new picture as long as the cut opens from the existing box leftward, the hook stays where it is, and those four hanging threads under the zigzags are sliced in section. Wrestler, a third, fine, but leave dark ma at the right edge."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。今の箱から左へ広がる大きな切り口、閃光は低い金の帯として横たえ、その下に水平な金の線、鉤はそのまま。アーキビストさん、残る論点はあなたのものです。日本画家さんは、垂れ下がる四本の糸を切り口で断面として見せたいと言う。それは記録に入りますか。どう読めるべきでしょう。",
+        "en": "We're converging: a wide trench opening leftward from the existing box, the flare laid down as a low gold band, level gold lines below, the hook untouched. Archivist, one open point is yours: the Painter wants the four hanging threads sliced in section by the cut. Do they enter the record, and how should they read?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、記録に入れます。ただし層としてではなく、後から入り込んだものとして扱います。地層を切って通るものは、その地層より新しいんです。だから四本の糸が水平の金の線と交わるところでは、線を少し途切れさせる。そうすれば糸のほうが後だとわかります。断面では、長さの違う淡い縦の傷を四本描いて、それぞれの先を小さな切断面の円で終わらせてください。どの糸も赤い層には届かない。あそこで一度も乱されていないのは鉤だけです。画家さん、金霞は糸の下ではなく、上にかけてください。",
+        "en": "Yes, they enter the record, but as intrusions, not as layers. Anything that cuts through a stratum is younger than it. So where each of the four threads crosses a level gold line, that line should break with a small gap, which shows the thread came later. Draw them in section as four pale vertical scars of different lengths, each ending in a tiny cut-off disc. None of them reaches the red band. The hook stays the only thing down there that was never disturbed. Painter, your gold haze sits on top of the threads, not under them."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "力士さん、締める前に最後の確認です。幅三分の一の切り口、右端には暗い間を残す。縁には低い金の帯と、塩のような白い胡粉。水平な金の線は四本の糸の傷で途切れ、鉤は手つかず。これで重心は保てますか。まだ変えたいところはありますか。",
+        "en": "Wrestler, a final check before we close. The plan: a cut a third wide with dark space at the right edge, a low gold band on the lip, white gofun like salt around it, level gold lines broken by four thread scars, the hook undisturbed. Does it hold its weight now? Anything you'd still change?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "これで持つ。かかとは俵の内側に入ったし、画家さんの右端の暗い間は、踏んではいかん俵そのものだ。ただ一つだけ。切り口の壁を、貼りつけた箱みたいなまっすぐな縦線にするな。重さを受けた土は少し膨らんで、足元に土くずを落とすもんだ。両側の壁を下の方で少し外へ張り出させて、鉤の横の赤い帯の上に土くずをいくつか転がしておく。そうすれば地面が描かれたんじゃなく、押されたように見える。鉤には賛成、誰も触らん。",
+        "en": "It holds. The heel is inside the bales now, and the Painter's dark ma at the edge is the straw we don't step on. One thing still. The walls of the cut must not be clean vertical lines like a pasted box. Clay that bears weight bulges a little and sheds crumbs at the foot. Let the side walls lean slightly outward at the bottom, and let a few crumbs of soil lie on the red band beside the hook. Then the ground looks pushed, not drawn. The hook I agree, nobody touches it."
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "アーキビストさん、手短に。底の鉤だけは一度も乱されていないとおっしゃいました。壁から赤い帯の上、鉤のそばに落ちた土くずはそれを壊しますか、それとも後から落ちたものとして記録できますか。可否を聞かせてください。それで締めます。",
+        "en": "Archivist, briefly: you said the hook is the one thing never disturbed down there. Do crumbs fallen from the walls onto the red band beside it break that, or can they be recorded as later debris? Yes or no, and then we close."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "はい、後から落ちた堆積物として記録できます。条件は一つだけです。赤い層の上に乗っているだけで、層に押し込まれていないこと。それから、どれも鉤に触れていないこと。力士さん、崩れた土は上のほうの壁と同じ灰褐色にしてください。そうすれば上から落ちてきたと誰が見てもわかる。色が出どころを示してくれます。鉤のまわりには暗い粘土の隙間をはっきり残す。崩れた土は、この坑が掘られたことを伝えます。鉤は、誰かが掘る前からそこに何があったかを伝えるんです。",
+        "en": "Yes, they can be recorded as later debris, on one condition: they lie on top of the red band, never pressed into it, and none of them touches the hook. Wrestler, make them the grey-brown of the upper walls, so anyone can see they fell from above. Then their colour shows where they came from. Keep a clear gap of dark clay around the hook. The crumbs tell us the cut was opened. The hook tells us what was there before anyone opened it."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。案をまとめます。残すもの：左側と上部のすべて、投げられた線、垂れ下がる四本の糸、そして一点のハイライトを持つ暗い赤の鉤は手つかずで。変えるもの：閃光は、広げられ重みを受け止める切り口の縁に低い金の帯として横たわり、その下に水平な金の線、糸の傷、落ちた土くず。アーキビストさん、日本画家さん、力士さん、この案で良いか、修正があればどうぞ。",
+        "en": "Thank you all. Here is my draft. Keep: everything on the left and above, the thrown line, the four hanging threads, and the dark red hook with its single highlight, untouched. Change: the flare lies down as a low gold band on a widened, weight-bearing cut, with level gold lines, thread scars and fallen crumbs below. Archivist, Painter, Wrestler: accept or amend?"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。ただ、一つだけ欠かせない修正があります。これがあって初めて、切り口が記録として読めるからです。金の線は順番どおりに淡くしてください。帯のすぐ下が一番明るく、一層下がるごとに薄くなる。最後の線は、赤い粘土のまる一層上で止めます。糸の傷が線を横切るところでは、金を途切れさせる。この順序がなければ、ただの縞模様になってしまって、どれが先か誰にも読めません。",
+        "en": "I accept, with one amendment I consider essential, because it is what makes the cut readable as a record. The gold lines must fade in order, brightest just under the band and fainter with each layer. The last one stops a full layer above the red clay. Where a thread scar crosses a line, the gold must break. Without that sequence they are only stripes, and nobody can read the order."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です、ただ一つ修正を。草案から胡粉の白が抜けています。戻してください。縁のまわりの地面に、艶のない粉っぽい白をうっすら、力士さんの塩です。それから金の帯は、物質としての金にしてほしい。光を拾う細かな粒でできた金で、ぼやけた光のにじみではなく。職人がそれをぼかした光として描いたら、レンズフレアを平たくしただけになります。表に艶のない白、縁に粒の金、下に薄れていく金の線。それが素材の順序です。",
+        "en": "I accept, with one amendment. The draft lost the white gofun. Put it back: a matte, chalky white dusting on the ground around the lip, the Wrestler's salt. And the gold band must be gold as matter, made of fine grains that catch light, not another soft bloom of glow. If the craftsman paints it as a blurred light, we have only flattened the lens flare. Matte white on the surface, grained gold on the lip, fading gold lines below: that is the order of materials."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 22,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れる。ただし一つ修正を入れたい。案にある「重さを受ける」は、職人に形が見えなければただの言葉だからだ。はっきり書いてくれ。切り口は画面の約三分の一、元の箱から左へ開き、深さは左の大きな根と同じ。右端の手前には暗い間をきっちり残す。壁は貼りつけた箱のようなまっすぐな線ではなく、下へ行くほど少し外へ膨らませる。灰茶色の土くずは赤い帯の上に、鉤から離して置く。これがなければ、右側はまだ土俵を割る。",
+        "en": "I accept, with one amendment, because \"weight-bearing\" in the draft is just a word until the craftsman sees it. Write it down: the cut is about a third of the canvas, opening leftward from the old box, as deep as the big root on the left, with a clear strip of dark ma before the right edge. Its walls bulge slightly outward toward the bottom, not straight like a pasted box, and the grey-brown crumbs lie on the red band, clear of the hook. Without that, the right side still steps out."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 23,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも修正つきで賛成され、修正は互いに矛盾しないため、すべて採用します。金の線は厳密な順に薄れ、糸の傷のところで必ず途切れる。白い胡粉を戻し、帯はぼやけた光ではなく粒の金に。切り口の大きさ、深さ、右端の暗い間、膨らむ壁、土くずを具体的に書き込みます。全会一致です。ありがとうございました。",
+        "en": "All three accept, each with an amendment, and none contradicts the others, so all three are adopted: the gold lines fade in strict order and break at every thread scar; the white gofun returns and the band is grained gold, not glow; and the cut's size, depth, dark margin, bulging walls and crumbs are written out exactly. The decision is unanimous. Thank you."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：失敗、作り直し",
+        "en": "Attempt 2: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い夜の場面。子牛、蝋燭、金の球を載せたひびの入った緑の鉢、その上の点線のループと階段、地中で光るU字の根があり、それらを黄緑の線が横切って右へジグザグに進み、小さなしぶきで終わる。右下では地面が大きく断面として切り開かれ、丸い縁に沿ってきらめく金の粒の水平な帯が横たわり、その周りに白い粉が散る。中では灰褐色の水平な地層それぞれの上面に細い金の線があり、深いほど薄れる。四本の淡い糸の傷が切り口に垂れ下がり、小さな円盤で終わる。底には粗い辰砂の赤い層と数個の灰色の土くずがあり、その右端の暗いくぼみに艶のある暗い赤の小さな鉤が収まっている。",
+        "en": "Done. A dark night scene: a calf, a candle, a cracked green bowl with a gold orb, a dotted loop and staircase above, and a glowing U-shaped root beneath the ground, all crossed by a yellow-green line that zigzags to the right and ends in a small splash. At lower right the ground is cut open in a wide cross-section: a glittering horizontal band of gold grain lies along its rounded lip, with chalky white dust around it. Inside, level grey-brown layers are each topped by a thin gold line that grows fainter with depth, and four pale thread scars hang down into the cut, ending in tiny discs. At the bottom is a coarse red cinnabar layer with a few grey crumbs, and at its right end a small dark-red glossy hook sits in a dark pocket."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "断面は、ようやく読める記録になりました。上には粒の金の面、その下に水平な地層、はっきり後から入ったとわかる四つの貫入。鉤は辰砂の中の暗い窪みに、手つかずのまま残っています。正直に言うと気になる点もあります。淡くなっていく金の線が、ほとんど灰色の罫線のように見える。壁もまだほぼ垂直で、箱っぽさが抜けきっていません。それでも百番目の受け入れとして、アーカイブがやっと自分の引き出しを開けた、そう思います。",
+        "en": "The section is now a record I can read: a grained gold surface on top, level strata below, four intrusions that are visibly later, and the hook left alone in its dark pocket in the cinnabar. My honest reservation is that the fading gold lines read almost like grey ruled paper. The walls are still nearly vertical, so the box hasn't fully left. Still, for a hundredth accession, the archive has finally opened its own drawer."
+      },
+      "titleProposal": {
+        "ja": "落ちた光は切り口の縁に金として敷かれ、層ごとに淡くなった。後から刻まれた四つの傷の下で、五つ目の根の鉤は辰砂の中に手つかずのまま眠る",
+        "en": "The Light That Fell Was Laid Down as Gold on the Lip of the Cut, Fading Layer by Layer, and Beneath the Four Later Scars, the Fifth Root's Hook Lies Undisturbed in the Cinnabar"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "縁の金はちゃんと粒になりました。光を拾う砂子です。底の辰砂にも本物の岩絵具の粗い歯がある。そこは望んだ通りです。ただ胡粉の白はほとんど消えていて、右端の暗い間も頼んだより細く、切り口はまだ額縁にもたれています。",
+        "en": "The gold on the lip is truly grain now, sunago that catches light, and the cinnabar at the bottom has the coarse tooth of real mineral pigment; that part I hoped for. But the gofun white is almost lost, and the dark ma at the right edge is thinner than I asked, so the cut still leans on the frame."
+      },
+      "titleProposal": {
+        "ja": "光は開かれた縁に金の粒として横たわり、層ごとに薄れ、四つの傷の下、辰砂の中に、誰も触れなかった鉤がある",
+        "en": "The Light Lay Down as Gold Grain on the Opened Lip, Fading Layer by Layer, and Below the Four Scars, in Cinnabar, the Hook No One Touched"
+      }
+    },
+    {
+      "turn": 26,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "腰は落ちた。閃光は金の粒の線になって低く構え、赤い底は左の大きな根と同じ深さで横に走っとるから、左右がやっと五分に押し合っとる。だが壁はまだ定規みたいにまっすぐで、かかとは額縁から足の指一本分しか離れとらん。力で勝ったんじゃなく、際どい勝ちだな。",
+        "en": "The hips have dropped: the flare now squats low as a line of gold grain, and the red floor runs under at the same depth as the big root, so left and right finally push against each other evenly. But the walls are still straight as a ruler and the heel sits only a toe's width from the frame, so this is a win by a hair, not by force."
+      },
+      "titleProposal": {
+        "ja": "弾けた光は腰を落として縁の金砂の帯となり、地面は三分の一の幅に切り開かれ、俵際で鉤は辰砂の中に座を守った",
+        "en": "The Burst Sank Its Hips into a Band of Gold Grain on the Lip, the Ground Was Cut Open a Third Wide, and at the Bales' Edge the Hook Kept Its Seat in the Cinnabar"
+      }
+    },
+    {
+      "turn": 27,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題はどれも同じ背骨を持っています。縁に金として横たわった光、層ごとに薄れる線、そして辰砂の中の手つかずの鉤。力士さんの腰を落とした光、日本画家さんの金の粒と誰も触れなかった鉤、アーキビストさんの後から刻まれた傷を一つに編みました。第百世代の題は次の通りです。お三方、ありがとうございました。",
+        "en": "All three titles share the same spine: the light laid down as gold on the lip, fading layer by layer, and the untouched hook in the cinnabar. I've woven them together: the Wrestler's sunk hips, the Painter's gold grain and untouched hook, the Archivist's later scars. Our hundredth generation is titled as follows. Thank you, all three."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "閃光は、広げられ重みを受ける切り口の縁に粒の金の帯として横たわる。地層は薄れていく金の線で年代づけられ、四本の糸の傷に切られ、その下で赤い鉤は手つかずのまま残る。",
+      "en": "The flare lies down as a grained gold band on the lip of a widened, weight-bearing trench whose strata are dated by fading gold lines, cut by four thread scars, above the untouched red hook."
+    },
+    "keep": {
+      "ja": "子牛、蝋燭、破れた四角、ひびの入った鉢と金の球、点線のループと階段、光るU字の根、ジグザグと途切れて落ちる糸を持つ投げられた線、垂れる四本の糸、赤い辰砂の帯、一点のハイライトを持つ暗い赤の鉤(周りに暗い隙間を残し手つかず)。",
+      "en": "Calf, candle, torn squares, cracked bowl and gold orb, dotted loop and staircase, glowing U-root, the thrown line with zigzags and broken falling thread, the four hanging threads, the red cinnabar band, and the dark-red hook with its single highlight, untouched with a dark gap around it."
+    },
+    "change": {
+      "ja": "星形の光芒を縁の上の低く水平な粒の金の帯に。切り口を左へキャンバスの三分の一まで広げ、U字の根と同じ深さに、右端には暗い間。縁は丸く、周りに艶のない白い胡粉。水平な地層の上面に金の線、上ほど明るく下へ薄れ、赤い帯の一層上で止まる。四本の糸の傷が線を断つ。粗い辰砂の粒。壁は下で外へ膨らむ。灰褐色の土くずを赤い帯の上に、鉤から離して。",
+      "en": "Starburst flattened into a low horizontal band of grained gold on the lip; trench widened leftward to a third of the canvas, as deep as the U-root, dark margin at right; rounded lip with matte white gofun around it; level strata each topped by a gold line, brightest at top, fading downward, stopping a layer above the red; four thread scars breaking the lines; coarse cinnabar grit; walls bulging outward at the foot; grey-brown crumbs on the red band, clear of the hook."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Preserve everything left of and above the right-hand flare exactly: calf, candle, torn squares, cracked bowl and gold orb, dotted loop, staircase, glowing U-root, the yellow-green line with zigzags and broken falling thread, the four pale threads hanging under the zigzags. Preserve the dark-red glossy hook with its single highlight at its current position, with a clear gap of dark clay around it.\n\n1. Flare: remove the starburst spikes and soft bloom. Replace with one low, wide horizontal band of gold made of many fine grains (hundreds of tiny dots, varied size and brightness, a few sparkling) resting directly on the trench lip, like suyari-gasumi. Matter, not glow.\n2. Trench: extend the existing box leftward to about one third of canvas width, starting under the last zigzags, ending well short of the right edge so a clear strip of dark ground remains. Bottom as deep as the U-root. Side walls not straight: slightly bulging outward toward the foot, irregular edges. Lip rounded like tawara bales.\n3. Around the lip on the ground surface: a dusting of matte, chalky white grains (gofun), no glow.\n4. Inside: 5-7 level strata in grey-browns. Each stratum's top edge carries one fine gold line; brightest just under the gold band, each lower line fainter in strict order; the last gold line stops one full layer above the red band. No gold within the soil.\n5. The four hanging threads continue down into the cut as pale vertical scars of different lengths, each ending in a tiny cut-off disc; none reaches the red band. Wherever a scar crosses a gold line, the line has a small gap. The gold band lies over the scars.\n6. Red band: full trench width, coarse cinnabar grit texture.\n7. A few grey-brown crumbs rest on top of the red band, never touching the hook.\nThe trench must be lit from above by the gold band, with shading on the walls."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "星形の閃光と光暈を取り除き、数千の金の粒(いくつかはきらめく)でできた低いすやり霞の帯を切り口の縁に置き、その周りの地表に艶のない胡粉を散らした。切り口はピクセル単位で作り直した。左へキャンバスの約三分の一まで広げ、壁は不揃いで下ほど外へ膨らみ、縁は俵のように丸い。中には上から照らされた灰褐色の水平な地層が六層あり、上の五層の上面にそれぞれ細い金の線が走る。線は下へ行くほど薄れ、粗い辰砂の粒でできた赤い層の一層上で止まる。垂れる四本の糸は縁の下で淡い刻みの傷に変わり、それぞれ異なる深さで小さな円盤とともに断たれる。傷が横切る所では金の線が途切れる。灰褐色の土くずは赤い帯の上に置き、手つかずの鉤とその暗い隙間からは離した。",
+      "en": "Removed the starburst flare and its bloom and laid a low suyari-gasumi band of several thousand gold grains (a few sparkling) on the trench lip, dusted with matte gofun on the ground around it. The trench was rebuilt per-pixel: widened left to about a third of the canvas, with irregular walls that bulge out at the foot, a tawara-rounded lip, six level grey-brown strata lit from above with one fine gold line on each of the top five, fading downward and ending a layer above a coarse cinnabar-grit red pan. The four hanging threads turn into pale incised scars under the lip, each cut off at its own depth with a small disc, and the gold lines break where the scars cross; grey-brown crumbs sit on the red band away from the untouched hook and its dark gap."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": false,
+        "problem": "Rendering failed: ReferenceError: g2 is not defined\n    at Module.draw (https://render.local/artwork.js:683:70)\n    at https://render.local/:24:20\nConsole:\n[warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い夜の場面。子牛、蝋燭、金の球を載せたひびの入った緑の鉢、その上の点線のループと階段、地中で光るU字の根があり、それらを黄緑の線が横切って右へジグザグに進み、小さなしぶきで終わる。右下では地面が大きく断面として切り開かれ、丸い縁に沿ってきらめく金の粒の水平な帯が横たわり、その周りに白い粉が散る。中では灰褐色の水平な地層それぞれの上面に細い金の線があり、深いほど薄れる。四本の淡い糸の傷が切り口に垂れ下がり、小さな円盤で終わる。底には粗い辰砂の赤い層と数個の灰色の土くずがあり、その右端の暗いくぼみに艶のある暗い赤の小さな鉤が収まっている。",
+    "en": "A dark night scene: a calf, a candle, a cracked green bowl with a gold orb, a dotted loop and staircase above, and a glowing U-shaped root beneath the ground, all crossed by a yellow-green line that zigzags to the right and ends in a small splash. At lower right the ground is cut open in a wide cross-section: a glittering horizontal band of gold grain lies along its rounded lip, with chalky white dust around it. Inside, level grey-brown layers are each topped by a thin gold line that grows fainter with depth, and four pale thread scars hang down into the cut, ending in tiny discs. At the bottom is a coarse red cinnabar layer with a few grey crumbs, and at its right end a small dark-red glossy hook sits in a dark pocket."
+  },
+  "minutes": {
+    "ja": "アーキビスト(層をなす記録)、日本画家(岩絵具と砂子)、力士(重心)。アーキビストは封じられた切り口を読める記録として開くことを求め、画家は閃光をレンズの光と退け、光は金の粒であるべきと主張。力士は重心が左に偏り切り口は俵際の踵だと指摘、切り口を広げ閃光の腰を落とせと。金か塩かは、縁に白い胡粉、下に金で両立。アーキビストは金が土に染みることを拒み、各層に一本ずつ薄れる金の線とし、四本の糸を後の傷として線を断たせた。全会一致。残す:左と上のすべて、糸、手つかずの赤い鉤。変更:閃光を低い金砂の帯に、切り口を左へ三分の一幅・U字の根の深さに、粗い辰砂、土くず。欠点:壁が定規のように直線、胡粉が淡い、右の間が細い、金の線が罫線のよう。題「弾けた光は腰を落として開かれた縁の金の粒となり、層ごとに淡くなった。後から刻まれた四つの傷の下、誰も触れなかった鉤は辰砂の中に座を守った」",
+    "en": "Archivist (layered records), Nihonga painter (mineral pigment, gold dust), sumo wrestler (weight). Archivist: open the sealed trench as a legible record. Painter: the flare was lens glare; light must be gold grain. Wrestler: weight sat left, the cut a heel on the bales; widen it, sink the flare. Gold vs salt: both, white gofun on the lip, gold below. Archivist barred gold seeping into soil: one fading gold line per stratum, broken where the four threads cut in as later scars. Unanimous. Kept: all left and above, threads, red hook untouched. Changed: flare to a low gold-grain band; cut widened leftward to a third, U-root deep; coarse cinnabar; crumbs. Flaws: walls ruler-straight, gofun faint, right margin thin, gold lines like ruled paper. Title: \"The Burst Sank Its Hips into Gold Grain on the Opened Lip, Fading Layer by Layer, and Beneath the Four Later Scars, the Hook No One Touched Kept Its Seat in the Cinnabar\""
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

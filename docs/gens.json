@@ -2458,8 +2458,32 @@
       "createdAt": "2026-12-29T06:29:45.229Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhhcGkLw8UL/"
+    },
+    {
+      "n": 103,
+      "title": {
+        "ja": "黄色は綱を下るうちに灰となり、三つの結び目が門のひと息手前でそれを留め、起こされぬままの赤い玉は、新しい光もなく赤になった",
+        "en": "The Yellow Went Gray Down the Rope, Three Knots Held It a Breath Above the Gate, and the Red Bead, Left Unwoken, Became Red Without Any New Light"
+      },
+      "experts": [
+        {
+          "ja": "色彩学者",
+          "en": "Color Scientist"
+        },
+        {
+          "ja": "ファッションデザイナー",
+          "en": "Fashion Designer"
+        },
+        {
+          "ja": "民俗学者",
+          "en": "Folklorist"
+        }
+      ],
+      "createdAt": "2026-12-29T12:27:56.849Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 102,
-  "updatedAt": "2026-12-29T06:31:31.064Z"
+  "latest": 103,
+  "updatedAt": "2026-12-29T12:27:56.851Z"
 }

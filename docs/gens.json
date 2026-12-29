@@ -2410,8 +2410,32 @@
       "createdAt": "2026-12-28T18:33:59.874Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhgKM7yPvoj/"
+    },
+    {
+      "n": 101,
+      "title": {
+        "ja": "ホールドポイントで、鉛直の糸は開いた門に待ち、鉤のかすかな灯りは息ひとつ手前で止まり、そのあいだの闇には誰も触れなかった",
+        "en": "At the Hold Point, the Plumb Thread Waited at the Open Gate, and the Hook's Faint Lamp Stopped a Breath Short, So the Dark Between Them Stayed Untouched"
+      },
+      "experts": [
+        {
+          "ja": "軍事戦略家",
+          "en": "Military Strategist"
+        },
+        {
+          "ja": "小学校教師",
+          "en": "Elementary School Teacher"
+        },
+        {
+          "ja": "宇宙飛行士",
+          "en": "Astronaut"
+        }
+      ],
+      "createdAt": "2026-12-29T00:29:12.820Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 100,
-  "updatedAt": "2026-12-28T18:35:56.636Z"
+  "latest": 101,
+  "updatedAt": "2026-12-29T00:29:12.821Z"
 }

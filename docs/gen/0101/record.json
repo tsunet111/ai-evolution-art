@@ -1,0 +1,419 @@
+{
+  "generation": 101,
+  "createdAt": "2026-12-29T00:29:12.820Z",
+  "seed": 3422518336,
+  "imageHash": "cc3ccc6c11f26d3b86d7cd90c5066e8dc318944414aeae334291d4a40dcc35eb",
+  "title": {
+    "ja": "ホールドポイントで、鉛直の糸は開いた門に待ち、鉤のかすかな灯りは息ひとつ手前で止まり、そのあいだの闇には誰も触れなかった",
+    "en": "At the Hold Point, the Plumb Thread Waited at the Open Gate, and the Hook's Faint Lamp Stopped a Breath Short, So the Dark Between Them Stayed Untouched"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "軍事戦略家",
+        "en": "Military Strategist"
+      },
+      "specialty": {
+        "ja": "攻城戦と築城",
+        "en": "Siege warfare and fortification"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "小学校教師",
+        "en": "Elementary School Teacher"
+      },
+      "specialty": {
+        "ja": "小学三年の理科と学級づくり",
+        "en": "Third-grade science and classroom inclusion"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "宇宙飛行士",
+        "en": "Astronaut"
+      },
+      "specialty": {
+        "ja": "船外活動とランデブー・ドッキング",
+        "en": "EVA and rendezvous-docking operations"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそお集まりくださいました。軍事戦略家の方、小学校の先生、そして宇宙飛行士の方です。前回の評議会は、まぶしい閃光を切り開かれた地面の縁に沈めて金の粒の帯にし、各層に薄れていく金の線を引き、赤い鉤には辰砂の中で手を触れませんでした。今日は、これを第101世代へどう進化させるかを決めます。まずは自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Military Strategist, our Elementary School Teacher, and our Astronaut. Last time, the council sank the bright flare into a band of gold grain on the lip of the opened ground, laid fading gold lines on each layer, and left the red hook untouched in the cinnabar. Today we decide how this becomes Generation 101. Please introduce yourselves."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "軍事戦略家、専門は攻城戦と築城です。私にはこれが戦場に見えます。黄色い線は左で四角い凹凸、つまり要塞化された前線として始まる。それがジグザグに崩れて右へ前進し、弾ける。開かれた切り口は攻城の坑道で、四本の糸が上から掘り下げている。でも届いていない。赤い鉤は、誰にも落とされていない堡塁です。提案は、強襲せずに包囲すること。鉤のくぼみの周りに細く暗い対壕の輪を締め、ほんの髪一本手前で止める。鉤は手つかずのまま、しかし今や包囲されている。",
+        "en": "Military strategist, siege warfare and fortification. I read this as a battlefield. The yellow line starts on the left as square crenellations, a fortified front. Then it breaks into zigzags, advances right and bursts. The opened cut is a siege mine, with four threads sapping down from above. But they stop short. The red hook is a redoubt nobody has taken. My proposal: don't storm it, invest it. A thin ring of dark counter-trenches tightens around its pocket and stops a hair's breadth away. The hook stays untouched but is now surrounded."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "小学三年の担任で、理科と学級づくりが専門です。瓶で土の層を見せる授業をよくやります。あの断面は理科の板書図に見えるし、金の線はまさにノートの罫線。赤い鉤は教室の隅にいる引っ込み思案の子です。戦略家さん、恥ずかしがりの子を塹壕で囲んでも守ったことにはならない、追い詰めるだけです。それより一番右の糸だけ、他が止まった所を越えて下りていき、鉤の指一本分上で、差し出した手のように開いて丸まる。鉤の窪みにはほのかに温かい光。奪うんじゃなく、誘うんです。",
+        "en": "Third-grade teacher; I teach soil layers with a cut-open jar, and inclusion. To me that cut is a science-class diagram, those gold lines are literally notebook ruling, and the red hook is the shy child in the back corner. Strategist, ringing a shy child with trenches doesn't protect them, it corners them. I'd rather the nearest thread, the far-right one, keep descending past where the others stopped and curl open like an offered hand a finger's width above the hook, with a faint warm glow in its pocket. Invited, not taken."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "宇宙飛行士で、船外活動とランデブー・ドッキングが専門です。あの切り口はドライブチューブで採ったコア試料に見えて、四本の糸はそこに降ろしたテザー、鉤はドッキング相手の機体です。ドッキングでは相手を取り囲むことも、掴むこともしません。キープアウト球を描いて、一本の軸に沿って近づくんです。なのでお二人の案を合わせたい。鉤の周りに点線の淡いキープアウト円を描く、戦略家さんの輪ですが透明なものです。そして先生の言う右端の糸を、たるみを持たせながらゆっくり降ろして、ちょうどその円の上で止め、先端に開いた小さなドッキングリングを付けて、軸を合わせて待たせる。捕獲ではなく、ホールドポイントです。",
+        "en": "Astronaut, spacewalks and rendezvous-docking. I see a drive-tube core sample with four tethers lowered into it, and the hook is the target vehicle. In docking you never encircle and you never grab. You draw a keep-out sphere and approach along one axis. So I'd merge you both: a faint dotted keep-out circle around the hook, like the Strategist's ring but transparent, and the Teacher's far-right thread slowly descends with slack in it, stopping exactly on that circle with a small open docking ring, aligned and waiting. Hold point, not capture."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "戦略家さん、先生はあなたの包囲が鉤を追い詰めると言い、宇宙飛行士さんはそれを透明な立入禁止の円に変えました。点線の円と、その上で待つ糸。それでもあなたの伝えたかったことは残りますか。それとも包囲の緊張は失われますか。",
+        "en": "Strategist, the Teacher says your ring corners the hook, and the Astronaut turned it into a transparent keep-out circle. Does a dotted circle with a thread waiting on it still say what you wanted to say, or does it lose the tension of a siege?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "先生、ご指摘はもっともです。塹壕の輪は確かに追い詰めてしまう。でも宇宙飛行士さん、あなたの立入禁止円も、規律ある形とはいえ封鎖線には変わりない。なので二つの条件付きで賛成します。一つ目、糸はたるませずに張った状態で到着させること。たるみは怠慢に見えます。包囲の緊張とは、張力に耐えて保たれる線なんです。二つ目、点線の円には一か所だけ切れ目、つまり門を、ちょうど糸が止まる位置に開けること。そうすれば鉤には入り口だけでなく出口もある。捕獲ではなく、降伏条件の提示です。",
+        "en": "Teacher, fair point. A ring of trenches does corner it. But Astronaut, your keep-out circle is still a cordon line, just a disciplined one, so I'll accept it on two conditions. First, the thread must arrive taut, not slack. Slack reads as idleness, and the tension of a siege is a line held under strain. Second, the dotted circle should have one gap, a gate, exactly where the thread stops. Then the hook has a way out as well as a way in. That's an offer of terms, not a capture."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "宇宙飛行士さん、戦略家さんは糸をぴんと張らせたい、あなたはたるみを持たせたい。ドッキングでは、張った線は実際に何を意味しますか。それと、円に門を開けるという案は受け入れられますか。",
+        "en": "Astronaut, the Strategist wants the thread taut, and you wanted slack. In docking, what does a taut line actually mean, and can you live with his gate in the circle?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "船外活動でテザーがピンと張っているというのは、荷重がかかっている、何かが引っ張っているということで、事故が起きるのはまさにその瞬間です。ホールドポイントで欲しいのは張力じゃなく、相対速度ゼロ。でも戦略家さん、ゲートの案は大好きです。ドッキングにはもともとそれがある。キープアウト球に切り込んだ細い円錐、アプローチ・コリドーです。だから糸は、カールさせずにまっすぐ、自重で垂れる下げ振りのように軸上に落として、その隙間の入り口でぴたりと止める。まっすぐなら意志が伝わる。ビンと張りつめたら、鉤を引っぱっているように見えてしまいます。",
+        "en": "A taut tether on a spacewalk means load: something is pulling, and that's exactly when people get hurt. At a hold point you want zero relative motion, not strain. But Strategist, your gate I love, because docking already has one: the approach corridor, a narrow cone cut through the keep-out sphere. So let the thread fall straight and true, no curl, plumb on the axis like a line under its own weight, and stop right in the mouth of that gap. Straight reads as intent. A hard twang would read as a yank on the hook."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "先生、あなたの「差し出された手」は、いつの間にか点線の円の門で止まる、まっすぐな垂線になりました。それでも内気な子が招かれていると感じられますか。何か足りないものはありますか。くぼみの中の温かい光はどうしましょう。",
+        "en": "Teacher, your offered hand has quietly become a straight plumb line stopping at a gate in a dotted circle. Is that still an invitation a shy child would feel, or is something missing? And what about your warm glow in the pocket?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "正直、あの門がいちばんの収穫です。引っ込み思案の子には、扉がどちらにも開いていると見えることが大事なので。丸める手は諦めます。まっすぐ静かに下りるのは、私が子どもの目の高さにしゃがむのと同じですから。ただ、垂直の糸と点線の円だけだと、まだ全部「指示」なんです。足りないのは温かさ。光は残したい。でも門の内側、鉤の側に、ごく淡く。鉤自身の光が糸の先へ少し伸びるように。そうすれば誘いが一方通行じゃなく、応えられるものになります。",
+        "en": "Honestly, the gate is the best thing we've found. A shy child needs to see the door is open both ways. And I'll give up the curl; straight and calm is how I kneel down to a child's eye level. But a plumb line and a dotted circle are still all instructions. What's missing is warmth. Keep the glow, but put it inside the gate, on the hook's side, very faint, like the hook's own light reaching toward the thread's end. Then the invitation can be answered, not just issued."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "戦略家さん、二つ伺います。宇宙飛行士さんは、あなたの張った糸を、まっすぐだが引っ張られていない垂線に置き換えました。受け入れられますか。それと、先生は門の鉤側にかすかな光を置きたいそうです。鉤が応えることで、誰も触れていない砦という立場は変わりますか。",
+        "en": "Strategist, two open points for you. The Astronaut replaced your taut line with a plumb one, straight but not strained. Can you accept that? And the Teacher wants a faint glow from the hook's side of the gate. Does the hook answering change its status as the redoubt nobody has touched?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "鉛直、賛成です。宇宙飛行士さん、納得しました。自分の重みでまっすぐ立つ線は規律ある包囲軍で、張りつめた線は焦りを示すだけです。光について、先生、応答する守備隊は陥落していません。交渉しているんです。出撃門に灯したランプですね。ただし光は鉤から発するもので、決して鉤に当ててはいけない。暗いくぼみから始まって門の中へ伸び、糸の先端に届く手前で消える。その間に、細い光のない隙間を残してください。その隙間こそ誰も触れない部分で、緊張はいまそこにあるんです。",
+        "en": "Plumb, yes. Astronaut, you've convinced me. A line standing straight under its own weight is a besieger with discipline, and strain would only signal impatience. On the glow, Teacher, a garrison that answers hasn't fallen. It's parleying. That's a lamp in the sally port. But it has to come from the hook, never land on it. The glow starts in the dark pocket, reaches into the gate and fades out short of the thread's end. Leave a thin unlit gap between them. That gap is the part nobody touches, and that's where the tension now sits."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。宇宙飛行士さん、今の姿はこうです。かすかな点線の立入禁止円に門が一つ。右端の糸が垂直にその門まで降り、鉤のくぼみからかすかな光が伸びて手前で消え、細い暗い隙間が残る。ドッキングの観点でその隙間は正しいですか。決める前に足りないものはありますか。",
+        "en": "We're close. Astronaut, the picture now: a faint dotted keep-out circle with one gate, the far-right thread falling plumb to that gate, a faint glow rising from the hook's pocket and fading short, leaving a thin dark gap. Is that gap right from a docking view, and is anything missing before we decide?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "あの隙間で正しいです。ドッキングでは接触前の最後の一メートルがミッション全体で一番見張られる空間で、双方が合意するまで誰も越えません。足りないものが一つ。相手が自分の側に灯りをともしたなら、近づく側も応えるべきです。糸の先に小さな冷たい白い点を下向きに付けて、暖かい光と冷たい光が暗い隙間をはさんで見つめ合うようにする。それと実務的な話ですが、円は小さく、切り口の内側に収めてください。鉤は右の壁際にあって、あそこの余白はもう狭いので。ほかの三本の糸は今のまま、一切触らずに。",
+        "en": "The gap is right. In docking, the last metre before contact is the most watched space in the whole mission, and nobody crosses it until both sides agree. One thing missing: the target lit its side, so the chaser should too. Put a tiny cool white point at the thread's end, facing down, so a warm and a cool light look at each other across the dark gap. And practically, keep the circle small and inside the cut. The hook sits near the right wall and that margin is already thin. Leave the other three threads exactly as they are."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。草案です。残すもの：それ以外はすべて今のまま。ほかの三本の糸も、鉤そのものにも手を触れません。変えるもの：鉤のまわり、断面の内側に、門を一つ持つ小さくかすかな点線の立入禁止円を描きます。右端の糸は張りつめずにまっすぐ垂直に降り、門の入口で止まり、先端に下を向いた小さな冷たい白い光を灯します。鉤のくぼみからはかすかな温かい光が門へ伸びて手前で消え、どちらの光も越えない細い暗い隙間を残します。承認か修正をお願いします。",
+        "en": "Thank you all. Here is my draft. Keep: everything else as it is, including the other three threads, and the hook itself untouched. Change: a small faint dotted keep-out circle around the hook, inside the cut, with one gate. The far-right thread descends plumb, straight but not strained, and stops in the gate's mouth with a tiny cool white point facing down. A faint warm glow rises from the hook's pocket into the gate and fades out short, leaving a thin dark gap no light crosses. Please accept or amend."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。宇宙飛行士さんの冷たい光点は正しい追加です。交渉では、どちらも奇襲だと言えないように双方が灯りを見せるものです。職人さんに一つだけ注意を。門は右の壁ではなく、鉛直線をさかのぼって糸の方へ向けて開くこと。あの細い余白に向いた門は、何もない所への門になってしまう。そして暗い隙間は本当に暗いまま残してください。包囲のすべてがあの隙間にかかっています。",
+        "en": "Accept. The Astronaut's cool point is the right addition. In a parley, both sides show a light so neither can claim surprise. One caution for the craftsman: the gate must face up the plumb line, toward the thread, not toward the right wall. A gate opening onto that thin margin would be a gate onto nothing. And keep the dark gap genuinely dark. That gap holds the whole siege."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "喜んで賛成します。暗がりを挟んで二つの光が見つめ合う、それがまさに私の言った「応えられる誘い」です。門は糸の方へ上向きに、という戦略家さんの意見にも同意します。職人さんへ一つだけ、条件ではなくお願いです。温かい光を冷たい点よりほんの少しだけ強くしてください。教室でも、引っ込み思案の子の声が一瞬でもいちばん大きく響いたとき、その子は「みんなが聞いてくれている」と分かるんです。",
+        "en": "Accept, gladly. The two lights looking at each other across the dark is exactly what I meant by an invitation that can be answered. I agree with the Strategist about the gate facing up the line. One small note for the craftsman, not a condition: make the warm glow a little stronger than the cool point, only slightly. In my classroom, when the shy child's voice is the loudest thing in the room, even for a moment, that's how they know the room is listening."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。ゲートが下げ振りの線のほうを向くのは、まさに接近軸そのものなので、それでいい。それから先生、暖かい光を冷たい光より少しだけ明るくするのは、ドッキングの作法としても正しいんです。基準になるのは相手側の灯りで、近づく側の灯りは「ここにいる」と知らせるだけ。職人さんへ、冷たい点は本当に小さく、針の頭くらいに。点線の円は金の線より淡く。そうすれば、あの隙間がこの絵で一番張りつめた暗がりとして見えるはずです。",
+        "en": "Accept. The gate facing up the plumb line is just the approach axis, so yes. And Teacher, warm slightly brighter than cool is correct docking etiquette too: the target's lights are the reference, the chaser's light only confirms it's there. Craftsman, keep the cool point truly tiny, a pinhead, and the dotted circle fainter than the gold lines, so the gap reads as the brightest-feeling dark in the picture."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全員一致で承認しました。職人への注記が三つあります。門は右の壁ではなく、上の糸の方へ向けて開くこと。鉤の温かい光は糸の冷たい光よりわずかに明るくすること。冷たい光は針の頭ほどに小さく、点線の円は金の線より淡くして、二つの光の間の暗い隙間を本当に暗く保つこと。皆さん、ありがとうございました。",
+        "en": "The council accepts unanimously, with three notes for the craftsman: the gate opens upward toward the thread, never toward the right wall; the hook's warm glow is slightly brighter than the thread's cool point; and the cool point is pinhead-tiny, the dotted circle fainter than the gold lines, so the dark gap between the two lights stays truly dark. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い夜の情景。黒い空にかすかな点線の螺旋が浮かび、その下で光る黄色のジグザグ線が灰色の平原を横切り、半透明の緑の鉢、動物の影、蝋燭、光る輪を描く根のそばを通る。右下には地面に切られた地層の断面があり、層は薄れていく金の線で区切られ、縁には金の粒の帯、底には赤い辰砂の粒が敷かれている。断面の隅では小さな艶のある赤い鉤が、上に一つだけ切れ目のあるかすかな点線の円の中にあり、一本の糸がその切れ目までまっすぐ降りて小さな冷たい白い点で終わる。鉤からはかすかな温かい光が糸の方へ立ちのぼるが手前で消え、二つの間に細い暗い隙間が残る。",
+        "en": "Done. A dark nocturnal scene: a glowing yellow zigzag line runs across a grey plain past a translucent green bowl, an animal silhouette, a candle and a looping lit root, beneath a faint dotted spiral in the black sky. At lower right a stratified trench is cut into the ground, its layers marked by fading gold lines, with a band of gold grain on its lip and red cinnabar grit at its floor. In the trench's corner a small glossy red hook sits inside a faint dotted ring with one gap at the top; a single thread falls straight down to that gap and ends in a tiny cool white point, while a faint warm glow rises from the hook toward it and dies out just short, leaving a thin dark gap between them."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "正直に言うと、配置は正しいのですが、偵察写真でもないと見えません。部屋の向こうからだと、輪も隙間も隅の一点に縮んでしまう。それでも、開いた門まで降りてくる鉛直線は強襲ではなく降伏条件の提示として読めるし、静かではあっても包囲は確かにそこにあります。",
+        "en": "Honestly, the dispositions are correct, but you need a reconnaissance photo to see them. From across the room the ring and the gap shrink to a speck in the corner. Still, the plumb line coming down to an open gate reads as terms offered, not an assault, and the siege is real even though it's quiet."
+      },
+      "titleProposal": {
+        "ja": "鉛直の糸は開いた門で止まり、鉤の温かい灯と糸の冷たい一点のあいだに、誰も越えない暗い隙間が残った",
+        "en": "A Plumb Line Stopped at the Open Gate, and Between the Hook's Warm Lamp and the Thread's Cold Pinpoint, a Dark Gap Nobody Crosses"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "戦略家さんの言う通りで、教室の後ろの席からではどの子にも見えないし、温かい光が淡すぎて、鉤が「少し大きな声」を出せたかは正直わかりません。でも顔を近づけると、開いた門の前でまっすぐ待つ糸は、私が願った辛抱強さそのもの。完成した授業ではなく、静かな最初の一時間だと思います。",
+        "en": "The Strategist is right: from the back row of my classroom no child would see it, and the warm glow is so faint I'm not sure the hook got its louder voice. But leaning close, the straight thread waiting at an open gate is exactly the patience I wanted, so I'd call it a quiet first lesson, not a finished one."
+      },
+      "titleProposal": {
+        "ja": "糸はまっすぐ降りて開いた門の前で待ち、鉤の小さなぬくもりは手を伸ばしながら届く手前で止まり、そのあいだの闇には誰も触れなかった",
+        "en": "The Thread Came Down Straight and Waited at the Open Gate, and the Hook's Small Warmth Reached Up but Stopped Short, So the Dark Between Them Stayed Untouched"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "正直に言うと点にしか見えないし、暖かい光が声を大きくできなかったというお二人の意見にも同感です。でも、本物の最終接近をステーションの窓から見るとまさにこうなんです。巨大な暗い枠の中で、二つの小さな光がほとんど触れ合いそうになっていて、全員が息を止めている。ホールドポイントとしては正しい。ただ、次の評議会がもっと寄って見る必要があるかもしれません。",
+        "en": "Honestly, it's a speck, and I agree with both of you that the warm glow didn't win its louder voice. But that's what a real final approach looks like from the station window: two tiny lights almost touching in a huge dark frame, and everyone holding their breath. It's a correct hold point, just one the next council may need to zoom in on."
+      },
+      "titleProposal": {
+        "ja": "ホールドポイントで、垂れた糸は開いた門に待ち、鉤のかすかな灯りは息ひとつ手前で止まった",
+        "en": "At the Hold Point, the Plumb Thread Waited at the Open Gate, and the Hook's Faint Lamp Stopped a Breath Short"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題はどれも同じ核を持っています。開いた門で待つまっすぐな糸と、届く手前で止まるかすかな温かい光です。宇宙飛行士さんの「ホールドポイント」と「かすかな灯り」、戦略家さんの「開いた門の鉛直の糸」、先生の「誰も触れなかった闇」をつなぎました。灯りがかすかなままだったという皆さんの率直な評価も残しています。第101世代の題は「ホールドポイントで、鉛直の糸は開いた門に待ち、鉤のかすかな灯りは息ひとつ手前で止まり、そのあいだの闇には誰も触れなかった」です。皆さん、ありがとうございました。",
+        "en": "All three titles share the same core: a straight thread waiting at an open gate, and a faint warm light stopping short. I've joined the Astronaut's hold point and 'faint lamp', the Strategist's plumb line at the open gate, and the Teacher's untouched dark. It also keeps your shared honesty that the lamp stayed faint. Generation 101 is titled: \"At the Hold Point, the Plumb Thread Waited at the Open Gate, and the Hook's Faint Lamp Stopped a Breath Short, So the Dark Between Them Stayed Untouched.\" Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "誰も触れなかった鉤に、上向きの門を一つ持つかすかな点線の立入禁止円を与える。いちばん近い糸は垂直に門まで降りて止まり、先端に冷たい小さな光を灯す。鉤のくぼみからはそれよりわずかに明るい温かい光が伸び、二つの間の細い暗い隙間は誰も越えない。",
+      "en": "The untouched hook is given a faint dotted keep-out circle with one upward gate; the nearest thread descends plumb to that gate and stops, a cool pinpoint at its tip, while a slightly brighter warm glow reaches out from the hook's pocket, and a thin dark gap between them is left uncrossed."
+    },
+    "keep": {
+      "ja": "それ以外はすべてそのまま。上方と左側の情景全体、断面、金の粒、地層、辰砂、ほかの三本の糸もそのまま、そして赤い鉤そのものには手を触れない。",
+      "en": "Everything else unchanged: the whole scene above and to the left, the cut, gold grain, layers, cinnabar, the other three threads exactly as they are, and the red hook itself untouched."
+    },
+    "change": {
+      "ja": "鉤のまわり、断面の内側に、金の線より淡い小さな点線の立入禁止円を描き、上の糸の方へ向いた門を一つ開ける。鉤にいちばん近い糸は張りつめずまっすぐ垂直に降り、門の入口で止まり、先端に針の頭ほどの下向きの冷たい白い光を灯す。鉤のくぼみからは、それよりわずかに明るいかすかな温かい光が門へ伸びて手前で消え、細い暗い隙間を残す。",
+      "en": "A small faint dotted keep-out circle around the hook, inside the cut, fainter than the gold lines, with one gate opening upward toward the thread. The thread nearest the hook descends plumb, straight, unstrained, and stops in the gate's mouth with a pinhead cool white point facing down. A faint warm glow, slightly brighter than the cool point, rises from the hook's pocket into the gate and fades short, leaving a thin unlit gap."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 101: a parley at the hook. Preserve the entire current image pixel-for-pixel wherever not mentioned: all of the scene above and left, the yellow-green zigzag and splash, the cut, gold-grain band, layers with fading gold lines, cinnabar, crumbs, and the red glossy hook itself (do not move, recolour, or light it directly). Leave the other three threads exactly as they are. Changes, all in the lower-right corner of the cut: (1) Keep-out circle: a small dotted circle centred on the hook, radius roughly 2-3 times the hook's size, fully inside the cut (do not crowd the thin right margin). Very fine dots, cool grey-white, clearly fainter than the gold stratum lines. One gap (gate) in the circle at the top, about 20-25 degrees wide, directly below the thread; never on the right side. (2) The thread nearest the hook: extend or redraw its lower end so it falls perfectly vertical, plumb, straight, no curl, no slack loop, no tension kink, and stops exactly at the gate's mouth (on the circle's line, not inside). Remove any disc at its tip; instead end it in a pinhead-sized cool white point (1-2 px core, tiny soft halo) facing down. (3) Warm glow: from the dark pocket around the hook, a faint warm amber-red glow rises upward through the gate as a soft narrow plume, fading to nothing before it reaches the thread's tip. Its peak brightness slightly exceeds the cool point's. (4) Between the glow's fade and the cool point leave a thin, genuinely dark, unlit gap (a few pixels); nothing crosses it, no particles, no dots. It should be the most charged dark spot in the picture."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "断面の中にあった五本目の糸のループを取り除き、新しく開けた上向きの門の入口で止まる一本の垂直な糸に置き換え、先端に針の頭ほどの冷たい白い点を灯した。赤い鉤のまわりにかすかな冷たい灰色の点線の立入禁止円を加え、鉤のくぼみから細い温かい琥珀色の光が立ちのぼって数ピクセル手前で消えるようにし、その隙間はあえて暗くした。鉤そのものを含め、それ以外は変えていない。",
+      "en": "Removed the fifth thread's loop inside the cut and replaced it with a single plumb line that stops on the mouth of a new upward gate, tipped with a pinhead cool-white point. Added a faint dotted cool-grey keep-out ring around the red hook, and a narrow warm amber breath that rises from the hook's pocket and fades a few pixels short, with that gap deliberately darkened. Everything else, including the hook itself, is unchanged."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い夜の情景。黒い空にかすかな点線の螺旋が浮かび、その下で光る黄色のジグザグ線が灰色の平原を横切り、半透明の緑の鉢、動物の影、蝋燭、光る輪を描く根のそばを通る。右下には地面に切られた地層の断面があり、層は薄れていく金の線で区切られ、縁には金の粒の帯、底には赤い辰砂の粒が敷かれている。断面の隅では小さな艶のある赤い鉤が、上に一つだけ切れ目のあるかすかな点線の円の中にあり、一本の糸がその切れ目までまっすぐ降りて小さな冷たい白い点で終わる。鉤からはかすかな温かい光が糸の方へ立ちのぼるが手前で消え、二つの間に細い暗い隙間が残る。",
+    "en": "A dark nocturnal scene: a glowing yellow zigzag line runs across a grey plain past a translucent green bowl, an animal silhouette, a candle and a looping lit root, beneath a faint dotted spiral in the black sky. At lower right a stratified trench is cut into the ground, its layers marked by fading gold lines, with a band of gold grain on its lip and red cinnabar grit at its floor. In the trench's corner a small glossy red hook sits inside a faint dotted ring with one gap at the top; a single thread falls straight down to that gap and ends in a tiny cool white point, while a faint warm glow rises from the hook toward it and dies out just short, leaving a thin dark gap between them."
+  },
+  "minutes": {
+    "ja": "軍事戦略家（攻城）、小学校教師（理科・インクルージョン）、宇宙飛行士（ドッキング）。戦略家は鉤を未攻略の砦と見て塹壕で包囲を提案。教師は内気な子を追い詰めると反対し、最寄りの糸を差し出す手として降ろす案。宇宙飛行士が両者を統合し、点線の立入禁止円と糸のホールドポイントを提示。対立は張りかたるみか（垂直で無理のない線に決着）。戦略家が門を、教師が鉤から伸び鉤には触れない温かい光を、宇宙飛行士が糸先の冷たい光を加え全員一致。維持：他すべて、他の三本の糸、鉤に触れず。変更：上向きの門を持つ淡い点線円、門まで垂直に降りる糸と針先ほどの冷光、手前で消える温光、暗い隙間。評価：正確だが点のように小さく温光も弱い、次回は拡大を。題「ホールドポイントで、鉛直の糸は開いた門に待ち、鉤のかすかな灯りは息ひとつ手前で止まり、そのあいだの闇には誰も触れなかった」",
+    "en": "Strategist (siege), teacher (third-grade science, inclusion), astronaut (docking). Strategist read the hook as an untaken redoubt: ring it with trenches. Teacher: that corners a shy child; lower the nearest thread as an offered hand. Astronaut merged them: dotted keep-out circle, thread at a hold point. Conflicts: taut vs slack (settled: plumb, unstrained); Strategist added a gate; Teacher a warm glow from the hook, not touching it; Astronaut a cool tip. Unanimous. Kept: all else, other threads, hook untouched. Changed: faint dotted ring with upward gate; thread plumb to the gate, pinhead cool point; warm glow fading short; dark gap. Verdict: correct but a speck, glow too faint; next council may zoom in. Title: \"At the Hold Point, the Plumb Thread Waited at the Open Gate, and the Hook's Faint Lamp Stopped a Breath Short, So the Dark Between Them Stayed Untouched\""
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

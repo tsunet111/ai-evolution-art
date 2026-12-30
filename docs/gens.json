@@ -2554,8 +2554,32 @@
       "createdAt": "2026-12-30T06:34:39.293Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhkBauXhci_/"
+    },
+    {
+      "n": 107,
+      "title": {
+        "ja": "糸はそれぞれ自分の割れ目に降り立ち、裂け目は広がらずに赤い棒として伸び、大地は最後の一時間に乱れ、一本の鋭い切れ目の先で静かに横たわった",
+        "en": "Each Thread Touched Down on Its Own Break, the Breaks Rose as Red Bars Instead of Widening, the Ground Grew Ragged in the Last Hour, Then Lay Still Past One Clean Cut"
+      },
+      "experts": [
+        {
+          "ja": "ホスピス医",
+          "en": "Hospice Physician"
+        },
+        {
+          "ja": "チェスのグランドマスター",
+          "en": "Chess Grandmaster"
+        },
+        {
+          "ja": "情報理論家",
+          "en": "Information Theorist"
+        }
+      ],
+      "createdAt": "2026-12-30T12:41:27.125Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 106,
-  "updatedAt": "2026-12-30T06:36:04.077Z"
+  "latest": 107,
+  "updatedAt": "2026-12-30T12:41:27.126Z"
 }

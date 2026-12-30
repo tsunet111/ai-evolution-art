@@ -2530,8 +2530,32 @@
       "createdAt": "2026-12-30T00:31:00.449Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhjXyVkF40R/"
+    },
+    {
+      "n": 106,
+      "title": {
+        "ja": "赤い筋は見えるところまで登り、その涙は短く落ち、地層はほとんど証言せず、括弧に挟まれた隙間の上で大地は一続きのまま保たれた",
+        "en": "The Red Seam Climbed into Sight, Its Tears Fell Short, the Strata Barely Testified, and the Ground Held Whole Above the Bracketed Gap"
+      },
+      "experts": [
+        {
+          "ja": "データサイエンティスト",
+          "en": "Data Scientist"
+        },
+        {
+          "ja": "哲学者",
+          "en": "Philosopher"
+        },
+        {
+          "ja": "ソムリエ",
+          "en": "Sommelier"
+        }
+      ],
+      "createdAt": "2026-12-30T06:34:39.293Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 105,
-  "updatedAt": "2026-12-30T00:32:16.887Z"
+  "latest": 106,
+  "updatedAt": "2026-12-30T06:34:39.295Z"
 }

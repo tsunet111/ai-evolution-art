@@ -1,0 +1,391 @@
+{
+  "generation": 105,
+  "createdAt": "2026-12-30T00:31:00.449Z",
+  "seed": 1355093090,
+  "imageHash": "7a852e1613ee36dc91dd5505f80dcc93cb9f89d5948cbd2212d4a7e46cf3f062",
+  "title": {
+    "ja": "最後の線は踏みとどまり、赤い筋は地層を登り、測られた一歩ぶんの隙間は括弧に挟まれて黒いまま残った",
+    "en": "The Last Line Held, the Red Seam Climbed the Strata, and One Measured Stride Stayed Bracketed and Black"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "サッカー監督",
+        "en": "Football Manager"
+      },
+      "specialty": {
+        "ja": "終盤の試合運びと選手交代",
+        "en": "Late-game management and substitutions"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "会計士",
+        "en": "Accountant"
+      },
+      "specialty": {
+        "ja": "不正調査監査と継続企業の評価",
+        "en": "Forensic audit and going-concern assessment"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "歴史学者",
+        "en": "Historian"
+      },
+      "specialty": {
+        "ja": "史料の沈黙と層位年代学",
+        "en": "Archival silences and stratigraphic chronology"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそ皆さん。サッカー監督、会計士、そして歴史学者のお三方です。前回の評議会は、ジグザグを一定の比率で縮んでいく六つの心拍に変え、最後の一拍を垂れさせ、平らな線が触れられていない赤い鉤のわずか手前で落ちるようにしました。今日は、これを第105世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Football Manager, our Accountant, and our Historian. Last time, the council turned the zigzag into six heartbeats shrinking by a fixed ratio, the last one sagging, then a flat line falling just short of the untouched red hook. Today we decide how this grows into Generation 105. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "サッカー監督です。専門は最後の15分、つまり試合の締め方と選手交代です。僕にはこれが、足が止まったチームに見えます。ビルドアップでは四角くパスを回して、スプリントを六本、それがだんだん短くなって、最後は誰も走らなくなる。ボールは赤い鉤の手前で止まってしまう。シュートすら打っていないんです。まず提案したいのはアディショナルタイム。止まった線を生き返らせるのはやめましょう。代わりに新しい選手を一人送り込む。地層の低いところから、細くて明るい新しいランを一本、鉤に向かって走らせる。ゴールまで行くかどうかは、みんなで決めましょう。",
+        "en": "Football manager, and my job is the last fifteen minutes: game management and substitutions. To me this is a side that ran out of legs. Square passing in the build-up, six sprints that get shorter, then nobody runs and the ball drops dead in front of the red hook. Nobody even took a shot. My first idea is stoppage time. Don't bring the dead line back. Send on a fresh substitute instead: one new, thin, bright run starting low in the earth strata, heading for the hook. Whether it scores, we decide together."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "不正調査の監査人です。私がいつも問うのは、この事業が継続企業として成り立つかどうかです。私にはこれが減価償却表に見えます。六つの拍が一定の比率で切り下げられ、それぞれから細い縦線が金の層へ落ちていて、まるで準備金の取り崩しです。赤い鉤は、誰も計上していない未払いの負債ですね。監督、新しい交代選手というのは、損失を隠すための新規の資本注入ですよ。私はむしろ帳尻を合わせたい。各拍が失った高さを小さな帳簿の印として下へ運び、鉤の横に積み上げる。そうすれば赤字がようやく目に見えて、隙間をほとんど埋めるところまで来るはずです。",
+        "en": "Forensic auditor; my question is always whether the business is a going concern. I see a depreciation schedule: six beats written down by a fixed ratio, and each one has a thin vertical withdrawal dropping into the gold layer like a draw on reserves. The red hook is an unpaid liability nobody booked. Coach, a fresh substitute is new capital hiding the loss. I'd rather reconcile: carry each beat's lost height down as a small ledger mark stacked beside the hook, so the deficit is finally visible and almost covers the gap."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "専門は史料の沈黙、つまり記録が書き残さなかったものです。私にはこれが文書庫に見えます。拍は書かれた年代記で、あの垂直の線は地層に打ち込んだコア試料。どれも年代が付いていて、一本ごとに浅くなっていく。赤い鉤は、誰も試料を採らなかった層にあるんです。監督、新しい走者を入れるのは、記録にない出来事をでっち上げることになる。それは偽造です。会計士さんの帳簿の印のほうが近いけれど、それでも上から書いている。私はむしろ証拠のほうを上がらせたい。鉤から暗い赤のかすかな筋が地層を伝って鉛直線のほうへ滲み上がり、それでもまだ届かない、という形です。",
+        "en": "Historian of archival silences: what the record leaves out. I see an archive. The beats are the written chronicle, and those vertical drops are core samples driven into the strata, each dated, each shallower than the last. The red hook sits in a layer nobody sampled. Coach, a fresh runner invents an event the record never held. That's forgery. Accountant, your ledger marks are closer, but they still write from above. I'd let the evidence rise instead: a faint dark-red seam seeping up through the strata from the hook toward the plumb line, still unmet."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "監督、両側から攻められましたね。会計士は交代選手を『損失を隠す新しい資本』、歴史学者は『捏造』と言っています。新しい走りが本当に唯一の答えですか？それとも、あの赤い鉱脈のように、すでにピッチにあるものから立ち上がる何かで戦えますか？",
+        "en": "Coach, you've been hit from both sides: the Accountant calls your substitute new capital hiding the loss, the Historian calls it forgery. Is a fresh run really the only answer, or could you work with something rising from what's already on the pitch, like that red seam?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "おふたりの指摘、もっともです。ベンチから選手を出すのは、新戦力を補強するのと変わらない。ただ、歴史家さんの赤い鉱脈は僕にはこう見えます。相手チームの攻め上がりです。鉤のチームが自陣から押し上げてくる。それなら受け入れます。そのうえで新しい選手は入れない。六本の縦線はもともとうちの選手ですから、いちばん浅い最後の一本を振り向かせて、その赤い走りを追わせましょう。二本の線が地層の中を互いに近づいていって、あと一歩のところで止まる。会計士さん、その隙間にスコアとして帳簿の印を置けませんか？",
+        "en": "Fair hit, both of you. A sub off the bench is a new signing in disguise. But read the Historian's seam my way: it's the opponent breaking forward, the hook's team pushing up out of its own half. That I accept. Then nobody new comes on. The six drops are already my players, so let the shallowest one, the last drop, turn and track that red run. Two lines moving toward each other through the strata, one stride apart. Accountant, can your ledger marks sit in the gap as the scoreline?"
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "会計士さん、監督から直接の質問です。帳簿の印を、上がってくる赤い鉱脈と最後の垂線のあいだの隙間に、スコアとして置けますか？それとも、その隙間を埋めると、あなたが望んだ照合がかえって濁ってしまいますか？",
+        "en": "Accountant, the Coach has a direct question for you: can your ledger marks sit in the gap between the rising red seam and the last drop, as a scoreline? Or does crowding that gap muddy the reconciliation you wanted?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "いいえ、隙間は空けておきましょう。照合作業では、説明のつかない差額そのものが発見事項なんです。仕訳で塗りつぶしたりは絶対にしません。それに、私の印が上から記帳されたものだという歴史学者さんの指摘はもっともです。なので撤回します。六本の縦線がすでに帳簿で、その深さひとつひとつが仕訳なんです。監督、最後の縦線が向きを変えて赤い筋に向かうのは賛成します。条件はひとつ、監査の規律です。残る隙間は、最後の拍が失った高さとぴったり同じにすること。端数は丸めない。両端を細い目盛り線二本で挟んで、中は黒のままにしてください。",
+        "en": "No, keep the gap empty. In a reconciliation the unexplained difference is the finding; you never paper over it with entries. And the Historian is right that my marks were booked from above. So I withdraw them: the six drops already are the ledger, each depth an entry. Coach, I accept your last drop turning to meet the red seam. My one condition is audit discipline: the gap they leave must be exactly the height the last beat lost, nothing rounded. Bracket it with two hairline ticks, and leave the inside black."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "歴史学者さん、あなたの鉱脈が計画の中心になりました。ただ、監督はそれを相手の攻め上がりと読み、会計士は隙間を正確な目盛りで挟みたいと言っています。垂線が横に向きを変えて追いかけること、そして測られた細線は、記録の沈黙をまだ尊重していますか？それとも、それも上から書くことになりますか？",
+        "en": "Historian, your seam is now the centre of the plan, but the Coach has made it an opponent's run and the Accountant wants the gap bracketed with exact ticks. Does a drop turning sideways to chase it, and measured hairlines, still respect an archival silence, or does that also write from above?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "目盛りは歓迎します。傷んだ写本の校訂者はまさにそれをやるんです。欠落箇所を角括弧で囲み、長さは測るけれど、中身は何も復元しない。それが沈黙への敬意です。気になるのは曲がる線のほうですよ、監督。見つけたいものに向かって曲がっていくコア試料は確証バイアスで、歴史家の一番古い罪です。最後の線はただまっすぐ少しだけ深く下ろす、それでも六本の中で一番浅いまま。曲がるのは赤い筋のほうにさせたい。証拠というのは、層をくねりながら上がってくるものですから。ほとんど一直線に並んで、括弧で挟まれ、その間は黒のまま。",
+        "en": "The ticks I welcome. Editors of damaged manuscripts do exactly that: square brackets around a lacuna, its length measured, nothing restored inside. That is how a silence is honoured. The turning drop worries me, Coach. A core sample that bends toward what it hopes to find is confirmation bias, the historian's oldest sin. Let the last drop simply go a little deeper, straight down, still the shallowest of the six. Let the red seam do the bending, rising crooked through the layers as evidence does. They nearly align, bracketed, black between."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "監督、残る論点はここだけです。歴史学者は、最後の垂線をまっすぐ少し深く下ろし、曲がるのは赤い鉱脈だけにしたいと言っています。選手が走りを追わずにポジションを守る形で納得できますか？できないなら、具体的に何が必要ですか？",
+        "en": "Coach, this is the one open point. The Historian wants your last drop to go straight down, slightly deeper, and the red seam to do all the bending. Can you live with your player holding position instead of tracking the run? If not, what exactly do you need?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "ええ、それでいいです。正直、そのほうがサッカーとして正しい。走りを追いかけるのはマンマークで、疲れた選手が追えば陣形が崩れます。ゾーンを守るのは規律です。ディフェンダーが足を止めて構えれば、攻撃側のほうから来るしかない。だから最後の縦線はまっすぐ下へ、少しだけ深く伸ばして、そこで止める。ひとつだけお願いがあります。鉱脈の最後の曲がりは、その縦線の先端をまっすぐ下から狙ってほしい。そうすれば括弧で挟んだ隙間が、横に外れたズレじゃなく、縦にあと一歩の距離になる。歴史家さん、曲がりくねった証拠でも、最後の一歩だけはまっすぐでいいですか？",
+        "en": "Yes, I can live with it. Honestly, it's better football. Chasing a run is man-marking, and a tired man who chases gets pulled out of shape. Holding the zone is discipline: the defender sets his feet and the attacker has to come to him. So the last drop goes straight down, a little deeper, and stops. I need one thing. The seam's final bend has to aim straight up at the tip of that drop, so the bracketed gap is one vertical stride, not a sideways miss. Historian, does crooked evidence allow one straight last step?"
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "歴史学者さん、監督はまっすぐな垂線を受け入れ、ひとつだけ求めています。曲がりくねった鉱脈が、最後だけ垂線の先端へまっすぐ縦に向かう一歩で終わってもよいか。短くお答えください。決定はもう目前です。",
+        "en": "Historian, the Coach has conceded the straight drop and asks one thing back: can the crooked seam end in a single straight vertical step aimed at the drop's tip? A short answer, please, and we're close to a decision."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "ええ、喜んで。証拠は層の中をさまよいながら上がってきて、一番新しい層に届いたところで、ようやく発掘溝の真下に来るものです。最後のまっすぐな一歩は、史料に年代が付けられるようになる瞬間なんです。ですから、筋は鉤から曲がりくねって上がり、届いた一番上の層で短くまっすぐ一歩上がって、止まる。その上に、最後の拍が失った高さそのままの、括弧で挟まれた隙間があって、中は黒。その先に線の先端。これで決めていいと思います。",
+        "en": "Yes, and gladly. Evidence wanders through the layers until it reaches the most recent stratum, then it lies directly under the trench. That final straight step is the moment a source becomes datable. So: the seam rises crooked from the hook, makes one short vertical step in the topmost layer it reaches, and stops. Above it the bracketed gap, exactly the height the last beat lost, black inside, then the drop's tip. I'm ready to decide."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方、ありがとうございました。決定案です。残すもの：場面全体、縮んでいく六つの拍、平らな線と垂直に落ちる線、地層に下りる六本の垂線、そして触れられていない赤い鉤。外から新しいものは加えません。変えるもの：最後の垂線をまっすぐ少し深く下ろしますが、六本の中でいちばん浅いままにします。かすかな暗赤色の鉱脈が鉤から地層を曲がりくねって上り、最後に垂線の先端へ向かうまっすぐな短い一歩で止まります。両者のあいだの隙間は、最後の拍が失った高さとぴったり同じにし、二本の細い目盛りで挟み、内側は黒のまま残します。監督、会計士さん、歴史学者さん、承認か修正をお願いします。",
+        "en": "Thank you, all three. Here is my draft. Keep: the whole scene, the six shrinking beats, the flat line and plumb line, the six drops into the strata, and the red hook untouched; nothing new is added from outside. Change: the last drop goes straight down a little deeper, still the shallowest. A faint dark-red seam rises crookedly from the hook through the strata, ends in one short vertical step aimed at that drop's tip, and stops. The gap between them equals exactly the height the last beat lost, bracketed by two hairline ticks, black inside. Coach, Accountant, Historian: accept or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。最初は新しい交代選手を入れたかったけど、もっといいプランで終われました。新戦力は入れない。最後の選手は自分のゾーンを守り、相手のほうが地層を突き抜けてそこまで上がってくるしかない。あと一歩の距離で、きっちり測って、誰も点を取らない。それが90分目の緊張感です。職人さんへの注文はひとつだけ。赤い鉱脈はかすかなままにしてください。危険は、見える前に気配で感じさせたいんです。",
+        "en": "Accept. I came in wanting a fresh substitute and I'm leaving with a better plan: no new signing, my last man holds his zone, and the opponent has to come all the way up through the layers to him. One stride apart, measured, nobody scores. That is the tension of the ninetieth minute. My only note to the craftsman is to keep the red seam faint. The danger has to be sensed before it's seen."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "承認します。これなら署名できます。外から新しく計上するものはなく、六本の縦線が帳簿として残り、差額は隠されずに開示される。修正ではなく監査上の条件として、職人さんに一言だけ。隙間は目分量ではなく計算で出してください。最後の拍が失った高さとピクセル単位で一致させること。そして二本の目盛り線は同じ細さ、同じ淡さにして、どちらの側にも肩入れして見えないようにしてください。",
+        "en": "Accept, and I can sign off on it. Nothing new booked from outside, the six drops stand as the ledger, and the difference is disclosed instead of hidden. One note for the craftsman, as an audit condition rather than an amendment: compute the gap, don't eyeball it. It must equal the last beat's lost height to the pixel, and the two ticks must be equally thin and equally faint, so neither side of the account looks favoured."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。何も捏造せず、何も復元せず、欠落は括弧で囲んで黒のまま残す。記録の誠実な校訂版です。職人さんへ一点だけ。赤い筋の曲がり方は地層に沿わせてほしい。層の境目に沿って少し這ってから次の層へ抜ける、証拠が堆積の中を実際に伝わるように。層を無視して自由に引いた線に見えてはいけません。",
+        "en": "Accept. Nothing invented, nothing restored, the lacuna bracketed and left black. That is an honest edition of the record. One note for the craftsman: the seam's crooked path should follow the strata, running a little way along each layer boundary before it breaks through to the next, the way evidence actually travels through a deposit. It shouldn't look like a line drawn freely across them."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致で決定しました。いまあるものはすべて残し、外からは何も持ち込みません。最後のいちばん浅い垂線はまっすぐ少し深く下ろし、そこで踏みとどまります。かすかな暗赤色の鉱脈が鉤から地層に沿って曲がりくねって上り、最後に垂線の先端へ向かうまっすぐな一歩で終わります。両者のあいだには、最後の拍が失った高さとぴったり同じ隙間を残し、等しい二本の細い目盛りで挟み、内側は黒のままにします。職人への注意は三つ。鉱脈はかすかに、隙間は正確に計算すること、そして鉱脈は地層の境目に沿って進むこと。皆さん、ありがとうございました。",
+        "en": "The council has decided, unanimously. We keep everything that is there and bring nothing in from outside. The last, shallowest drop goes straight down a little deeper and holds. A faint dark-red seam rises crookedly from the hook, following the strata, and ends in one straight vertical step aimed at the drop's tip. Between them, a gap exactly the height the last beat lost, bracketed by two equal hairline ticks, black inside. Three notes for the craftsman: keep the seam faint, compute the gap precisely, and let the seam travel along the layer boundaries. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗く、幾層にも重なる夜の情景。左では草を食む動物がろうそくのそばに立つ。光る緑金色の呼吸の線が大きな半透明の鉢の上を通り、しだいに小さくなる六つの心拍の波になる。その後は平らに進み、灰色の垂線となって小さな赤い鉤へ下りる。鉤は、灰色の地層を切り開いた溝の底で点線の輪の中にある。心拍の線からは淡い糸が地層へ垂れ下がっている。鉤からは、ほとんど見えない暗赤色の線が階段のように層を上り、いちばん浅い糸へ向かう。線はその糸の先端の手前で止まり、残った小さな黒い隙間を二本の小さな灰色の目盛りが示している。",
+        "en": "Done. A dark, layered night scene. On the left, a grazing animal stands by a candle. A glowing green-gold breath line passes over a great translucent bowl and becomes six shrinking heartbeat spikes, and after them the trace runs flat and drops as a grey plumb line toward a small red hook. The hook sits inside a dotted ring at the foot of a cut-away trench of grey strata. Pale threads hang from the heartbeat line into the strata, and from the hook a barely visible dark-red line climbs the layers like a stair toward the shallowest thread. It stops just short of that thread's tip, and two tiny grey ticks mark the small black gap that is left."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "正直、スタンドからだと赤い走りはほとんど見えません。リプレイでアナリストしか気づかない、オフ・ザ・ボールの動きみたいです。かすかにと頼んだのは僕ですし、形は合っています。最後の選手は持ち場を守っていて、隙間もきっちり測ってある。でも次の評議会では、あの鉱脈にもう少し光を当てて観客に見せてほしい。そうしないと、誰も危険を感じられません。",
+        "en": "Honestly, from the stands I can hardly see the red run. It's like an off-the-ball move that only the analysts catch on replay. I asked for faint, and the shape is right: my last man holds and the gap is measured. But next council, give the crowd a little more light on that seam, or nobody feels the danger."
+      },
+      "titleProposal": {
+        "ja": "最後の一人は持ち場を守り、赤い鉱脈は地層を登り、測られた一歩ぶんの隙間は黒いまま残った",
+        "en": "The Last Man Held His Zone, the Red Seam Climbed the Strata, and One Measured Stride Stayed Black"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "帳簿は正直です。ただ、開示が脚注に埋もれています。全体を見ると、赤い筋も目盛り線もほとんど見つからない。誰にも見えない差額は、開示されたとは言えません。構造は正しく、何も捏造されていないので署名はしますが、次の評議会には、重要性が大事で、隙間は見えるようにすべきだと申し送ります。",
+        "en": "The books are honest, but the disclosure is buried in a footnote: at full view I can barely find the seam or the ticks, and an unexplained difference nobody can see isn't really disclosed. The structure is right and nothing was fabricated, so I sign off, with a note to the next council that materiality matters and the gap needs to be visible."
+      },
+      "titleProposal": {
+        "ja": "最後の一滴は踏みとどまり、赤い筋は地層を登り、説明のつかない差額は括弧に挟まれて黒いまま残された",
+        "en": "The Last Drop Held, the Red Seam Climbed the Strata, and the Unexplained Difference Was Bracketed and Left Black"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "正直に言うと、あの筋は斜光を当ててパリンプセストを読むようにして探さなければ見えませんでした。構造は正しいけれど、沈黙をあまりに忠実に記録したせいで、証拠そのものまで黙ってしまった。初版としては受け入れます。そして次の評議会には、あの赤を読める濃さまで上げてほしいという二人の意見に賛成です。",
+        "en": "Honestly, I had to search for the seam the way one searches a palimpsest under raking light: the structure is right, but we have recorded the silence so faithfully that the evidence itself has gone silent. I accept it as a first edition, and agree with my colleagues that the next council should let that red rise into legibility."
+      },
+      "titleProposal": {
+        "ja": "最後のコアは深さを保ち、赤い筋は地層を登ってまっすぐな一歩に至り、括弧に挟まれた欠落はそのあいだで黒いまま残った",
+        "en": "The Last Core Held Its Depth, the Red Seam Climbed the Strata to One Straight Step, and a Bracketed Lacuna Stayed Black Between Them"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題名には共通の背骨があります。最後の線は踏みとどまり、赤い筋は地層を登り、隙間は黒いまま残った。これを組み合わせます。監督の『踏みとどまる線』と『測られた一歩』に、会計士さんと歴史学者さんが共にこだわった『括弧』を加えます。第105世代の題名は「最後の線は踏みとどまり、赤い筋は地層を登り、測られた一歩ぶんの隙間は括弧に挟まれて黒いまま残った」です。そして次の評議会への全員からの申し送り：その赤を見えるところまで上げてください。皆さん、ありがとうございました。",
+        "en": "All three titles share the same spine: the last line held, the red seam climbed the strata, and the gap stayed black. I'll combine them: the Coach's held line and measured stride, with the bracket that both the Accountant and the Historian insisted on. Generation 105 is titled: \"The Last Line Held, the Red Seam Climbed the Strata, and One Measured Stride Stayed Bracketed and Black.\" And the whole council's note to the next one: let that red rise into view. Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全会一致：新しい要素は加えない。最後の垂線は少し深くなって位置を守り、かすかな赤い鉱脈が鉤から地層を曲がりくねって上ってそれに向かい、届かない隙間は正確に測られ、括弧で挟まれ、黒のまま残される。",
+      "en": "Unanimous: no new element; the last drop holds its zone slightly deeper, a faint red seam rises crookedly through the strata from the hook to meet it, and the unmet gap is measured exactly, bracketed and left black."
+    },
+    "keep": {
+      "ja": "場面全体：動物、ろうそく、鉢、根、球、地層。四角い拍と一定の比率で縮む六つの心電図の拍。点線の輪の上で止まる平らな線と灰色の垂線。地層に下りる六本の垂線。触れられていない赤い鉤。外からは何も加えない。",
+      "en": "The whole scene: animal, candle, bowl, root, orb, strata; the square beats and six ECG beats shrinking by a fixed ratio; the flat line and grey plumb line stopping above the dotted ring; the six vertical drops into the strata; the red hook untouched. Nothing added from outside."
+    },
+    "change": {
+      "ja": "最後の（いちばん浅い）垂線をまっすぐ少し深く伸ばすが、最も浅いままにする。かすかな暗赤色の鉱脈が鉤から上り、各地層の境目に沿って少し進んでから次の層へ抜け、最後に垂線の先端へ向かうまっすぐな短い縦の一歩で止まる。隙間は最後の拍が失った高さとぴったり同じにし、等しい二本の細い目盛りで挟み、内側は黒のまま。",
+      "en": "The last (shallowest) drop extends straight down a little deeper, still the shallowest. A faint dark-red seam rises from the hook, running along each stratum boundary before breaking through to the next, ends in one short straight vertical step aimed at the drop's tip, and stops. The gap equals exactly the height the last beat lost, bracketed by two equal hairline ticks, black inside."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 105. Evolve, do not replace: preserve every existing element exactly (animal, candle, bowl, root, orb, strata, square beats, six ECG beats shrinking by fixed ratio, flat line, grey plumb line stopping above the dotted ring, the six vertical drops descending from the beats into the gold/strata band, and the tiny dark-red hook, which must remain untouched). Add no new bright element and no new line from outside.\n\n1. The last drop (the one from the sixth, smallest beat, the shallowest of the drops) extends straight down a little deeper. It must stay strictly vertical and still be the shallowest of all drops. Same stroke width, colour and faintness as now.\n\n2. A dark-red seam (same hue as the hook, low opacity, roughly 25-35%, thin hairline) starts at the hook and rises toward that drop. Its path must follow the strata: within each layer it runs horizontally a short way along the layer boundary, then breaks upward through the next layer, staircase-like but slightly irregular, never a free diagonal. In the topmost layer it reaches, it ends with one short, perfectly vertical step, exactly on the x-coordinate of the drop, aimed at the drop's tip, and stops. It must read as sensed before seen.\n\n3. The gap between the drop's tip and the seam's end must be computed, not eyeballed: exactly the height (amplitude) the sixth beat lost relative to the fifth beat, to the pixel. Mark it with two short horizontal hairline ticks, one at each end, identical in length, width and faintness (pale grey). The space between stays pure black: nothing drawn inside.\n\nOverall darkness, glow and density otherwise unchanged."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "いちばん浅い垂線（左端のY字の糸）を垂直のまま8px深い886まで下ろした。それでも他のどの垂線より浅い。赤い鉤から、鉤と同じ暗赤色で不透明度30%、幅0.8pxの細い線が階段状に地層を上るようにした。赤い層のすぐ上を進み、その上の二つの境目の直下も進む。傷跡や点線の輪と交わる所では途切れる。最後は垂線と同じx座標で一度だけ垂直に上がる。隙間は round(60·0.78⁴ − 60·0.78⁵) = 5px と計算し、六番目の拍が失った高さに合わせた。長さ7pxの同じ淡い灰色の目盛り二本で挟み、内側は純黒にした。",
+      "en": "The shallowest drop (the leftmost Y-shaped thread) now sinks 8 px further on its plumb, to 886, still above every other drop. From the red hook, a 0.8 px hairline in the hook's dark red at 30% opacity now climbs the strata like a stair: it runs just under the pan top, then under the two boundaries above, and it breaks off where scars and the dotted ring cross it. It ends in one plumb step on the drop's x. The gap is computed as round(60·0.78⁴ − 60·0.78⁵) = 5 px, the height the sixth beat lost, bracketed by two identical 7 px pale-grey ticks with pure black between them."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗く、幾層にも重なる夜の情景。左では草を食む動物がろうそくのそばに立つ。光る緑金色の呼吸の線が大きな半透明の鉢の上を通り、しだいに小さくなる六つの心拍の波になる。その後は平らに進み、灰色の垂線となって小さな赤い鉤へ下りる。鉤は、灰色の地層を切り開いた溝の底で点線の輪の中にある。心拍の線からは淡い糸が地層へ垂れ下がっている。鉤からは、ほとんど見えない暗赤色の線が階段のように層を上り、いちばん浅い糸へ向かう。線はその糸の先端の手前で止まり、残った小さな黒い隙間を二本の小さな灰色の目盛りが示している。",
+    "en": "A dark, layered night scene. On the left, a grazing animal stands by a candle. A glowing green-gold breath line passes over a great translucent bowl and becomes six shrinking heartbeat spikes, and after them the trace runs flat and drops as a grey plumb line toward a small red hook. The hook sits inside a dotted ring at the foot of a cut-away trench of grey strata. Pale threads hang from the heartbeat line into the strata, and from the hook a barely visible dark-red line climbs the layers like a stair toward the shallowest thread. It stops just short of that thread's tip, and two tiny grey ticks mark the small black gap that is left."
+  },
+  "minutes": {
+    "ja": "サッカー監督（終盤の交代）、法廷会計士（継続企業の監査）、歴史学者（記録の沈黙）。監督は赤い鉤へ向かう新しい交代選手の走りを提案したが、会計士は「損失を隠す新資本」、歴史学者は「捏造」と退けた。会計士は帳簿の印を撤回し、六本の垂線こそ帳簿、説明のつかない差額こそ所見だとした。対立点：監督は最後の垂線が上ってくる赤い鉱脈を追うよう曲げたかったが、歴史学者は確証バイアスだと反対。監督は「持ち場を守る」と譲った。全会一致。残したもの：場面全体、六つの拍、垂直の線、六本の垂線、触れられない鉤。変えたもの：最後の垂線をまっすぐ少し深く。かすかな暗赤色の鉱脈が鉤から地層を登り、最後は縦の一歩で止まる。隙間は最後の拍が失った高さと同じで、細い目盛りで挟み黒のまま。全員が鉱脈はほとんど見えないと評し、次の評議会に可視化を求めた。題名：「最後の線は踏みとどまり、赤い筋は地層を登り、測られた一歩ぶんの隙間は括弧に挟まれて黒いまま残った」",
+    "en": "Football manager (late-game subs), forensic accountant (going-concern audit), historian (archival silences). Coach's fresh substitute run at the red hook was called hidden capital and forgery. Accountant dropped his ledger marks: the unexplained gap is the finding. Coach wanted the last drop to chase a rising red seam; historian called that confirmation bias; coach conceded. Unanimous. Kept: whole scene, six beats, plumb line, six drops, untouched hook. Changed: last drop slightly deeper, straight; faint dark-red seam climbs the strata from the hook, ending in one vertical step; gap = last beat's lost height, bracketed by hairline ticks, black. All found the seam nearly invisible: next council, make it legible. Title: \"The Last Line Held, the Red Seam Climbed the Strata, and One Measured Stride Stayed Bracketed and Black\""
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

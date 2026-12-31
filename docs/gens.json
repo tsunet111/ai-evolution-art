@@ -2602,8 +2602,32 @@
       "createdAt": "2026-12-30T18:32:37.949Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhlTkJ9loTy/"
+    },
+    {
+      "n": 109,
+      "title": {
+        "ja": "金は順位どおりに糸を下って塔の低いところに帯を締め、最後の亀裂はまっすぐ輪の中へ血を落とし、塔はまだ高く立ちすぎていた",
+        "en": "The Gold Ran Down the Threads by Rank and Tied a Low Belt Around the Tower, the Last Crack Bled Straight Into Its Ring, and the Tower Still Stood Too Tall"
+      },
+      "experts": [
+        {
+          "ja": "中央銀行総裁",
+          "en": "Central Bank Governor"
+        },
+        {
+          "ja": "力士",
+          "en": "Sumo Wrestler"
+        },
+        {
+          "ja": "弁護士",
+          "en": "Lawyer"
+        }
+      ],
+      "createdAt": "2026-12-31T00:36:00.372Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 108,
-  "updatedAt": "2026-12-30T18:33:57.419Z"
+  "latest": 109,
+  "updatedAt": "2026-12-31T00:36:00.374Z"
 }

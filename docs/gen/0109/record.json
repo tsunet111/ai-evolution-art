@@ -1,0 +1,455 @@
+{
+  "generation": 109,
+  "createdAt": "2026-12-31T00:36:00.372Z",
+  "seed": 3796287296,
+  "imageHash": "a058b605f9ee3d1e198f6ce3b6f4d0b850c6ba841c4769d349bac86804e509be",
+  "title": {
+    "ja": "金は順位どおりに糸を下って塔の低いところに帯を締め、最後の亀裂はまっすぐ輪の中へ血を落とし、塔はまだ高く立ちすぎていた",
+    "en": "The Gold Ran Down the Threads by Rank and Tied a Low Belt Around the Tower, the Last Crack Bled Straight Into Its Ring, and the Tower Still Stood Too Tall"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "中央銀行総裁",
+        "en": "Central Bank Governor"
+      },
+      "specialty": {
+        "ja": "金融安定と最後の貸し手",
+        "en": "Financial stability and lender of last resort"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "力士",
+        "en": "Sumo Wrestler"
+      },
+      "specialty": {
+        "ja": "四つ相撲の幕内力士",
+        "en": "Yotsu-zumo belt grappler, makuuchi"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "弁護士",
+        "en": "Lawyer"
+      },
+      "specialty": {
+        "ja": "企業倒産・事業再生訴訟",
+        "en": "Corporate insolvency and restructuring litigation"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。中央銀行総裁、力士、そして弁護士の皆さんです。前回の評議会は、溝に赤く滲む五本の亀裂を走らせ、破片を傾いた塔に積み上げて、その重みで下の静かな地層をたわませることを決めました。今日は、この作品を第109世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Central Bank Governor, our Sumo Wrestler, and our Lawyer. Last time, the council split the trench with five red-bleeding cracks and piled the fragments into a leaning tower whose weight bows the calm layers beneath. Today we decide how this work evolves into Generation 109. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "金融安定、つまり最後の貸し手を担当しています。私にはこれが危機に陥ったバランスシートに見えます。赤い亀裂は、一つの機関から次へと広がる伝染です。塔はレバレッジですね。借りた重みが静かな地層の上に積まれていて、その地層は実のところ資本バッファーで、もうたわみ始めている。それなのに金の粉は、下が血を流している間も地表で遊んだままです。まず思うのは、その金を亀裂から流し込んで、流動性として継ぎ目を埋めること。そうすれば塔は崩落せず、秩序立って縮んでいけます。",
+        "en": "I run financial stability, the lender of last resort. What I see is a balance sheet in a crisis. The red cracks are contagion spreading from one institution to the next. The tower is leverage: borrowed weight stacked on the calm layers, which are really the capital buffers, already bending. And the gold dust just sits idle on the surface while everything below bleeds. My first instinct is to let that gold pour down through the cracks and fill the seams as liquidity, so the tower deflates in an orderly way instead of crashing."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "四つ相撲、まわしを取る相撲を取っています。あの塔は土俵際で腰が高く突っ立った力士ですね。胸だけ前に出て、一押しで俵を割る。総裁、金の話はいいと思いますが、私には取組前に撒く塩に見えるんです。亀裂に散らすのは賛成。でも本当に直すべきは構えです。塔の足元を広げて、下の静かな層にぐっと腰を落とし込む。その層が土俵の俵みたいに押し返す。しぼませるんじゃなく、低く、重く。",
+        "en": "I fight on the belt, yotsu-zumo. That tower is a rikishi standing too tall at the edge of the ring: hips high, chest leaning out, one shove and he is over the bales. Governor, I like your gold, but to me it is salt thrown before the bout. Let it scatter into the cracks, yes, but the real fix is the stance. Widen the tower's base, sink its hips deep into those calm layers so they press back like the straw ridge of the dohyo. Low and heavy, not deflated."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私は倒産案件の訴訟を扱っています。だからこれは、まだ申立てのない破産財団に見えるんです。五本の亀裂は赤く血を流す五人の債権者で、それぞれが糸を債権のように握っているのに、誰も順位をつけていない。塔は越境です。自分のものではない地層の上にはみ出している。総裁、優先順位を決める前に金を流し込めば、一番声の大きい亀裂が全部持っていきますよ。まず秩序を。溝に細い縦の境界線を一本引き、塔を水平のトランシェに切り分けて、それぞれの赤い継ぎ目が番号つきの枠へ流れ込むようにしたい。",
+        "en": "I litigate insolvencies, so I see a bankruptcy estate before anyone has filed. Five cracks are five creditors bleeding red, each holding its own thread like a claim, and nobody has ranked them. The tower is an encroachment: it overhangs layers it doesn't own. Governor, if you pour gold in before priority is set, the loudest crack takes it all. I propose an order first. Rule a fine vertical line through the trench, and slice the tower into horizontal tranches, so each red seam drains into its numbered slot."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "総裁、弁護士は「順位を決める前に金を注げば、一番声の大きい亀裂が全部持っていく」と警告しています。力士は塔をしぼませるのではなく、低く沈めたいと言う。金を自由に流すべきだと主張しますか、それとも流れ道が必要ですか？金は具体的にどこへ行くべきでしょう。",
+        "en": "Governor, the Lawyer warns that pouring gold in before ranking the claims lets the loudest crack take it all. And the Wrestler wants the tower sunk low, not deflated. Do you defend letting the liquidity flow freely, or does it need a channel? Where exactly should the gold go?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "お二人への答えはバジョットの原則です。担保がしっかりしていて、支払い能力のある相手にだけ、惜しまず貸す。ですから、ええ、経路は必要です。金を上からばらまくのではなく、糸そのものを伝って流すべきです。糸が私たちの割引窓口になる。そして赤い亀裂の一本一本を細い金の筋に変える。洪水ではなく金継ぎです。塔には一滴もやりません。あれは債務超過ですから、弁護士さんにトランシェに切り分けてもらいましょう。横綱、構えの話は受け入れます。ただ、深く沈めたその土台こそが、金を受け取るための担保になるべきです。",
+        "en": "Bagehot answers both of you: lend freely, but only against good collateral, and only to the solvent. So yes, a channel. The gold shouldn't spill in from above. It should run down the threads themselves, which are our discount window, and turn each red crack into a thin gold vein, kintsugi rather than a flood. The tower gets none of it. It's insolvent, so let the Lawyer slice it into tranches. Yokozuna, I accept your stance, but its sunken base should be the collateral that earns the gold."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "関取、総裁はあなたの塔を「債務超過」と呼びました。金は与えず、弁護士が横に切り分けてもいいと。あなたは塔を低く重く沈めて、立たせたままにしたかった。横に輪切りにされた塔でも、深い構えを保てますか？それとも切ったら力が抜けてしまいますか？",
+        "en": "Sekitori, the Governor just called your tower insolvent: no gold for it, and the Lawyer may slice it into tranches. You wanted it sunk low and heavy, still standing. Can a tower cut into horizontal slices still hold a deep stance, or does slicing it take away its strength?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "輪切りでも構いません。力士の体はもともと層になってるんです。脚、腰、腹、胸。ただし下へいくほど幅広く、層同士がしっかり噛み合ってないといけない。ばらばらの皿みたいに滑ったらだめです。それと、一番大事な層は腰。総裁は塔に金はやらないと言いましたが、その一本の帯だけはまわしにしてほしい。亀裂から来る金の筋を、そこで低く巻きつける。相手がつかむ帯、それが担保です。一番負けた力士は破綻じゃない。まわしを締め直せばいいだけです。",
+        "en": "Slices are fine. A rikishi's body is already layered: legs, hips, belly, chest. But the slices must get wider toward the bottom, and they must bite into each other, not slide like loose plates. And one slice matters most: the hips. Governor, you say no gold for the tower, but make that one band the mawashi. Let the gold veins from the cracks wrap around it there, low, the belt the opponent grabs. That is your collateral. A wrestler who lost one bout isn't insolvent. He just needs his belt tied tight."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "先生、あなたは金が流れる前に優先順位を決めるべきだと言いました。ところが力士は、金の筋で塔の一つの層を帯のように巻きたいと言う。債務者に担保付きの権利を与えるようなものです。これはあなたの順位を崩しますか？それと、溝を貫く縦の線は、まだ絵に必要ですか？",
+        "en": "Counsel, you wanted priority set before any gold flows. Now the Wrestler wants the gold veins to wrap one band of the tower as a belt, which hands the debtor a secured claim. Does that break your order? And what about your vertical line through the trench: does it still belong in the picture?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "順位は崩れません。むしろそれが順位そのものです。事業再生ではDIPファイナンスと言って、苦しい債務者への新しい資金は最優先の扱いを受ける。ただし裁判所の許可があって、誰の目にも見える形で、です。だから帯は一本だけ、塔の低い位置の一番幅の広い層に。金は亀裂の金脈から目に見えてそこへ届くこと、他へは流さない。私の縦線は取り下げます。力士の構えのほうがうまく効く。はみ出しはもうなし。塔は自分の敷地の内側へ引き下がり、残したあざは証拠としてそのまま残します。",
+        "en": "It doesn't break the order, it is the order. In restructuring we call it debtor-in-possession financing: new money to a struggling debtor gets super-priority, but only by court order and in plain view. So one belt, one band, the widest slice low on the tower, and the gold must visibly arrive there from the cracks' veins, nowhere else. As for my line, I'll withdraw it. The Wrestler's stance does the work better: no more overhang. The tower pulls back inside its own footprint, and the bruise it left stays as evidence."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "総裁、形が見えてきました。金の筋が糸を伝って各亀裂を通り、塔の低い位置にある一本の太い帯へと集まる。塔は裾広がりに噛み合い、張り出しから身を引く。そして痣は残す。あなたは塔を債務超過と呼びましたが、この形での救済を受け入れられますか？それと、地表に眠っている金粉はどうなりますか？",
+        "en": "Governor, a shape is forming: gold veins run down the threads through each crack and converge on one wide belt low on the tower; the tower widens, interlocks, and pulls back from its overhang; the bruise stays. You called the tower insolvent. Can you accept rescuing it this way? And what happens to the idle gold dust on the surface?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "受け入れられます。力士さんと弁護士さんのおかげで診断が変わったからです。土台を広げ、自分の敷地の内側に引っ込み、張り出しを諦めた塔は、もう再建済みです。債務超過だったものが、ただの資金繰り難になった。ただし、ただで済む救済はありません。張り出した上のブロックはヘアカットとして削り落とします。そして帯の代金は地表の金で払う。金の粉が目に見えて薄くなり、糸の先端へと流れ込んで、上の地面にはむき出しの部分が残る。それでも全部は使いません。中央銀行は最後の準備金まで使い切ったりしないものです。",
+        "en": "I can accept it, because the Wrestler and Counsel have changed the diagnosis. A tower that widens, pulls back into its own footprint and gives up its overhang is restructured. It was insolvent, now it's only illiquid. But no rescue comes free. The overhanging top blocks are the haircut, so they come off. And the surface gold pays for the belt: it should visibly thin and drain into the thread tops, leaving bare patches of ground above. Not all of it, though. A central bank never spends its last reserve."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "関取、総裁は救済の代償として、張り出した上の塊を切り落としたいそうです。でも六本目の糸はその頂に乗っています。背が低くなった力士は威厳を失うのか、それとも構えを得るのか？頭を落としたら、六本目の糸はどこに着地しますか？",
+        "en": "Sekitori, the Governor wants the overhanging top blocks cut off as the price of the rescue. But the sixth thread rests on that top. Does a shorter wrestler lose his dignity, or gain his stance? And where does the sixth thread land if the head comes off?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "低い方が強いんです。背の高さで勝った相撲はない、勝つのは低い腰です。総裁、張り出した上のブロックは切っていい、賛成です。ただ「ヘアカット」という言葉には気をつけてほしい。相撲で髷を切るのは引退するときだけ。この力士はまだ現役です。だから髷は残す。六本目の糸を新しい平らな頭に下ろして、そこで小さく一つ結ぶ。それが髷です。品格は高さじゃなく、その結び目にある。切ったブロックも消さないで、昔張り出してた影のあたり、足元に転がしておけばいい。",
+        "en": "Shorter is stronger. Height never won a bout; low hips do. Cut the overhanging blocks, Governor, I agree. But careful with your word haircut: in sumo we cut the topknot only when a man retires. This wrestler is still fighting. So keep the topknot. Let the sixth thread come down onto the new flat top and tie itself into one small knot there, the chonmage. Dignity isn't in the height, it's in that knot. And the cut blocks shouldn't vanish. Let them lie at his feet, where the overhang used to cast its shadow."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "先生、切り落とした塊は塔の足元、つまりあなたが証拠として残したいと言った痣の上に置かれます。それは証拠を埋めますか、それとも記録しますか？それから前回、五本の亀裂は同じ大きさになってしまいました。五人の債権者の金の筋は、優先順位に応じて太さを変えるべきでしょうか？",
+        "en": "Counsel, the cut blocks would lie at the tower's feet, right over the bruise you wanted kept as evidence. Does that bury the evidence or record it? And last time the five cracks came out all the same size: should your five creditors' veins differ in width, ranked by priority?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "あざを覆ってしまうのは証拠隠滅です。関取、ブロックは塔の足元に置いていい。ただし、あざの上ではなく周りに、額縁のように並べてください。赤いへこみはガラスケースの証拠品のように、むき出しのまま残す。それから、金脈は太さを変えるべきです。絶対優先の原則に従って、塔に一番近い上位の亀裂には太い金脈を、完全に満たす。下位になるほど細くなり、五番目、一番劣後する亀裂には髪の毛ほどの金しか届かず、帯まではたどり着かない。それは赤く滲み続ける。破産の正直な姿とは、そういうものです。",
+        "en": "Covering the bruise would be spoliation of evidence. Let the blocks lie at the tower's feet, Sekitori, but around the bruise, framing it, never on it, so the red dent stays bare like an exhibit under glass. And yes, the veins must differ, under the absolute priority rule: the senior crack, nearest the tower, gets a thick gold vein filled completely. Each junior one gets thinner, and the fifth, the most junior, receives only a hairline of gold that never quite reaches the belt. It keeps bleeding red. That's what insolvency honestly looks like."
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "総裁、弁護士は五本目、最も劣後する亀裂を赤く滲んだままにし、細い金の線は帯まで届かないようにしたいそうです。あなたは最初に「伝染」を心配していました。開いたままの傷を一つ残すことを受け入れられますか？それとも、そこから次の危機が始まりますか？手短にお願いします。そのあと決定に向かいます。",
+        "en": "Governor, Counsel would leave the fifth, most junior crack still bleeding red, its hairline of gold never reaching the belt. You worried about contagion at the start. Can you live with one wound left open, or is that where the next crisis starts? Briefly, please, then we move toward a decision."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "受け入れられます。亀裂を全部救えば、モラルハザードが始まる。本当の次の危機はそこから生まれるんです。傷が一つ開いたままなら、ルールは本物だと市場に伝わります。ただし、隔離はしないといけません。五本目の亀裂の赤は横に広がらず、まっすぐ下へ滴り落ちて、溝の底にある赤い鉤の点線の輪の中に収まるべきです。封じ込められていて、しかも見える。それから関取、おっしゃる通りです。髷は残しましょう。ヘアカットではなく、評価損と呼ぶことにします。",
+        "en": "I can live with it. Saving every crack is how moral hazard starts, and that is where the next crisis really begins. One open wound tells the market the rules are real. But it must be ring-fenced. The fifth crack's red should stop spreading sideways and drip straight down into the dotted ring around the red hook on the trench floor, contained and visible. And Sekitori, fair point. Keep the topknot. Call it a write-down, not a haircut."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。決定の草案です。残すもの：地上の夜の情景すべて、五本の亀裂とそれぞれの糸、塔、静かな地層とその赤い痣、点線の輪の中の赤い鉤。変えるもの：金が糸を伝って亀裂へ流れ込み、金継ぎの筋になる。塔に最も近い最優先の亀裂が最も太く、劣後するほど細くなる。五本目には帯まで届かない髪の毛ほどの金しかなく、赤く滲み続け、その赤はまっすぐ下へ、点線の輪の中へ滴り落ちる。金の筋は塔の低い位置の一本の太い帯、まわしに集まる。塔は下ほど広がり互いに噛み合う層として積み直され、自分の足場の内側へ引き戻される。張り出した上の塊は取り除かれて足元に置かれ、痣を囲むが決して覆わない。六本目の糸は新しい平らな頂で小さな髷を結ぶ。地表の金粉は目に見えて薄くなって糸の上端へ流れ込み、地面がところどころ露出するが、すべては消えない。総裁、関取、先生、このままでよいか、修正があればお願いします。",
+        "en": "Thank you all. Here is my draft. Keep: the whole night scene above ground, the five cracks with their threads, the tower, the calm layers and their red bruise, the red hook in its dotted ring. Change: gold runs down the threads into the cracks as kintsugi veins, thickest in the senior crack nearest the tower, thinner for each junior one; the fifth gets only a hairline that never reaches the belt and keeps bleeding red, dripping straight down into the dotted ring. The veins converge on one wide, low belt band, the mawashi. The tower is restacked in interlocking slices widening toward the base, pulled back inside its footprint; the overhanging top blocks are removed and lie at its feet, framing but never covering the bruise. The sixth thread ties a small knot on the new flat top. The surface gold visibly thins into the thread tops, leaving bare patches but not all gone. Governor, Sekitori, Counsel: accept or amend?"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。前回はすべてが控えめで同じ大きさになってしまったので、職人さんに一言だけ。金の流れは一本のつながった道として読めないといけません。薄くなる地表から糸を下り、亀裂を通って帯に届く。太い先順位の筋と五本目の髪の毛ほどの筋の差は、誰が見ても分かるようにしてください。誰にも見えない救済では、信認は戻りませんから。",
+        "en": "I accept. One word to the craftsman, because last time everything came out timid and equal. The flow of gold must read as one continuous path: thinning surface, down the threads, through the cracks, into the belt. The difference between the thick senior vein and the fifth crack's hairline must be unmistakable. A rescue nobody can see doesn't restore confidence."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です、ただ一つだけ譲れないことがあります。最初に言った点が案から抜けてる。腰を落とすことです。足元を広げるだけじゃなく、静かな層の中にはっきり沈めてほしい。一番下の層が今の塔の立ち位置より下に入り込んで、まわりの層が力士のかかとを受け止める俵みたいに反り上がる。まわしも中ほどじゃなく、その沈んだ足元近くに低く締める。幅が広くても地面の上に乗ってるだけなら、ただの太った男で、力士じゃないんです。",
+        "en": "I accept, with one thing I need. My first point slipped out of the draft: the hips must drop. Don't just widen the base, sink it visibly into the calm layers, so the lowest slices sit below the line where the tower stands now, and the layers curl up around them like the straw bales holding a wrestler's heels. The belt should sit low, near that sunken base, not halfway up. A tower that is wide but still standing on top of the ground is only a fat man, not a rikishi."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 22,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。関取の、土台を沈めるという修正も支持します。ただ記録をきれいに残すための条件をひとつ。巻き上がる地層があざを飲み込まないこと。何が沈もうと何が落ちようと、あの赤いへこみはむき出しで読み取れるまま、切り落としたブロックに縁取られて残す。それから職人さんへ、総裁と同じことを。肝心なのは順位です。五本の金脈が同じに見えたら、誰のための判決でもなくなってしまう。",
+        "en": "I accept, and I support Sekitori's amendment on the sunken base. One condition so the record stays clean: the curling layers must not swallow the bruise. Whatever sinks and whatever falls, that red dent stays bare and legible, framed by the cut blocks. And to the craftsman, as the Governor said: the ranking is the whole point. If the five veins come out looking equal, we've ruled for nobody."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 23,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致で決定しました。草案に二つの修正を加えて採択します。関取の修正：塔の腰を静かな地層の中へ目に見えて沈め、地層がその裾を巻き上がるように包み、帯はその沈んだ裾の近く、低い位置に置く。先生の修正：痣は巻き上がる地層に飲み込まれず、むき出しで読み取れるまま残す。そして三人全員が、金の流れ道と筋の順位の差は誰が見てもはっきり分かるものでなければならないと強調しました。皆さん、ありがとうございました。",
+        "en": "The council has decided, unanimously. We accept the draft with two amendments: from Sekitori, the tower's hips drop visibly into the calm layers, which curl up around its base, with the belt sitting low near that sunken base; from Counsel, the bruise stays bare and legible, never swallowed by the curling layers. And all three insist the gold's path and the ranking of the veins must be unmistakable. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い夜の情景。動物、ろうそく、半透明の器が鼓動の線の上にあり、線は六つの拍動を経て平らな線へ消えていく。そこから淡い糸が垂れている。地下には茶色の地層の断面があり、五本の亀裂が走る。地表の斑な金の帯から、金が五本の糸を伝って亀裂へ流れ込み、光る金継ぎで満たす。金継ぎは右の暗い煉瓦の塔に近いものほど太い。筋は塔の低い位置に巻かれた明るい金の帯に集まる。塔は裾に向かって広がり、湾曲した地層がその裾を包む。塔の脇の赤い痣は、崩れた塊のゆるい輪の中でむき出しのまま残る。最も左の亀裂からは細い赤い筋がまっすぐ下へ落ち、赤い鉤を囲む点線の輪に入る。",
+        "en": "Done. A dark night scene: an animal, a candle and a translucent bowl sit above a heartbeat line, which fades through six beats into a flat line, with pale threads hanging from it. Below ground, a cross-section of brown strata holds five cracks. Gold drains from a patchy gold strip on the surface down five threads into the cracks, filling them with glowing kintsugi that grows thicker toward a dark brick tower on the right. The veins meet a bright gold belt wrapped low around the tower, which widens toward its base, where curved layers cup it. A red bruise beside the tower sits bare inside a loose ring of fallen blocks, and from the leftmost crack a thin red trickle falls straight down into a dotted ring around a red hook."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "波及経路はちゃんと機能しています。薄くなった地表から糸を下って帯まで、流動性の流れを目で追えるし、先順位の筋ははっきり他より太く、後順位の亀裂の赤は輪の中に滴り落ちて封じ込められている。唯一の心残りは、塔がまだ高くそびえていることです。受けた救済に比べて、評価損が小さく見えてしまう。",
+        "en": "The transmission works: you can follow the liquidity from the thinned surface down the threads into the belt, the senior vein clearly outranks the rest, and the junior crack's red drips into its ring, contained. My one regret is that the tower still stands tall, so the write-down looks smaller than the rescue it received."
+      },
+      "titleProposal": {
+        "ja": "金は順位どおりに糸を下って塔の低いところに帯を締め、最後の亀裂だけは輪の中へ血を流すにまかされた",
+        "en": "The Gold Ran Down the Threads by Rank and Tied a Low Belt Around the Tower, While the Last Crack Was Left to Bleed Into Its Ring"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "まわしはいい。低くて、光っていて、金の筋が全部そこをつかんでいる。曲がった層も俵みたいにかかとを受け止めてる。でも総裁と同じで、まだ背が高すぎます。細い塔が地面から突き出て、てっぺんに小さな髷がちょこんと乗ってるだけ。腰は落ちたけど、肩がまだ落ちてない。",
+        "en": "The mawashi is right: low, bright, every gold vein grabbing it, and the curved layers hold his heels like bales. But I agree with the Governor, he still stands too tall, a narrow obelisk poking above the ground with only a tiny knot on top; the hips dropped, the shoulders didn't."
+      },
+      "titleProposal": {
+        "ja": "金はすべての糸を伝って一本の低いまわしへ流れ、最後の亀裂は輪の中へ血を流すまま残され、塔はかかとを沈めながら髷を守った",
+        "en": "The Gold Ran Down Every Thread to One Low Belt, the Last Crack Was Left to Bleed Into Its Ring, and the Tower Sank Its Heels but Kept Its Topknot"
+      }
+    },
+    {
+      "turn": 26,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "順位はまるで判決文のように読めます。上位の金脈は燃えるように輝き、下位ほど細くなり、五番目の亀裂の赤は弁済されないまま、まっすぐ輪の中へ落ちて封じ込められている。あざは求めたとおりむき出しです。ただ塔の足元ではなく高い位置の脇にあるので、証拠は残ったものの、落ちたブロックの額縁はほとんど効いていませんね。",
+        "en": "The ranking reads like a judgment: the senior vein blazes, the juniors thin out, and the fifth crack's red falls straight into its ring, unpaid but contained. The bruise is bare, as I asked, though it sits high beside the tower rather than at its feet, so the exhibit is preserved but the fallen blocks barely frame it."
+      },
+      "titleProposal": {
+        "ja": "金は優先順位のとおりに糸を伝い、上位の亀裂は癒え、最後の亀裂はまっすぐ輪の中へ血を落とし、塔は低く帯を締められたが、まだ高く立ちすぎていた",
+        "en": "The Gold Ran Down the Threads by Order of Priority, the Senior Crack Was Healed, the Last One Bled Straight Into Its Ring, and the Tower Was Belted Low but Still Stood Too Tall"
+      }
+    },
+    {
+      "turn": 27,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題はどれも同じ背骨を持っています。順位どおりに糸を下る金、低い帯、そして輪の中へ血を流す最後の亀裂。そして皆さん全員が、塔がまだ高く立ちすぎていると気づきました。先生の率直な結びを記録に残しましょう。第109世代の題は「金は順位どおりに糸を下って塔の低いところに帯を締め、最後の亀裂はまっすぐ輪の中へ血を落とし、塔はまだ高く立ちすぎていた」です。総裁、関取、先生、ありがとうございました。これで閉会します。",
+        "en": "All three titles share the same spine: gold running down the threads by rank, a low belt, and the last crack bleeding into its ring. And all three of you noticed the tower still stands too tall, so the Lawyer's honest ending belongs in the record. Generation 109 is titled: \"The Gold Ran Down the Threads by Rank and Tied a Low Belt Around the Tower, the Last Crack Bled Straight Into Its Ring, and the Tower Still Stood Too Tall.\" Thank you, Governor, Sekitori, Counsel. The meeting is closed."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "順位のある救済：地表の金が糸を伝って亀裂へ流れ込み、太さがはっきり異なる金継ぎの筋となって、積み直され、沈み、裾の広がった塔の低い帯に集まる。張り出しは切り落とされる。最も劣後する亀裂は赤く滲んだまま点線の輪へ滴り、痣は証拠としてむき出しのまま残る。",
+      "en": "A ranked rescue: surface gold drains down the threads into the cracks as kintsugi veins of strongly unequal width, converging on a low belt around a restacked, sunken, wider tower whose overhang is cut off; the most junior crack is left bleeding red into the dotted ring, and the bruise stays bare as evidence."
+    },
+    "keep": {
+      "ja": "地上の夜の情景すべて（動物、ろうそく、息の線、器、鼓動と平らな線、垂れる糸）。それぞれの糸が触れる五本の亀裂。塔。静かな平行の地層とその赤い痣。溝の底の点線の輪の中の赤い鉤。",
+      "en": "The entire night scene above ground (animal, candle, breath line, bowl, heartbeats and flat line, hanging threads); the five cracks each touched by its thread; the tower; the calm parallel layers and their red bruise; the red hook in its dotted ring on the trench floor."
+    },
+    "change": {
+      "ja": "地表の金粉は目に見えて薄くなり（地面が露出するが蓄えは残る）、糸を伝って亀裂へ流れ込み、優先順位に従う金継ぎの筋となる。塔に最も近い亀裂が最も太く完全に金で満たされ、遠いものほど細くなる。最も遠い亀裂には帯に届かない髪の毛ほどの金しかなく、赤く滲み続け、まっすぐ下の点線の輪へ滴る。筋は塔の低い位置の一本の太い帯に集まる。塔は下ほど広がり噛み合う層として積み直され、裾は現在の地表線より下、静かな地層の中へ沈み、地層は俵のように巻き上がって包む。張り出しはなくす。切り落とした上の塊は足元に置かれ、むき出しの痣を囲むが決して覆わない。六本目の糸は新しい平らな頂で小さな結び目を結ぶ。",
+      "en": "Surface gold visibly thins (bare patches, some reserve left) and flows down the threads into the cracks as kintsugi veins ranked by priority: the crack nearest the tower thickest and fully gilded, each farther one thinner; the farthest gets only a hairline that never reaches the belt, still bleeds red, and drips straight down into the dotted ring. Veins converge on one wide belt low on the tower. The tower is restacked as interlocking slices widening downward, its base sunk below the current ground line into the calm layers, which curl up around it like straw bales; no overhang. The cut top blocks lie at its feet framing, never covering, the bare bruise. The sixth thread ties a small knot on the new flat top."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "amend"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Preserve everything above ground exactly: animal, candle, green-gold breath line, bowl, six heartbeats, flat line, hanging pale threads. Preserve the trench, the five cracks each touched by its thread, the calm parallel layers on the right, and the red hook in its dotted ring.\n\n1. GOLD PATH (must read as one continuous route): thin the gold dust on the ground strip to roughly 40%, leaving visible bare dark patches, densest remnants away from the threads. Near each thread top, show gold gathering, then run a gold line down each of threads 1-5 into its crack.\n2. RANKED KINTSUGI: fill the cracks with gold, width strongly unequal. Crack nearest the tower (rightmost): thick, bright, fully gilded, red almost covered. Each crack further left: clearly thinner (ratio roughly 6:4:2.5:1.5:0.5). The leftmost crack: a broken hairline of gold that stops short; its wine-red keeps bleeding and drips as a straight vertical trickle into the dotted ring around the red hook. No sideways red spread there.\n3. BELT: the four gilded veins converge on one wide horizontal gold band wrapping the tower low down, near its base.\n4. TOWER: restack as interlocking, brick-bonded slices that widen clearly toward the bottom (base about 2.5x top width). Sink the base visibly below its current lowest point; the calm layers bend upward around the base like straw bales cupping heels. Remove the leaning top blocks so the top is flat, inside the footprint, no overhang. Lay the removed blocks loosely on the layers beside the tower, arranged around the red bruise as a frame; the bruise itself stays bare, deeper red and clearly legible.\n5. The sixth thread descends onto the new flat top and ends in a small tied knot.\n\nAvoid timidity: all differences must be obvious at first glance."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "地表の金を斑に約五分の二まで減らし、糸1〜5の根元に集めて金の線として亀裂へ流した。亀裂は太さで順位づけた金継ぎになった（12/8/5/3px、最も左は途切れた1pxの髪の毛ほどの線）。金を差した四本の筋は、建て直した塔の低い位置の太い金の帯に集まる。塔は煉瓦積みの層で、画面の下端に向かって2.5倍に広がり、その裾には俵のように巻き上がる地層を描いた。張り出しはなくし、その塊で深めた痣をむき出しのまま囲んだ。最後の亀裂は赤く滲み続け、点線の輪へまっすぐ滴る（鉤と輪をその亀裂の真下へ約40px右に移した）。六本目の糸は平らな頂で結び目を結ぶ。",
+      "en": "The surface gold is thinned to about two-fifths in patches, gathers at threads 1-5 and runs down them as gold lines into the cracks, which are now kintsugi ranked by width (12/8/5/3px, the leftmost a broken 1px hairline). Four gilded veins converge on a wide gold belt low on a rebuilt, brick-bonded tower that widens 2.5x to the canvas foot, with layers curling up round its base like straw bales. The overhang is gone and its blocks frame the deepened, bare bruise; the last crack still bleeds red, which drips plumb into the ring (the hook and ring moved about 40px right to sit under that crack); the sixth thread ties a knot on the flat top."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "Rendering failed: SyntaxError: Failed to execute 'addColorStop' on 'CanvasGradient': The value provided ('rgba(15,0)') could not be parsed as a color.\n    at CS (https://render.local/artwork.js:20:70)\n    at HA (https://render.local/artwork.js:400:61)\n    at https://render.local/artwork.js:802:24\n    at Array.map (<anonymous>)\n    at Module.draw (https://render.local/artwork.js:802:10)\n    at https://render.local/:24:20\nConsole:\n[warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い夜の情景。動物、ろうそく、半透明の器が鼓動の線の上にあり、線は六つの拍動を経て平らな線へ消えていく。そこから淡い糸が垂れている。地下には茶色の地層の断面があり、五本の亀裂が走る。地表の斑な金の帯から、金が五本の糸を伝って亀裂へ流れ込み、光る金継ぎで満たす。金継ぎは右の暗い煉瓦の塔に近いものほど太い。筋は塔の低い位置に巻かれた明るい金の帯に集まる。塔は裾に向かって広がり、湾曲した地層がその裾を包む。塔の脇の赤い痣は、崩れた塊のゆるい輪の中でむき出しのまま残る。最も左の亀裂からは細い赤い筋がまっすぐ下へ落ち、赤い鉤を囲む点線の輪に入る。",
+    "en": "A dark night scene: an animal, a candle and a translucent bowl sit above a heartbeat line, which fades through six beats into a flat line, with pale threads hanging from it. Below ground, a cross-section of brown strata holds five cracks. Gold drains from a patchy gold strip on the surface down five threads into the cracks, filling them with glowing kintsugi that grows thicker toward a dark brick tower on the right. The veins meet a bright gold belt wrapped low around the tower, which widens toward its base, where curved layers cup it. A red bruise beside the tower sits bare inside a loose ring of fallen blocks, and from the leftmost crack a thin red trickle falls straight down into a dotted ring around a red hook."
+  },
+  "minutes": {
+    "ja": "中央銀行総裁（最後の貸し手）、力士（四つ相撲）、倒産弁護士。三人とも溝を危機と読んだ。亀裂は債権者、塔は借金の積み上げ、土俵際で腰高の力士。対立：総裁は地表の金を流し込みたいと言い、弁護士は順位を決めねば声の大きい亀裂が奪うと警告。総裁は塔を債務超過と呼び、力士は低い構えとまわしを求めた。全会一致の結論：金は糸を伝い優先順位どおりの金継ぎの筋となって低い一本の帯へ集まる。最も遠い亀裂はモラルハザード防止のため赤く滲ませ、鉤の輪へ滴らせる。張り出しは切り落とし、塊でむき出しの痣を囲み、裾を沈める。地上の情景は維持。結果：金の流れと順位は明瞭、帯は輝く。だが塔はまだ細く高い尖塔で、髷は小さく、痣は高い位置。題「金は順位どおりに糸を下って塔の低いところに帯を締め、最後の亀裂はまっすぐ輪の中へ血を落とし、塔はまだ高く立ちすぎていた」",
+    "en": "Central bank governor (lender of last resort), sumo wrestler (belt grappler), insolvency lawyer. All read the trench as a crisis: cracks as creditors, tower as leverage, a wrestler too tall at the ring's edge. Conflict: the governor wanted surface gold poured in; the lawyer warned the loudest crack would grab it unless ranked first; the governor called the tower insolvent, the wrestler wanted it low with a belt. Resolved unanimously: gold runs down the threads as kintsugi veins ranked by priority into one low belt; the farthest crack left bleeding into the hook's ring, against moral hazard. Overhang cut, blocks framing the bare bruise, base sunk. Kept: scene above ground. Result: gold path and ranking clear, belt bright; but tower still a tall thin obelisk, knot tiny, bruise high. Title: \"The Gold Ran Down the Threads by Rank and Tied a Low Belt Around the Tower, the Last Crack Bled Straight Into Its Ring, and the Tower Still Stood Too Tall\""
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

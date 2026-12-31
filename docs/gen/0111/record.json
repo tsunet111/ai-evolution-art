@@ -1,0 +1,405 @@
+{
+  "generation": 111,
+  "createdAt": "2026-12-31T12:31:03.658Z",
+  "seed": 1273203284,
+  "imageHash": "1fc35f105c28e48621cb670ace1e874fa4f98d68f592e1ecdd041cf0ad297f34",
+  "title": {
+    "ja": "床で発見：五通りの落下と、遅れてきた手の横でまっすぐ直されたひとつのブロック、そして家族に届いたのは金の点ひとつだけだった",
+    "en": "Found on Floor: Five Versions of the Fall, One Block Set Straight Beside a Hand That Came Late, and One Gold Dot Was All the Family Was Told"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "量子情報科学者",
+        "en": "Quantum Information Scientist"
+      },
+      "specialty": {
+        "ja": "量子デコヒーレンスともつれ",
+        "en": "Quantum decoherence and entanglement"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "介護福祉士",
+        "en": "Care Worker"
+      },
+      "specialty": {
+        "ja": "看取りと転倒予防の高齢者介護",
+        "en": "End-of-life and fall-prevention elder care"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "小説家",
+        "en": "Novelist"
+      },
+      "specialty": {
+        "ja": "信頼できない語り手の純文学",
+        "en": "Unreliable-narrator literary fiction"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。量子情報科学者の方、介護福祉士の方、そして小説家の方です。前回の評議会は、塔を折って金の帯を巻いたずんぐりした切り株にし、その重みでようやく糸を曲げました。ただ、瓦礫は行儀よく並び、金は足元から漏れ出してしまいました。今日は、この作品が第111世代へどう進化するかを決めます。まず自己紹介と、この絵を見て最初に目に留まったことを教えてください。",
+        "en": "Welcome, everyone: our quantum information scientist, our care worker, and our novelist. Last time, the council snapped the tower into a squat gold-belted stump so its weight finally bent the threads, though the rubble landed in neat rows and gold leaked from its foot. Today we decide how this grows into Generation 111. Please introduce yourselves, and tell us what you first notice in the image."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私はデコヒーレンス、つまり量子状態が「どっちつかず」を失っていく過程を研究しています。目につくのは、心拍の線が左側では滑らかな波なのに、糸が切り株へ垂れる地点でちょうど鋭いスパイクに変わることです。あれは波束の収縮ですね。それに瓦礫がきれいな格子に並んでいるのは、完全にデコヒーレンスしたレジスタで、どのブロックも位置が一つに確定しています。提案ですが、落ちたブロックを一つずつ、かすかに重なり合う複数の残像、確率のにじみとして描きたい。そして点線の頭と切り株をもつれさせて、ブロックが金に光るところでは頭の中にも金の点が灯るようにしたいです。",
+        "en": "I work on decoherence, how quantum states lose their in-between-ness. What I see: the heartbeat line is smooth and wavelike on the left, then spikes into sharp measurements exactly where the threads drop to the stump. That's a collapse. And the rubble sitting in a neat grid is a fully decohered register, every block in one definite place. My idea: draw each fallen block as several faint overlapping ghosts, a probability smear, and entangle the dotted head with the stump so a gold dot lights in the head wherever a block glows gold."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "老人ホームで看取りと転倒予防をやっています。あの切り株の腰の金の帯、私には移乗介助ベルトに見えるんです。転ばないように私たちが握るベルト。でも誰も握っていないから、結局倒れてしまった。瓦礫がきれいに並んでいるのも、転倒のあと家族が来る前に私たちが片付けてしまう、あの感じです。右側で不規則になる心拍は、最期の夜のモニターに見えます。だからベルトに手をあげたい。ろうそくのそばの動物から、かすかに温かい手が伸びて帯を握っている。そして瓦礫は、本当に倒れたままの形で置いておきたいんです。",
+        "en": "I do end-of-life care and fall prevention in a nursing home. That gold band round the stump is a transfer belt, the one we grip to stop someone falling. But nobody's holding it, so the fall happened anyway. And the rubble in tidy rows? That's what we do after a fall, neaten up before the family arrives. The heartbeat going irregular on the right looks like the last night's monitor to me. I'd give the belt a hand: a faint warm hand from the animal by the candle, gripping it, and let the rubble lie as it really fell."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私は信頼できない語り手の小説を書いています。物語は、誰かが片づけてしまったものの中にあるんです。Bさんの介護の現場からの読みが、そのまま筋書きですね。きれいに並んだ瓦礫は隠蔽で、隠蔽には目撃者が要る。ここでの目撃者はロウソクのそばの動物ですが、左端にいて、崩れた場所からは遠い。だから、つじつまの合わない細部をひとつ仕込みたい。列から外れたブロックがひとつ、動物までの途中に転がっていて、その間に金色の足跡がかすかに続いている。誰かが動かしたんです。絵には、口に出している以上のことを知っていてほしい。",
+        "en": "I write novels with unreliable narrators, where the story is in what someone tidied away. B, your nursing-home reading is the plot: tidy rubble is a cover-up, and a cover-up needs a witness. Ours is the animal by the candle, but it sits on the far left, nowhere near the fall. So I'd plant one wrong detail: one block lying away from the rows, halfway to the animal, with faint gold pawprints between them. Someone moved it. The image should know more than it admits."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Aさん、瓦礫をめぐって意見がはっきり分かれています。Bさんは、倒れたそのままの一つの真実として置きたい。あなたは、いくつもの可能な位置に滲ませたい。Cさんは、一つだけこっそり動かされたブロックを置きたい。あなたの幽霊のような滲みは、転倒の真実を語るのでしょうか、それとも、もっと隠してしまうのでしょうか？",
+        "en": "A, there's a real clash on the rubble. B wants it to lie exactly as it fell, one honest truth. You want it smeared into many possible positions. C wants one block secretly moved. Does your ghost smear tell the truth of the fall, or hide it even more?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "私の分野では、にじみこそが正直な部分なんです。誰かが見るまでは、落ちたブロックには本当に一つの場所なんてない。Bさんの言う整った列は後から書かれた記録で、Cさんの言う通り隠蔽です。でもCさん、にじみを終わらせるのはまさに目撃者なんですよ。観測とはデコヒーレンスですから。だから組み合わせましょう。瓦礫は全部残像のままにして、Cさんの足跡の先にある一つのブロックだけ、動物が見たからくっきりと固く描く。真実は、誰かが見ていた場所にしか存在しない。Bさん、帯を掴む手はその考えと合いますか？",
+        "en": "In my field the smear is the honest part. Before anyone looks, a fallen block really has no single place. B's tidy rows are a record written afterwards, and C is right that it's a cover-up. But C, a witness is exactly what ends a smear: observation is decoherence. So let's combine them. All the rubble stays ghosted, except the one block on C's pawprint trail, which is sharp and solid because the animal saw it. The truth exists only where someone was watching. B, does a hand on the belt fit that?"
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、Aさんから直接の問いです。Aさんの案では、転倒のほとんどが幽霊のように滲み、動物が見届けたものだけがくっきり残ります。あなたは瓦礫を倒れたままに置きたいとおっしゃいました。その滲みは、あなたにとって真実に感じられますか？ そして、帯に添える手はどこに置きますか？",
+        "en": "B, A has asked you directly. In his version most of the fall turns ghostly, and only what the animal witnessed stays solid. You wanted the rubble to lie as it really fell. Does a blur feel truthful to you, and where would the hand on the belt go?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "Aさん、考えが変わりました。私たちの事故報告書では、誰も見ていない転倒は「床に倒れているのを発見」と書くんです。どう倒れたのか本当にわからない。だから、ぼやけているほうが正直なんですね。幽霊はそのままでいい。でもそうなると、手のほうがもっと大事になります。Cさんの足跡をたどって、あのひとつだけはっきりした石のそばを通って、帯を後ろから握る。介護者が実際に握るのは背中側ですから。かすかに、少し遅れて、指がちょうど閉じかけているところ。目撃者は来た、でも転んだあとだった。夜勤の介護職がみんな抱えている、あの後ろめたさです。",
+        "en": "A, you've changed my mind. In our incident reports, an unwitnessed fall is written 'found on floor'. We honestly don't know how they landed, so a blur is truthful there. Keep the ghosts. But the hand matters more then. It should come along C's pawprint trail, past that one solid block, and grip the belt from behind at the back, where carers really hold it. Make it faint and a little late, fingers just closing. The witness arrived, but after the fall. That's the guilt every night-shift worker carries."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Cさん、あなたの目撃者の役割が変わりつつあります。あなたの案では、動物はブロックを動かした、つまり何かを隠した者です。Bさんの案では、間に合わなかった介護者です。両方を丸ごと描くことはできません。どちらの物語を描きますか？ 具体的に何でそれを示しますか。足跡ですか、遅れた手ですか、それとも両方ですか？",
+        "en": "C, your witness is changing roles. In your version the animal moved a block, so it covered something up. In B's, it's the carer who arrived too late. Both can't be the whole story. Which one do we paint, and what concretely shows it: the pawprints, the late hand, or both?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "両方です。同じ一人の人物だから。小説では、片づける人はたいてい間に合わなかった人なんです。Bさんがさっき言ってましたよね、家族が来る前に整えるって。だから罪悪感を描きましょう。足跡はロウソクから切り株への一方通行で、戻る足跡はない。動物はそこに留まったんです。かすかな手が、ひと拍遅れて後ろから帯を握りかける。そしてAさんの言う唯一くっきりしたブロックは、その手のすぐ横に、亡霊たちの中できちんとまっすぐ置き直されている。誰かが目撃した唯一のものは、自分自身の片づけだった、ということです。",
+        "en": "Both, because they're one character. In fiction the person who tidies is usually the one who came too late. B just told us that: you neaten before the family arrives. So paint the guilt. Pawprints run one way only, candle to stump, with no prints coming back. The animal stayed. The faint hand closes on the belt from behind, a beat late. And A's one solid block sits right beside the hand, squared neatly upright among the ghosts. That's the only thing anyone witnessed: their own tidying."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。滲んだ瓦礫、片道だけの足跡、遅れた手、そして一つだけくっきりしたブロック。Aさん、残る点が二つあります。Cさんは、あなたのくっきりしたブロックを足跡の途中から手のすぐ横へ移しました。それで構いませんか？ それと、最初の案だった、点線の頭と下の金を量子もつれでつなぐ話が抜け落ちています。残しますか、変えますか、それとも手放しますか？",
+        "en": "We're converging: ghosted rubble, one-way pawprints, a late hand, one solid block. A, two loose ends. C moved your solid block from the trail to beside the hand; do you accept? And your first idea, entangling the dotted head with the gold below, has dropped out. Keep it, change it, or let it go?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "Cさんの移動は受け入れます。物理としてもそのほうが正しい。手は測定装置で、測定は触れたものだけを収縮させるんです。だから確定したブロックは手のすぐ横にあるべきです。もつれの案は捨てずに小さくします。前回、頭は引力を何も感じなかった。だから点線の頭の点を一つだけ金色に灯して、その確定したブロックとだけ完全に相関させたい。頭は朝になってやって来る誰か、たぶん家族です。転倒の全体のうち、その人に届く状態は片付けられたものだけなんです。",
+        "en": "I accept C's move, and it's better physics: the hand is the measuring device, and a measurement collapses exactly what it touches. So the solid block belongs beside the hand. The entanglement I'll shrink, not drop. Last time the head never felt the pull. Let one dot in the dotted head light gold, perfectly correlated with that solid block and nothing else. The head is whoever arrives in the morning, the family perhaps. Of the whole fall, the only state that reaches them is the tidied one."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "Bさん、Aさんは点線の頭を、朝にやってくる家族に見立てました。その人たちに届くのは、金色の点ひとつだけです。介護の現場から見て、それは本当らしく感じますか？ それと、まだ誰も触れていないことがあります。切り株の足元から漏れ続けている金です。残しますか、止めますか、それとも何か意味を持たせますか？",
+        "en": "B, A has made the dotted head the family arriving in the morning, and one gold dot is all that reaches them. Does that ring true from the nursing home? And one thing nobody has touched: the gold still leaking from the stump's foot. Keep it, stop it, or let it mean something?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "ええ、つらいくらい本当です。家族が聞くのは「夜のうちに穏やかに旅立たれました」という一文だけ。あの金の点ひとつが、その電話なんです。でも足元の漏れは残してください。報告しないものの意味を持たせたい。転倒のあと、一番ひどい怪我は隠れていることが多いんです。大腿骨の骨折とか、ゆっくりした内出血とか。だから金はきれいに垂れるんじゃなくて、一番下の地層の下に横へ染み出して、手やきれいな石よりもっと下で、広くかすかな水たまりになる。上にいる誰にも見えない。見る人にだけ見えるんです。",
+        "en": "Yes, painfully true. The family hears 'she went peacefully in the night', one clean sentence. That single gold dot is the phone call. But the leak at the foot, keep it, and let it mean what we don't report. After a fall the worst injury is often hidden: a hip fracture, slow internal bleeding. So the gold should not drip neatly. Let it seep sideways under the bottom stratum and spread into a wide, faint pool, below where the hand and the tidy block are. Nobody above sees it. The viewer does."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございます。意見がまとまりました。案です。情景全体と金の帯の切り株は残します。変えるのは五つです。瓦礫を幽霊のように滲ませます。ブロックを一つだけくっきり立てて、帯を後ろから遅れて掴むかすかな手の横に置きます。ろうそくから切り株へ、片道だけの足跡をつけます。頭の点を一つ、金に灯します。足元の金は、隠れた溜まりへ滲ませます。このまま承認しますか、それとも修正しますか？",
+        "en": "Thank you all; you've converged. Draft: keep the whole scene and the gold-belted stump. Change five things. Ghost the rubble. Leave one solid, upright block beside a faint, late hand gripping the belt from behind. Add one-way pawprints from candle to stump. Light one matching gold dot in the head. Let the foot's gold seep into a hidden pool. Accept or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただ、欠かせないと思う精度を一つだけ加えたい。「瓦礫を残像にする」が、柔らかいぼかしや霧になってはいけません。それだとピンボケに見えてしまう。落ちたブロック一つひとつを三〜五回、輪郭はくっきり、でもごく薄く、転がった角度や位置を変えて重ねて描く。そうすれば目には、ありえた落ち方がいくつも同時に見える。にじみではなく重ね合わせです。手の横のブロックだけが、くっきりと不透明な一つの姿になる。それと、Bさんの全部の下に隠れた金の溜まりは素晴らしいですね。誰も測らなかった代償です。",
+        "en": "I accept, with one precision I think is essential. 'Ghost the rubble' must not become a soft blur or fog, or it reads as bad focus. Each fallen block should be drawn three to five times, sharp-edged but very faint, at different tumbled angles and positions, overlapping, so the eye sees several possible falls at once. That's a superposition, not a smudge. Only the block beside the hand gets one crisp, opaque copy. And B's hidden pool beneath it all is a lovely touch: the cost nobody measured."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。Aさんの補足も助かります。くっきりしてかすかな転び方がいくつも重なる、というのは、誰も見ていなかった転倒が、あとで介護者の頭の中で何通りにも繰り返される感じそのものです。職人さんにひとつだけお願いしたいのは、手がちゃんと人の手に見えること。温かい色で、切り株の後ろから来て、指は帯に回っているけど、まだ握りきっていない。しっかり掴んでいるように見えたら救助の絵になってしまう。これは救助じゃなかったんです。",
+        "en": "I accept, and A's precision helps: several sharp, faint falls is exactly how an unwitnessed fall lives in a carer's head afterwards, replayed different ways. One thing for the craftsman to hold onto: the hand must read as a real human hand, warm-toned, coming from behind the stump, fingers curled around the belt but not yet tight. If it looks like it's holding firmly, it becomes a rescue, and this was not a rescue."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。ただ、物語に欠かせない修正をひとつ。足跡はロウソクからずっと暗くかすかなままで、切り株の足元の最後の二、三歩だけが金色になる。漏れた金を踏んだからです。良い小説が仕込む証拠はこういうものです。目撃者は出血を見ていた、それでもブロックをまっすぐ直して、電話をかけた。これがなければ介護者はただ遅れただけ。これがあれば、知っていたことになる。それとBさんの言う通り、手はしっかり握ってはいけません。",
+        "en": "I accept, with one amendment I think the story needs. The pawprints must be dark and faint all the way from the candle, except the last two or three at the stump's foot, which turn gold because they stepped in the leak. That is the evidence a good novel plants: the witness saw the bleeding, then squared the block and made the call anyway. Without it the carer is only late. With it, they knew. And B is right, the hand must not hold firmly."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも承認されましたので、全会一致で決定です。修正を三つ取り入れます。Aさん：幽霊はぼかしではなく、輪郭のくっきりしたかすかな落下を何度も重ねたもの。Bさん：手は本物の温かい人の手で、まだしっかりとは握っていない。これは救助ではありませんでした。Cさん：足跡は暗い色で、漏れた金を踏んだ最後の数歩だけが金になる。目撃者は知っていたのです。",
+        "en": "All three accept, so the decision is unanimous, with three amendments folded in. A: the ghosts are sharp-edged, faint repeated falls, not a blur. B: the hand is a real, warm human hand that is not yet holding firmly. This was not a rescue. C: the pawprints are dark, and only the last few turn gold where they stepped in the leak. The witness knew."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い夜の情景。ろうそくのそばの影のような動物、緑の鉢、心拍線がある。心拍線から垂れる糸は、金の帯を巻いた暗い煉瓦のずんぐりした切り株へ傾いている。その下には、金継ぎされた割れ目と点線の輪の中の赤い鉤を持つ地層の断面が広がる。切り株の足元では、落ちたブロックが角度の違うかすかな輪郭として幾重にも重なり、ありえた落下がいくつも同時に見えている。その中で一つだけ、硬いブロックがまっすぐ立っている。すぐ横には、かすかで温かい人の手があり、帯を後ろからゆるく掴んでいる。小さな暗い足跡がろうそくから切り株へ片道だけ続き、最後の三つは金色だ。最下層の下には、広くかすかな金の光が埋もれている。高いところでは、点線で描かれた頭の点が一つだけ金に光っている。",
+        "en": "Done. A dark night scene: a shadowy animal by a candle, a green bowl, a heartbeat line running across to threads that lean toward a squat dark-brick stump with a gold belt, all above a cut-away of layered earth with gold-mended cracks and a red hook in a dotted ring. Around the stump's foot the fallen blocks appear as many faint overlapping outlines at different angles, like several possible falls at once, while one solid block stands squarely upright beside a faint, warm human hand that loosely holds the belt from behind. A trail of small dark pawprints runs one way from the candle to the stump, its last three prints gold, and a wide, faint gold glow lies buried beneath the bottom layer. High above, one dot in the dotted outline of a head glows gold."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "重ね合わせは心配していたよりうまくいきました。足元のかすかなワイヤーフレームの転がりは、本当にいくつもの落ち方が同時に見えるし、頭のてっぺんに灯った金の点一つは、望みうる限りいちばんきれいな相関ビットです。ただ正直、全部が小さくて隅に埋もれていて、足跡と手はほとんど見えない。次は、収縮が見えるだけの場所を与える必要があります。",
+        "en": "The superposition worked better than I feared: those faint wireframe tumbles at the foot really read as several falls at once, and the single gold dot at the top of the head is the cleanest correlated bit I could ask for. Honestly, though, everything is tiny and buried in the corner, the pawprints and hand barely register, so next time the collapse needs room to be seen."
+      },
+      "titleProposal": {
+        "ja": "誰も見ていなかった転倒はいくつもの場所に同時に横たわり、遅れた手の横のブロックだけが真実になって、家族に届いたのは金の点ひとつだけだった",
+        "en": "Unwitnessed, the Fall Lay in Many Places at Once; Only the Block Beside the Late Hand Became True, and One Gold Dot Was All the Family Was Told"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "帯の後ろに手を見つけました。ゆるく添えているだけで、救助になっていない。そこは正しいです。ただ、小さくて暗すぎて、あると知っていないと見えない。まるで誰にも気づかれない夜勤の介護職みたいです。幽霊のような転び方の重なりは、五通りの書き方がある事故報告書に見えますし、頭の上のあの金の点ひとつは、朝の静かな電話そのものです。",
+        "en": "I found the hand at the back of the belt, and it is loose, not a rescue, which is right; but it is so small and dim that you have to already know it's there, exactly like a night-shift carer nobody sees. The ghosted falls look like an incident report with five versions, and that one gold dot up in the head is the quiet morning phone call."
+      },
+      "titleProposal": {
+        "ja": "床に倒れているのを発見：瓦礫はいっぺんにあらゆる倒れ方をし、遅れた手は帯に添えられ、金の足跡は目撃者が知っていたことを示し、上の頭に届いたのは片付けられた石ひとつだけだった",
+        "en": "Found on the Floor: The Rubble Fell Every Way at Once, a Late Hand Rested on the Belt, Gold Pawprints Showed the Witness Knew, and Only the Tidied Block Reached the Head Above"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "筋書きは全部そろっています。五通りの亡霊の落下、まっすぐ直されたブロック、ゆるい手、電話としての金の一点。でも私の仕込んだ手がかりは失敗でした。足跡はほとんど見つからないし、金色の最後の数歩なんてなおさら。誰にも見つけられない手がかりは手がかりじゃなく、作者が隠したままの秘密です。次の評議会では、証拠が見つかるだけの光を当ててほしい。",
+        "en": "The plot is all there, the five ghost versions, the squared block, the loose hand, the one gold dot as the phone call, but my clue failed: I can barely find the pawprints, let alone their gold ends, and a planted clue nobody can find isn't a clue, it's a secret the author kept. Next council, give the evidence enough light to be found."
+      },
+      "titleProposal": {
+        "ja": "床で発見：五通りの落下と、まっすぐ直されたひとつのブロック、遅れてきた手、そして頭に届いたのは片づけられた真実だけだった",
+        "en": "Found on Floor: Five Versions of the Fall, One Block Set Straight, a Hand That Came Late, and Only the Tidy Truth Reached the Head"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "BさんとCさんがどちらも「床で発見」で始めていたので、そこを冒頭にします。続けてCさんの組み立て、五通りの落下、まっすぐ直されたブロック、遅れた手を使います。最後はAさんの言葉で締めます。三人とも、金の点を朝の電話だと受け止めていたからです。足跡はほとんど見えないので、題名からは外しました。題名は「床で発見：五通りの落下と、遅れてきた手の横でまっすぐ直されたひとつのブロック、そして家族に届いたのは金の点ひとつだけだった」です。皆さん、ありがとうございました。",
+        "en": "B and C both opened with 'Found on Floor', so that phrase leads. C's structure follows, five versions, one block set straight, a late hand. We end on A's line, since all three of you named the gold dot as the morning phone call. The pawprints barely show, so I've left them out of the title. Our title is: \"Found on Floor: Five Versions of the Fall, One Block Set Straight Beside a Hand That Came Late, and One Gold Dot Was All the Family Was Told.\" Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "誰も見ていなかった転倒。瓦礫は、ありえた落下の重ね合わせになる。ブロックが一つだけ、帯を遅れてゆるく掴む手の横にまっすぐ整えて置かれる。片道の足跡は、隠れて滲む溜まりを踏んだところで金に変わる。家族に届くのは、頭に灯る金の点ひとつだけ。",
+      "en": "The fall goes unwitnessed: the rubble becomes a superposition of possible falls. One block is squared upright beside a late, loosely closing hand on the belt. One-way pawprints turn gold where they stepped in a hidden seeping pool. A single gold dot in the head is all the family receives."
+    },
+    "keep": {
+      "ja": "情景全体。暗い動物、ろうそく、緑の鉢、切り株へ傾く糸を垂らす心拍線、点線の頭、金継ぎの割れ目がある地層、点線の輪の中の赤い滴りと鉤、そして金の帯と艶のある折れ口を持つ、ずんぐりした暗い煉瓦の切り株。",
+      "en": "The whole scene: dark animal, candle, green bowl, heartbeat line with threads leaning toward the stump, dotted head, layered earth with gold-mended cracks, red trickle and hook in its dotted ring, and the squat gold-belted dark-brick stump with its glossy broken top."
+    },
+    "change": {
+      "ja": "瓦礫のブロックを、それぞれ輪郭のくっきりした、ごく薄い姿で三〜五回、転がった位置を変えて重ねて描く（ぼかしではなく重ね合わせ）。一つだけ、くっきりと不透明なブロックをまっすぐ立て、かすかで温かい人の手の横に置く。手は帯を後ろから掴み、指は曲がっているが締まっていない。ろうそくから切り株へ暗くかすかな片道の足跡を続け、最後の二、三歩だけを金にする。頭の点を一つ金に灯す。足元の金は最下層の下を横へ滲み、広くかすかな隠れた溜まりになる。",
+      "en": "Each rubble block is drawn 3-5 times, sharp-edged and very faint, at different tumbled positions (a superposition, not a blur). One block stays crisp, opaque and squared upright beside a faint, warm human hand that grips the belt from behind, fingers curled but not tight. Dark, faint one-way pawprints run from the candle to the stump, and the last 2-3 turn gold. One dot of the head lights gold. The foot's gold seeps sideways under the bottom stratum into a wide, faint hidden pool."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 110 into 111. PRESERVE everything: night sky, dotted head, heartbeat line and its leaning threads, animal, candle, green bowl, worm-like tube, layered strata with gold-mended cracks, red trickle and hook in dotted ring, and the squat dark-brick stump with gold belt and glossy black broken top with gold seam. Same palette and darkness.\n\nCHANGES:\n1. RUBBLE AS SUPERPOSITION: remove the tidy grid of fallen blocks. Draw each fallen block 3-5 times as sharp-edged outlines and fills at very low opacity (about 10-20%), each copy at a different random rotation and offset scattered around the stump's foot, overlapping. Crisp edges, no blur or fog. It should read as several possible falls seen at once.\n2. ONE WITNESSED BLOCK: exactly one block is fully opaque, crisp and squared perfectly upright, placed on the ground right beside the hand.\n3. THE LATE HAND: a faint, warm-toned (skin/amber, semi-transparent) realistic human hand reaching from behind the stump, fingers curled around the back of the gold belt but not closed tight. It must not look like a firm, rescuing grip.\n4. PAWPRINTS: a one-way trail of small, dark, faint pawprints from the animal by the candle across the ground surface to the stump's foot, with none returning. The last 2-3 prints at the stump are gold, as if stepped in the leak.\n5. HEAD DOT: exactly one dot in the dotted head glows gold; all others unchanged.\n6. HIDDEN POOL: replace the neat gold drips at the stump's foot with gold that seeps sideways beneath the lowest stratum, spreading into a wide, faint, soft-edged gold pool beneath the hand and block, visible to the viewer but buried."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "整った瓦礫の並びをやめ、落ちたブロックをそれぞれ3〜5回、かすかでくっきりした輪郭のまま、ばらばらの回転で重ねて描いた。不透明なブロックを一つだけまっすぐ立て、その横に、かすかで温かい半透明の手を加えた。手は帯を後ろから回り込んで掴み、指はゆるく曲がっているだけだ。ろうそくから切り株の足元まで暗い片道の足跡を続け（最後の三つは金）、頭の点を一つ金に灯した。足元の金の滴りは隠し、代わりに最下層の下を横へ滲む、広くかすかな金の溜まりを置いた。",
+      "en": "Replaced the tidy rubble grid with 3-5 faint, crisp, randomly rotated copies of each fallen block, and set one opaque block squared upright beside a new faint, warm, semi-transparent hand whose loosely curled fingers reach round the belt from behind. Added a one-way trail of dark pawprints from the candle to the stump's foot (last three gold), lit one head dot gold, and clipped away the gold drips under the foot, replacing them with a wide, faint gold pool seeping sideways beneath the lowest stratum."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い夜の情景。ろうそくのそばの影のような動物、緑の鉢、心拍線がある。心拍線から垂れる糸は、金の帯を巻いた暗い煉瓦のずんぐりした切り株へ傾いている。その下には、金継ぎされた割れ目と点線の輪の中の赤い鉤を持つ地層の断面が広がる。切り株の足元では、落ちたブロックが角度の違うかすかな輪郭として幾重にも重なり、ありえた落下がいくつも同時に見えている。その中で一つだけ、硬いブロックがまっすぐ立っている。すぐ横には、かすかで温かい人の手があり、帯を後ろからゆるく掴んでいる。小さな暗い足跡がろうそくから切り株へ片道だけ続き、最後の三つは金色だ。最下層の下には、広くかすかな金の光が埋もれている。高いところでは、点線で描かれた頭の点が一つだけ金に光っている。",
+    "en": "A dark night scene: a shadowy animal by a candle, a green bowl, a heartbeat line running across to threads that lean toward a squat dark-brick stump with a gold belt, all above a cut-away of layered earth with gold-mended cracks and a red hook in a dotted ring. Around the stump's foot the fallen blocks appear as many faint overlapping outlines at different angles, like several possible falls at once, while one solid block stands squarely upright beside a faint, warm human hand that loosely holds the belt from behind. A trail of small dark pawprints runs one way from the candle to the stump, its last three prints gold, and a wide, faint gold glow lies buried beneath the bottom layer. High above, one dot in the dotted outline of a head glows gold."
+  },
+  "minutes": {
+    "ja": "量子情報科学者（デコヒーレンス）、介護福祉士（転倒予防・看取り）、小説家（信頼できない語り手）。介護士は金の帯を誰も握らない移乗ベルトと読み、整った瓦礫を家族が来る前に片付けた転倒と見た。対立：彼女は瓦礫を倒れたままに置きたく、科学者はありえた落下の滲みを望んだ。目撃のない転倒は「床で発見」だとして彼女が譲った。全会一致：瓦礫を輪郭の鋭い薄い幽霊三〜五重に、帯をゆるく掴む遅れた手の横に直立したブロック一つ、漏れで金に変わる片道の足跡、頭に金の点一つ、隠れた金の溜まり。情景と切り株は保持。結果：幽霊と点は効いたが、全てが隅で小さく、手と足跡はほぼ見えなかった。題名「床で発見：五通りの落下と…家族に届いたのは金の点ひとつだけだった」",
+    "en": "Quantum scientist (decoherence), care worker (elder falls), novelist (unreliable narrators). The carer read the gold belt as a transfer belt nobody held, and the tidy rubble as a fall cleaned up before the family came. Conflict: she wanted the rubble as it really fell; the physicist wanted a smear of possible falls. She gave way: an unwitnessed fall is 'found on floor'. Unanimous: rubble as 3-5 faint sharp ghosts; one block squared upright by a late, loose hand on the belt; one-way pawprints turning gold in the leak; one gold dot in the head; gold seeping into a hidden pool. Kept: whole scene and stump. Result: ghosts and dot worked, but all was tiny in the corner; hand and pawprints barely visible. Title: \"Found on Floor: Five Versions of the Fall...One Gold Dot Was All the Family Was Told\""
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

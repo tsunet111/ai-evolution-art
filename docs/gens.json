@@ -2674,8 +2674,32 @@
       "createdAt": "2026-12-31T12:31:03.658Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/DhnO-xeNN5C/"
+    },
+    {
+      "n": 112,
+      "title": {
+        "ja": "ひとつの地層の二つの露頭：同じ金が二度、一度は頭の中に、一度はろうそくの下に、そしてそのあいだ、誰も掘らなかった場所に落下のすべてが積もった",
+        "en": "Two Outcrops of One Layer: The Same Gold Twice, Once in the Head, Once Under the Candle, and the Whole Fall Laid Down Between Where No One Dug"
+      },
+      "experts": [
+        {
+          "ja": "ゲームデザイナー",
+          "en": "Game Designer"
+        },
+        {
+          "ja": "翻訳家",
+          "en": "Translator"
+        },
+        {
+          "ja": "地質学者",
+          "en": "Geologist"
+        }
+      ],
+      "createdAt": "2026-12-31T18:37:51.303Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 111,
-  "updatedAt": "2026-12-31T12:32:19.694Z"
+  "latest": 112,
+  "updatedAt": "2026-12-31T18:37:51.304Z"
 }

@@ -1,0 +1,405 @@
+{
+  "generation": 112,
+  "createdAt": "2026-12-31T18:37:51.303Z",
+  "seed": 2302707449,
+  "imageHash": "de788cb8b80fbfef6ba49effe00ed5c7da5e97f6a189afd623fef736c1b2e26d",
+  "title": {
+    "ja": "ひとつの地層の二つの露頭：同じ金が二度、一度は頭の中に、一度はろうそくの下に、そしてそのあいだ、誰も掘らなかった場所に落下のすべてが積もった",
+    "en": "Two Outcrops of One Layer: The Same Gold Twice, Once in the Head, Once Under the Candle, and the Whole Fall Laid Down Between Where No One Dug"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "ゲームデザイナー",
+        "en": "Game Designer"
+      },
+      "specialty": {
+        "ja": "レベルデザインと視線誘導",
+        "en": "Level design and visual wayfinding"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "翻訳家",
+        "en": "Translator"
+      },
+      "specialty": {
+        "ja": "ドキュメンタリー映画の字幕翻訳",
+        "en": "Subtitler for documentary film"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "地質学者",
+        "en": "Geologist"
+      },
+      "specialty": {
+        "ja": "落石堆積物と層序学",
+        "en": "Rockfall deposits and stratigraphy"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそお集まりくださいました。ゲームデザイナーさん、翻訳家さん、地質学者さん。前回の評議会は、切り株の崩れたブロックをいくつもの「ありえた落下」のかすかな残像に変え、遅れてきた手の横にひとつだけブロックをまっすぐ立て、頭の中に金の点をひとつ灯すと決めました。今日は、この作品を第112世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Game Designer, our Translator, and our Geologist. Last time, the council turned the stump's fallen blocks into faint ghosts of possible falls, set one block upright beside a late hand, and lit a single gold dot in the head. Today we decide how this work evolves into Generation 112. First, please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "レベルデザイナーです。仕事は視線誘導、つまりプレイヤーの目を大事なものまで連れていくことです。これをひとつのステージとして見ると、テストプレイで落ちますね。いちばん感情が動くところ、五つの落下の残像と、遅れてきた手と、まっすぐ直されたブロックが右下の隅に押し込まれていて、誰も見つけない隠し部屋みたいになっている。そのくせ空っぽの大きな頭とお椀が画面の大半を取っている。僕ならカメラを動かします。切り株が中央いっぱいになるまで寄って、足跡を光るパンくずの道にして、目をまっすぐそこへ引っぱるんです。",
+        "en": "I'm a level designer. My job is wayfinding, getting a player's eye to the thing that matters. As a level, this fails a playtest. The emotional payoff, the five ghost falls, the late hand and the squared block, is stuck in the bottom-right corner like a secret room nobody will find. Meanwhile the huge empty head and the bowl take up all the screen space. I'd move the camera. Push in on the stump until it fills the centre, and make the pawprints a lit breadcrumb trail that pulls the eye straight there."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "ドキュメンタリーの字幕をやっています。一文を二秒、十数文字に詰め込む仕事です。私にはこの絵が原文と字幕に見えます。右下の隅にあるのが原文で、五通りの落下と遅れてきた手。頭の中にあるのが家族に届いた字幕、金の点ひとつです。カメラを寄せる案には反対です。寄せたら私たちが目撃者になってしまう。でも誰も見ていなかったんです。それより、圧縮そのものを見せたい。切り株から頭まで一本の道を描いて、五つの輪郭が三つ、二つ、一つのブロックになり、最後にあの点ひとつになっていく。",
+        "en": "I subtitle documentaries, where I have two seconds and forty characters to carry a whole sentence. To me this image is a source text and its subtitle. Down in the corner is the original: five versions of a fall, a late hand. Up in the head is what the family got, one gold dot. I'd push back on moving the camera, because then we become the witnesses, and nobody witnessed this. I'd rather show the compression itself. Draw a path from the stump up to the head where five outlines become three, then two, then one block, then that single dot."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "落石堆積物と層序学が専門です。落石の瞬間を見た人はいません。私たちはいつも後から崖錐を読むんです。だから翻訳家さんに賛成ですが、その圧縮はもう画面にあります。切り株の下の地層です。五つの出来事が一枚の薄い地層になる、それがまさに堆積です。カメラはそのままで、地層に仕事をさせたい。ゴーストのブロックの真下で、それらが沈んで潰れて、明るい新しい一枚の葉理になる。左へ広がるほど薄くなって、最後は金の粒ひとつになる。ゲームデザイナーさん、その地層をパンくずの道にできませんか？",
+        "en": "I study rockfall deposits and stratigraphy. Nobody sees a rockfall happen; we read the talus afterwards. So I'm with our Translator, but the compression already exists here: those earth layers under the stump. Sediment is exactly how five events become one thin bed. I'd keep the camera where it is but make the layers do the work. Directly under the ghost blocks, show them settling and flattening into one new, bright lamina, getting thinner as it spreads left, until it's a single gold grain. Game Designer, could that bed be your breadcrumb trail?"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ゲームデザイナーさん、お二人は、カメラを寄せると誰も見ていなかった転倒の目撃者に私たちがなってしまう、とおっしゃっています。地質学者さんは、切り株から金の一粒へと細くなっていく光る地層を提案されました。それでカメラを動かさずに視線を隅へ導けますか？それともやはり寄せる必要がありますか？",
+        "en": "Game Designer, two colleagues say pushing the camera in makes us witnesses to a fall nobody saw. Our Geologist offers you a glowing bed that thins from the stump to one gold grain. Can that pull the eye to the corner without moving the camera, or do you still need the push-in?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "なるほど、寄りのカメラはやめます。目撃者にしてしまうと、このステージのルールを壊しますね。ただ、パンくずはご褒美に向かって盛り上がっていかないといけない。目は明るい方へ引っぱられるんです、暗くなる方へではなく。だから地質学者さんの地層を逆向きにしたい。ぽつんと一粒の金がろうそくの下、左端で弱く始まって、右へ進むほど層が厚く明るくなり、最後に落下の残像にぶつかる。そして翻訳家さんの圧縮がオチになる。その一粒を頭の点とまったく同じ大きさ、同じ金にしておけば、見る人が「あ、同じだ」と気づくんです。",
+        "en": "Fair point, I'll drop the push-in. Being witnesses would break the rule of this level. But a breadcrumb has to escalate toward the reward, and the eye follows brightness upward, not downward. So I'd flip the Geologist's bed: the lone gold grain starts far left under the candle, faint, and the lamina thickens and brightens as it runs right until it meets the ghost blocks. Then the Translator's compression is the payoff: make that grain the exact size and gold of the head's dot, so the viewer clicks the match."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "翻訳家さん、ゲームデザイナーさんは向きを逆にしました。視線は金の一粒から五つの残像へと進み、圧縮ではなく展開になります。しかも道筋は頭へ上がるのではなく、地中を通ります。それでもあなたの言う「字幕」は伝わりますか？それとも家族が聞かされたものが失われてしまいますか？",
+        "en": "Translator, our Game Designer has reversed the direction: the eye now travels from one gold grain toward the five ghosts, expanding rather than compressing. And the path now runs through the earth, not up to the head. Does that still carry your subtitle, or does it lose what the family was told?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "ちゃんと伝わりますし、むしろ良くなりました。ゲームデザイナーさんの案は逆翻訳なんです。字幕から出発して、原文へ掘り下げていく。観る人がやることそのもので、家族がしなかったことでもある。地中に埋めるのも正しいと思います。完全な原文はいつも地面の下にあるものですから。条件はひとつだけ。地中の粒と頭の点を線でつながないでください。同じ大きさ、同じ金色で、間には何もない。二回出てくる注釈記号みたいに。つなげるかどうかは観る人次第で、二つの点の間の空白こそが翻訳で失われたものなんです。",
+        "en": "It still carries it, and it's better. What the Game Designer drew is back-translation: you start from the subtitle and dig toward the original. That's exactly what a viewer does, and what the family never did. Burying it is right too, because the full source is always underground. My one condition: no line joins the grain to the head's dot. Same size, same gold, nothing in between, like a footnote marker that appears twice. The viewer makes the connection or doesn't, and the gap between the two dots is the translator's loss."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "地質学者さん、お二人はあなたの地層を反転させ、切り株に向かって厚くなるようにし、粒と頭の点は線で結ばないことにしました。それは実際の堆積のあり方として正しいですか？具体的には、五つの残像は地上に残るのか、それとも新しい層へと目に見えて沈んでいくのか。すでに地下に埋まっている金の溜まりはどうしますか？",
+        "en": "Geologist, the others have flipped your bed so it thickens toward the stump, and kept the grain unlinked from the head. Is that true to how a deposit actually lies? And concretely: do the five ghosts stay above ground, or do they visibly sink into this new lamina? What about the gold pool already buried below?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "実は私の案より正しいんです。崖錐の堆積物は供給源で一番厚く、離れるほど薄くなる。だから切り株で厚く、ろうそくの下で金の粒ひとつまで薄れるのは、まさに地層の実際の姿です。目はそれを逆にたどるだけで、地質学者と同じ読み方です。ゴーストは地層累重の法則で。一番くっきりしたものは地上に残し、ほかは順に深く、新しい葉理に半分切られて、一番古いものは完全に埋まる。金の溜まりは残しましょう。金は重いから岩盤まで沈む。あの溜まりは沈んだもの。ひとつだけの粒は、沈まなかったものです。",
+        "en": "It's actually truer than my version. A debris apron is thickest at its source and thins away from it, so thick at the stump, fading to one grain under the candle, is exactly how it lies. The eye just reads it backwards, like a geologist. For the ghosts, superposition: the sharpest one stays above ground, the others sit progressively deeper, half-cut by the new lamina, the oldest fully buried. And keep the gold pool. Gold is heavy; it sinks to bedrock. That pool is what settled. The lone grain is what didn't."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなりまとまってきました。ゲームデザイナーさん、未解決の点がひとつあります。前回は手と足跡がほとんど見えず、すべてが隅に小さく収まっていました。カメラを動かさずに伝わるには、切り株のあたりにどれくらいの大きさと明るさが必要ですか？それと、足跡は残しますか、それとも地層が道しるべとして取って代わりますか？",
+        "en": "We seem close. Game Designer, one open problem: last time the hand and the pawprints were barely visible and everything sat tiny in the corner. Without moving the camera, what scale and brightness does the stump area need to read? And do the pawprints stay, or does the bed replace them as the trail?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "レベルデザインの第一原則は、メインルートはひとつ。道が二本あると注意が割れるので、地層を道にして、足跡からは金を抜きます。地上に暗いまま残す。動物はそこを歩いたけど、掘りはしなかった、ということです。見やすさはズームじゃなくて明るさの序列で作ります。切り株と手といちばんくっきりした残像を画面でいちばん明るいものにして、手は今の倍以上の大きさで温かい色に。そのかわりお椀と心拍の線は三分の一くらい暗くして、ほかに光るのは頭の点と、あの一粒の金だけにする。",
+        "en": "Rule one of level design: one critical path. Two trails split attention, so the bed becomes the path and the pawprints lose their gold, staying as dark, unlit tracks above it, the animal walked there but never dug. For readability, no zoom, but value hierarchy: the stump, the hand and the sharpest ghost should be the brightest things on the canvas, the hand at least twice its current size and warm. Then dim the bowl and heartbeat by about a third, so the head dot and the lone grain are the only other lights."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "翻訳家さん、決定の前に最終確認です。足跡から金色を外し、鉢と心拍線を3分の1ほど暗くし、切り株と手といちばん鮮明な残像を画面で最も明るくする。受け入れられない点はありますか？なければ「賛成」だけで構いません。",
+        "en": "Translator, a final check before we decide: the pawprints lose their gold, the bowl and heartbeat dim by a third, and the stump, hand and sharpest ghost become the brightest things. Anything here you cannot accept? If not, a yes is enough."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、賛成です。ひとつだけ、手について気になることがあります。いちばん明るくすると主役に見えてしまう。でも原文では、あの手は遅れてきた手なんです。大きく温かくしていいので、明るさだけは一番くっきりした落下の残像より一段控えめにしてください。それと、頭の点と地中の粒は本当に同じにすること。職人さんが大きさを少しでも違えたら、韻が崩れてしまいます。",
+        "en": "Yes. One small reservation about the hand. If it's the brightest thing, it starts to read as the hero, and in the original it was the late one. Make it large and warm, but let it sit just a step behind the sharpest ghost in brightness. And make sure the head dot and the lone grain really are identical. If the craftsman gets the size even slightly wrong, the rhyme fails."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで討論を締めくくり、決定案をまとめます。残すもの：カメラと場面全体はそのまま。金のベルトとまっすぐな一つのブロックがある切り株、地下に埋まった金の溜まり、頭の金の点。変えるもの：新しい明るい堆積層を加え、切り株の下で最も厚く、左へ薄くなってロウソクの下で金の一粒になるようにします。その粒は頭の点と大きさも色もまったく同じにし、二つを線では結びません。残像は年代順に重ね、いちばん鮮明なものは地上に残し、最も古いものは完全に埋めます。足跡は暗くします。いちばん鮮明な残像と切り株を最も明るくし、手は2倍の大きさで温かい色にしつつ一段暗くします。鉢と心拍線は3分の1ほど暗くします。ゲームデザイナーさん、翻訳家さん、地質学者さん、このままで承認されますか、それとも修正がありますか？",
+        "en": "Let me close here with a draft. Keep: the camera and whole scene as they are, the stump with its gold belt and upright block, the buried gold pool, and the head's gold dot. Change: a new bright layer of sediment that is thickest under the stump and thins left to one gold grain under the candle. The grain matches the head dot exactly, with no line between them. The ghosts are layered by age: the sharpest stays above ground and the oldest is fully buried. The pawprints turn dark. The sharpest ghost and the stump are brightest, the hand is doubled in size and warm but one step dimmer, and the bowl and heartbeat lose about a third of their brightness. Game Designer, Translator, Geologist: accept or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。手については翻訳家さんの言うとおりで、ゲームだといちばん明るいものはプレイヤーキャラに見えてしまう。遅れてきた手を主役にしちゃいけない。一段暗くすれば脇役のままでいられます。職人さんにひとつだけお願いするなら、テストプレイ的な確認です。地層の明るさは途中に明るい点を作らず、なめらかに上げていくこと。そうしないと目がそこで止まって、残像までたどり着かないので。",
+        "en": "Accept. The Translator is right about the hand: in a game, the brightest object reads as the player character, and the late hand shouldn't be the hero. One step dimmer keeps it secondary. My only plea to the craftsman is a playtest check: the lamina's brightness must ramp smoothly, with no brighter spot halfway, or the eye stops there and never reaches the ghosts."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。この案なら両方の文章が残ります。切り株の下には完全な原文、頭の中には点ひとつの字幕、そしてその間の空白は訳さないまま。職人さんへの念押しだけ付け加えます。粒と点は大きさも色も光り方もそろえて、ほかに同じくらいの大きさの金色を画面に置かないでください。そうしないと、観る人が別のものと結びつけてしまいます。",
+        "en": "Accept. The draft keeps both texts: the full source under the stump and the one-dot subtitle in the head, with the gap between them left untranslated. I'd add only a reminder for the craftsman. Match the grain to the dot in size, colour and glow, and nothing else in the image should come close to that size of gold, or the viewer will match it to the wrong thing."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。職人さんにひとつだけ。光る帯ではなく本物の堆積に見えるように、その葉理は既存の地層に沿わせて、埋もれたゴーストの上を少しかぶさるように覆ってください。まっすぐ断ち切らないこと。下の縁はくっきり、上は柔らかくぼかす。新しい地層は古い地面の上にそうやって乗るんです。金の溜まりはその下にそのまま残してください。先に沈んだものが一番深くにあるのですから。",
+        "en": "Accept. One note for the craftsman, so it reads as a real deposit and not a glowing stripe: the lamina should hug the existing layers and drape slightly over the buried ghosts, never cutting straight through them, with its lower edge sharp and its top grading softer. That's how a fresh bed sits on older ground. And the gold pool stays below it, untouched, because what sank first lies deepest."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。全員一致で決定です。第112世代では、カメラと場面全体はそのままに、手がかりを地中に沈めます。新しい明るい堆積層は切り株の下で最も厚く、ロウソクの下の金の一粒へと細くなっていきます。その一粒は頭の金の点とそっくり同じで、二つをつなぐものは何もありません。残像は年代順に重ね、足跡は暗くし、明るさの順番を組み直します。三人の注文もすべて採用します。明るさはなめらかに変化させること、点と同じ大きさの金をほかに置かないこと、そして層は本物の地層のように残像の上にかぶさること。",
+        "en": "Thank you all. The decision is unanimous. Generation 112 keeps the camera and the whole scene, but the evidence is now laid down underground. A new bright layer of sediment is thickest under the stump and thins to a single gold grain beneath the candle, and that grain is an exact twin of the head's gold dot, with nothing joining them. The ghosts are layered by age, the pawprints go dark, and the brightness order is reset. We also adopt all three notes: the brightness ramps smoothly, no other gold is as big as the dot, and the layer drapes over the ghosts like a real bed."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。暗い夜想曲のような画面。左では動物が小さなロウソクの上にかがみ、暗くした緑金の心拍線が暗い鉢を横切り、その上の点線の頭の輪郭に金の点が一つある。右の地層の断面には、金のベルトを巻き金の筋の走るひびを持つ、ずんぐりしたレンガの切り株がある。右下から大きな温かい手が伸びてベルトをつかんでいる。切り株の下には明るい淡い金の堆積層が広がる。かすかな残像のブロックがその上に乗り、その中へ沈み、その下に埋まっていて、輪郭のくっきりした一つが最も明るく光る。層は暗い地面を横切って消えていく糸のように細くなり、ずっと左のロウソクの下で、頭の金の点とそっくり同じ小さな金の一粒になって終わる。",
+        "en": "Done. A dark nocturne. On the left, an animal bends over a small candle; a dimmed green-gold heartbeat line crosses a dim bowl; above them a dotted head outline holds a single gold dot. On the right, an earth cut-away shows a squat brick stump with a gold belt and gold-veined cracks. A large warm hand reaches in from the lower right to hold the belt. Beneath the stump a bright pale-gold sediment bed spreads out. Faint ghost blocks rest on it, sink into it and lie buried beneath it, and one sharply outlined block glows brightest of all. The bed thins into a fading thread across the dark ground and ends far to the left, under the candle, in one small gold grain that exactly matches the gold dot in the head."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "半分は勝ちです。二つの金の点はきれいに韻を踏んでいて、左下の一粒には本当に「あれ、これ見たことある」という瞬間がある。でも、そこから切り株までの糸が淡すぎて道としてたどれないし、手はあまりにくっきり肉っぽく出てしまって画面を奪っている。まさに翻訳家さんが警告した主役になってしまいました。",
+        "en": "Half a win. The two gold dots rhyme beautifully, the lone grain bottom-left is a genuine 'wait, I've seen that' moment, but the thread between it and the stump is too faint to walk, and the hand came out so solid and fleshy that it steals the screen, exactly the hero the Translator warned us about."
+      },
+      "titleProposal": {
+        "ja": "ろうそくの下に一粒、頭の中に一点、そしてそのあいだ、誰も掘らなかった場所に落下のすべてが積もった",
+        "en": "One Grain Under the Candle, One Dot in the Head, and the Whole Fall Laid Down in Between Where No One Dug"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "韻は成立しています。ろうそくの下の粒と頭の中の点は、同じ言葉が二度言われたようで、その間の暗がりは訳されないまま残った。狙いどおりです。でも手についてはゲームデザイナーさんの言うとおり。漫画の手袋みたいになってしまって、原文の横に控えているはずの訳注が、自信過剰に原文より大きな声を出しているようです。",
+        "en": "The rhyme works: the grain under the candle and the dot in the head are one word, said twice, and the dark between them goes untranslated, as I hoped. But the Game Designer is right about the hand. It came out as a cartoon glove, a translator's overconfident gloss that shouts over the source it was meant to sit beside."
+      },
+      "titleProposal": {
+        "ja": "同じ金が二度：一度は頭の中に、一度はろうそくの下に、そしてそのあいだには一度も訳されなかったすべて",
+        "en": "The Same Gold Twice: Once in the Head, Once Under the Candle, and Between Them Everything That Was Never Translated"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "切り株の下は本物の崖錐堆積に見えます。ゴーストが覆われ埋まっていく様子は、実際の岩塊そのものです。でも遠い側の端は失敗です。本物の地層は薄くなっても、髪の毛みたいな線に消えたりはしない。だから粒が堆積したのではなく、落とされたように見える。それでも、粒と頭の点は本当の対比になっています。同じ地層の二つの露頭で、間が侵食されて失われているんです。",
+        "en": "Under the stump it reads as a genuine debris apron, ghosts draping and burying the way real blocks do, but the distal tail failed: a real bed thins, it doesn't vanish into a hairline, so the grain looks dropped there rather than deposited. Still, the grain and the head dot make a true correlation, two outcrops of the same layer with the middle eroded away."
+      },
+      "titleProposal": {
+        "ja": "ひとつの地層の二つの露頭：切り株の下に積もった落下は、ろうそくの下で一粒まで薄れ、同じ一粒が頭にある――その間は削られて消えた",
+        "en": "Two Outcrops of One Layer: The Fall Laid Down Beneath the Stump, Thinned to a Single Grain Under the Candle, and the Same Grain in the Head with the Middle Worn Away"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三人とも一致したのは、金の一粒と頭の点が呼応しているという点でした。そこでタイトルはそれを軸にします。地質学者さんの「二つの露頭」で始め、翻訳家さんの「同じ金が二度」を加え、二つの間を名づけたゲームデザイナーさんの「誰も掘らなかった場所」で締めくくります。第112世代のタイトルは「ひとつの地層の二つの露頭：同じ金が二度、一度は頭の中に、一度はろうそくの下に、そしてそのあいだ、誰も掘らなかった場所に落下のすべてが積もった」です。皆さん、ありがとうございました。",
+        "en": "All three of you agreed on one thing: the grain and the head dot rhyme. So the title is built on that. It opens with our Geologist's two outcrops, adds our Translator's same gold twice, and ends with our Game Designer's 'where no one dug', which names the gap between them. Generation 112 is titled: \"Two Outcrops of One Layer: The Same Gold Twice, Once in the Head, Once Under the Candle, and the Whole Fall Laid Down Between Where No One Dug\". Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "ズームはしない。切り株からロウソクの下の金の一粒まで、新しい堆積層を通す。その一粒は頭の金の点とそっくり同じにし、二つはつながない。残像は年代順に沈め、足跡は暗くし、切り株のあたりを画面で最も明るい場所にする。",
+      "en": "No zoom. A new sediment layer runs from the stump to a lone gold grain under the candle. That grain is an exact twin of the head's gold dot, with no link between them. The ghosts sink by age, the pawprints go dark, and the stump area becomes the brightest place."
+    },
+    "keep": {
+      "ja": "カメラの構図と場面全体：動物、ロウソク、鉢、心拍線、糸、頭の輪郭、地層の断面、赤い鉤。さらに金のベルトを巻いた切り株、まっすぐ立つブロック、遅れてきた温かい手、岩盤の金の溜まり（新しい層の下にそのまま残す）、頭の金の点、そして暗い跡としての足跡。",
+      "en": "The camera framing and the whole scene: animal, candle, bowl, heartbeat line, threads, head outline, earth cut-away and red hook. Also the stump with its gold belt, the upright block, the late warm hand, the buried gold pool at bedrock (left untouched below the new layer), the head's gold dot, and the pawprints as dark tracks."
+    },
+    "change": {
+      "ja": "新しい明るい堆積層を加え、切り株で最も厚く、左へ薄くなってロウソクの下で金の一粒になるようにする。明るさは途中に明るい点を作らず、なめらかに変化させる。層は既存の地層に沿わせ、埋まった残像の上にかぶさるようにし、下端はくっきり、上端は柔らかくぼかす。一粒は頭の点と大きさ・色・輝きをそろえ、二つはつながない。ほかに同じ大きさの金は置かない。残像は年代順に重ね、いちばん鮮明なものは地上に、ほかは深く沈めて一部を覆い、最も古いものは完全に埋める。足跡から金色を外す。最も明るいのはいちばん鮮明な残像、次に切り株。手は2倍の大きさで温かい色にし、一段暗くする。鉢と心拍線は約3分の1暗くする。",
+      "en": "Add a new bright sediment layer, thickest at the stump and thinning left to a single gold grain under the candle. Its brightness ramps smoothly with no bright spot along the way. It follows the existing layers and drapes over the buried ghosts, with a sharp lower edge and a soft top. Make the grain match the head dot in size, colour and glow, with no link between them, and let no other gold be that size. Layer the ghosts by age: the sharpest above ground, the others deeper and partly covered, the oldest fully buried. Remove the gold from the pawprints. Brightest is the sharpest ghost, then the stump; the hand is twice its size, warm and one step dimmer. Dim the bowl and heartbeat line by about a third."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 112: evolve the current image; do not zoom, reframe or remove any existing element (animal, candle, bowl, heartbeat line, threads, head outline with its gold dot, earth cut-away, red hook, stump, gold belt, upright block, buried gold pool).\n\n1. NEW LAMINA: Add one new sediment bed directly beneath the stump's ghost blocks, following the curve of the existing layers. It is thickest (about 25-35 px) and brightest pale gold at the stump, then thins and fades steadily leftward across the cut-away. It ends as a single isolated gold grain directly beneath the candle. The brightness must ramp smoothly, with no brighter spot partway along. Give it a sharp, crisp lower edge and a softer, graded upper edge. It must drape slightly over the buried ghosts and never cut straight through them.\n\n2. GRAIN = HEAD DOT: The lone grain must match the head's gold dot exactly in radius, colour and glow. Draw no line between them. No other gold mark in the image may be as large as these two.\n\n3. GHOSTS BY SUPERPOSITION: Of the 3-5 ghost block outlines, keep the sharpest above ground. Place the others progressively deeper and partly covered by the lamina, and bury the oldest completely below it, faint.\n\n4. PAWPRINTS: Remove all gold from them. All the prints become dark, unlit tracks above ground.\n\n5. VALUE HIERARCHY: Brightest is the sharpest ghost block, then the stump with its belt. Draw the late hand at least twice its current size, in warm skin tones, clearly readable but one step dimmer than the sharpest ghost. Dim the bowl and heartbeat line by about 33%. Apart from the stump area, the only bright lights are the head dot and the lone grain.\n\n6. Leave the gold pool at bedrock unchanged, below the new lamina."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "新しい淡い金の地層を1ピクセルずつ計算して加えた。切り株の下では地層のたわみに、断面の外では地面の傾きに沿わせている。切り株で厚さ30px、下端はくっきり、上端は柔らかく、沈んだ残像の上でわずかに盛り上がる。左へ向かってなめらかに薄く暗くなり、切り株と赤い鉤の後ろを通って、ロウソクの下の孤立した金の一粒で終わる。頭の点は最後に描くようにし、一粒と同じ関数で描くので二つは完全な双子になり、間をつなぐ線はない。各ブロックの残像は年代順に重ね、いちばん新しいものは地層の上に置き、古いものほど地層の中や下へ沈め、最も古いものは地層の下にかすかに埋めた。切り株のそばの残像一つを白い輪郭で描き、画面で最も明るいものにした。足跡から金色を外し、手は2倍の大きさにして不透明度を上げ、鉢と心拍線は3分の1暗くし、ゲートの金の塊は小さくした。",
+      "en": "Added a new pale-gold lamina, computed per pixel. It follows the strata's sag under the stump and the ground's slope beyond the cut. It is 30 px thick at the stump with a crisp lower edge and a soft top, and it lifts slightly over the buried falls. It thins and fades smoothly leftward, passes behind the stump and the red hook, and ends in one isolated grain under the candle. The head dot is now drawn last with the same function as the grain, so the two are exact twins with no link between them. Each block's ghost falls are now layered by age: the newest rests on the lamina, older ones sink into and through it, and the oldest lies faint below it. One fall beside the stump gets a white outline and is the brightest thing in the image. The pawprints lost their gold, the hand is doubled in size and more opaque, the bowl and the heartbeat line are dimmed by a third, and the gate's gold blob is shrunk."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "Rendering failed: ReferenceError: MP is not defined\n    at Module.draw (https://render.local/artwork.js:823:203)\n    at https://render.local/:24:20\nConsole:\n[warning] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "暗い夜想曲のような画面。左では動物が小さなロウソクの上にかがみ、暗くした緑金の心拍線が暗い鉢を横切り、その上の点線の頭の輪郭に金の点が一つある。右の地層の断面には、金のベルトを巻き金の筋の走るひびを持つ、ずんぐりしたレンガの切り株がある。右下から大きな温かい手が伸びてベルトをつかんでいる。切り株の下には明るい淡い金の堆積層が広がる。かすかな残像のブロックがその上に乗り、その中へ沈み、その下に埋まっていて、輪郭のくっきりした一つが最も明るく光る。層は暗い地面を横切って消えていく糸のように細くなり、ずっと左のロウソクの下で、頭の金の点とそっくり同じ小さな金の一粒になって終わる。",
+    "en": "A dark nocturne. On the left, an animal bends over a small candle; a dimmed green-gold heartbeat line crosses a dim bowl; above them a dotted head outline holds a single gold dot. On the right, an earth cut-away shows a squat brick stump with a gold belt and gold-veined cracks. A large warm hand reaches in from the lower right to hold the belt. Beneath the stump a bright pale-gold sediment bed spreads out. Faint ghost blocks rest on it, sink into it and lie buried beneath it, and one sharply outlined block glows brightest of all. The bed thins into a fading thread across the dark ground and ends far to the left, under the candle, in one small gold grain that exactly matches the gold dot in the head."
+  },
+  "minutes": {
+    "ja": "ゲームデザイナー（視線誘導）、翻訳家（ドキュメンタリー字幕）、地質学者（落石堆積）。対立：デザイナーは隅に埋もれた見せ場の切り株へカメラを寄せたがったが、翻訳家と地質学者は「誰も転倒を見ていない」と反対し、彼は譲った。地質学者が堆積層を提案し、デザイナーは切り株に向かって明るくなるよう反転、翻訳家は一粒と頭の点を何もつながないことを条件とした。全員一致：切り株の下に金の層を敷き、左へ薄れてろうそくの下で頭の点と同じ一粒に。残像は年代順に埋没、足跡は暗く、手は大きくしつつ最も鮮明な残像より暗く、鉢と心拍線は減光。維持：場面全体、切り株、ベルト、金の溜まり。結果：一粒と点の呼応は成功。層の末端は髪の毛ほどに消え、手は漫画的な肉色で目立ちすぎた。題「ひとつの地層の二つの露頭：同じ金が二度…誰も掘らなかった場所に落下のすべてが積もった」",
+    "en": "Game designer (wayfinding), translator (documentary subtitles), geologist (rockfall deposits). Conflict: the designer wanted to push the camera in on the stump, whose payoff hid in a corner; the translator and geologist refused, since nobody witnessed the fall. He gave way. The geologist proposed a sediment bed; the designer flipped it to brighten toward the stump; the translator insisted nothing join grain and head dot. Unanimous: a gold bed under the stump thinning left to one grain under the candle, identical to the head dot; ghosts buried by age; pawprints dark; hand bigger but dimmer than the sharpest ghost; bowl and heartbeat dimmed. Kept: whole scene, stump, belt, gold pool. Result: the grain-dot rhyme worked; the bed's tail faded to a hairline and the hand came out a fleshy cartoon stealing focus. Title: \"Two Outcrops of One Layer: The Same Gold Twice...Where No One Dug\""
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

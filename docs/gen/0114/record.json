@@ -1,0 +1,437 @@
+{
+  "generation": 114,
+  "createdAt": "2027-01-01T06:32:37.046Z",
+  "seed": 225381075,
+  "imageHash": "a10129b2db508ea4d6d489eb6c3755dbacc71f60a6dfd1f5236c62b70bf92071",
+  "title": {
+    "ja": "夜の巡回：葉は蝋燭の色で伸び、開いた掌は指一本の距離で待つ、闇を渡るひと息",
+    "en": "The Night Round: The Leaf Reaches in the Candle's Colour, the Open Palm Waits a Finger's Width Away, One Breath Carried Across the Dark"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "起業家",
+        "en": "Entrepreneur"
+      },
+      "specialty": {
+        "ja": "破綻寸前スタートアップの自己資金再建",
+        "en": "Bootstrapped turnaround of failing startups"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "オペラ歌手",
+        "en": "Opera Singer"
+      },
+      "specialty": {
+        "ja": "ドラマティック・ソプラノ（呼吸と共鳴）",
+        "en": "Dramatic soprano, breath and resonance"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "介護福祉士",
+        "en": "Care Worker"
+      },
+      "specialty": {
+        "ja": "認知症ケアの夜勤",
+        "en": "Night-shift dementia care"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。起業家の方、オペラ歌手の方、そして介護福祉士の方です。前回の評議会は、一本のろうそくだけを唯一の光とし、手の握りを解いて金の帯に四つの指の跡を残し、小さな葉を一枚だけ芽吹かせて、「次はそれを育ててほしい」と託しました。今日は、これを第114世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Entrepreneur, our Opera Singer, and our Care Worker. Last time, the council made the single candle the only light, released the hand, left four finger-marks in the gold, and planted one tiny leaf, asking us to let it grow. Today we decide how this becomes Generation 114. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は外部資金なしで潰れかけたスタートアップを立て直す仕事をしています。この絵は、コストを削りすぎて顧客まで削ってしまった会社に見えます。ろうそく一本、右半分は闇で、唯一の新商品である葉っぱが見えない。見えないものは誰も買いません。リーンなのはいい、でも今は成長エンジンがひとつ要る。提案です。葉っぱに本気で資源を投じて、目に見える芽に育てる。その芽自身の緑の光が、下からベルトと指の跡を照らす。自分で居場所を稼ぐ、二つ目の小さな光です。",
+        "en": "I rebuild failing startups with no outside money. Looking at this, I see a company that cut costs so hard it cut its own customers. One candle, the right half in darkness, and the leaf, our only new product, is invisible. Nobody can buy what they can't see. Lean is fine, but now we need one growth engine. My idea: the leaf gets real resources. Let it grow into a visible sprout whose own green glow lights the belt and finger-marks from below, a second small light that earns its place."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "ドラマティック・ソプラノです。専門は呼吸と共鳴です。私にはこの蝋燭が、音響のない空っぽのホールでピアニッシモで歌っている声に見えます。声が届かないから、最後列にいる葉には何も聞こえない。でも起業家さんには異論があります。二つ目の光は二人目のプリマドンナで、観客はどちらを見ればいいのか分からなくなる。歌手は声が小さいからといって歌手を足したりしません。ホールを使うんです。大きな鉢を共鳴体にしましょう。炎からかすかな温かい輪が広がって、闇の中でふくらみながら葉まで届き、葉がようやく蝋燭そのものの光で輝くように。",
+        "en": "I'm a dramatic soprano; my craft is breath and resonance. To me this candle is a voice singing pianissimo in an empty hall with no acoustics. Nothing carries, so the leaf at the back row hears nothing. But I'd challenge the Entrepreneur: a second light is a second diva, and now the audience can't tell who to watch. A singer doesn't fix quiet by adding a singer. She uses the room. Make the great bowl a resonator: faint warm rings spread out from the flame, swell across the dark, and arrive at the leaf, which finally glows with the candle's own light."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "認知症ケアの夜勤をしています。これは午前3時の病棟に見えます。ナースステーションに灯りがひとつ、一番弱い入居者さんは一番奥の部屋。そういう時、天井の照明を全部つけたりしないし、廊下の向こうから声を張ったりもしない。歩いて行くんです。だからお二人に言いたいのは、足りないのは出力でも響きでもなく、距離の近さだということ。離した手を戻しましょう。握るのではなく、葉のそばで開いて包むように。手のひらでろうそくの温もりを受けて、それをそっと葉に返すんです。",
+        "en": "I work night shifts in dementia care. This looks like a ward at 3 a.m.: one lamp at the station, and the frailest resident in the farthest room. We don't fix that by turning on the ceiling lights, and we don't shout down the corridor. We walk over. So, to both of you: what's missing isn't output or acoustics, it's proximity. Let the released hand come back, not gripping, but cupped open beside the leaf, catching the candle's warmth on its palm and reflecting it softly onto the leaf."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "暗い一枚の葉に、三つの答えが出ました。第二の光、響く空間、戻ってくる手。起業家さん、オペラ歌手さんは芽の光を「二人目のディーヴァ」と呼びました。葉がろうそくの光だけで、つまり彼女の波紋か介護福祉士さんの掌を通して照らされても、それはあなたの言う成長エンジンになり得ますか？",
+        "en": "Three answers to one dark leaf: a second light, a resonating room, a returning hand. Entrepreneur, the Opera Singer calls your sprout's glow a second diva. Could the leaf be lit only by the candle, through her rings or the Care Worker's palm, and still be your growth engine?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "痛いところを突かれました。ひとりの顧客の注目を二つのブランドが奪い合うのは、スタートアップの典型的な失敗です。二人目のディーバは取り下げます。ただ、器全体に広がる輪はマーケティングキャンペーンみたいなもので、お金がかかるし、広く撒いてもほとんど誰にも届かない。介護士さんの手のほうが賢いチャネルです。信頼できる仲介者ひとりが、直接届ける。なのでピボットします。すくうように開いた掌がろうそくの光を葉に中継して、葉ははっきり増えていく。今回は三、四枚にして、一枚ごとにより多くの光を受ける。大事なのは光の出どころではなく、目に見えて測れる成長です。",
+        "en": "Fair hit. Two brands competing for one customer's attention is a classic startup mistake, I'll concede the second diva. But rings across the whole bowl is a marketing campaign: expensive, broad, and most of it lands on nobody. The Care Worker's hand is the smarter channel: one trusted intermediary, direct delivery. So here's my pivot: the cupped palm relays candlelight to the leaf, and the leaf must visibly scale, say three or four leaves now, each catching more light. Growth you can measure is the point, not where the light comes from."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "起業家さんは、あなたの波紋より手の方を支持しました。波紋は「誰にも届かない大規模な宣伝」だと。オペラ歌手さん、彼の言う通りでしょうか？それとも、掌一つにはできず、空間にしかできないことがありますか？",
+        "en": "The Entrepreneur has now backed the hand over your rings, calling them a broad campaign that lands on nobody. Opera Singer, is he right? Or is there something only the room can do that one palm cannot?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "半分は正しいと思います。でも共鳴は放送じゃないんです。良いホールは音を集めます。ささやきの回廊のように、片方の壁での一息がたった一つの席に届く。そして、くぼめた手のひらはまさにそれです。歌手は声を遠くへ届けるとき手を口に添えますから。だから介護士さんに乗ります。彼女の手のひらが私の共鳴体、あの曲面の鉢を人の大きさにしたものです。炎から手のひら、そして葉へと、温かい光の細い弧が一本だけ渡っていく。他は何も照らさない。ただ起業家さん、葉を四枚にするのは音符を増やすだけで、クレッシェンドではありません。一枚の葉を大きく、明るく膨らませましょう。それがメッサ・ディ・ヴォーチェです。",
+        "en": "He's half right. Resonance isn't broadcasting, though. A good hall focuses, like a whispering gallery where a breath at one wall lands on one seat. And a cupped palm is exactly that. Singers cup hands to carry a voice. So I'll join the Care Worker: her palm is my resonator, the curved bowl shrunk to human size. Let one thin arc of warm light travel from flame to palm to leaf, nothing else lit. But Entrepreneur, four leaves is more notes, not a crescendo. Let one leaf swell larger and brighter. That's messa di voce."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "介護福祉士さん、お二人ともあなたの「手」を土台にしました。ただ、葉については意見が分かれています。葉を増やすか、一枚を大きくするか。それに前回の評議会は、あえてその手を離させました。夜勤の経験から、手はどこまで戻るべきでしょう？そして弱っている人に必要なのは、仲間が増えることですか、それとも一人が強くなることですか？",
+        "en": "Care Worker, both of them have now built on your hand. But they disagree about the leaf: several leaves, or one that swells. And the last council released that hand on purpose. From your night shifts, how close should it come back, and what does the frail one need: more company, or one stronger self?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "前回の評議会が手を離したのは正しかったと思います。介護では、握ることは拘束で、私たちはそれをしません。だから手は開いたまま、手のひらを上にして戻ってくる。葉から指一本分の距離で止まって、ベルトにも切り株にも触れない。葉については、オペラ歌手さんに賛成です。夜中、弱っている人に必要なのは訪問者を増やすことじゃなく、自分らしさを取り戻すこと。私たちはその人がまだできることを支えるんです。だから葉は一枚、大きくなって、自分から手のひらの方へ顔を向ける。手を伸ばすのは葉で、手はただ待っているだけ。",
+        "en": "The last council was right to release it. In care, a grip is restraint, and we don't do that. So the hand comes back open, palm up, hovering a finger's width from the leaf, never touching the belt or the stump. And the leaf: I side with the Opera Singer. At night a frail person doesn't need more visitors, they need to feel like themselves again. We support what they can still do. So one leaf, larger, turning its own face toward the palm. It reaches; the hand only waits."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "起業家さん、一枚の葉を大きくする案が二対一です。受け入れられますか？もしそうなら、あなたの懸念は「成長が見えない」ことでした。今回こそ人の目に届くには、その一枚はどれくらいの大きさと明るさが必要でしょう？具体的にお願いします。",
+        "en": "Entrepreneur, it's two to one for a single swelling leaf. Can you live with that? If so, your worry was that viewers couldn't see the growth at all. How large and how bright must that one leaf be, concretely, so a human actually notices it this time?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "それでいきましょう。ばらばらの商品ラインより、ひとつのヒット商品のほうが強い。介護士さんの『まだできることを支える』という話も、採算の面でも筋がいい。ただ、数字ははっきりさせたい。今の葉は数ピクセルしかない。少なくともろうそくと同じくらいの高さ、だいたい六十ピクセル、ベルトの幅の半分にする。葉の表はろうそくの蝋とほぼ同じ明るさで照らして、画面で二番目に明るいものにする。初めて見た人が三秒で見つけられなければ、また失敗です。",
+        "en": "I can live with it. One hero product beats a scattered catalogue, and the Care Worker's point about supporting what the resident can still do is good unit economics. But I want a hard number. Right now the leaf is a few pixels. Make it at least as tall as the candle, about sixty pixels, half the belt's width, and lit on its face nearly as bright as the candle wax, the second-brightest thing in the frame. If a stranger can't find it in three seconds, we've failed again."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "オペラ歌手さん、具体的な数字が出ました。葉をろうそくと同じ高さにし、ろう並みの明るさで照らす。その明るさはあなたのメッサ・ディ・ヴォーチェに合いますか？それとも、あなたが警告した「二人目のディーヴァ」になってしまいますか？炎から掌への細い光の弧は、はっきり見えるべきでしょうか？",
+        "en": "Opera Singer, a hard number is on the table: the leaf as tall as the candle, lit nearly as bright as the wax. Does that brightness fit your messa di voce, or does it turn the leaf into the second diva you warned about? And should the thin arc from flame to palm be clearly visible?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "大きさは賛成、60ピクセルで。明るさは、ほぼ賛成です。二人目のプリマドンナとは二つ目の光源のこと。この葉はただ応えるだけです。だから葉自身の緑の光ではなく、蝋燭と同じ温かい色で照らして、葉の上で膨らませてほしい。茎のところは暗く、手のひらへ伸びる先端が一番明るい。息の途中で止めたクレッシェンドです。明るさは蝋の三分の二くらい、それでも画面で二番目です。そして弧は見えるけれど静かに。一筋の息のように、炎のそばではかすかで、手のひらに近づくにつれて集まっていく。観客がフレーズを追えるように。",
+        "en": "The size, yes, sixty pixels. The brightness, almost. A second diva is a second source; this leaf only answers. So light it with the candle's own warm colour, not its own green glow, and let it swell across the leaf: dim at the stem, brightest at the tip that reaches toward the palm. That's a crescendo caught mid-breath. Call it two-thirds of the wax, still second in the frame. And the arc must be visible but quiet, a thread of breath, faint at the flame and gathering as it nears the palm. The audience should follow the phrase."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきました。介護福祉士さん、残るのはあなたの「手」です。掌はどこまで見えるべきでしょう？今のような暗いシルエットのままか、弧が届く場所だけ温かく照らされるのか。そして帯や指の跡、暗い右半分など、それ以外はすべて今のままでよいですか？",
+        "en": "We're close. Care Worker, one piece left is your hand. How visible should the palm be: still a dim silhouette, or warmly lit where the arc lands? And does everything else, the belt, finger-marks and the dark right half, stay exactly as it is?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "手はほとんど暗いままにしましょう。夜の巡回では、入居者さんに見えるべきなのは灯りで、介護者の顔じゃない。だから手全体は薄暗いシルエットのまま、弧が届く手のひらのくぼみだけに小さな温かい光だまりを。それも葉の先より暗く。葉は助ける側より明るくないといけません。ほかはそのまま、ベルトも、指の跡も、暗い右半分も。あの跡は握っていた歴史です。介護では、起きたことを消したりしない、自然に薄れていくのに任せます。数字はオペラ歌手さんの案に賛成です。",
+        "en": "The hand stays mostly dark. On night rounds, the resident should see the light, not the carer's face. So the body of the hand remains a dim silhouette, and only the hollow of the palm where the arc lands holds a small warm pool, dimmer than the leaf tip. The leaf must be brighter than the helper. Everything else stays: belt, finger-marks, the dark right half. Those marks are the history of the grip; in care we don't erase what happened, we let it fade. I agree with the Opera Singer's numbers."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方、ありがとうございました。決定案です。残すもの：唯一の光源としてのろうそく、四つの指の跡がある金の帯、そして暗い右半分。変えるもの：一枚の葉をろうそくと同じ高さまで育て、ろうそくの温かい色で照らします。茎は暗く、掌へ伸びる先端がいちばん明るく、ろうの約三分の二、画面で二番目の明るさです。炎から掌へは静かな光の糸が走り、近づくほど強まります。手は開いて掌を上に戻り、葉から指一本分の距離で、何にも触れません。光るのは掌のくぼみの小さな温かい溜まりだけで、葉の先より暗くします。お一人ずつ、承認か修正をお願いします。",
+        "en": "Thank you, all three. Here's my draft. Keep: the candle as the only light source, the gold belt with its four finger-marks, and the dark right half. Change: one leaf grows to candle height, lit in the candle's warm colour, dim at the stem and brightest at the tip reaching for the palm, about two-thirds of the wax, second in the frame. A quiet thread of light runs from flame to palm, gathering as it nears. The hand returns open, palm up, a finger's width from the leaf, touching nothing; only its hollow holds a small warm pool, dimmer than the leaf tip. Please accept or amend, each of you."
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。二つ目の光がほしいと言って来ましたが、もっといい条件で終われました。新しいコストは増やさず、今ある資産を本当に大事な一つの商品に回す。蝋の三分の二の明るさで構いません。ただ職人さんには、六十ピクセルは上限じゃなく最低ラインだと思ってほしい。次の評議会への成功指標はひとつだけ。画像を開いて、まず葉っぱの話から始めること。そうならなければ、もう一度スケールさせてください。",
+        "en": "Accept. I came in wanting a second light and I'm leaving with a better deal: no new cost centre, just the existing asset routed to the one product that matters. Two-thirds of the wax is fine by me as long as the craftsman treats sixty pixels as a floor, not a ceiling. My only success metric for the next council: they should open the image and talk about the leaf first. If they don't, scale it again."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。最初に聞こえたフレーズが、ようやく形になりました。一つの声、手のひらにまで小さくなったホール、そしてついに応える聴き手。介護士さんが、助け手を葉より控えめにしてくれたのが好きです。伴奏者はソリストより大きく歌いませんから。修正ではなく職人さんへの念押しを一つ。光の糸は途切れさせず、葉の先端より明るくしないこと。目が炎、手のひら、葉の順に、一息で旅するように。",
+        "en": "Accept. This is the phrase I heard at the start, now with a shape: one voice, the room reduced to a palm, and a listener who finally answers. I like that the Care Worker made the helper quieter than the leaf; an accompanist never outsings the soloist. One reminder for the craftsman, not an amendment: the thread must stay unbroken and never brighter than the leaf tip, so the eye travels flame, palm, leaf, in that order, like one breath."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成です。良い夜の巡回そのものです。灯りは動かず、助ける手は近くまで来ても握らず、手を伸ばすのは弱っている本人。職人さんへの一言を、修正ではなく添えさせてください。指一本分の隙間をはっきり見えるように、葉の先と手のひらの間に本物の暗い隙間を残してほしい。触れているように見えたら、また握りに戻ってしまって、私たちが守ろうとした尊厳が失われます。",
+        "en": "Accept. It's what a good night round looks like: the light stays where it is, the helper comes close without holding, and the one who is frail does the reaching. One note for the craftsman, not an amendment: keep that finger's-width gap clearly visible, a real dark sliver between the leaf tip and the palm. If they look like they're touching, it becomes a grip again, and we lose the dignity we worked for."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "お三方とも承認、全会一致です。決定は案のとおりとし、職人への注記を三つ加えます。60ピクセルは上限ではなく最低ライン。光の糸は途切れず、葉の先より明るくしない。視線が炎、掌、葉の順に流れるように。そして葉と掌の間には、はっきりとした暗い隙間を残すこと。寛大で具体的な議論をありがとうございました。",
+        "en": "All three accept, unanimously. The decision stands as drafted, with three notes for the craftsman: sixty pixels is a floor, not a ceiling; the thread of light stays unbroken and never outshines the leaf tip, so the eye travels flame, palm, leaf; and a clear dark gap remains between leaf and palm. Thank you for a generous, concrete council."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：失敗、作り直し",
+        "en": "Attempt 1: failed, reworking"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。左の小さなろうそくだけに照らされたほぼ真っ黒な情景で、かすかな心拍線、鉢、階段の断面、頭の輪郭、金の帯はそのまま残っている。右下では、ろうそくと同じ高さの琥珀色の葉が一枚、帯の上のレンガの切り株から細く暗い茎で立ち上がり、先端が最も明るく光る。右端から、掌を上に開いてくぼませた手が伸び、葉の先から指一本分手前で止まる。光っているのはくぼみの小さな温もりだけだ。ほとんど見えない温かい光の糸が、ろうそくの炎からその掌まで弧を描いて届いている。",
+        "en": "Done. A near-black scene lit only by a small candle at the left, with the faint heartbeat line, bowl, stair cut-away, head outline and gold belt still in place. At the lower right, a single amber leaf as tall as the candle rises on a thin dark stem from the brick stump above the belt, glowing brightest at its tip. An open, cupped hand reaches in from the right edge, palm up, and stops a finger's width from the leaf tip, with only a small warm glow in its hollow. A barely visible thread of warm light arcs all the way from the candle flame down into that palm."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "ちゃんとローンチできました。初めて、知らない人でも三秒ほどで葉を見つけられるし、そばで待つ開いた手が、ピッチ資料なしで物語を伝えています。大きな暗い市場の中ではまだ小さな一歩ですが、これは本物のトラクションです。次の評議会には、ピボットせずにこの上に積み上げてほしい。",
+        "en": "It shipped: for the first time a stranger finds the leaf in about three seconds, and the open hand waiting beside it tells the story without a pitch deck. It's still a small launch in a big dark market, but this is real traction, and the next council should build on it, not pivot away."
+      },
+      "titleProposal": {
+        "ja": "葉は伸び、掌は待つ：ひと筋の息に運ばれるひとつの炎",
+        "en": "The Leaf Reaches, the Palm Waits: One Flame Carried by a Thread of Breath"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "葉がようやく歌いました。自分の色ではなく蝋燭の色だから、張り合わずに応えている。ただ光の糸は本物のピアニッシモで、ホールの中でほとんど消えかけています。次の評議会は、その息をもう少しだけ聞こえるようにしてもいいかもしれません。",
+        "en": "The leaf finally sings: it is the candle's colour, not its own, so it answers rather than competes. But the thread is a true pianissimo, almost lost in the hall; the next council may want to let that breath be heard a little more."
+      },
+      "titleProposal": {
+        "ja": "闇を渡るひと息：葉は蝋燭の色で応え、開いた掌まで指一本の距離",
+        "en": "One Breath Carried Across the Dark: The Leaf Answers in the Candle's Colour, a Finger's Width from the Open Palm"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "はい、これは良い夜の巡回です。目に入るのは葉で、手はほとんど見えず、二つの間にはちゃんと隙間が残っている。だから握っているのではなく、待っているように見えます。強いて言えば、手が静かすぎて、誰かが来たことに気づかない人もいるかもしれない。でも正直、私の仕事ではそれくらいがちょうどいいんです。",
+        "en": "Yes, this is a good night round: the leaf is the one you notice, the hand is almost invisible, and the gap between them is still there, so it reads as waiting, not holding. If anything, the hand is so quiet a stranger may miss that someone came at all, and honestly, in my work that's how it should feel."
+      },
+      "titleProposal": {
+        "ja": "夜の巡回：一枚の葉がろうそくの温もりへ伸び、開いた手は指一本分の距離で待つ",
+        "en": "The Night Round: One Leaf Reaches for the Candle's Warmth, and an Open Hand Waits a Finger's Width Away"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題名は同じ情景を描いていたので、ひとつに織り合わせました。介護福祉士さんの「夜の巡回」、起業家さんの「伸びる葉と待つ掌」、オペラ歌手さんの「ひと息」と「蝋燭の色」です。第114世代の題名は「夜の巡回：葉は蝋燭の色で伸び、開いた掌は指一本の距離で待つ、闇を渡るひと息」です。皆さん、ありがとうございました。",
+        "en": "Your three titles share one picture, so I've woven them together: the Care Worker's night round, the Entrepreneur's reaching leaf and waiting palm, and the Opera Singer's breath and candle's colour. Generation 114 is titled: \"The Night Round: The Leaf Reaches in the Candle's Colour, the Open Palm Waits a Finger's Width Away, One Breath Carried Across the Dark.\" Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "全会一致：ろうそくは唯一の光のまま、その温もりを静かな光の糸で、開いて待つ掌へ、そしてろうそくと同じ高さまで育った一枚の葉へと届ける。葉は画面で二番目に明るく、手に向かって伸びるが触れない。",
+      "en": "Unanimous: the candle stays the only light, but its warmth is routed through a quiet thread to an open, waiting palm and on to a single leaf, grown to candle height and lit as the second-brightest thing in the frame, reaching toward the hand without touching it."
+    },
+    "keep": {
+      "ja": "唯一の光源としてのろうそく。四つの暗い指の跡がある金の帯。暗い右半分とその他すべての既存要素は変えない。",
+      "en": "The candle as sole light source; the gold belt with its four dark finger-marks; the dark right half and all other existing elements, unchanged."
+    },
+    "change": {
+      "ja": "一枚の葉を少なくともろうそくの高さ（最低約60ピクセル）まで育て、ろうそくの温かい色で照らす。茎は暗く、先端が最も明るい（ろうの約三分の二）。炎から掌へ、途切れないかすかな温かい光の糸が走り、掌の近くで強まるが、葉の先より明るくはならない。手は開いて掌を上に戻り、葉の先から指一本分のはっきり見える暗い隙間を保ち、何にも触れない。手は暗いシルエットで、掌のくぼみにだけ葉の先より暗い小さな温かい光が溜まる。",
+      "en": "One leaf grows to at least candle height (~60 px minimum), lit in the candle's warm colour, dim at the stem to brightest at the tip (about two-thirds of the wax). An unbroken, faint thread of warm light runs flame to palm, gathering near the palm, never brighter than the leaf tip. The hand returns open, palm up, a visible finger's-width dark gap from the leaf tip, touching nothing; dim silhouette with only a small warm pool in the palm hollow, dimmer than the leaf tip."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Evolve Generation 113 into 114. Preserve everything in the current image: the near-black scene, the candle at left as the ONLY light source with its fast falloff, the dim heartbeat line, bowl, stair cut-away, head outline with its two gold glints, the brick stump, and the dim gold belt with its four dark finger-marks and tiny reflected candle. The right half stays dark. Change three things, all at the lower right. (1) THE LEAF: replace the tiny shoot's leaf with a single leaf at least as tall as the candle (about 60 px minimum; larger is fine), roughly half the belt's width, on a thin stem rising from the stump and curving toward the hand. No green glow of its own: shade it with the candle's warm amber-gold, a gradient from dim at the stem to brightest at the tip, peak about two-thirds of the candle wax's brightness. It must be the second-brightest object in the frame, findable within three seconds. (2) THE HAND: bring the hand back open, palm up, cupped, hovering beside the leaf tip, touching neither belt, stump nor leaf. Leave a clearly visible dark gap (a finger's width, ~8-12 px) between leaf tip and palm. The hand body remains a dim silhouette with faint rim light; only the hollow of the palm holds a small soft warm pool, dimmer than the leaf tip. (3) THE THREAD: draw one unbroken, thin, faint arc of warm light from the candle flame across the dark to the palm, barely visible near the flame and gathering brightness as it approaches the palm, never brighter than the leaf tip. Brightness order must read: candle > leaf tip > palm pool >= thread end, so the eye travels flame, palm, leaf. Add no other lights."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "小さな芽を、金のひびから伸びる暗い茎の先の88pxの葉に置き換えた。葉はろうそくの琥珀色だけで陰影をつけ、茎側は暗く、先端はろうよりわずかに暗い最明部にした。手は掌を上に開いて戻った。リムライトの指の線を持つ、暗くくぼんだシルエットで、葉の先から約10px離れ、くぼみに小さな温かい光が溜まる。炎から闇を渡る一本のかすかな温かい弧を描き、掌に近づくほど強まるようにした。サイズ上限に収めるため、内部の変数名を短縮し、ヘッダーの索引から95〜75の名前を外した。",
+      "en": "Replaced the tiny shoot with an 88 px leaf on a dark stem rising from the gold crack. It is shaded only in the candle's amber, dim at the stem and brightest at the tip (just under the wax). The hand returns open and palm up, a dim cupped silhouette with rim-lit finger lines, about 10 px from the leaf tip, with a small warm pool in its hollow. A single faint warm arc runs from the flame across the dark and grows stronger as it nears the palm. To stay under the size limit, some internal names were shortened and names 95-75 were folded out of the header index."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "problem": "Rendering failed: SyntaxError: Unexpected token '}'\nConsole:\n"
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "左の小さなろうそくだけに照らされたほぼ真っ黒な情景で、かすかな心拍線、鉢、階段の断面、頭の輪郭、金の帯はそのまま残っている。右下では、ろうそくと同じ高さの琥珀色の葉が一枚、帯の上のレンガの切り株から細く暗い茎で立ち上がり、先端が最も明るく光る。右端から、掌を上に開いてくぼませた手が伸び、葉の先から指一本分手前で止まる。光っているのはくぼみの小さな温もりだけだ。ほとんど見えない温かい光の糸が、ろうそくの炎からその掌まで弧を描いて届いている。",
+    "en": "A near-black scene lit only by a small candle at the left, with the faint heartbeat line, bowl, stair cut-away, head outline and gold belt still in place. At the lower right, a single amber leaf as tall as the candle rises on a thin dark stem from the brick stump above the belt, glowing brightest at its tip. An open, cupped hand reaches in from the right edge, palm up, and stops a finger's width from the leaf tip, with only a small warm glow in its hollow. A barely visible thread of warm light arcs all the way from the candle flame down into that palm."
+  },
+  "minutes": {
+    "ja": "起業家（資金なしの再建）、オペラ歌手（呼吸と共鳴）、介護福祉士（認知症ケアの夜勤）。起業家は、切り詰めすぎて唯一の新製品である葉が見えないと指摘し、第二の光を求めた。歌手はそれを「二人目のディーヴァ」と退け、器を共鳴体にする案を出した。介護福祉士は「近さ」を求め、離した手を開いたまま戻す案を出した。対立点は葉を増やすか一枚を育てるか。歌手と介護福祉士の一枚案が通り、起業家は「ろうそくの高さ以上」という下限を付けた。全会一致：光源はろうそくのみ。葉は一枚、ろうそくの温かい色で先端が最も明るい。炎から開いた掌へかすかな光の糸。掌は葉から指一本分離れ、手は暗いまま。帯と指の跡は残す。結果、葉はすぐ見つかるが、光の糸はかすかすぎた。題名「夜の巡回：葉は蝋燭の色で伸び、開いた掌は指一本の距離で待つ、闇を渡るひと息」。",
+    "en": "Entrepreneur (startup turnarounds), opera singer (breath, resonance), care worker (night-shift dementia care). The entrepreneur saw cuts that hid the only new product, the leaf, and wanted a second light. The singer called that a second diva and proposed the bowl as a resonator. The care worker asked for proximity: bring the released hand back, open. Conflict: several leaves or one swelling leaf? Singer and care worker won; the entrepreneur set a floor: at least candle height. Unanimous: candle stays the sole light; one leaf lit in its warm colour, brightest at the tip; a faint thread from flame to an open palm a finger's width away; hand dim, belt and finger-marks kept. Result: the leaf is found at once; the thread is barely audible. Title: \"The Night Round: The Leaf Reaches in the Candle's Colour, the Open Palm Waits a Finger's Width Away, One Breath Carried Across the Dark\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

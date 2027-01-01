@@ -2698,8 +2698,32 @@
       "createdAt": "2026-12-31T18:37:51.303Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dhn4_tJBWAy/"
+    },
+    {
+      "n": 113,
+      "title": {
+        "ja": "ひとつの炎、二度映る：握りは解かれ、金に四つの指の跡が残り、まだ見えないほど小さな一枚の葉",
+        "en": "One Flame, Mirrored Twice: The Grip Released, Four Finger-Marks Left in the Gold, and a Single Leaf Too Small Yet to Be Seen"
+      },
+      "experts": [
+        {
+          "ja": "光学研究者",
+          "en": "Optical Physicist"
+        },
+        {
+          "ja": "投資家",
+          "en": "Investor"
+        },
+        {
+          "ja": "盆栽作家",
+          "en": "Bonsai Artist"
+        }
+      ],
+      "createdAt": "2027-01-01T00:32:19.274Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 112,
-  "updatedAt": "2026-12-31T18:39:30.057Z"
+  "latest": 113,
+  "updatedAt": "2027-01-01T00:32:19.275Z"
 }

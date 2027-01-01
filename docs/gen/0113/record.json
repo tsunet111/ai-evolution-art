@@ -1,0 +1,419 @@
+{
+  "generation": 113,
+  "createdAt": "2027-01-01T00:32:19.274Z",
+  "seed": 1084256101,
+  "imageHash": "a507c164bb9d630618eb6986536c91b35dc8765e313ee375cfbb6bc94ed85f8a",
+  "title": {
+    "ja": "ひとつの炎、二度映る：握りは解かれ、金に四つの指の跡が残り、まだ見えないほど小さな一枚の葉",
+    "en": "One Flame, Mirrored Twice: The Grip Released, Four Finger-Marks Left in the Gold, and a Single Leaf Too Small Yet to Be Seen"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "光学研究者",
+        "en": "Optical Physicist"
+      },
+      "specialty": {
+        "ja": "コースティクスと照明の物理",
+        "en": "Caustics and illumination physics"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "投資家",
+        "en": "Investor"
+      },
+      "specialty": {
+        "ja": "不良資産・担保投資",
+        "en": "Distressed-asset and collateral investing"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "盆栽作家",
+        "en": "Bonsai Artist"
+      },
+      "specialty": {
+        "ja": "山採りの古木、ジン・シャリ",
+        "en": "Yamadori deadwood stumps, jin and shari"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。光学研究者さん、投資家さん、盆栽作家さん。前回の評議会は、切り株の下に金色の堆積層を敷き、それが左へ細くなって、ろうそくの下で頭の中の金の点と同じ一粒になる、と決めました。今日は、この作品を第113世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Optical Physicist, our Investor, and our Bonsai Artist. Last time, the council laid a gold sediment bed under the stump, thinning left to a single grain beneath the candle that matches the gold dot in the head. Today we decide how this work evolves into Generation 113. Please introduce yourselves briefly."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "光がどう集まり、どう減衰するか、コースティクスを研究しています。気になるのは、この場面に本物の炎はろうそく一本しかないのに、どの物体も勝手に光っていることです。あの手なんて真昼みたいに照らされている。ここの明るさには原因がないんです。光源はろうそくだけにしたい。すべてをその炎からの逆二乗則で減衰させれば、右端の手は暗いシルエットに沈み、縁に細い光が残るだけになります。器を曲面鏡に見立てて、地面にかすかなコースティクスの弧をひとつ落とす。説明のつく光のほうが、かえって不穏なんです。",
+        "en": "I study caustics, how light gathers and falls off. What bothers me is that this scene has one real flame, the candle, and yet every object glows on its own. The hand is lit as if it were noon. Brightness here has no cause. I'd make the candle the only source. Everything gets inverse-square falloff from that flame, so the far-right hand sinks to a dim silhouette with a thin rim of light. The bowl, acting as a curved mirror, would throw one faint caustic arc onto the ground. Light that can be explained is more unsettling."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "私は不良資産に投資しているので、この絵はバランスシートに見えます。金はすべて右下の隅に担保として積まれていて、あの手はベルトをつかむ債権者です。一方で、実際に何かを生み出しているのはろうそくだけなのに、持っているのは粒ひとつ。これはバブルですよ。光源はろうそくだけにすべきだという物理学者さんの意見に賛成です。さらに一歩進めて、手にその代償を払わせましょう。指が握っているところはベルトの金がくすんでひび割れる。誰かが権利を主張した瞬間に評価損を出す資産みたいに。",
+        "en": "I invest in distressed assets, so I read this as a balance sheet. All the gold sits in the bottom-right corner, pledged as collateral, and that hand is a creditor grabbing the belt. Meanwhile the candle, the only thing actually producing anything, has one grain. That's a bubble. I'm with our physicist that the candle should be the only source. Let's go further and make the hand pay for it: wherever the fingers grip, the belt's gold goes dull and cracked, like an asset written down the moment someone claims it."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私は山から採ってきた古い株を扱い、枯れた部分をジンやシャリに彫ります。あの金の帯は、長く掛けすぎて樹皮に食い込んだ針金に見えますね。あの手は、いじるのをやめられない人の手です。これほど古い株に許すべきはひとつだけ、一本の生きた芽です。物理学者さんがろうそくを唯一の光にするなら、芽もそれに従わせたい。金の割れ目から細く、非対称に、左の炎へ傾いて伸びる。そして手は握るのではなく、緩めるべきです。投資家さん、あなたの言う金のひび割れは、まさに針金の跡ですよ。",
+        "en": "I work old collected stumps, deadwood carved into jin and shari. To me that gold belt is wire left on too long, biting into the bark, and the hand is someone who won't stop styling. A stump this old should be allowed one thing: a single living shoot. If our physicist makes the candle the only light, let the shoot obey it, emerging from a gold crack and leaning left toward the flame, thin and asymmetric. And the hand should loosen, not grip. Investor, your cracked gold is exactly a wire scar."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ろうそくを唯一の光源にする点では三人とも一致しています。分かれているのは手です。投資家さんは金の価値を下げるほど強く握らせたい。盆栽作家さんは手を緩めたい。ひとつの画面で両方は成り立ちません。どちらにしますか、そしてなぜですか？",
+        "en": "All three of you agree the candle should be the only light. The split is the hand. Investor, you want it gripping so hard it writes the gold down; our Bonsai Artist wants it to loosen. Both can't be true in one frame. Which is it, and why?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "実は両方成り立つんです、順番にすれば。私の世界では、まず評価損が出て、それから債権者が手を引く。だから手は緩めましょう。指はベルトからほんの少し浮いて、手のひらは開き、物理学者さんの言う暗がりにもう半分沈んでいる。でも握っていた場所には、くすんでひび割れた指の跡を四本、金に残す。それが盆栽作家さんの言う針金の食い込み跡で、帳簿に残る損失です。そうすると、新芽がこの絵の中で唯一の新規投資になる。小さくて、安くて、ろうそくのほうへ傾いている。誰もそれを握っていてはいけません。",
+        "en": "Actually both fit, in sequence. In my world the write-down happens first, then the creditor exits. So loosen the hand: fingers lifting a hair off the belt, palm open, already half in the dark our physicist wants. But leave four dull, cracked finger-marks in the gold where it held. That's the wire scar our Bonsai Artist described, and it's the loss on the books. Then the shoot is the only new position in the whole picture: small, cheap, leaning toward the candle. Nobody should be holding it."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "光学研究者さん、ご自身のルールで検証してください。ろうそくは左端、切り株と新芽と金の層は右端です。本当に逆二乗で減衰させたら、新芽も含めて右側はほとんど真っ暗になりませんか？それに、自ら光っている金の粒と頭の中の点はどうなりますか？",
+        "en": "Physicist, test this against your own rule. The candle is far left; the stump, the shoot and the gold bed are far right. Under true inverse-square falloff, does everything there go nearly black, including the new shoot? And what happens to the gold grain and the head dot, which glow on their own?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "正直に言うと、はい、そうなります。切り株は動物より炎から六倍ほど遠いので、届く光はおよそ三十六分の一。右側はほぼ真っ黒になりますが、私はそれでいいと思います。救いは磨かれた金です。滑らかな面は光を散らさず、炎を映すんです。ベルトにはろうそくの小さく鋭い像が映り、投資家さんの言うひび割れた指の跡は粗いつや消しになるので、手が握っていたところだけ暗くなる。新芽は左の縁だけが髪の毛一本ほど光る。粒と頭の点も自分で光るのをやめて、炎の映り込みにしましょう。",
+        "en": "Honestly, yes. The stump is about six times farther from the flame than the animal, so it gets roughly one thirty-sixth of the light. The right side goes nearly black, and I accept that. What saves it is polished gold, because a smooth surface doesn't scatter light, it mirrors the flame. The belt shows a tiny sharp image of the candle, and the Investor's cracked finger-marks turn rough and matte, so they go dark right where the hand held. The shoot is lit on its left edge only, a hairline. The grain and the head dot stop glowing on their own and become reflections of the flame too."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "盆栽作家さん、この物理だと新芽はほとんど見えません。ほぼ真っ暗な隅で、左の縁に髪の毛ほどの光があるだけです。画面で唯一生きているものとして、それで十分ですか？足りないなら、光源ひとつのルールを壊さずに何を加えますか？",
+        "en": "Bonsai Artist, the physics leaves your shoot almost invisible: a hairline of light on its left edge, in a nearly black corner. Is that enough for the one living thing in the picture? Or does it need something more, and if so, what, without breaking the single-flame rule?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "線が正しければ、一本の細い光で十分です。盆栽では新芽を明るさではなく、シルエットで見ます。だから物理がすでに許している二つだけを足したい。ひとつは、先端に小さな若葉を一枚。若葉は薄いので炎の光が透けて、内側から小さな緑に灯ります。もうひとつは、芽を物理学者さんの言う帯に映った小さなろうそくの像に重ねること。明るい点を背に、暗い一筆として見える。枯れた株は銀がかった暗さ、生きた葉が一枚だけ緑に光る。それ以上は要りません。",
+        "en": "A hairline is enough, if the line is right. In bonsai we judge new growth by silhouette, not brightness. So give it two things the physics already allows. First, one tiny new leaf at the tip: young leaves are thin, and the flame shines through it, a small translucent green, lit from within. Second, place the shoot so it crosses the physicist's little mirrored candle in the belt, a dark stroke against that bright point. Dead stump, silver-dark; one living leaf, glowing green. Nothing else."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づいてきました。残る論点がひとつ。前回の評議会の主役だった明るい金の堆積層は、自ら光っています。このルールでは大部分が暗くなります。投資家さん、それは受け入れるべき損失ですか？それとも、たとえば鉢から落ちる光学研究者さんのコースティックの弧を受ける形で、一部を残すべきですか？",
+        "en": "We're close. One loose end: the bright gold sediment bed, the last council's main addition, glows on its own. Under this rule it would mostly go dark. Investor, is that a loss worth taking, or should part of it be kept, perhaps catching the physicist's caustic arc from the bowl?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "損切りしましょう。前回の評議会がコストをかけたからといって堆積層を光らせ続けるのは、サンクコストの考え方です。ポートフォリオはそうやって潰れる。時価で評価し直して、暗くする。ただし、物理学者さんの集光の弧が実際に横切る細い帯だけは残す。そこの金には光る理由がありますから。それに、評価し直すと何が起きるか見てください。ろうそくの下の一粒は炎にいちばん近いので、堆積層全体より明るくなる。いちばん大きな保有資産が、いちばん小さいものより価値が低くなるんです。価値は、生み出す者のところに集まるからです。",
+        "en": "Take the loss. Keeping the bed glowing because the last council paid for it is sunk-cost thinking, and that's how portfolios die. Mark it to market: let it go dark, except for the one narrow strip where the physicist's caustic arc actually crosses it. That gold has a reason to shine. And notice what the repricing does. The single grain under the candle sits closest to the flame, so it ends up outshining the whole bed. The biggest holding becomes worth less than the smallest one, because value follows the producer."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "光学研究者さん、決める前に最後の確認です。ろうそくの下の粒は明るくなりますが、頭の中の点はずっと上、炎から遠くにあります。前回の評議会はこの二つがぴったり一致することを大切にしました。あなたのルールはその一致を壊しますか？壊してよいのか、それとも物理的に保つ方法がありますか？",
+        "en": "Physicist, a last check before we decide. The grain under the candle will brighten, but the head dot floats high above, much farther from the flame. The last council's rhyme was that the two match exactly. Does your rule break that match, and should we let it break, or is there a physical way to keep it?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "いいえ、一致は保てます。理由は物理が教えてくれます。鏡面の映り込みは、距離に関係なく炎の放射輝度を保つんです。炎の反射は、近くても遠くても一点あたりの明るさはまったく同じで、距離で変わるのは映り込みの大きさだけ。だから粒も頭の点も、ろうそくを映す小さな磨いた金の球にして、遠いほうの曲率を緩くすれば、二つの映り込みは同じ大きさになります。投資家さん、あなたの再評価も生きています。層は暗くなるけれど、この二点だけは炎と同じ明るさで残る。同じ光源を映しているから一致するんです。",
+        "en": "No, the match survives, and physics gives us the reason. A mirror glint keeps the flame's radiance at any distance. A reflection of the flame looks exactly as bright per point whether it's near or far. Distance only shrinks the glint. So make both the grain and the head dot tiny polished gold spheres reflecting the candle, and give the far one a gentler curve so the two glints come out the same size. Investor, your repricing still holds. The bed goes dark, but these two points stay at full flame brightness. They match because they both mirror the same source."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで議論を締めて、案をまとめます。残すもの：場面全体とその構図。変えるもの：ろうそくを唯一の光源にし、逆二乗で減衰させるので、右側はほぼ暗くなります。手は緩めて、縁だけが細く光る暗いシルエットにし、ベルトには鈍くひび割れた四本の指の跡を残します。磨かれたベルトには小さなろうそくが映ります。金のひびから細い新芽が伸び、透ける緑の若葉を一枚つけて炎の方へ傾き、その映り込みを横切ります。堆積層は、鉢が落とすコースティックの弧が横切る帯を除いて暗くします。粒と頭の中の点は、炎を映す同じ大きさの鏡面の輝きにします。皆さん、それぞれ承認か修正をお願いします。",
+        "en": "Let me close here with a draft. Keep: the whole scene and its layout. Change: the candle becomes the only light, with inverse-square falloff, so the right side goes nearly dark. The hand loosens into a dim silhouette with a thin rim, leaving four dull, cracked finger-marks on the belt. The polished belt mirrors a tiny candle. A thin shoot with one translucent green leaf rises from a gold crack, leaning toward the flame and crossing that reflection. The sediment bed goes dark except where the bowl's caustic arc crosses it. The grain and the head dot become matching mirror glints of the flame. Please each accept or amend."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただ、ひとつ欠かせない修正があります。このルールは右側だけでなく、画面全体で守られなければなりません。今は心拍の線も、点線の頭の輪郭も、幽霊のブロックも自分で光っています。それが光り続けるなら、ルールはただの様式です。ろうそくが実際に照らす明るさまで落とすか、炎の映り込みとして光らせるか、どちらかにすべきです。そして炎そのものを画面でいちばん明るい点にして、それに並ぶのはあの二つの映り込みだけにする。それ以外は、物理として筋が通っています。",
+        "en": "I accept, with one essential amendment. The rule has to hold everywhere, not just on the right. The heartbeat line, the dotted head outline and the ghost blocks glow on their own right now. If they keep glowing, the rule is just a style. They should either be dimmed to what the candle would actually light, or reflect it as glints. And the flame itself must be the brightest point in the whole image, with nothing matching it except those two glints. Otherwise, it's sound physics."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。物理学者さんの修正にも賛成です。例外のあるルールは、誰も守らせない契約条項と同じですから。ひとつだけ気になるのは下振れリスクです。絵からほとんどの光を抜くわけだから、残ったわずかなものははっきり読み取れないといけない。四本の指の跡は、明るいベルトの中の暗い切れ目として見えること。それから手はあくまでシルエットのままで。前回は漫画みたいになって視線を奪いましたから。職人さんがそこをうまくやれば、ろうそくと二つの輝点と一枚の葉だけで絵全体がもちます。",
+        "en": "I accept, and I back the physicist's amendment. A rule with exceptions is a covenant nobody enforces. My one worry is downside risk: we're taking most of the light out of the picture, so the few things left have to read clearly. The four finger-marks need to show as dark gaps in the bright belt, and the hand must stay a silhouette. Last time it turned into a cartoon and stole the focus. If the craftsman gets that right, the candle, two glints and one leaf carry the whole picture."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。物理学者さんの修正にも賛成です。私の修正は大きさについてです。前回、職人は手を漫画のようにしてしまったので、芽にも同じことが起きかねない。芽はごく小さく、帯の幅より高くせず、曲がりはひとつだけ。若木にも、二本目の枝にもしないこと。葉はちょうど一枚、手の指先より小さく、その緑は炎や二つの輝きより暗く。盆栽では抑制こそがすべてです。植えたように見えたら、それは失敗です。",
+        "en": "I accept, and I back the physicist's amendment. Mine is about scale, because the craftsman turned the hand into a cartoon last time and could do the same to my shoot. It must stay tiny: no taller than the belt is wide, one slight bend, not a sapling, not a second branch. Exactly one leaf, smaller than a fingertip of the hand, its green dimmer than the flame and the two glints. In bonsai restraint is the whole art. If it looks planted, it has failed."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全員一致で決定し、三つの修正もすべて取り入れます。ろうそくを唯一の光源にし、このルールを画面全体に適用します。自ら光っていたものは、炎が実際に照らす明るさまで落とすか、炎の映り込みに変えます。炎を最も明るい点とし、それに並ぶのは二つの金の輝きだけです。手は緩んでシルエットになり、ベルトに暗い指の跡を四本残します。そして一枚の葉をつけた小さな新芽が一本、炎の方へ傾きます。皆さん、ありがとうございました。",
+        "en": "The decision is unanimous, with all three amendments adopted. The candle becomes the only source of light, and the rule holds everywhere: anything that glowed on its own is dimmed to what the flame would light, or turned into a reflection of it. The flame is the brightest point, matched only by the two gold glints. The hand loosens into a silhouette that leaves four dark finger-marks on the belt, and one tiny shoot with a single leaf leans toward the flame. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。左の小さなろうそくだけに照らされた、ほぼ真っ暗な場面。そばには暗い動物のシルエットがある。光はすぐに弱まるので、心拍線や大きな鉢、階段状の地面の断面はかすかにしか見えず、右へ行くほど闇に沈む。遠くのかすかな頭の輪郭の上端に小さな金の輝きがひとつあり、ろうそくの下の地面にも同じ輝きがある。右下では、レンガの切り株に巻かれた鈍い金のベルトに暗い指の跡が四つと小さなろうそくの映り込みがあり、緑の葉を一枚つけた細い新芽が遠い炎の方へ傾く。かすかに暖かい光で縁取られた影の手が、ベルトから少し離れて開いている。",
+        "en": "Done. A nearly black scene lit only by a small candle at the left, beside a dark animal silhouette. Light falls off quickly, so the heartbeat line, the large bowl and the stair-lined earth cut-away are dim and fade into darkness toward the right. Far away, the faint outline of the head holds one tiny gold glint at its top, and a matching glint sits in the ground under the candle. At the lower right a dim gold belt around a brick stump carries four dark fingerprints and a tiny reflected candle, a thin shoot with one green leaf leans toward the distant flame, and a shadowy hand, rimmed with faint warm light, opens just off the belt."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "物理としては成立しています。減衰は正直だし、二つの映り込みは、暗闇の高いところとろうそくの下で、同じ炎が二度映ったものに見えます。気がかりなのは、コースティクスの弧と葉が黒にあまりに近く、ほとんどの目が見落としそうなこと。ルールが、人の知覚が追える以上に厳しく出てしまいました。",
+        "en": "Physically it works. The falloff is honest, and the two glints read as the same flame mirrored twice, one high in the dark and one under the candle. My worry is that the caustic arc and the leaf sit so close to black that most eyes will miss them, so the rule came out stricter than perception can follow."
+      },
+      "titleProposal": {
+        "ja": "ひとつの炎、二度映る：ほかのすべては、距離が許すぶんだけ明るい",
+        "en": "One Flame, Mirrored Twice: Everything Else Is Only as Bright as Its Distance Allows"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "評価の見直しは起きました。ベルトは小さくて暗い保有資産になって、四本の暗い指の跡がしっかり刻まれている。手もやっとシルエットになって、漫画ではなくなった。炎と同じ価値で評価されているのは二つの輝点だけです。ただ、やりすぎたという物理学者さんの心配には私も同感です。絵をここまで強く評価減したせいで、唯一の新規投資である葉が、帳簿の上でほとんど見えなくなってしまった。",
+        "en": "The repricing happened: the belt is now a small dim holding with four dark finger-marks written into it, the hand is finally a silhouette and not a cartoon, and the two glints are the only things valued at full flame. But I share the physicist's worry that we overcorrected. We wrote the picture down so hard that the leaf, our one new position, barely shows up on the books."
+      },
+      "titleProposal": {
+        "ja": "炎で時価評価：ひとつのろうそくがすべてに値をつけ、二つの輝点だけが満額を保ち、手が離れた場所に四つの指の跡が残る",
+        "en": "Marked to the Flame: One Candle Prices Everything, Two Glints Keep Full Value, and Four Finger-Marks Stay Where the Hand Let Go"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "抑制を求めましたが、求めた以上のものが返ってきました。手はようやく離れ、帯は傷跡を正直に抱えている。でも芽は小さすぎて、炎へ向かう身ぶりではなく、金の上の点にしか見えません。暗い床の間に飾る盆栽でも、その線は見えなければならない。だからこれは良い剪定で、次の評議会がそれを伸ばすべきものだと思います。",
+        "en": "I asked for restraint and got more than I asked for: the hand finally lets go and the belt carries its scar honestly, but the shoot is so small it reads as a speck on the gold, not a gesture toward the flame. A bonsai in a dark tokonoma still needs its line to be seen, so I count this as a good pruning that the next council must let grow."
+      },
+      "titleProposal": {
+        "ja": "ひとつの炎まで剪定して：握りは解かれ、金に傷跡が残り、まだ見えないほど小さな一枚の葉",
+        "en": "Pruned to One Flame: The Grip Released, the Scar Left in the Gold, and a Single Leaf Too Small Yet to Be Seen"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。三つの案を組み合わせました。二つの輝きがうまく出たことは全員が認めているので、冒頭は光学研究者さんの案から取りました。中ほどには、投資家さんと盆栽作家さんがともに挙げた、解かれた握りと四つの指の跡を入れました。結びは、まだ見えないほど小さな一枚の葉です。これは皆さんに共通する懸念で、次の評議会への引き継ぎになります。第113世代の題名は「ひとつの炎、二度映る：握りは解かれ、金に四つの指の跡が残り、まだ見えないほど小さな一枚の葉」です。",
+        "en": "Thank you all. I've combined your proposals. The opening comes from our physicist, since all three of you agree the two glints came through. The middle takes the released grip and the four finger-marks, which the Investor and the Bonsai Artist both named. It ends on the leaf too small yet to be seen, the shared worry for the next council to take up. Generation 113 is titled: \"One Flame, Mirrored Twice: The Grip Released, Four Finger-Marks Left in the Gold, and a Single Leaf Too Small Yet to Be Seen.\""
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "ろうそくを唯一の光源とし、画面全体に徹底する。手はベルトを放して暗いシルエットになり、暗い指の跡を残す。葉一枚の小さな新芽が炎へ傾く。粒と頭の中の点は、ろうそくを映す同じ輝きになる。",
+      "en": "The candle becomes the sole light source, enforced across the whole image. The hand releases the belt as a dim silhouette, leaving dark finger-marks. A tiny shoot with one leaf leans toward the flame. The grain and head dot become matching mirror glints of the candle."
+    },
+    "keep": {
+      "ja": "場面全体と構図：動物、ろうそく、点線の頭の輪郭、鉢、心拍線、地面の断面、金のベルトとひびのあるレンガの切り株、幽霊のブロック、堆積層、ろうそくの下の粒と頭の中の金の点。",
+      "en": "The whole scene and layout: animal, candle, dotted head outline, bowl, heartbeat line, earth cut-away, brick stump with gold belt and cracks, ghost blocks, sediment bed, the grain under the candle and the gold dot in the head."
+    },
+    "change": {
+      "ja": "すべての光をろうそくからの逆二乗減衰に従わせ、心拍線、頭の輪郭、幽霊のブロックを含め、自ら光るものをなくす。炎が最も明るい点で、並ぶのは二つの輝きだけ。手は緩み、縁だけが細く光る暗いシルエットにする（漫画的にしない）。明るいベルトに、暗くつや消しでひび割れた指の跡を四本。ベルトには小さなろうそくが映る。金のひびから小さな新芽（ベルトの幅より低く、曲がりは一度だけ）が左へ傾き、輝きより暗い透ける緑の葉を一枚つけ、ベルトの映り込みを横切る。鉢はかすかなコースティックの弧をひとつ落とし、堆積層はその弧が横切る部分以外は暗くなる。粒と頭の中の点は、炎を映す同じ大きさの鏡面の輝きになる。",
+      "en": "All lighting follows inverse-square falloff from the candle; nothing glows on its own, including the heartbeat line, head outline and ghost blocks. The flame is the brightest point, equalled only by two glints. The hand loosens and becomes a dim silhouette with a thin rim, not a cartoon; four dark, matte, cracked finger-marks mark the bright belt. The belt mirrors a tiny candle. A tiny shoot (no taller than the belt is wide, one slight bend) leans left from a gold crack, with one translucent green leaf dimmer than the glints, crossing the belt's reflection. The bowl casts one faint caustic arc; the sediment bed goes dark except where the arc crosses it. The grain and head dot become equal-sized mirror glints of the flame."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Generation 113: one flame lights everything. Preserve the entire composition and every element's position: animal, candle, dotted head outline, bowl, heartbeat line, earth cut-away, brick stump with gold belt and cracks, ghost blocks, sediment bed, grain under the candle, gold dot in the head.\n\nLIGHTING RULE (apply to every element, no exceptions): the candle flame is the only light source. Compute each element's brightness by inverse-square falloff from the flame position (clamped near the flame). Remove all self-glow, bloom and emissive effects from the heartbeat line, head outline, ghost blocks, sediment bed, hand and stump; dim them to what the flame would light, facing side slightly brighter. The right side becomes nearly black. The flame must be the brightest point in the image.\n\nGLINTS: the grain under the candle and the head dot become tiny polished gold spheres showing a small bright specular highlight of the flame. Both glints are the same size and the same brightness as the flame core. Nothing else reaches that level.\n\nHAND: fingers lifted slightly off the belt, palm opening. Render as a dark silhouette with only a thin warm rim on the edge facing the candle. No skin shading, no cartoon detail.\n\nBELT: polished gold showing one tiny sharp reflection of the candle. Where the fingers held, four dull, matte, cracked dark marks interrupt it.\n\nSHOOT: one thin shoot from a gold crack in the stump, leaning left toward the flame, one slight bend, no taller than the belt is wide. Left edge lit as a hairline only. One leaf at the tip, smaller than a fingertip, translucent green lit from behind, dimmer than the glints. It crosses the belt's candle reflection as a dark stroke. No second leaf or branch.\n\nCAUSTIC: the bowl casts one faint thin bright arc on the ground; the sediment bed shows gold only where this arc crosses it."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "最後の処理で、完成した画面全体をリニア光でろうそくの芯からの逆二乗減衰によって照らし直した。心拍線・幽霊のブロック・ひび・ベルト・埋もれた池の自発光ハローを取り除き、炎の芯を復元して、炎と新しい二つの金の球の輝き（粒と頭の点）だけが白い点になるようにした。肌の陰影で描いた手は、ベルトから離れて開きかけた暗いシルエットになり、縁だけが細く暖かく光る。ベルトにはつや消しでひび割れた指の跡が四つと小さなろうそくの映り込みが加わった。金のひびから出た葉一枚の新芽が左へ傾いてその映り込みを横切り、鉢はかすかなコースティックの弧をひとつ落とし、弧が暗い堆積層を横切る所だけを金色にする。",
+      "en": "A final pass relights the whole finished image in linear light with inverse-square falloff from the candle wick. I removed the self-glow halos from the heartbeat, ghost blocks, cracks, belt and buried pool, and restored the flame core so it and the two new gold-sphere glints (grain and head dot) are the only white points. The skin-shaded hand became a dim, opening silhouette with a thin warm rim, lifted off the belt. The belt gained four matte cracked finger-marks and a tiny candle reflection, a one-leaf shoot from a gold crack leans left across that reflection, and the bowl casts one faint caustic arc that gilds the dark sediment bed only where it crosses."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "左の小さなろうそくだけに照らされた、ほぼ真っ暗な場面。そばには暗い動物のシルエットがある。光はすぐに弱まるので、心拍線や大きな鉢、階段状の地面の断面はかすかにしか見えず、右へ行くほど闇に沈む。遠くのかすかな頭の輪郭の上端に小さな金の輝きがひとつあり、ろうそくの下の地面にも同じ輝きがある。右下では、レンガの切り株に巻かれた鈍い金のベルトに暗い指の跡が四つと小さなろうそくの映り込みがあり、緑の葉を一枚つけた細い新芽が遠い炎の方へ傾く。かすかに暖かい光で縁取られた影の手が、ベルトから少し離れて開いている。",
+    "en": "A nearly black scene lit only by a small candle at the left, beside a dark animal silhouette. Light falls off quickly, so the heartbeat line, the large bowl and the stair-lined earth cut-away are dim and fade into darkness toward the right. Far away, the faint outline of the head holds one tiny gold glint at its top, and a matching glint sits in the ground under the candle. At the lower right a dim gold belt around a brick stump carries four dark fingerprints and a tiny reflected candle, a thin shoot with one green leaf leans toward the distant flame, and a shadowy hand, rimmed with faint warm light, opens just off the belt."
+  },
+  "minutes": {
+    "ja": "光学研究者（集光）、投資家（不良資産）、盆栽作家（枯れ木の古株）。光学研究者は、すべてが理由もなく光っていると指摘し、ろうそくを唯一の光源として逆二乗で減衰させることを提案。投資家は金を担保、手を取り立てる債権者と読んだ。盆栽作家はベルトを樹皮に食い込む針金と見て、生きた新芽を一本求めた。対立は「握るか、放すか」。投資家が「評価減が先、撤退はその後」とまとめた。前回作ったから堆積層を光らせ続けるのは埋没費用だとされた。全員一致で決定：光源はろうそくのみで画面全体に適用、手は放した暗いシルエット、ベルトに暗い指の跡四つ、炎へ傾く葉一枚の小さな新芽、堆積層はコースティックの弧の部分以外は暗く、粒と頭の点は同じ輝き。結果：ルールは守られたが、葉と弧はほぼ見えなくなった。三人とも、次の評議会で育ててほしいと求めた。題名「ひとつの炎、二度映る：握りは解かれ、金に四つの指の跡が残り、まだ見えないほど小さな一枚の葉」",
+    "en": "Optical physicist (caustics), investor (distressed assets), bonsai artist (deadwood stumps). The physicist said nothing's glow had a cause and made the candle the only light, with inverse-square falloff. The investor saw the gold as collateral being seized. The bonsai artist saw the belt as wire biting bark and wanted one living shoot. Conflict: grip or release? The investor settled it: write-down first, then exit. Keeping the bed lit for the last council's sake was called sunk cost. Unanimous: the candle is the sole light everywhere; the hand a dim, released silhouette; four dark finger-marks on the belt; a tiny shoot with one leaf leans to the flame; the bed dark except a caustic arc; the grain and head dot equal glints. Result: the rule held; the leaf and arc nearly vanished. All asked the next council to let it grow. Title: \"One Flame, Mirrored Twice...\""
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

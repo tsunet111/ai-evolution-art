@@ -2770,8 +2770,32 @@
       "createdAt": "2027-01-01T12:33:20.841Z",
       "posted": true,
       "permalink": "https://www.instagram.com/p/Dhp0BsCwot5/"
+    },
+    {
+      "n": 116,
+      "title": {
+        "ja": "夜の巡回：煙の果てから掌へ、琥珀の脈は闇を探って伸びる、明るすぎて、隙間を問わずにおくには熱心すぎた",
+        "en": "The Night Round: From Smoke's End to Palm, Amber Veins Forage Across the Dark, Too Bright, Too Eager to Leave the Gap Unasked"
+      },
+      "experts": [
+        {
+          "ja": "時計職人",
+          "en": "Watchmaker"
+        },
+        {
+          "ja": "精神分析家",
+          "en": "Psychoanalyst"
+        },
+        {
+          "ja": "人工生命研究者",
+          "en": "Artificial Life Researcher"
+        }
+      ],
+      "createdAt": "2027-01-01T18:43:32.539Z",
+      "posted": false,
+      "permalink": null
     }
   ],
-  "latest": 115,
-  "updatedAt": "2027-01-01T12:34:27.460Z"
+  "latest": 116,
+  "updatedAt": "2027-01-01T18:43:32.540Z"
 }

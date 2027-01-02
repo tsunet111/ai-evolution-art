@@ -1,0 +1,405 @@
+{
+  "generation": 120,
+  "createdAt": "2027-01-02T18:33:04.163Z",
+  "seed": 1920616856,
+  "imageHash": "cfd79f8aa711e5b0362dcd53c3db5a7d755e22d593bd24b1ad0eae79e762c0fb",
+  "title": {
+    "ja": "はじめての手：殻の内からの最初の声へ小さな手が身を寄せ、星がひとつ見守る",
+    "en": "First Reach: A Small Hand Leans In to the First Call from Inside the Shell, Watched by One Star"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "発達心理学者",
+        "en": "Developmental Psychologist"
+      },
+      "specialty": {
+        "ja": "幼児期の抑制制御",
+        "en": "Inhibitory control in early childhood"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "鳥類学者",
+        "en": "Ornithologist"
+      },
+      "specialty": {
+        "ja": "鳥の抱卵と孵化行動",
+        "en": "Avian incubation and hatching behaviour"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "オペラ歌手",
+        "en": "Opera Singer"
+      },
+      "specialty": {
+        "ja": "ベルカントのメッサ・ディ・ヴォーチェ",
+        "en": "Bel canto messa di voce"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ようこそ。発達心理学者さん、鳥類学者さん、そしてオペラ歌手さんです。前回の評議会は、ひび割れた器と残り火、星明かりを残し、残り火に手をかざしながらも奪わない、そっと丸めた手を加えました。今日は、これを第120世代へどう進化させるかを決めます。まずは自己紹介と、最初に目に入ったものを教えてください。",
+        "en": "Welcome, everyone: our developmental psychologist, our ornithologist, and our opera singer. Last time, the council kept the cracked bowl, its ember and the starlight, and added a cupped hand that warms itself but chooses not to take the ember. Today we decide how this grows into Generation 120. Please introduce yourselves, and tell us what you see first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は子どもが「つかまない」ことをどう身につけるかを研究しています。まず目に入るのはマシュマロ・テストの場面なんですが、この手はその場面には合っていません。大人の落ち着いた手で、しかもまだ残り火より明るく光っている。だから我慢に何のコストもかかっていないんです。四歳児の本当の我慢には力みが出ます。指が丸まりかけてはまた開き、視線はそらされる。手をもっと小さく幼くして、指が閉じかけたところで止め、光も残り火より暗くしたい。そうすれば「取らない」ことが、見る人にも伝わる努力になります。",
+        "en": "I study how children learn not to grab. What I see first is a marshmallow test, but the hand is wrong for it. It is an adult's, calm, and still glowing brighter than the ember, so the restraint costs it nothing. Real restraint in a four-year-old shows as strain: fingers curling, then uncurling, the gaze turned away. I'd have the hand become smaller and younger, the fingers just starting to close, lit dimmer than the ember. Then not taking becomes an effort we can feel."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "専門は抱卵と孵化です。私にはまず巣の中の卵が見えます。鉢は巣の窪みで、三角形を囲む三本のひびは「嘴打ち」、つまり雛が内側から殻を割っているところです。だとすると、あの残り火は奪う対象ではありません。熱を必要としている命です。親鳥は卵で自分を温めたりしません。羽の抜けた抱卵斑から熱を与えるんです。心理学者さんの言う、小さく暗い手には賛成です。ただ、その手は熱を奪うのではなく注ぎ込むようにしたい。そして、ひびをわずかに外へ開かせて、残り火が孵り始めたように見せたいですね。",
+        "en": "I study incubation and hatching. What I see first is an egg in a nest: the bowl is the nest cup, and those three cracks circling a triangle are pipping, a chick breaking out from inside. So the ember isn't something to be taken. It's a life that needs heat. A parent bird doesn't warm itself at the egg. It gives heat through a bare brood patch. I'd keep the psychologist's smaller, dimmer hand, but let it put warmth in rather than take it. And let the cracks open slightly outward, as if the ember is starting to hatch."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私の専門はメッサ・ディ・ヴォーチェ、一つの音を伸ばしたまま膨らませて、また消していく技法です。まず目に入るのは、あの星明かりの列がディミヌエンドだということ。点が一つずつ弱くなって、縁の手前で止まっている。でもこの鉢は共鳴体で、開いた喉と同じ形をしています。共鳴体なら鳴らないと。鳥類学者の方の話で思い出しましたが、雛は孵る前から殻の中で鳴くんですよね。だから残り火に音を出させたい。赤いかすかな同心円の輪が釉の中を広がっていく。それから、あの手は歌いすぎです。輪の残響を受け止めるだけでいい。",
+        "en": "I train messa di voce, one held note that swells and then fades. First thing I see: that starlight line is a diminuendo, each dot softer, and it stops before the rim. But this bowl is a resonator, shaped like an open throat. A resonator should ring. The ornithologist reminds me that chicks call from inside the shell before they hatch. So let the ember sound: faint concentric rings of red spreading through the glaze. And the hand is oversinging. It should only catch the echo of those rings."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "ここで意見がはっきり分かれていますね。あなたは、残り火を取らないよう必死にこらえる子どもの手を求めています。鳥類学者さんは、同じ小さな手が抱卵斑のように熱を与える姿を求めています。まったく逆の仕草です。手はどちらをすべきでしょう？そもそも子どもの手に、抱卵する親鳥と同じことができるでしょうか？",
+        "en": "There is a real split here. You want a child's hand straining not to take the ember. Our ornithologist wants the same small hand giving heat, like a brood patch. Those are opposite gestures. Which one should the hand make, and can a child's hand even do what a brooding parent does?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "あれは正反対ではなくて、順番なんです。幼児はつかむのを止められるようになって初めて、与えることができる。一歳半の子でももう手伝ったり分けたりしますが、それは手を伸ばす衝動を抑えた後のことです。なので鳥類学者の案に譲ります。ただし条件があって、その受け渡しの瞬間を描いてほしい。小さな手の指が半分握った形からほどけて、ひびの方へ向いた平らな開いた手のひらになっていく。親指だけはまだ少し内側に曲がっていて、欲しかった気持ちの名残になる。それから歌手の案にも賛成です。手が照らされるのは、彼女の赤い輪が届くところだけにしましょう。",
+        "en": "They aren't opposites, they're a sequence. A toddler can't give until it can stop grabbing. Eighteen-month-olds already help and share, but only after the reach is inhibited. So I'll yield to the ornithologist, on one condition: show the handover. Let the small hand's fingers be uncurling from a half-grasp into a flat, open palm turned toward the cracks, the thumb still a little tucked, as the last trace of wanting. And yes to the singer: the hand should be lit only where her red rings reach it."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "発達心理学者さんは、開いた手のひらと少し曲げた親指という条件付きで、あなたの側につきました。でも引っかかる点があります。手が熱を与えるのに、残り火の輪にしか照らされないなら、その温もりはどこに見えるのでしょう？そして、ひびはどこまで開いていいのか。どこまで開いたら、もう同じ器ではなくなりますか？",
+        "en": "Our psychologist has joined your side, with the open palm and a tucked thumb. But here is a snag: if the hand gives heat, yet is lit only by the ember's rings, where is its warmth visible? And how far should the cracks actually open before the bowl stops being the same bowl?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "抱卵の熱は接触で伝わるので、その隙間に見せましょう。開いた手のひらが釉に向いているところで、鉢の外側にかすかな琥珀色の温もりが浮かぶ。残り火の赤とは色を変えて、見分けられるようにします。赤い輪は外へ出ていき、琥珀色は内へ入っていって、釉の上で出会う。ひびは嘴打ちの段階で止めるべきです。雛は星形の穴を一つ開けると、殻を割り進める前に何時間も休むんです。だから本当に割れ開くことはない。ひび同士はつながらないまま、三角形の縁で小さな欠片が一枚だけ外へ浮く。同じ鉢のままで、中に生きているものがいる鉢になります。",
+        "en": "Incubation heat moves by contact, so show it in the gap. Where the open palm faces the glaze, a faint amber warmth should appear on the bowl's outer wall. That's a different colour from the ember's red, so we can tell the two apart: red rings coming out, amber going in, meeting on the glaze. As for the cracks, stop at pipping. A chick makes one star-shaped pip, then rests for hours before it unzips the shell. So no real opening. The cracks stay unjoined, and just one tiny flake at the triangle's edge lifts outward. It's still the same bowl, now with something alive in it."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "要素が増えてきました。赤い輪、琥珀色の温もり、浮き上がる欠片、小さな手。釉薬の上で二つの音が出会うことになります。歌い手として、内へ向かう琥珀色はあなたの赤い輪を濁らせますか、それとも二重唱になりますか？それから、星明かりのディミヌエンドは、まだここに居場所がありますか？何か削るべきでしょうか？",
+        "en": "The pile is growing: red rings, an amber glow, a lifted flake, a smaller hand. Two sounds now meet on the glaze. As our singer, does amber going in muddy your red rings, or make a duet? And your diminuendo of starlight: does it still earn its place, or should something be cut?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "交互に歌うならデュエットになります。いいデュエットでは、二つの声がずっと重なるわけじゃない。重なるのは何小節かだけです。だから赤い輪は鉢の正面を満たして、琥珀は手のひらの影の中にとどまる。重なるのはその隙間の細い帯だけで、そこで溶け合う。その外では、それぞれが混ざらないままでいる。ただ、デュエットには周りの静けさが要ります。私の言った星明かりのディミヌエンドは、今は二人の上にかぶさってしまう。点の列は切って、星だけをぐっと暗くして残しましょう。幕が上がる前に聞く、あの基準音みたいに。",
+        "en": "A duet, if they take turns. In a good duet the voices don't overlap everywhere. They meet on a few shared bars. So the red rings fill the bowl's front, the amber stays inside the palm's shadow, and they overlap only in a narrow band in that gap, where they blend. Outside it, each stays pure. But a duet needs silence around it. My diminuendo of starlight now sings over them. Cut the trail of dots and keep just the star, much dimmer, like the pitch you hear before the curtain."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "大胆な削除ですね。星明かりの軌跡はこれまで残されてきて、前回のタイトルにも入っています。発達心理学者さん、見る人の注意がどう引かれるかという観点から伺います。軌跡をなくすと、視線が手とその隙間に落ち着くのでしょうか。それとも、場面の外から見つめる唯一の存在を失ってしまうでしょうか？",
+        "en": "That's a bold cut: the starlight trail has been kept so far, and it's in the last title. Psychologist, you think about how a viewer's attention is pulled. Does losing the trail help the eye settle on the hand and the gap, or do we lose the one thing that looks from outside the scene?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "点の列は切りましょう。点線は指さしの合図で、人は赤ちゃんの頃から指さしをつい目で追ってしまう。だから今は視線がそれを滑り降りて、隙間ではなく縁に着地してしまうんです。でも星は残したい。理由があります。幼児は勇気のいることをする前に、信頼する大人の顔を振り返って確かめる。社会的参照と言います。右上にひとつだけ淡く光る星は、その見守る存在になる。与える行為を導くのではなく、見届けるんです。視線は星から手へ自然に移ります。線はいりません。",
+        "en": "Cut the trail. A dotted line is a pointing cue, and from infancy we follow pointing compulsively, so right now the eye slides down it and lands on the rim, not the gap. But keep the star, and here's why. Toddlers doing something brave look back at a trusted adult before acting. We call it social referencing. A lone, dim star at the upper right becomes that watcher: it witnesses the giving without directing it. The gaze moves from the star to the hand on its own. No line needed."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "まとまってきたようです。いま出ている案は、半ば握った状態から手のひらを開いていく小さな子どもの手、親指はまだ少し曲げたまま。残り火から広がる赤い輪、手のひらの影の中の琥珀色の温もり、その二つが溶け合うのは隙間だけ。浮き上がる欠片が一つ。軌跡は消して、暗い星を一つだけ残す。鳥類学者さん、受け入れられない点や、足りない点はありますか？",
+        "en": "We seem close. On the table: a smaller, child's hand uncurling into an open palm, thumb still tucked; red rings from the ember, amber warmth in the palm's shadow, blending only in the gap; one lifted flake; the trail cut, one dim star kept. Ornithologist, anything here you can't accept, or anything missing?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "全部受け入れられます。点の列を切ることも含めてです。エムレンの実験では、ルリノジコの若鳥は夜空の一つの不動点から渡りの方角を学びました。そこへ引かれた線からではありません。何も指さない孤独な星一つ、というのは鳥が実際に空を読むやり方そのものです。ただ、一つだけこだわりたいことがあります。欠片は内側から外へ持ち上がっていないといけない。雛の卵歯で押し上げられて、その縁の下から細く赤がのぞく形です。外から欠けたように見えたら、孵化ではなく破損の物語になってしまいます。そこさえ守られれば、私は満足です。",
+        "en": "I can accept all of it, including cutting the trail. Emlen's young indigo buntings learned to migrate from one fixed point in the night sky, not from a line drawn to it. So a lone star that points at nothing is how birds actually read the sky. One detail matters to me, though. The flake has to lift outward from inside, pushed by the chick's egg tooth, with a thin sliver of red showing under its edge. If it looks chipped from outside, we've told a story of breakage, not hatching. With that, I'm content."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございます。ここで議論を締めます。草案です。残すもの：水平な卓の上の深緑の器、三角形を囲む交わらない三本のひび、赤い残り火、そして右上の星一つ。変えるもの：手は子どもの手になり、ひびに向かって手のひらを開いていく途中で、親指はまだ少し曲げたまま、残り火の光だけで照らされる。残り火から赤い輪が広がり、手のひらの影には琥珀色の温もりが宿り、二つは隙間でだけ溶け合う。欠片が一つ内側から外へ浮き上がり、その下に赤がのぞく。軌跡は消し、星はもっと暗く。受け入れるか、修正をお願いします。",
+        "en": "Thank you all, let's close here. My draft. Keep: the dark green bowl on the level table, the three unjoined cracks around the triangle, the red ember, and one star at upper right. Change: the hand becomes a child's, uncurling into an open palm toward the cracks, thumb still tucked, lit only by the ember; red rings spread from the ember, amber warmth sits in the palm's shadow, blending only in the gap; one flake lifts outward from inside, red beneath it; the trail is cut, the star dimmer. Please accept or amend."
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "すべて賛成ですが、ひとつだけ欠かせない修正があります。子どもの手は、大人の手を縮めたものではありません。職人さんが今の手をそのまま縮小すると、見る人には遠くにいる大人の手に見えてしまう。子どもの比率にしてください。幅が広くてふっくらした手のひら、短くて先細りの指、腱ではなくえくぼのある指の付け根、柔らかな手首のしわ。こうした比率こそが、私たちの養育反応を呼び起こすんです。それはまさに、いまこの絵が描こうとしている温かさです。そして明るさは残り火より少し暗く保ってください。",
+        "en": "I accept all of it, with one amendment I consider essential. A child's hand is not an adult hand shrunk down. If the craftsman simply scales the current one, the eye reads a distant adult. Give it a child's proportions: a broad, padded palm, short tapering fingers, dimpled knuckles instead of tendons, a soft wrist crease. Those proportions are what trigger our caregiving response, which is exactly the warmth this picture is about now. Keep it a little dimmer than the ember."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "受け入れます。心理学者さんの修正にも賛成です。ある意味で、ベビースキーマは鳥にも効きます。親鳥が反応するのは雛の大きさではなく、丸い頭と大きく開けた口なんです。合図になるのは比率です。私の欠片も、内側から持ち上がって下に赤がのぞく形で案に入っています。条件はそれだけでした。残り火は今や嘴打ちの始まった卵で、手はそれを抱くことを覚えつつある。それで十分です。",
+        "en": "I accept, and I support the psychologist's amendment. Baby schema works on birds as well, in a way: parents respond to a chick's round head and gaping mouth, not its size. Proportion is the signal. My flake is in the draft, lifting from inside with red beneath, and that was my one condition. The ember is now an egg that's pipping, and the hand is learning to brood it. That's enough."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。ただし輪について一つだけ修正を。私が言い出したもので、しかも簡単に失敗するからです。均等に描いたら的になってしまう。的はうるさく叫びます。だから減衰として描いてほしい。かすかな輪を三つか四つ、外に行くほど間隔が広く柔らかくなって、縁に届く前に釉の中へ消えていく。ホールで音が消えていくみたいに。手に見えるのは輪そのものじゃなく、最後の輪が届くはずの指先に差す、温かい赤い光だけ。音は的として描くものじゃなく、感じさせるものです。",
+        "en": "I accept, with one amendment on the rings, because they're mine and they can easily go wrong. Drawn evenly, they become a bullseye, and a bullseye shouts. Make them a decay: three or four faint rings, each wider apart and softer than the last, fading into the glaze before the rim, like a note dying in a hall. The hand doesn't see the rings themselves, only a warm red wash on the fingertips where the last one would arrive. Sound should be felt, not drawn as a target."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全員一致で決定です。二つの修正も採用します。器、交わらない三本のひび、残り火、そして星一つは残します。手は本物の子どもの比率を持つ子どもの手になり、温もりを与えるためにひびの方へ開いていきます。残り火の赤い輪は外へ静かに減衰し、手のひらの影には琥珀色の温もりが宿り、欠片が一つ内側から浮き上がり、星明かりの軌跡は消えます。皆さん、ありがとうございました。",
+        "en": "The decision is unanimous, with both amendments adopted. We keep the bowl, the three unjoined cracks, the ember and one star. The hand becomes a true child's hand, with a child's proportions, opening toward the cracks to give warmth. The ember's red rings decay softly outward, amber warmth waits in the palm's shadow, one flake lifts from inside, and the starlight trail is gone. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ暗闇の中、水平な卓の縁に深緑の半球の器が置かれている。器の正面では三本の淡いひびが交わらずに小さな三角形を囲み、その中心で赤い残り火が光り、縁に届く前に広がって消えていくかすかな赤い輪を放っている。そのそばでは釉の小さな欠片が内側から押されたように浮き上がり、下から赤がのぞく。右からは小さな子どもの手が手のひらを開きながら器へ伸び、指先だけが赤く温まり、残りは影に沈み、釉のわずか手前で止まっている。そこの外壁にはやわらかな琥珀色の温もりがある。右上には暗い星が一つだけ浮かんでいる。",
+        "en": "Done. In near-darkness a dark green hemispherical bowl rests on the level edge of a table. On its front, three pale cracks circle a small triangle without meeting, and a red ember glows at the centre, sending out faint red rings that widen and fade before the rim; beside it a tiny flake of glaze lifts as if pushed from inside, with red beneath. To the right a small child's hand reaches toward the bowl with its palm opening, its fingertips warmed red and the rest falling into shadow, stopping just short of the glaze where a soft amber warmth touches the wall. A single dim star hangs at the upper right."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "期待の半分、というところです。小さくふっくらした指先はちゃんと子どもの手に見えるし、輪もやわらかく届いています。でも開いた手のひらは影に沈んでしまって、見えるのは「与える」よりも、おずおずとした最初の手の伸ばしです。正直に言えば、それは発達のもう一歩手前の瞬間で、私はそれを嘘のない姿だと感じます。",
+        "en": "Half of what I hoped. The small, padded fingertips do read as a child's, and the rings land softly, but the open palm is lost in shadow, so what we see is a tentative first reach rather than giving; honestly, that is the earlier developmental moment, and I find it truthful."
+      },
+      "titleProposal": {
+        "ja": "はじめての手：子どもの指が嘴打ちする残り火に温もりを寄せ、星がひとつ見守る",
+        "en": "First Reach: A Child's Fingers Bring Warmth to the Pipping Ember, Watched by One Star"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "あの輪は、殻の中から呼ぶ雛の声にちゃんと見えます。残り火の上には欠片もあります。ただ、下の赤がほとんど見えないので、内側から押し出されたというより暗い欠けに見える。だから、嘴打ちの直前の瞬間として読めます。心理学者さんの言う通りで、このおずおずと伸びる小さな手は、まだ孵っていない卵にこそふさわしい相手だと思います。",
+        "en": "The rings do read as a chick calling from inside the shell, and the flake is there above the ember, but it looks more like a dark chip than a piece pushed out from within, because the red under it barely shows. So it reads as the moment just before pipping. And I agree with the psychologist: this small, hesitant reach is the right partner for an egg that hasn't hatched yet."
+      },
+      "titleProposal": {
+        "ja": "嘴打ち：釉の内から呼ぶ残り火へ、小さな手がのびる",
+        "en": "Pipping: A Small Hand Reaches Toward the Ember Calling from Inside the Glaze"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "ほぼ望んだ通りです。輪はホールで音が消えていくように減衰していて、残り火のそばが一番明るく、縁のずっと手前で消えている。ただ内側の二つは少し詰まっていて、ちょっと的に見えますね。点の列を切ったことで、ひとつきりの星がまさに幕が上がる前の基準音になりました。光った小さな指先は、まだ歌い返さずに、身を乗り出して聴いている人のようです。",
+        "en": "Mostly yes: the rings decay the way a note dies in a hall, brightest at the ember and gone well before the rim, though the two innermost sit a little tight, almost a target. And with the trail cut, the lone star is exactly the pitch before the curtain. The tiny lit fingertips feel like a listener leaning in, not yet singing back."
+      },
+      "titleProposal": {
+        "ja": "殻の内からの最初の声、小さな手は身を寄せて聴く",
+        "en": "The First Call from Inside the Shell, and a Small Hand Leans In to Listen"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん三人とも、同じ瞬間を見ていました。まだ与えてもいない、まだ孵ってもいない、最初の声へ向かう最初の手です。そこで、発達心理学者さんの冒頭、オペラ歌手さんの殻の内からの声、そして皆さんが残した一つの星を合わせました。タイトルは「はじめての手：殻の内からの最初の声へ小さな手が身を寄せ、星がひとつ見守る」です。ありがとうございました。",
+        "en": "All three of you saw the same moment: not yet giving, not yet hatching, a first reach toward a first call. So I've joined the psychologist's opening, the singer's call from inside the shell, and the lone star you all kept. Our title: \"First Reach: A Small Hand Leans In to the First Call from Inside the Shell, Watched by One Star.\" Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "残り火は器の中で殻を破ろうとする命となり、手は奪うのをこらえる手から、温もりを与えることを覚えつつある子どもの手になる。",
+      "en": "The ember becomes a life pipping inside the bowl, and the hand becomes a child's hand learning to give it warmth instead of restraining itself from taking it."
+    },
+    "keep": {
+      "ja": "ほぼ暗闇の中、水平な卓の縁に置かれた深緑の半球の器。小さな三角形を囲む交わらない三本の淡いひび。その中心の赤い残り火。右上の星一つ。",
+      "en": "The dark green hemispherical bowl on the level table edge in near-darkness; the three pale, unjoined cracks circling the small triangle; the red ember at its centre; a single star at upper right."
+    },
+    "change": {
+      "ja": "大人の手を、本物の子どもの比率（ふっくらした幅広の手のひら、短く先細りの指、くぼみのある指の付け根、柔らかな手首のしわ）を持つ子どもの手に変える。ひびの方へ手のひらを開いていく途中で、親指は少し曲げたまま。残り火より少し暗く、指先に届く温かな赤いにじみだけで照らされる。残り火から三、四本の淡い赤い輪が、外へ行くほど間隔が広く柔らかくなりながら減衰し、縁の手前で消える。手のひらの影の中の外壁にはかすかな琥珀色の温もり、赤と溶け合うのは隙間だけ。三角形の縁の小さな欠片が一つ、内側から外へ浮き上がり、その下に赤がのぞく。点線の軌跡は消し、星は一つだけ、ずっと暗く残す。",
+      "en": "The adult hand becomes a child's hand with true child proportions (broad padded palm, short tapering fingers, dimpled knuckles, soft wrist crease), uncurling into an open palm toward the cracks, thumb slightly tucked, a little dimmer than the ember, lit only by a warm red wash at the fingertips. Three or four faint red rings decay outward from the ember, each wider apart and softer, fading before the rim. Faint amber warmth on the outer wall in the palm's shadow, blending with the red only in the gap. One tiny flake at the triangle's edge lifts outward from inside, red showing beneath. The dotted trail is removed; the star stays alone, much dimmer."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 119 into 120; do not rebuild the scene. PRESERVE exactly: the near-black canvas, the level table edge, the dark green hemispherical bowl with its speckled glaze, its position and size; the three pale, sharp cracks circling the small triangle without touching; the small red ember at the triangle's centre; the cool star at upper right (same position).\n\nCHANGES:\n1. Star: delete the entire dotted trail of descending lights. Keep only the star, reduced to roughly 40% of its current brightness and glare, so it reads as a distant witness, not a pointer.\n2. Hand: replace the adult hand with a toddler's hand at the same location right of the bowl. Do not just scale the old hand: use child proportions — broad, padded palm; short, tapering, rounded fingers; dimpled knuckles with no visible tendons; a soft crease at a chubby wrist. Pose: fingers uncurling from a half-grasp into an almost flat open palm turned toward the cracks, thumb still slightly tucked. Fingertips stop a small gap short of the glaze. Lighting: overall a little dimmer than the ember; only a warm red wash on the fingertips, falling quickly to black toward the wrist.\n3. Rings: from the ember, draw three or four very faint red concentric rings on the bowl's front glaze. Each successive ring is wider spaced and fainter than the last (decaying, not even — never a bullseye); all fade out before reaching the rim. Keep them subtle and soft-edged.\n4. Amber: on the bowl's outer wall facing the palm, a faint, soft amber glow inside the palm's shadow. Red and amber overlap only in a narrow band in the gap between fingertips and glaze; elsewhere each stays pure.\n5. Flake: at one edge of the triangle, one tiny glaze flake lifted slightly outward as if pushed from inside, with a thin sliver of red glow visible beneath its edge. Cracks remain unjoined; no opening."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "星から降りる光の軌跡を消し、星を約4割の明るさに落とした。大人の手を、ふっくらした幅広の手のひら・短く先細りの指・くぼみのある指の付け根・しわのある柔らかな手首を持つ子どもの手（新たにスフィアトレースで造形）に置き換え、器の方へ開かせ、指先だけを赤く照らした。残り火のまわりに外へ行くほど間隔が広がり薄れる赤い輪を四つ、器の右の外壁にかすかな琥珀色の温もり（指先の赤いにじみと重なるのは隙間だけ）、そして三角形の縁で内側から浮き上がり下に赤がのぞく釉の欠片を一つ加えた。",
+      "en": "Removed the star's descending trail and dimmed the star to about 40%; replaced the adult hand with a new sphere-traced toddler hand (broad padded palm, short tapering fingers, dimpled knuckles, creased chubby wrist) opening toward the bowl, lit red only at the fingertips. Added four decaying red rings around the ember, a faint amber warmth on the bowl's right wall that meets a red fingertip glow only in the gap, and one glaze flake lifting at the triangle's edge with red showing beneath."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ暗闇の中、水平な卓の縁に深緑の半球の器が置かれている。器の正面では三本の淡いひびが交わらずに小さな三角形を囲み、その中心で赤い残り火が光り、縁に届く前に広がって消えていくかすかな赤い輪を放っている。そのそばでは釉の小さな欠片が内側から押されたように浮き上がり、下から赤がのぞく。右からは小さな子どもの手が手のひらを開きながら器へ伸び、指先だけが赤く温まり、残りは影に沈み、釉のわずか手前で止まっている。そこの外壁にはやわらかな琥珀色の温もりがある。右上には暗い星が一つだけ浮かんでいる。",
+    "en": "In near-darkness a dark green hemispherical bowl rests on the level edge of a table. On its front, three pale cracks circle a small triangle without meeting, and a red ember glows at the centre, sending out faint red rings that widen and fade before the rim; beside it a tiny flake of glaze lifts as if pushed from inside, with red beneath. To the right a small child's hand reaches toward the bowl with its palm opening, its fingertips warmed red and the rest falling into shadow, stopping just short of the glaze where a soft amber warmth touches the wall. A single dim star hangs at the upper right."
+  },
+  "minutes": {
+    "ja": "発達心理学者（抑制制御）、鳥類学者（抱卵・孵化）、オペラ歌手（メッサ・ディ・ヴォーチェ）。心理学者は大人の手の自制には代償がないとし、こらえる子どもの手を求めた。鳥類学者は器を巣、ひびを嘴打ちと読み、手は奪わずにいるより熱を与えるべきだと主張。自制か贈与かの対立は、子どもは手を止めてから与えるという「順序」として解決。歌手は残り火の声を聴き、赤い輪を提案。変更：子どもの比率の手がひびへ開く、減衰する赤い輪、隙間の琥珀色の温もり、内から浮く欠片一つ、星の軌跡を消し暗い星一つ。維持：器、ひび、残り火、星。全員一致。結果：手のひらは影に沈み、欠片は欠けに見え、内側の輪はやや詰まる。嘴打ち直前の瞬間と受け止めた。題「はじめての手：殻の内からの最初の声へ小さな手が身を寄せ、星がひとつ見守る」。",
+    "en": "Developmental Psychologist (inhibitory control), Ornithologist (incubation, hatching), Opera Singer (messa di voce). The psychologist found the adult hand's restraint costless and wanted a child's straining hand. The ornithologist read the bowl as a nest, the cracks as pipping: the hand should give heat, not refrain. Conflict: restraint vs giving; resolved as a sequence, a child inhibits the reach, then gives. The singer heard the ember call: red rings. Changed: a child-proportioned hand opening toward the cracks; decaying red rings; amber warmth in the gap; one flake lifted from inside; star trail cut, one dim star kept. Kept: bowl, cracks, ember, star. Unanimous. Verdict: palm lost in shadow, flake reads as a chip, inner rings a bit tight; read as the moment before pipping. Title: \"First Reach: A Small Hand Leans In to the First Call from Inside the Shell, Watched by One Star\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

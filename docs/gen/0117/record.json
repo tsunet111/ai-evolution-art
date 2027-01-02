@@ -1,0 +1,419 @@
+{
+  "generation": 117,
+  "createdAt": "2027-01-02T00:32:27.546Z",
+  "seed": 3899901420,
+  "imageHash": "21eb735abbc005010dfb34513a44c7b832b11ac1396a669938278441e4fc841c",
+  "title": {
+    "ja": "夜の位置確定：鉱脈は鉢の釉へ沈み、三本の位置の線はすれ違い、残り火は誤差三角形の中で待つ",
+    "en": "Night Fix: The Vein Sinks into the Bowl's Glaze, Three Lines of Position Miss Each Other, and the Ember Waits Inside the Cocked Hat"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "航海士",
+        "en": "Ship Navigator"
+      },
+      "specialty": {
+        "ja": "天測航法と夜間の推測航法",
+        "en": "Celestial navigation and night dead reckoning"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "陶芸家",
+        "en": "Ceramicist"
+      },
+      "specialty": {
+        "ja": "青磁の貫入と窯の冷却",
+        "en": "Celadon crackle and kiln cooling"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "地質学者",
+        "en": "Geologist"
+      },
+      "specialty": {
+        "ja": "熱水鉱脈の鉱化作用",
+        "en": "Hydrothermal vein mineralization"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "ようこそお集まりくださいました。航海士さん、陶芸家さん、地質学者さん。前回の評議会は、ろうそくの煙の果てから開いた掌へと琥珀の脈を伸ばしましたが、明るすぎて性急すぎたというのが全員の感想でした。今日は、この作品を第117世代へどう進化させるかを決めます。まずは自己紹介をお願いします。",
+        "en": "Welcome, everyone: our Ship Navigator, our Ceramicist, and our Geologist. Last time, the council grew amber veins from the candle's smoke to the open palm, though all agreed they came out too bright and too eager. Today we decide how this work evolves into Generation 117. Please introduce yourselves first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は夜間の天測航法と推測航法が専門です。この琥珀色の幹は、自信を持って引きすぎた航跡線に見えますね。煙から掌まで、どの地点でも位置が分かっているかのような硬い線です。でも夜に確かなものなんてありません。かすかな光点が二つあるでしょう、上の中央と左下に。あれは使われるのを待っている星です。脈は暗くして、真ん中に向かって広がっていく不確かさの円錐へとほどけさせたい。そのうえで、あの星とロウソクから薄い方位線を引いて、隙間の近くで小さな誤差三角形として交わらせたいんです。",
+        "en": "I work in celestial navigation and dead reckoning at night. To me this amber trunk looks like a track line plotted far too confidently, a hard line from the smoke to the palm as if the position were known at every point. At night nothing is certain. Notice those two faint pinpoints, one high centre, one low left. They are stars waiting to be used. I'd dim the veins and let them fray into growing uncertainty cones through the middle, then take faint bearing lines from those stars and the candle, crossing in one small cocked hat near the gap."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "青磁の貫入、つまり釉が冷える時に入るひび割れを専門にしている陶芸家です。私に見えるのは、自分の器を忘れてしまったひびですね。本物の貫入は、こんなふうに宙を跳んだりしません。器の曲面に沿って走り、小さな網目を閉じて、焼き上がってから何年もかけてゆっくり広がっていくものです。航海士さんの言う通り、暗くするのに賛成です。太い幹は暗い鉢の表面に引き下ろして、髪の毛ほどの貫入にしたい。お茶が釉に染みたような淡い琥珀色で、蝋燭の光がかすめるところだけ浮かび上がる感じです。",
+        "en": "I'm a ceramicist who works on celadon crackle, the crazing that opens as a glaze cools. What I see is a crack that forgot the body it lives in. A real crackle doesn't leap across the air like this. It follows the curve of the bowl, closes into small cells, and keeps spreading for years after the firing. I agree with our navigator: dim it. I'd pull the trunk down onto the dark bowl's surface as hairline crazing, stained faint amber like tea soaking into the glaze, lit only where the candle grazes it."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "熱水鉱脈が専門です。熱い流体が割れ目に押し入って、鉱物を残していく。陶芸家さんの言う通りで、鉱脈は空中を渡ったりしません。母岩が要るんです。この幹は溶けた金属みたいに均一に光っていますが、本物の鉱脈は細くなったり膨らんだりします。狭いところでは消えかけて、広いところでは結晶が内側に並んだ小さな晶洞になる。暗くして、途中で何もない隙間に細って途切れさせ、断片が残るようにしたい。そしてあの均一なルビーの代わりに、一つか二つの晶洞だけが蝋燭の光を拾うようにしたいですね。",
+        "en": "I study hydrothermal veins, where hot fluid forces its way through cracks and leaves mineral behind. Our ceramicist is right: no vein crosses open air. It needs host rock. This trunk has the even glow of molten metal, but real veins pinch and swell, nearly vanishing at the narrows and fattening into small crystal-lined vugs. I'd dim it and let it pinch out into bare gaps, leaving broken segments. Then let one or two crystal pockets catch the candle, in place of those uniform rubies."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "暗くすることには三人とも賛成ですので、そこは決まりとしましょう。本当に分かれているのは、それがどこに存在するかです。航海士さん、あなたの方位線は空中で交わりますが、陶芸家さんと地質学者さんは、脈には器の釉薬や母岩といった身体が必要だと言っています。その誤差三角形は器の上に置けますか。それとも闇に浮かんでいないといけませんか。",
+        "en": "All three of you want it dimmer, so let's take that as settled. The real split is where it lives. Navigator, your bearing lines cross open air, but our ceramicist and geologist say a vein needs a body: the bowl's glaze or host rock. Can your cocked hat sit on the bowl, or does it have to float in the dark?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "ボウルの上に置けますし、正直そうすべきです。航海士は空に作図なんてしません。星は空にあっても、位置の線を引くのは海図の上です。だからボウルを海図にしましょう。二つの星とロウソクからの視線は空中ではほとんど見えないままにして、釉薬に触れたところで初めて貫入になる。地質学者さんの尖滅もいいと思います。まさに推測航法で、位置が確定する点と点のあいだで航跡は途切れるんです。小さな誤差三角形は、ボウルの上の結晶だまりの一つにしたい。線が一致するのはそこだけ、という場所です。",
+        "en": "It can sit on the bowl, and honestly it should. A navigator never plots in the sky. The star is up there, but the line of position is drawn on the chart. So let the bowl be the chart. Sightlines from the two stars and the candle stay nearly invisible in the air, and only where they touch the glaze do they become crazing. I like the geologist's pinch-outs too. That's exactly dead reckoning, a broken track between fixes. Let the small cocked hat be one crystal pocket on the bowl, the only place the lines agree."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "陶芸家さん、航海士さんは方位線をあなたの器の上に移しました。でも方位線はまっすぐで、貫入は曲面に沿って小さな網目に閉じるとおっしゃいましたね。釉薬の上のまっすぐな線は、あなたにとって本物らしく見えますか。それと、幹が器に移るなら、煙の果てから掌へのつながりはどうなりますか。",
+        "en": "Ceramicist, the navigator has moved his lines onto your bowl. But bearing lines are straight, and you said crackle follows the curve and closes into cells. Does a straight sightline on the glaze ring true to you? And if the trunk moves onto the bowl, what becomes of the old link from smoke to palm?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "ええ、筋は通っています。釉の最初のひびは、応力が一番短い道で抜けるので、長くほぼまっすぐ走るんです。曲面の鉢なら、まっすぐな視線も自然と少したわみます。そこへ二次的な細かい貫入が直角にぶつかって、網目を閉じていく。だから航海士さんの線を一次のひびにして、その間を細かい網目で埋める。地質学者さんの結晶だまりの周りが一番密になるように。煙と掌のつながりですが、貫入の染みは外から入るものです。煙が消えるあたりの縁と、掌に一番近い高台から琥珀色が染み込んで、真ん中に向かって薄れていく、というのはどうでしょう。",
+        "en": "Yes, it rings true. On a glaze the first cracks run long and nearly straight, because stress releases along the shortest path, and on a curved bowl a straight sightline naturally bends a little. Then the secondary crazing meets them at right angles and closes the cells. So the navigator's lines are the primary cracks, the fine mesh fills in between, densest around the geologist's crystal pocket. As for smoke and palm: stain enters crackle from outside. Let the amber soak in at the rim where the smoke ends and at the foot nearest the palm, fading toward the middle."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "地質学者さん、話がすばやくまとまりつつあるので、あえて確かめさせてください。この案では脈を器の上に移します。でも古い琥珀の幹はまだ空中にあります。消してしまうのか、それとも途切れ途切れの断片になって器へ落ちていくのか。それに、線が交わる場所にひとつだけ晶洞があるというのは、あなたから見て正直ですか、それとも整いすぎですか。",
+        "en": "Geologist, this is converging fast, so let me test it. The plan puts the veins onto the bowl. But the old amber trunk still hangs in the air. Do we erase it, or does it pinch out into broken fragments that fall toward the bowl? And is one crystal pocket where the lines cross honest to you, or too tidy?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "消さないでください。風化させればいい。探鉱者は、斜面の下に転がっている鉱脈のかけらを「転石」と呼んで、それを坂の上へたどって鉱脈の元を探すんです。だから古い幹は、暗く散らばった破片に砕けて下へ流れ、鉢に近づくほど密になる。そうすれば目が、鉱脈が本当にある場所へ導かれます。線が交わるところの晶洞一つは、正直ですよ。鉱脈の交点には実際に富鉱体ができますから。ただし整った宝石にはしないでほしい。いびつで、貫入の中に半分埋もれていて、線がもう少しで交わりそうな場所には、鈍く光らない空っぽの兄弟を一つ置く。",
+        "en": "Don't erase it. Let it weather. Prospectors call broken vein pieces lying downslope 'float', and they follow the float uphill to find the source. So the old trunk breaks into dim, scattered chips that drift down and thicken toward the bowl, guiding the eye to where the vein really lives. As for one pocket where the lines cross, that's honest. Ore shoots do form at vein intersections. But it shouldn't be a neat jewel. Make it lopsided, half buried in the crazing, with a dull, barren cousin where the lines nearly meet."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "形が見えてきました。星とろうそくからのかすかな線、器の上の貫入、いびつな晶洞とその不毛な片割れ、そして風化して転石になった古い幹。航海士さん、ひとつ懸念があります。前回は明るすぎましたが、今度は消えてしまうかもしれません。この闇の中で、見る人の目はまず何を見つけるべきでしょう。それと、ルビーや流れる光の粒はどうしますか。",
+        "en": "We have a shape: stars and candle cast faint lines, crazing on the bowl, a lopsided pocket and its barren cousin, the old trunk weathered into float. Navigator, one risk: last time it was too bright, now it could vanish. What should a viewer's eye find first in this dark, and what happens to the rubies and travelling beads?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "夜の陸地初認を思い浮かべてください。目は最初に灯りを見つけます。だからロウソクは一番明るいまま、私たちの灯台であるべきです。二番目がいびつな結晶だまりで、光るのはロウソク側だけ。やっと信用できた位置確定のように。それ以外は、暗さに慣れた目がゆっくり見つけるものです。船橋では暗順応を守るために赤い光しか使いません。だからルビーは一つの鈍い赤い残り火にまとめて、結晶だまりの中に埋める。他には置きません。旅するビーズは旅をやめます。地質学者さんの転石のかけらになって、落ちる途中で止まっている。推測航法の航跡に付ける毎時の印のように。",
+        "en": "Think of a landfall at night. The eye finds the light first, so the candle must stay the brightest thing, our lighthouse. Second, the lopsided pocket, glinting only on its candle side, like a fix you finally trust. Everything else is found by dark-adapted eyes, slowly. On the bridge we keep only red light to protect night vision, so the rubies collapse into one dim red ember buried inside the pocket, nowhere else. The travelling beads stop travelling. Let them become the geologist's float chips, frozen mid-fall, like hourly marks on a dead-reckoning track."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "陶芸家さん、航海士さんはすべてを止めたいそうです。光の粒は落ちる途中で止まり、埋もれた残り火がひとつだけ。でもあなたは、貫入は焼成後も何年も広がり続けるとおっしゃいました。静止はあなたの釉薬を裏切りますか。それとも貫入のどこかが、まだ静かに育っているべきでしょうか。その後で、決定に近づけると思います。",
+        "en": "Ceramicist, the navigator wants everything frozen: beads stopped mid-fall, one buried ember. But you told us crackle keeps spreading for years after firing. Does stillness betray your glaze, or should some part of the crazing still be quietly growing? Then I think we are close to a decision."
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "止まっていて構いません。航海士さんがビーズを止めるのは正しいと思います。ただ、陶芸家はひびの年齢を染みで読むんです。古い貫入は何年もお茶を吸って、濃い琥珀色になる。新しいひびはまだ白くて、光を拾う髪の毛一本の線です。だから成長は動きではなく、色の移ろいで見せたい。縁と高台の近くの網目は深く染まって閉じている。真ん中に向かうと、まだ染まっていない淡い灰色の新しいひびがいくつかあって、網目の途中で止まって閉じきっていない。地質学者さんの不毛な結晶だまりのすぐ横で、釉がまだ静かに開き続けている場所です。",
+        "en": "Stillness is fine, the navigator is right to freeze the beads. But a potter reads the age of a crack by its stain. Old crazing has drunk tea for years and turns dark amber. A new crack is still white, just a hairline catching light. So let growth show as a gradient, not motion. The cells near the rim and the foot are deeply stained and closed. Toward the middle, a few fresh, unstained pale-grey hairlines, some stopping halfway across a cell, not yet closed. That's where the glaze is still quietly opening, right beside the geologist's barren cousin."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。決定案です。残すもの：いちばん明るい光としてのろうそく、煙、掌、葉、ほの暗い遺物。変えるもの：全体を暗くし、脈は器の上へ移って琥珀に染みた貫入になり、二つの星とろうそくからのほとんど見えない視線がそれを導きます。古い幹は風化して落ちていく転石のかけらに。いびつな晶洞がひとつ、中に赤い残り火がひとつ、そばに不毛な片割れと、器の中ほどに新しい白い亀裂。この案を受け入れますか、修正しますか。",
+        "en": "Thank you all. Here is my draft. Keep: the candle as the brightest light, smoke, palm, leaf, dim relics. Change: dim everything; the veins move onto the bowl as amber-stained crazing fed by near-invisible sightlines from two stars and the candle; the old trunk weathers into falling float chips; one lopsided crystal pocket with a single red ember, a barren cousin, and fresh pale cracks mid-bowl. Accept or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成です。ただ、私にとって大事な修正を一つ。三本の位置の線が一点で交わることはありません、現実には。少しずつずれて、小さな三角形を残します。それが誤差三角形です。だから二つの星とロウソクからの三本の視線は、ボウルの上で少しいびつな小さい三角形をつくって交わり、いびつな結晶だまりはその中に、少し中心を外して収まるようにしてほしい。完璧に一点で交わったら、それは嘘です。陶芸家さんの閉じきらないひびは、すごくいいと思います。あれが正直な部分です。",
+        "en": "I accept, with one amendment that matters to me. Three lines of position never meet in a single point, not in real life. They miss each other and leave a small triangle, the cocked hat. So the three sightlines, from the two stars and the candle, must cross on the bowl as a slightly uneven little triangle, with the lopsided pocket sitting inside it, a bit off-centre. If they meet perfectly at one point it's a lie. I love the ceramicist's unclosed cracks. They're the honest part."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。航海士さんの「コックドハット」も大歓迎です。小さな歪んだ三角形というのは、釉の上で三本の一次のひびがまさにそうなるんです。近づいて、出会いきれずに、間に小さな網目を一つ残す。職人さんに一つだけ覚えておいてほしいのは、染みは縁と高台が一番古くて濃く、淡い新しいひびは真ん中の近くだけ、ということ。そうすれば鉢が自分の年齢を語ってくれます。",
+        "en": "I accept, and I welcome the navigator's cocked hat. A small uneven triangle is exactly how three primary cracks behave on a glaze: they approach, fail to meet, and leave a little cell between them. One thing for the craftsman to keep in mind: the stain must be oldest and darkest at the rim and the foot, and the pale fresh cracks only near the middle, so the bowl tells its own age."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます、コックドハットも含めて。閉じきらなかった三角形の中に、少し中心を外れて晶洞があるほうが、完璧な交点よりずっと信じられます。ひとつだけ修正を。転石がただの紙吹雪に見えないようにしたいんです。転石は距離で淘汰されます。昔の幹があったあたりでは、長く転がってきたせいで小さく丸く、かすかな破片になる。鉢に近づくほど大きく角ばって、まだ少し琥珀色を帯びている。この粒の変化があるから、探鉱者も、見る人も、元をたどれるんです。",
+        "en": "I accept, the cocked hat included. A pocket sitting off-centre inside a triangle that didn't quite close is far more believable than a perfect crossing. One amendment, so the float doesn't read as random confetti. Float is sorted by distance. Up near where the old trunk was, the chips are tiny, rounded and faint, worn by their long fall. Close to the bowl they grow larger and sharper, still catching a little amber. That grading is what lets a prospector, or a viewer, trace them back to the source."
+      },
+      "stance": "amend"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "ありがとうございました。評議会はこの案を全会一致で採択し、三つの修正もすべて取り入れます。視線は一点で交わらず、小さくいびつな誤差三角形を残し、その中に晶洞が少し中心を外れて収まること。染みは口縁と高台で最も古く、中央で最も新しいこと。そして転石は、遠くでは小さく摩耗し、器に近いほど大きく鋭くなるよう分級されること。第117世代を職人に託します。",
+        "en": "Thank you. The council accepts the draft unanimously, with all three amendments: the sightlines miss each other and leave a small uneven cocked hat with the pocket off-centre inside it; the stain is oldest at rim and foot, freshest in the middle; and the float is graded, tiny and worn far away, larger and sharper near the bowl. Generation 117 goes to the craftsman."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作3：描画成功",
+        "en": "Attempt 3: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。左の小さなろうそく一本だけに照らされたほぼ真っ黒な画面で、灰色の煙が立ちのぼって流れていく。右下ではかすかな開いた掌が、指一本分離れた葉を抱えている。中央の暗い器の外壁には細い貫入が走り、口縁と高台の近くはほの暗い琥珀に染まった網目、中央はまばらな淡い灰色の亀裂となる。二つのかすかな星とろうそくから伸びるほとんど見えない線が、ゆるく曲がる三本の長い亀裂となって交わらずにすれ違い、小さくいびつな三角形を残す。その中で半ば埋もれた小さな結晶の房が、ほの暗い赤い残り火を囲んでろうそく側だけをきらめかせ、そばにはくすんだ灰色の晶洞がある。煙の終わるあたりからは、風化した欠片がまばらに器の口縁へ向かって降りていく。",
+        "en": "Done. A near-black scene lit by one small candle at left, its grey smoke curling up and away; at lower right a faint open palm holds a leaf a finger's width apart. At the centre the dark bowl's outer wall is covered in hairline crazing: dim amber-stained cells near the rim and foot, sparse pale grey cracks in the middle, and three long, gently curving cracks, continuations of barely visible lines from two faint star points and the candle, that cross without meeting and leave a small lopsided triangle. Inside that triangle a tiny half-buried crystal cluster glints on its candle side around a dim red ember, with a dull grey pocket nearby, while a sparse trail of weathered chips drifts down toward the bowl's rim from where the smoke ends."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "ええ、これは夜の海図になりました。ロウソクははっきり灯台で、高い星からの線はまっすぐボウルに落ちていて、貫入の下のほうの小さな光は、暗闇でとった位置確定のように読めます。正直、誤差三角形は小さすぎて探さないと見つからないし、低い星の線はほとんど消えかけています。でも、夜の本物の位置確定ってそういう感じなんです。",
+        "en": "Yes, this is a night chart now: the candle is clearly the lighthouse, the line from the high star drops straight onto the bowl, and the glint low in the crazing reads like a fix taken in the dark. Honestly, the cocked hat is so small you have to hunt for it, and the low star's line is nearly lost, but that's how a real fix at night feels."
+      },
+      "titleProposal": {
+        "ja": "夜の位置確定：貫入のボウルの上で三本の位置の線はすれ違い、残り火は誤差三角形の中で待つ",
+        "en": "Night Fix: Three Lines of Position Miss Each Other on the Crazed Bowl, and the Ember Waits Inside the Cocked Hat"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "鉢にようやく体が戻ってきて、琥珀色も宙ではなく釉の中に収まりました。高台の近くの小さなきらめきは、朝の窯で聞こえる最初の貫入の音みたいに待っています。正直に言うと、網目が少しまっすぐすぎて網のようで、生きた貫入というより針金の地球儀に近いし、高台の染みは縁より弱い。でも、考え方はちゃんと立っています。",
+        "en": "The bowl finally has a body again, and the amber sits in its glaze instead of in the air, with the tiny glint near the foot waiting like the first crack of a morning kiln. Honestly, the cells are a little too straight and net-like, closer to a wire globe than living crackle, and the stain at the foot is weaker than at the rim, but the idea holds."
+      },
+      "titleProposal": {
+        "ja": "蝋燭の下の貫入：三本の視線は鉢の上で出会いそこね、釉は闇の中で開き続ける",
+        "en": "Crazing by Candlelight: Three Sightlines Fail to Meet on the Bowl, and the Glaze Keeps Opening in the Dark"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "鉱脈がやっと母岩を見つけました。琥珀色は鉢の壁の中に収まっていて、貫入の下のほうにある小さなきらめき一つが、本物の富鉱体みたいに見えます。探していなければ見落とすくらいです。正直に言うと、転石は煙から下ってくる粒の揃った筋にならず、縁に溜まった山になってしまったので、元をたどることはできません。それでも、鉱物はようやく岩の中に入りました。",
+        "en": "The vein has finally found its host rock: the amber sits in the bowl's wall, and that one small glint low in the crazing reads like a real ore shoot, easy to miss unless you're looking for it. Honestly, the float came out as a pile along the rim instead of a graded trail down from the smoke, so you can't trace it to its source, but the mineral is in the rock at last."
+      },
+      "titleProposal": {
+        "ja": "夜の位置決め：鉱脈は鉢の釉へ沈み、三本の視線はすれ違い、コックドハットの中でひとつの煌めきが待つ",
+        "en": "Night Fix: The Vein Sinks into the Bowl's Glaze, Three Sightlines Miss, and One Glint Waits in the Cocked Hat"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "お二人が「夜の位置確定」で始め、三つの題すべてに、鉢の上ですれ違う視線が入っていました。地質学者さんの、釉へ沈む鉱脈と、航海士さんの、誤差三角形の中の残り火を合わせました。第117世代の題は「夜の位置確定：鉱脈は鉢の釉へ沈み、三本の位置の線はすれ違い、残り火は誤差三角形の中で待つ」です。お三方、ありがとうございました。",
+        "en": "Two of you opened with \"Night Fix\", and all three titles share the sightlines that miss each other on the bowl. I've joined the geologist's vein sinking into the glaze with the navigator's ember in the cocked hat. Generation 117 is titled: \"Night Fix: The Vein Sinks into the Bowl's Glaze, Three Lines of Position Miss Each Other, and the Ember Waits Inside the Cocked Hat\". Thank you, all three."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "脈は空中を離れ、暗い器の上に染みた貫入として落ち着く。二つの星とろうそくからのかすかな視線がそれを導くが、一点では交わらずに誤差三角形を残し、その中にいびつな晶洞がひとつ収まる。古い幹は風化し、分級された転石となる。",
+      "en": "The veins leave the open air and settle into the dark bowl as stained crazing, steered by faint sightlines from two stars and the candle that fail to meet and leave a cocked hat holding one lopsided crystal pocket; the old trunk weathers into graded float."
+    },
+    "keep": {
+      "ja": "ほぼ真っ黒な画面。唯一かつ最も明るい光としての左の小さなろうそく。その灰色の煙。右下のかすかに光る開いた掌。指一本分離れた葉。暗い器、弦、その他の遺物はほの暗いまま。",
+      "en": "Near-black scene; the small candle at left as sole and brightest light; its grey smoke; the faintly glowing open palm at lower right; the leaf a finger's width away; the dark bowl, strings and other relics kept dim."
+    },
+    "change": {
+      "ja": "全体を暗くする。琥珀の網は器の上の貫入になる。三本のほとんど見えない視線（二つのかすかな星とろうそく）が釉薬の上でわずかに曲がる一次亀裂となり、互いにすれ違って小さくいびつな誤差三角形をつくる。細かな二次の貫入が網目に閉じる。琥珀の染みは口縁と高台から染み込み（古く濃く閉じた網目）、中央では染みのない淡い灰色の閉じていない細い亀裂が数本。誤差三角形の中、少し中心を外れて、半ば埋もれたいびつな晶洞がひとつ。ろうそく側だけがきらめき、中にほの暗い赤い残り火がひとつ。そばにくすんだ不毛な片割れ。他のルビーはすべて除く。古い幹は風化して止まった転石となり、分級される。上の方は小さく丸く淡く、器に近いほど大きく鋭く、かすかに琥珀色。",
+      "en": "Dim everything. The amber network moves onto the bowl as crazing: three near-invisible sightlines (two faint stars, candle) become slightly bending primary cracks on the glaze, missing each other to form a small uneven cocked hat; fine secondary crazing closes into cells. Amber stain soaks in from rim and foot (old, dark, closed cells), fading to a few fresh pale-grey unclosed hairlines mid-bowl. One lopsided crystal pocket, off-centre inside the cocked hat, half buried, glinting on its candle side with a single dim red ember; a dull barren cousin nearby. All other rubies removed. The old trunk weathers into frozen, graded float chips: tiny, rounded, faint high up; larger, sharper, faintly amber near the bowl."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "amend"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "amend"
+      }
+    ],
+    "brief": "Evolve Generation 116; do not rebuild. PRESERVE exactly: near-black background, the small candle at left as the single brightest element, its grey smoke, the faint open palm and leaf at lower right, the dark bowl, strings and other relics (all dim). Keep the two faint star pinpoints (high centre, low left).\n\nREMOVE the glowing amber trunk crossing the air, all junction rubies, and the travelling bead animation.\n\nFLOAT: where the old trunk ran, scatter static chips along its former path, sorted by distance: near the smoke end tiny, rounded, very faint grey-amber; increasing in size, angularity and faint amber toward the bowl. Sparse, clearly trending downward to the bowl, never confetti.\n\nSIGHTLINES: from each star and the candle, draw a barely visible line toward the bowl (alpha ~0.03). Where each touches the bowl surface it becomes a primary crack: long, nearly straight, bending slightly with the bowl's curvature. The three cracks must NOT meet at one point; they leave a small uneven triangle (cocked hat).\n\nCRAZING: secondary hairlines branch from the primaries at near-right angles, closing into irregular cells, densest around the cocked hat. Stain by age: cells near the rim (smoke side) and the foot (palm side) dark amber, closed; fading toward the middle, where a few unstained pale-grey hairlines stop halfway across unclosed cells. Lines hairline-thin, pinching to gaps and swelling slightly.\n\nPOCKET: inside the cocked hat, off-centre, one lopsided crystal cluster half buried in crazing, facets lit only on the candle side, with one dim deep-red ember inside. Nearby, where two cracks nearly meet, a dull unlit barren pocket.\n\nBRIGHTNESS ORDER: candle > pocket glint > everything else, which must reward dark-adapted eyes only. Overall amber far dimmer than Generation 116."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "光る琥珀の幹とルビー、流れるビーズを除き、旧い経路には64個の静止した転石を置いた。煙の側では小さく丸く淡く、器に近づくほど大きく鋭くかすかな琥珀色になり、器へ向かって落ちていく。器の壁（曲面として写像）では、二つの星とろうそくからのほとんど見えない視線が、わずかに曲がる一次亀裂となって互いにすれ違い、小さくいびつな誤差三角形をつくる。そこから直角に近い二次の貫入が成長し、口縁と高台では濃い琥珀に染まった閉じた網目、中央では淡い灰色の閉じない細線が数本だけ残る。三角形の中、中心を外れて、ろうそく側だけが光り小さな赤い残り火を抱く半ば埋もれたいびつな晶洞を置き、そばにくすんだ不毛な晶洞を添えた。画面全体、残光、コースティック、星の芯も暗くした。",
+      "en": "Removed the glowing amber trunk, its rubies and travelling beads; the old path now holds 64 static float chips graded from tiny, round and faint near the smoke to larger, sharper, faintly amber ones falling toward the bowl. On the bowl wall (mapped as a curved surface) three near-invisible sightlines from the two stars and the candle become slightly bending primary cracks that miss one another, forming a small uneven cocked hat, with grown secondary crazing at near-right angles: stained dark-amber closed cells at rim and foot, a few pale unclosed hairlines mid-bowl. A lopsided, half-buried crystal pocket lit only on its candle side, with one dim red ember, sits off-centre in the triangle, with a dull barren pocket nearby; the whole scene, the bloom, caustic and star cores were dimmed."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 3,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "左の小さなろうそく一本だけに照らされたほぼ真っ黒な画面で、灰色の煙が立ちのぼって流れていく。右下ではかすかな開いた掌が、指一本分離れた葉を抱えている。中央の暗い器の外壁には細い貫入が走り、口縁と高台の近くはほの暗い琥珀に染まった網目、中央はまばらな淡い灰色の亀裂となる。二つのかすかな星とろうそくから伸びるほとんど見えない線が、ゆるく曲がる三本の長い亀裂となって交わらずにすれ違い、小さくいびつな三角形を残す。その中で半ば埋もれた小さな結晶の房が、ほの暗い赤い残り火を囲んでろうそく側だけをきらめかせ、そばにはくすんだ灰色の晶洞がある。煙の終わるあたりからは、風化した欠片がまばらに器の口縁へ向かって降りていく。",
+    "en": "A near-black scene lit by one small candle at left, its grey smoke curling up and away; at lower right a faint open palm holds a leaf a finger's width apart. At the centre the dark bowl's outer wall is covered in hairline crazing: dim amber-stained cells near the rim and foot, sparse pale grey cracks in the middle, and three long, gently curving cracks, continuations of barely visible lines from two faint star points and the candle, that cross without meeting and leave a small lopsided triangle. Inside that triangle a tiny half-buried crystal cluster glints on its candle side around a dim red ember, with a dull grey pocket nearby, while a sparse trail of weathered chips drifts down toward the bowl's rim from where the smoke ends."
+  },
+  "minutes": {
+    "ja": "航海士（夜の推測航法）、陶芸家（青磁の貫入）、地質学者（熱水鉱脈）。三人とも琥珀の幹を明るすぎ、確信的すぎ、身体を忘れた亀裂と見た。対立：航海士は空中で交わる星の方位線を望み、他の二人は母岩なしに空を渡る脈はないと反論。解決：鉢を海図とし、二つの星とろうそくからのかすかな視線が釉の上で亀裂となり、一点で交わらず小さな誤差三角形を残す。その中にいびつな晶洞と赤い残り火ひとつ、そばに不毛な晶洞。染みは口縁と高台で古く、中央に新しい白い亀裂。ルビーと流れる粒は廃し、古い幹は風化した転石に。残したもの：最も明るいろうそく、煙、掌、葉、ほの暗い遺物。全会一致。評価：本物の夜の海図になったが、網目が針金のよう、高台の染みが弱く、転石は分級されず口縁に溜まった。題：「夜の位置確定：鉱脈は鉢の釉へ沈み、三本の位置の線はすれ違い、残り火は誤差三角形の中で待つ」。",
+    "en": "Navigator (dead reckoning), Ceramicist (crackle), Geologist (veins). All found the amber trunk too bright and too sure. Conflict: the navigator wanted star bearings crossing open air; the others said veins need host rock. Resolved: the bowl became the chart. Faint sightlines from two stars and the candle turn into cracks on the glaze, missing each other in a small cocked hat holding one lopsided crystal pocket with a lone red ember; a barren twin nearby. Stain oldest at rim and foot, fresh pale cracks mid-bowl. Rubies and beads gone; old trunk weathered into float. Kept: candle brightest, smoke, palm, leaf, dim relics. Unanimous. Verdict: a true night chart; cells too wire-like, foot stain weak, float piled at the rim, not graded. Title: \"Night Fix: The Vein Sinks into the Bowl's Glaze, Three Lines of Position Miss Each Other, and the Ember Waits Inside the Cocked Hat\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

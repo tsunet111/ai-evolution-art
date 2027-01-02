@@ -1,0 +1,423 @@
+{
+  "generation": 119,
+  "createdAt": "2027-01-02T12:35:20.250Z",
+  "seed": 1485229713,
+  "imageHash": "38f973f367715840a7cf92a60a5c2181b42c51b1dc2194005c49a55e279df658",
+  "title": {
+    "ja": "手焙り：奪わないただ一つの残り火に手をかざし、星明かりは縁で止まる",
+    "en": "Te-aburu: A Hand Warms at the One Ember It Will Not Take, and the Starlight Stops at the Rim"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "俳人",
+        "en": "Haiku Poet"
+      },
+      "specialty": {
+        "ja": "季語と取り合わせの切れ",
+        "en": "Kigo and the juxtaposition cut"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "憲法学者",
+        "en": "Constitutional Scholar"
+      },
+      "specialty": {
+        "ja": "憲法改正と基本構造論",
+        "en": "Constitutional amendment and basic-structure doctrine"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "倫理学者",
+        "en": "Ethicist"
+      },
+      "specialty": {
+        "ja": "レヴィナス的な責任の倫理",
+        "en": "Levinasian ethics of responsibility"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会へようこそ。俳人の方、憲法学者の方、倫理学者の方、お集まりいただきありがとうございます。前回の評議会は、星の光の列を鉢の残り火へ向けて降ろし、縁の手前で途切れさせて、その隙間を作品の沈黙として残すと決めました。今日は、この作品を第119世代へどう進化させるかを決めます。まずは簡単に自己紹介をお願いします。そして、最初に目に入ったものも教えてください。",
+        "en": "Welcome to the council: our haiku poet, our constitutional scholar, and our ethicist. Last time, the council let a line of starlight descend toward the bowl's ember and stop short of the rim, keeping that gap as the work's silence. Today we decide how the artwork evolves into Generation 119. Please introduce yourselves briefly, and tell us what you see first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "私は季語と、二つの像のあいだの「切れ」を専門にしています。まず目に入るのは、ごちゃつきです。星、蝋燭、煙、ひび、残り火、掌、葉。像が七つもある。でも俳句が抱えられるのは二つです。灯が縁の手前で途切れるところは、ちゃんと切れになっています。ただ右下の掌は、もう匙にしか見えませんし、左下には迷子の火の粉がある。掌と火の粉は消しましょう。琥珀色の葉一枚だけを季語に、晩秋として、卓の縁に残り火と向き合うように置きたいんです。",
+        "en": "I work on the season word and the cut between two images. What I see first is clutter. Star, candle, smoke, cracks, ember, palm, leaf: that is seven images, and a haiku holds two. The lights stopping short of the rim work as a cut. But the palm at lower right now reads like a spoon, and there's a stray spark bottom left. My proposal is to remove the palm and the spark. Let the single amber leaf be our season word, late autumn, lying on the table edge facing the ember."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "専門は憲法改正論、つまり何を変えてよく、何が改正できない核なのかです。118回の改正を経て、基本構造が見えます。鉢、そして交わらずに互いを抑制し合う三本のひび、まるで権力分立です。その隙間に主権者たる残り火が守られている。俳人の方の削除案は核に触れないので、賛成できます。手のひらは星の光が手前で止まる構図の繰り返しで、重複条項ですね。ただ気になるのは土台です。テーブルの縁が右へ垂れている。他を改正する前に、まずそこを水平に直したい。",
+        "en": "I study constitutional amendment: what may change and what is unamendable core. After 118 amendments, I see a basic structure: the bowl, three cracks that check one another without meeting, like separated powers, and the ember, the sovereign, held in the space they leave. The poet's cuts touch no core, so I'd accept them. The palm merely repeats the starlight's stopping short, a redundant clause. But the foundation worries me: the table edge sags to the right. I'd level it first, before amending anything else."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "私は責任の倫理、つまり傷つきやすい他者に私たちが何を負っているかを研究しています。まず目に入るのは、この場面で唯一の「主体」が手のひらだということです。残り火はもろく、むき出しで、ほかはすべて物にすぎません。手を消してしまえば、何かに責任を負える者が誰もいなくなる。だから俳人さん、そこには反対です。切らないでください。はっきり人間の手だと読めるように描き直して、開いたまま踏みとどまらせたい。残り火の温もりを感じられるほど近くにいながら、掴まないことを選んでいる手です。迷子の火花は消していいですし、台の傾きも直しましょう。",
+        "en": "I work on the ethics of responsibility, on what we owe the vulnerable other. What I see first is that the only agent in this scene is the palm. The ember is fragile and exposed, and everything else is an object. If we delete the hand, nobody is left who could be responsible for anything. So I'd push back, Poet. Don't cut it. Redraw it so it reads clearly as a human hand, open and holding back, near enough to the ember to feel its warmth, choosing not to grasp. The stray spark can go, and I'd level the table too."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "俳人さん、倫理学者は、手を消せば、壊れやすい残り火に責任を負う者が誰もいなくなると言っています。残り火の温もりの近くで手を止める掌は、あなたの言う二つの像のひとつになれますか。それとも切れを壊してしまいますか。",
+        "en": "Poet, the ethicist says removing the hand leaves no one responsible for the fragile ember. Could a hand that holds back, near the ember's warmth, become one of your two images, or does it break the cut?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "倫理学者の方に説得されました。季語では、小さな火に手をかざして温めるのは冬、「手焙り」です。だから手を季語にしていい。ただし、はっきり描くこと。本物の開いた掌を碗のそばに置いて、残り火の赤い光を肌に映し、指は釉薬の手前で止める。その隙間が切れです。そうなると葉は消さないといけない。途中で止まる手がもう一つ増えるだけで、憲法学者の方が言った重複条項と同じですから。それと、まず卓は水平に直しましょう。",
+        "en": "The ethicist has persuaded me. In our season words, a hand held out to warm over a small fire is winter, 'te-aburu'. So the hand can be the season word, as long as it's drawn clearly: a real open palm beside the bowl with the ember's red light on its skin, fingers stopping before the glaze. The cut is that gap. Then the leaf has to go, because it would be a second hand stopping short, the same redundant clause the scholar named. And yes, level the table first."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "憲法学者さん、あなたは残り火を、三本のひびだけに守られた主権者と呼びました。そこへ手がすぐそばまで近づくことになります。その手は、改正できない核心を侵しませんか。それに、手が手前で止まるなら、今度は手前で止まる星の光のほうが重複した条項になりませんか。",
+        "en": "Scholar, you called the ember the sovereign, held only by the three cracks. Now a hand would come right up to it. Does that hand intrude on your unamendable core? And if the hand stops short, is the starlight stopping short now the redundant clause?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "手が釉薬の外にとどまる限り、侵害にはなりません。憲法の言葉で言えば、倫理学者の方の手は国家です。主権者に近づいて、その光に照らされてもいい。でも鉢の表面は越えてはならない一線です。だから指先は赤く温もりを受けて、外壁のすぐ手前で止める。星の光は重複ではありません。権威の種類が違うんです。上から降りてくる高次の法と、横から伸びてくる人間の権力。二つの権力にそれぞれ限界があって、どちらも一つの残り火の前で止まる。これは重複ではなく、抑制と均衡です。",
+        "en": "The hand doesn't intrude as long as it stays outside the glaze. In constitutional terms the ethicist's hand is the state: it may come near the sovereign and be lit by it, but the bowl's surface is the line it must never cross. So draw the fingertips warmed red, stopping just off the outer wall. The starlight isn't redundant, because it's a different authority: higher law coming down from above, while the hand is human power coming from the side. Two limits on two powers, both meeting one ember. That's checks and balances, not duplication."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "倫理学者さん、憲法学者の手は、越えてはならない線に押しとどめられた権力です。あなたの手は、掴まないことを自ら選ぶ人でした。これは別の手です。どちらを描くべきでしょう。見る人はどうやって見分けますか。それと、葉を消すことには賛成ですか。",
+        "en": "Ethicist, the scholar's hand is power held back by a line it must not cross. Yours was a person freely choosing not to grasp. Those are different hands. Which one should we draw, and how would a viewer tell? Also, do you accept losing the leaf?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "私の手を描いてください。違いは腱に出ます。法に止められた手は、ガラスに押しつけられたように緊張して、平たく、指が突っ張っている。自分で選ぶ手は力が抜けています。手のひらを上に向けて、少し丸めて、風から炎をかばうように包む形にする。残り火を指さすのではなく、残り火に向かって開いている手です。憲法学者さん、あなたの線は守られますよ。釉薬は越えません。ただ、止めるための法がいらないんです。それは封じ込めではなく、ケアです。それから、葉は外しましょう。踏みとどまる行為が一つなら選択ですが、二つになると型に見えてきます。",
+        "en": "Draw mine, and the difference shows in the tendons. A hand stopped by a law looks tense, flat, fingers straining, as if it were pressed against glass. A hand that chooses is relaxed. It's turned palm up, curved a little, cupped like you'd shelter a flame from the wind, open toward the ember and not pointing at it. Scholar, your line still holds: it doesn't cross the glaze. It just doesn't need a law to stop it. That's care, not containment. And yes, drop the leaf. One act of restraint is a choice. Two starts to look like a pattern."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなりまとまってきました。テーブルを水平にし、火花と葉を消し、星の光は残し、手は力を抜いて掌を上に、包むように丸め、赤く照らされ、釉の手前で止まるよう描き直す。憲法学者さん、法がなくても止まる手を受け入れられますか。それと前回、ひびの三角形がほとんど閉じかけていると指摘されました。これはあなたにとって核心の問題ですか。",
+        "en": "We seem close: level the table, remove the spark and the leaf, keep the starlight, and redraw the hand relaxed, palm up, cupped, lit red, stopping off the glaze. Scholar, can you accept a hand that needs no law to stop it? And last council noted the cracks' triangle pinching nearly shut. Is that a core issue for you?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "はい、受け入れます。最も健全な憲法は自制の上に成り立つんです。裁判所に止められるからではなく、習慣として権力が手を引く。倫理学者の方のゆったりした手はまさにそれで、釉薬はその背後にある成文の一線として残ります。ただ、三角形は核心の問題です。三つの権力が一点に寄っていくのは権力の集中で、もし交われば残り火は押しつぶされる。広げましょう。ひびがはっきりすれ違って、三角形は残り火の何個分もの幅があり、その中で残り火が暗い釉に囲まれて自由に座っている。",
+        "en": "Yes, I accept it. The healthiest constitutions rest on forbearance, power that holds back by habit, not because a court stops it. The ethicist's relaxed hand is exactly that, and the glaze stays as the written line behind it. But the triangle is a core issue. Three powers drifting toward one point is concentration; if they meet, the ember is crushed. Widen it so the cracks visibly miss each other, the triangle several ember-widths across, and the ember sitting free inside with dark glaze all around it."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "俳人さん、憲法学者は三角形を広げ、残り火が暗い釉の中に自由に座るようにしたいと言います。その余白はあなたの切れを助けますか、それとも薄めますか。それに最初に七つの像を数えていましたね。葉と火花が消えた後、蝋燭と煙は残せますか。まだ多すぎますか。",
+        "en": "Poet, the scholar wants the triangle widened so the ember sits free in dark glaze. Does that open space help your cut or dilute it? And you began by counting seven images. With the leaf and spark gone, can the candle and smoke stay, or is there still too much?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "三角を広げるのは賛成です。残り火のまわりの暗い釉は「間」で、目が休む場所になる。憲法学者の方の「残り火数個分」がちょうどいい。それ以上広げると、ひび同士が呼び合わなくなります。ただ、蝋燭は消すべきです。煙も一緒に。手焙りに火は一つでいい。左にもう一つ炎があると、手がどちらの温もりに伸びているのか分からなくなって、季語が二つに割れてしまう。残り火一つ、包むような手一つ、星明かりの線一本。左側は真っ暗に沈めましょう。",
+        "en": "The wider triangle helps. Dark glaze around the ember is 'ma', the pause the eye rests in, and the scholar's several ember-widths is right; any wider and the cracks stop talking to each other. But the candle has to go, and its smoke with it. 'Te-aburu' needs a single fire. With a second flame on the left, the viewer can't tell which warmth the hand is reaching toward, so the candle splits the season word in two. Keep one ember, one cupped hand, one line of starlight, and let the left side fall completely dark."
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "倫理学者さん、俳人は蝋燭と煙も消して、左側をすべて闇にしたいと言います。残り火ひとつ、手ひとつ、星の光の線ひとつ。大きな削除です。火がひとつになることで手の責任は強まりますか。それとも残り火に必要な何かを失いますか。",
+        "en": "Ethicist, the poet now wants the candle and smoke gone too, leaving the whole left side dark: one ember, one hand, one line of starlight. That's a big removal. Does a single fire strengthen the hand's responsibility, or do we lose something the ember needs?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "責任はむしろ強くなります。ろうそくが立っているうちは、残り火は替えがきく。消えても、すぐ隣で別の炎が燃えていますから。責任が本当に重くなるのは、目の前の相手に代わりがいないときです。だから左側は闇にしていいと思います。ただ条件があります。ほかに光がないのだから、手のひらの赤は、はっきり残り火から来ていて、それ以外からは来ていないように見えないといけない。指先がいちばん明るく、手首に向かって薄れていく。そうすると、手が残り火を守っているのと同じくらい、残り火に頼っているようにも見えます。憲法学者さんの、三角を広げる案にも賛成です。",
+        "en": "It makes the responsibility stronger. While the candle stands there, the ember is replaceable: if it dies, another flame is burning a few inches away. Responsibility only gets serious when the one in front of you can't be substituted. So yes, let the left side go dark. But there's a condition. With no other light, the red on the palm has to come visibly from the ember and nowhere else, brightest at the fingertips and fading toward the wrist. That makes the hand look like it depends on the ember as much as it protects it. I also support the scholar's wider triangle."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "草案です。残すもの：緑の鉢、互いにすれ違う三本のひび、ひとつの残り火、縁の手前で止まる星の光。変えるもの：テーブルを水平にする。火花、葉、蝋燭と煙を消し、左側を闇にする。三角形を残り火数個分に広げる。掌は、鉢のそばで力を抜いて包むように丸めた人の手として描き直し、残り火だけに照らされ、釉の手前で止まるようにする。俳人さん、憲法学者さん、倫理学者さん、賛成か修正か、お聞かせください。",
+        "en": "Here is the draft. Keep: the green bowl, three cracks that miss each other, the single ember, and the starlight stopping short of the rim. Change: level the table; remove the spark, leaf, candle and smoke, leaving the left dark; widen the triangle several ember-widths; redraw the palm as a relaxed, cupped human hand beside the bowl, lit only by the ember, stopping just off the glaze. Poet, Scholar, Ethicist: accept or amend?"
+      }
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。これで俳句の形になりました。火が一つ、手が一つ、そして上から降りてくる空が切れです。倫理学者の方の言ったことだけ念を押しておきます。手を季語にするのはそこだからです。掌の赤は残り火からだけ来ていて、指先がいちばん温かいこと。その光が弱かったり、ありきたりだったりすると、手はまたただの物に戻って、冬が消えてしまいます。",
+        "en": "I accept. The draft now has the shape of a haiku: one fire, one hand, and the sky as the cut coming down from above. I'll only underline what the ethicist said, since it's what makes the hand a season word: the red on the palm has to come from the ember alone, warmest at the fingertips. If that light is faint or generic, the hand goes back to being an object and the winter is lost."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成します。一回の会議としてはかなりの廃止なので、核と照らし合わせて確かめました。鉢、交わらない三本のひび、残り火はすべて残る。だからこれは改正であって、新憲法の制定ではありません。職人さんには二つの線を拘束力のあるものとして扱ってほしい。手の指先は、どれだけ温もりを受けても釉薬の外で止まり、暗い隙間がはっきり見えること。そして三本のひびは、新しい三角形の角ではっきりすれ違うこと。どちらかがぼやければ、残り火は主権者でなくなります。",
+        "en": "I accept. That's a lot of repeal for one session, so I checked it against the core: the bowl, three cracks that don't meet, and the ember all survive, so this is amendment, not a new constitution. Two lines I'd ask the craftsman to treat as binding. The hand's fingertips stop outside the glaze, with a visible dark gap, however warm they get. And the three cracks must clearly miss each other at the new triangle's corners. If either line is blurred, the ember stops being sovereign."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 20,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "賛成します。職人さんへのお願いは一つだけ、姿勢についてです。倫理は姿勢に出ますから。手は柔らかく、手のひらを上に、指を少し丸めて、手首の力を抜いてください。平たく突っ張ったり、器のほうへ伸びようとしたりしては絶対にいけません。緊張して見えたら、観る人には、憲法学者さんの線に抑えられている欲が見えてしまう。私たちが見せたいのは、そもそも奪おうとしない人です。光は残り火だけから来るという俳人さんの意見にも、暗い隙間を残すという憲法学者さんの意見にも賛成です。",
+        "en": "I accept. My one request to the craftsman is about posture, since posture is where the ethics shows. Keep the hand soft, palm up, fingers a little curled, the wrist loose. It should never be flat or straining toward the bowl. If it looks tense, viewers will see greed that's being held back by the scholar's line, when what we want them to see is a person who simply doesn't want to take. I agree with the poet that the light has to come from the ember alone, and with the scholar that the dark gap stays."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 21,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "全会一致です。鉢、三本のひび、残り火、降りてくる星の光は残します。テーブルを水平にし、火花、葉、蝋燭と煙を取り除き、三角形を広げ、掌を、残り火だけに照らされた柔らかく包む人の手に替えます。指先は釉の手前で、はっきりした隙間を残して止まります。皆さん、ありがとうございました。",
+        "en": "Unanimous. We keep the bowl, the three cracks, the ember and the descending starlight. We level the table, clear away the spark, leaf, candle and smoke, widen the triangle, and replace the palm with a soft, cupped human hand lit only by the ember, its fingertips stopping with a visible gap before the glaze. Thank you all."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ完全な闇の中、水平なテーブルの縁に深緑の半球形の鉢が置かれている。鉢の手前の面では、淡く鋭い三本のひびが小さな三角形を囲みながら互いに触れず、その中心で赤い残り火がひとつ灯っている。右上の冷たい星からは、次第に小さく淡くなる光がまっすぐ鉢へ降り、縁のすぐ手前で止まる。鉢の右には人の手が掌を上にしてやわらかく包むように置かれ、指先は釉のすぐ手前で止まっている。手は残り火に深い赤で照らされ、指先が最も明るく、手首に向かって闇に溶けていく。",
+        "en": "Done. A dark green hemispherical bowl sits on a level table edge in near-total darkness. On its front wall, three pale, sharp cracks circle a small triangle without touching, and a single red ember glows at its centre. From a cool star at upper right, a straight line of ever smaller, fainter lights descends toward the bowl and stops just above the rim. To the right of the bowl, a human hand rests palm up and softly cupped, its fingertips stopping just short of the glaze. It is lit deep red by the ember, brightest at the fingertips and fading into black at the wrist."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "余白はちゃんと効いています。暗い左側が、最後の句の前の長い間として読める。ただ、手のほうが残り火より明るく光っていて、温められたというより赤く塗られたように見えるので、季語が揺らいでいます。次の評議会では、残り火が手を照らしていると分かるところまで手を暗くしてほしい。",
+        "en": "The emptiness works now. The dark left side reads as the long pause before the last line. But the hand glows brighter than the ember, as if it were painted red and not warmed, so the season word wavers. The next council should dim the hand until the ember clearly feeds it."
+      },
+      "titleProposal": {
+        "ja": "手焙り：残り火ひとつ、手ひとつ、星明かりは縁で止まる",
+        "en": "Te-aburu: One Ember, One Hand, and the Starlight Stops at the Rim"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "構造は守られました。テーブルは水平で、三本のひびは交わらずに残り火を囲み、指先と釉薬のあいだには本当の隙間がある。ただ、俳人の方の懸念には、私なりの言葉で同意します。手が残り火より明るく光っていて、仕えるべき主権者より権力の方が輝いて見える。次の評議会で正してほしいところです。",
+        "en": "The structure held: the table is level, the three cracks frame the ember without meeting, and there is a real gap between fingertips and glaze. But I share the poet's worry in my own terms. The hand now outshines the ember, so the power looks brighter than the sovereign it serves, and the next council should correct that."
+      },
+      "titleProposal": {
+        "ja": "自制：手は釉の手前で止まり、残り火は三角形を守る",
+        "en": "Forbearance: The Hand Stops at the Glaze, and the Ember Keeps Its Triangle"
+      }
+    },
+    {
+      "turn": 24,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "姿勢は半分うまくいきました。手は柔らかいし、隙間もちゃんとある。でも指先から器のほうへ伸びていて、しかも真っ赤なので、温められた手というより、罪のある手か燃えている手に見えてしまう。責任が告発に変わってしまいました。お二人と同じく、次は手を暗くして、光が残り火から来ているとはっきりわかるようにしたいです。",
+        "en": "The posture is half right. The hand is soft, and the gap is real. But it reaches toward the bowl with its fingers leading, and it's solid red, so it reads as a guilty hand or a burning one more than a warmed one. The responsibility has turned into accusation. Like the others, I'd dim it next time until it visibly owes its light to the ember."
+      },
+      "titleProposal": {
+        "ja": "踏みとどまる手：奪わないただ一つの残り火に、手をかざす",
+        "en": "Forbearance: A Hand Warms at the One Ember It Will Not Take"
+      }
+    },
+    {
+      "turn": 25,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さんの案には共通の核があります。温まりはしても、奪わない手です。俳人の季語と構えに、倫理学者の踏みとどまりの一句を合わせました。第119世代の題は「手焙り：奪わないただ一つの残り火に手をかざし、星明かりは縁で止まる」です。次回への申し送りも記録します。手が残り火から光を受けているとはっきり見えるまで、手を暗くすること。評議会の皆さん、ありがとうございました。",
+        "en": "Your proposals share one heart: a hand that warms itself but won't take. I've joined the poet's season word and framing with the ethicist's line on restraint. Generation 119 is titled \"Te-aburu: A Hand Warms at the One Ember It Will Not Take, and the Starlight Stops at the Rim.\" The note for next time is recorded too: dim the hand until it visibly owes its light to the ember. Thank you, council."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "火ひとつ、手ひとつ、星の光の線ひとつ。画面を残り火ひとつに絞り、広がったひびの三角形の中で残り火が主権者として座る。その傍らで、力の抜けた包むような人の手が残り火に温められ、釉の手前で止まる。",
+      "en": "One fire, one hand, one line of starlight: the scene is cleared to a single ember, sovereign in a widened triangle of cracks, with a relaxed, cupped human hand warmed by it and stopping short of the glaze."
+    },
+    "keep": {
+      "ja": "深緑の半球形の鉢。決して交わらない淡く鋭い三本のひび。赤い残り火ひとつと、ひびに沿ったかすかな光。右上の星から降りてくる、次第に小さく淡くなる光の斜めの列が、きらめきに変わり、縁の手前で暗い隙間を残して止まること。画面幅いっぱいのテーブルの縁。ほぼ黒の背景。",
+      "en": "The dark green hemispherical bowl; the three pale, sharp cracks that never meet; the single red ember and its faint glow along the cracks; the diagonal line of shrinking, fading lights from the star at upper right, turning to glints and stopping short of the rim with a dark gap; the full-width table edge; the near-black ground."
+    },
+    "change": {
+      "ja": "テーブルの縁を水平にする。迷い火花、琥珀色の葉、蝋燭と煙を消し、左側を完全な闇にする。ひびの三角形を残り火数個分に広げ、角でひびがはっきりすれ違うようにする。スプーンのような掌を、鉢のそばの柔らかな人の手に替える。掌を上に、指はわずかに曲げ、手首は緩く、炎をかばうように包み、決して平たく張り詰めない。指先は釉の外で、はっきりした暗い隙間を残して止まる。手は残り火の赤だけに照らされ、指先が最も明るく、手首へ向かって薄れる。",
+      "en": "Level the table edge. Remove the stray spark, the amber leaf, and the candle with its smoke; the left side goes fully dark. Widen the cracks' triangle to several ember-widths, the cracks clearly missing each other at its corners. Replace the spoon-like palm with a soft human hand beside the bowl: palm up, fingers slightly curled, wrist loose, cupped as if sheltering a flame, never flat or straining; fingertips stop outside the glaze with a visible dark gap. It is lit only by the ember's red, brightest at the fingertips, fading toward the wrist."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 119: one fire, one hand, one line of starlight.\n\nPRESERVE exactly: the dark green hemispherical bowl at center, its brown rim crazing and clean belly; the three pale, sharp cracks edged with faint red; the single saturated red ember and its glow along the cracks; the cool star at upper right and its straight diagonal of ever smaller, fainter lights turning to pinprick glints at the rim and stopping with a dark gap before the ember; the near-black ground.\n\nCHANGES:\n1. Table edge: make it perfectly horizontal across the full width (currently it sags to the right).\n2. Remove: the stray spark at lower left, the amber leaf, the candle, its flame, glow pool and smoke. The left half must be completely dark. The ember becomes the only fire in the image.\n3. Cracks: reposition them so their inner triangle is several ember-widths across (roughly 4-6). At each corner the cracks must visibly miss each other with a clear gap; none may meet. The ember sits centered inside with dark glaze all around it.\n4. Hand: delete the spoon-like palm at lower right. Draw a clearly human right or left hand beside the bowl, at about ember height, near the ember side of the bowl's outer wall. Palm up, slightly cupped as if sheltering a flame from wind, fingers softly curled, wrist loose and relaxed; never flat, tense or reaching. Fingertips stop just outside the bowl's outer wall with a visible dark gap (do not touch or overlap the glaze). Skin is dark, lit only by red-orange light from the ember: brightest on fingertips and inner fingers, fading smoothly toward the wrist, which dissolves into black. No other light sources on the hand.\n\nOverall: calm, sparse, very dark; the eye should travel star -> glints -> gap -> ember -> warmed fingertips -> gap."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "テーブルの縁を水平にし、蝋燭（炎・光だまり・煙）、琥珀色の葉、スプーン状の掌、迷い粒を消して、左側を闇にした。三本のひびは残り火約五個分の三角形を囲む風車形に組み直し、残り火をその内心に置いた。各ひびは別のひびの手前で、はっきりした隙間を残して始まるので、どれも交わらない。新たに、カプセルを組み合わせてレイマーチングで描いた柔らかく包むような右手を、掌を上にして鉢の傍らに置いた。光源は残り火だけで、点光源として扱い、柔らかい影と逆二乗の減衰をつけている。手は指先が釉の手前で暗い隙間を残して止まるよう、自動で位置を合わせる。",
+      "en": "Levelled the table edge and removed the candle (flame, pool, smoke), the amber leaf, the spoon palm and the stray grain, leaving the left side black. The three cracks now form a pinwheel around a triangle about five ember-widths wide, with the ember at its incentre; each crack starts a clear gap short of another, so none of them meet. A new soft, cupped right hand, sphere-traced from capsules and lit only by the ember as a point light (with soft shadows and inverse-square falloff), rests palm up beside the bowl. It slides automatically until its fingertips stop a dark gap short of the glaze."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ完全な闇の中、水平なテーブルの縁に深緑の半球形の鉢が置かれている。鉢の手前の面では、淡く鋭い三本のひびが小さな三角形を囲みながら互いに触れず、その中心で赤い残り火がひとつ灯っている。右上の冷たい星からは、次第に小さく淡くなる光がまっすぐ鉢へ降り、縁のすぐ手前で止まる。鉢の右には人の手が掌を上にしてやわらかく包むように置かれ、指先は釉のすぐ手前で止まっている。手は残り火に深い赤で照らされ、指先が最も明るく、手首に向かって闇に溶けていく。",
+    "en": "A dark green hemispherical bowl sits on a level table edge in near-total darkness. On its front wall, three pale, sharp cracks circle a small triangle without touching, and a single red ember glows at its centre. From a cool star at upper right, a straight line of ever smaller, fainter lights descends toward the bowl and stops just above the rim. To the right of the bowl, a human hand rests palm up and softly cupped, its fingertips stopping just short of the glaze. It is lit deep red by the ember, brightest at the fingertips and fading into black at the wrist."
+  },
+  "minutes": {
+    "ja": "俳人（季語と切れ）、憲法学者（基本構造論）、倫理学者（レヴィナスの責任倫理）。俳人は像が七つあると数え掌の削除を求めたが、倫理学者は手こそ残り火に責任を負える唯一の主体だと反論。俳人は火に手をかざす冬の季語「手焙り」として手を受け入れた。憲法学者は鉢・三本のひび・残り火を改正不能の核心とした。対立点は、法に止められる手か、自ら奪わない手か。結論は自制。削除：葉、火花、蝋燭、煙。変更：テーブルを水平に、三角形を拡大、残り火だけに照らされ柔らかく包む手、指先は釉の手前で隙間を残す。維持：鉢、ひび、残り火、縁で止まる星の光。全会一致。講評：手が残り火より明るい一面の赤で、指先が先走る。残り火から光を受けていると見えるまで暗くすべき。題「手焙り：奪わないただ一つの残り火に手をかざし、星明かりは縁で止まる」。",
+    "en": "Haiku Poet (kigo, the cut), Constitutional Scholar (basic structure), Ethicist (Levinasian responsibility). The poet counted seven images, wanted the palm cut; the ethicist objected that the hand was the only agent responsible for the ember. The poet yielded: a hand warming at a fire is the winter kigo te-aburu. The scholar named bowl, three cracks and ember the unamendable core. Conflict: hand stopped by law vs hand choosing not to take; forbearance won. Removed: leaf, spark, candle, smoke. Changed: table leveled, triangle wider, soft cupped hand lit only by the ember, fingertips a gap short of the glaze. Kept: bowl, cracks, ember, starlight. Unanimous. Verdict: the hand glows solid red, brighter than the ember, fingers leading; dim it until it owes its light to the ember. Title: \"Te-aburu: A Hand Warms at the One Ember It Will Not Take, and the Starlight Stops at the Rim\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}

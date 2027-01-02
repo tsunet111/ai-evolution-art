@@ -1,0 +1,405 @@
+{
+  "generation": 118,
+  "createdAt": "2027-01-02T06:36:18.331Z",
+  "seed": 1595020495,
+  "imageHash": "cfe9be84ff1032684dfd0192c13df769c995d16564c1c6c142c9938ffc85b2ba",
+  "title": {
+    "ja": "最終進入：最後の灯は縁の手前で途切れ、三本の新しいひびがすれ違うところで残り火が待つ",
+    "en": "Final Approach: The Last Lights Stop Short of the Rim, and the Ember Waits Where Three Fresh Cracks Miss Each Other"
+  },
+  "facilitator": {
+    "id": "F",
+    "name": {
+      "ja": "進行役",
+      "en": "Facilitator"
+    },
+    "emoji": "🎙️"
+  },
+  "experts": [
+    {
+      "id": "A",
+      "profession": {
+        "ja": "詩人",
+        "en": "Poet"
+      },
+      "specialty": {
+        "ja": "俳句の切れと余白",
+        "en": "Haiku: the cut and silence"
+      },
+      "emoji": "🔷"
+    },
+    {
+      "id": "B",
+      "profession": {
+        "ja": "パイロット",
+        "en": "Airline Pilot"
+      },
+      "specialty": {
+        "ja": "夜間有視界進入（長距離機長）",
+        "en": "Night visual approaches, long-haul captain"
+      },
+      "emoji": "🔶"
+    },
+    {
+      "id": "C",
+      "profession": {
+        "ja": "鑑定士",
+        "en": "Art Appraiser"
+      },
+      "specialty": {
+        "ja": "古陶磁の真贋鑑定と来歴",
+        "en": "Antique ceramics authentication and provenance"
+      },
+      "emoji": "🟣"
+    }
+  ],
+  "transcript": [
+    {
+      "turn": 1,
+      "phase": "open",
+      "speaker": "F",
+      "text": {
+        "ja": "こんばんは。詩人さん、パイロットさん、鑑定士さん、ようこそお集まりくださいました。前回の評議会では、鉢を夜の海図に変え、三本の位置の線が釉のひびとなって、ひとつの赤い残り火のまわりですれ違うようにしました。今日は、この作品を第118世代へどう進化させるかを決めます。まずはお一人ずつ自己紹介をお願いします。",
+        "en": "Good evening, and welcome to our Poet, our Airline Pilot, and our Art Appraiser. Last time, the council turned the bowl into a night chart, where three sightlines became glaze cracks that miss each other around a lone red ember. Today we decide how the work evolves into Generation 118. Please introduce yourselves first."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自己紹介と第一印象",
+        "en": "Introductions and first impressions"
+      }
+    },
+    {
+      "turn": 2,
+      "phase": "intro",
+      "speaker": "A",
+      "text": {
+        "ja": "俳人です。専門は「切れ」、つまり二つの像のあいだの沈黙です。この絵は名詞が多すぎる句に見えます。弦、箱、管、欠片、葉、掌、みんな一度に喋っている。一番いい一行は隠れています。触れそうで触れない三本のひび。あのすれ違いこそ本物の切れなのに、中の残り火は小さすぎて季語になれていない。右側の雑音を削ぎ、黒い空は空のまま残して、あの隙間と残り火だけに目が落ちていくようにしたいですね。",
+        "en": "I'm a haiku poet; my craft is the cut, the kireji, the silence between two images. Reading this, I see a poem with too many nouns: harp strings, boxes, tubes, chips, a leaf, a palm, all speaking at once. The best line is hidden: three cracks that almost meet. That near-miss is a true cut, but the ember inside it is too small to be the seasonal word. I'd strip the clutter at right, let the black sky stay empty, and make that gap and its ember the one thing the eye must fall into."
+      }
+    },
+    {
+      "turn": 3,
+      "phase": "intro",
+      "speaker": "B",
+      "text": {
+        "ja": "長距離路線の機長で、専門は夜間の有視界進入です。この絵はまさに教科書どおりのブラックホール錯覚ですね。広い暗闇があって、地平線がなくて、光がぽつぽつ散らばっているだけ。目がどこが地面なのか判断できません。俺なら低く短く降ろしたい。詩人さん、右側のごちゃごちゃを削るのは賛成です。でも何もない空には、降りていくための手がかりが一つ要る。上の星から誤差三角形まで、かすかな光の列を段々に下ろしてグライドパスを作り、残り火を接地点にしたいんです。",
+        "en": "Long-haul captain; my specialty is night visual approaches. What I see is a textbook black-hole illusion: a huge dark void, no horizon, a few scattered lights, and my eye can't judge where the ground is. I'd bring it in low and short. Poet, I agree we cut the clutter at right, but an empty sky needs one cue to descend on. I'd give the eye a glide path: a faint row of lights stepping down from the upper star into the cocked hat, so the ember becomes the touchdown point."
+      }
+    },
+    {
+      "turn": 4,
+      "phase": "intro",
+      "speaker": "C",
+      "text": {
+        "ja": "古陶磁の鑑定をしています。釉薬は、どんな書類よりも先に年代を語ってくれます。この鉢は、物として見ると合格できません。貫入がこれほど均一で、針金のように細く、むらなく広がっていると、写し物に見えるんです。本物の古さは不均一なものです。パイロットさん、グライドパスは、後から足した灯りではなく、使い込まれた痕として読めるなら受け入れます。手が触れた縁には貫入を濃く染みさせ、その下はほとんど無傷にして、三本の亀裂だけを新しく白い割れにしたい。そうすれば残り火は、鉢がいま本当に割れつつある、ただ一か所に座ることになります。",
+        "en": "I authenticate antique ceramics; a glaze tells me its age before any paper does. As an object, this bowl fails: crazing that uniform, wire-thin, evenly spread, reads as a reproduction. Genuine age is uneven. Pilot, your glide path I'd accept only if it reads as wear, not added lights. I'd make the crazing dense and stained where hands touched the rim, nearly clean beneath, and let the three cracks be the only fresh, pale fractures, so the ember sits in the one place the bowl is actually breaking now."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "自由討議（最大9ターン）",
+        "en": "Open discussion (max 9 turns)"
+      }
+    },
+    {
+      "turn": 5,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "詩人さん、パイロットさんは星から隙間へ降りていく光の列を求めていて、あなたは空を空のままにしたい。その進入路はあなたの沈黙を壊しますか、それとも切れそのものになり得ますか。それと、あの残り火が季語になるには何が必要でしょう。",
+        "en": "Poet, the Pilot wants a row of lights stepping down from the star into the gap; you want the sky left empty. Does a glide path ruin your silence, or could it become the cut itself? And what would make that ember big enough to be your seasonal word?"
+      }
+    },
+    {
+      "turn": 6,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "一列に並んだ灯は文章です。説明してしまう。でも機長、灯が一つずつ薄れて、鉢の少し手前で最後の二つが欠けて途切れるなら、目は何も描かれていない所へ落ち続ける。その未完の降下こそ切れです。鑑定士さん、そうなんです。残り火は大きくなる必要はない、唯一の「新しい温もり」であればいい。蝋燭を少し落とし、古い染みは冷たい茶色のまま、新しいひびの縁だけが、残り火が滲み出すように淡く赤く光る。",
+        "en": "A row of lights is a sentence; it explains. But Captain, if the lights fade out one by one and stop short, the last two missing just above the bowl, then the eye keeps falling where nothing is drawn. That unfinished descent is the cut. And Appraiser, yes: the ember doesn't need to be bigger, it needs to be the only warm thing that's new. Dim the candle a touch, keep the old stain cold brown, and let the fresh crack glow faintly red along its edges as if the ember were seeping out."
+      }
+    },
+    {
+      "turn": 7,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "機長、詩人さんは、途中で消えていき、鉢の少し上で最後の灯が欠ける進入路を提案しています。パイロットとして、最終灯のない進入でも目は着地できますか。それとも、それこそ先ほど警告された錯覚でしょうか。それと、ろうそくを少し暗くしたいそうです。受け入れられますか。",
+        "en": "Captain, the Poet offers you a glide path that fades out and stops short, with the last lights missing just above the bowl. As a pilot, is an approach with no final lights still something the eye can land on, or is that exactly the illusion you warned us about? And she wants the candle dimmed. Can you accept that?"
+      }
+    },
+    {
+      "turn": 8,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "正直に言うと、これなら降りられます。フレアに入ったら、どうせ進入灯はもう見ていなくて、目は滑走路の端に移るんです。だから灯火が途中で終わってもいい。ただし滑走路の端だけは見えていないといけない。詩人さんの言う、赤くにじむ新しいひび、あれがその端になります。細くて温かい縁が、地面がどこにあるかを教えてくれる。それがなければブラックホールで、俺はゴーアラウンドします。ろうそくを暗くするのは大賛成です。接地点の横に明るい光があると夜間視力が潰れますから。鑑定士さん、俺の灯火は釉のすり減ったきらめきにして、下りるほど数を減らして暗くしてください。",
+        "en": "Honestly, yes, I can land on it. In the flare you stop looking at approach lights anyway; your eyes move to the threshold. So the lights can end short, as long as the threshold is there. The Poet's red-glowing fresh crack is that threshold: a thin warm edge that tells me where the surface is. Without it, it's a black hole and I go around. And dim the candle, gladly. A bright light next to touchdown kills night vision. Appraiser, make my lights worn glints of glaze, fewer and dimmer as they descend."
+      }
+    },
+    {
+      "turn": 9,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "鑑定士さん、機長は光の列を「釉の擦り切れた輝き」としてあなたに託しました。でも列は星のある何もない空から始まり、そこには釉がありません。どうすれば後付けの飾りではなく本物の摩耗に見えるでしょう。それと、詩人さんは右側の雑多なものを取り除きたいそうです。実際にどれを外しますか。",
+        "en": "Appraiser, the Captain hands you the lights as worn glints of glaze. But they start up at the star, in open sky, where there is no glaze. How can they read as genuine wear and not added decoration? And the Poet wants the clutter at right stripped. Which of those objects would you actually remove?"
+      }
+    },
+    {
+      "turn": 10,
+      "phase": "discussion",
+      "speaker": "C",
+      "text": {
+        "ja": "もっともなご指摘です。空の中では摩耗にはなり得ないので、無理にそう見せるべきではありません。星そのものの光が落ちながら細っていくものとし、縁のすぐ上の最後の二つ三つだけが釉に引っかかった針先ほどの光になって、詩人さんが望む空白のところでちょうど消える。右側についてですが、私の仕事では、一つの品に付属物が多すぎるのは、誰かが来歴を水増ししている印です。竪琴の弦、箱、管、欠片は取り除きます。掌と葉は残します。あれは来歴がはっきりした唯一の遺物ですから。",
+        "en": "Fair challenge. In the sky they can't be wear, so they shouldn't try. Let them be the star's own light, thinning as it falls, and only the last two or three, just above the rim, turn into pinprick glints caught on glaze, gone exactly where the Poet wants the gap. As for the right side: in my trade, too many accessories on an object mean someone is padding the provenance. Remove the harp strings, the boxes, the tubing and the chips. Keep the palm and leaf; they're the one relic with a clear story."
+      }
+    },
+    {
+      "turn": 11,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "かなり近づいてきました。詩人さん、鑑定士さんは弦、箱、管、欠片を外し、掌と葉は残し、最後の輝きを縁のすぐ上、隙間の手前に置くと言っています。それで沈黙の量はちょうどいいですか。まだ切りたい名詞、あるいは戻したいものはありますか。",
+        "en": "We're close. Poet, the Appraiser cuts the harp strings, boxes, tubing and chips, keeping the palm and leaf, and puts the last glints just above the rim before the gap. Is that the right amount of silence, or is there still a noun you'd cut, or one of those you'd want back?"
+      }
+    },
+    {
+      "turn": 12,
+      "phase": "discussion",
+      "speaker": "A",
+      "text": {
+        "ja": "あと少し。左側の名詞を二つ削りたい。鉢の上に吊られた淡い円盤は、機長の降下を第二の月のように遮ってしまう。それと蝋燭の周りの針金の落書きと段々の輪郭線、あれは炎の呼吸を塞いでいます。煙は残して。煙は動詞だから。戻してほしいものはありません。掌と葉は残す。指一本分の隙間が、誤差三角形の隙間と韻を踏んでいるから。小さなすれ違いと、人間のすれ違い。それで一句になる。他は全部、その二つが呼び交わせるくらい暗く沈めてください。",
+        "en": "Almost. I'd cut two more nouns on the left: the pale hanging disc above the bowl, which interrupts the Captain's descent like a second moon, and the wire scribbles and stepped outline around the candle, which crowd its breath. Keep the smoke; smoke is a verb. And I want nothing back. The palm and leaf stay, because their finger's-width gap rhymes with the gap in the cocked hat. Two near-misses, one small, one human: that's the whole poem. Let everything else go dark enough that those two answer each other."
+      }
+    },
+    {
+      "turn": 13,
+      "phase": "discussion",
+      "speaker": "F",
+      "text": {
+        "ja": "機長、最後に確認させてください。円盤も右側の雑多なものもろうそくの周りの線も消えると、画面はさらに暗くなります。ブラックホール錯覚を警告されていましたね。赤く縁取られたひびと、鑑定士さんの言う濃く染みた縁だけで、目は地表をつかめますか。それとも、もう一つ手がかりを残す必要がありますか。",
+        "en": "Captain, a final check from you. With the disc, the right-side clutter and the candle scribbles gone, the scene gets even darker. You warned us about the black hole. Is the red-edged crack plus the Appraiser's dense, stained rim enough surface for your eye, or do you need one more cue kept?"
+      }
+    },
+    {
+      "turn": 14,
+      "phase": "discussion",
+      "speaker": "B",
+      "text": {
+        "ja": "詩人さん、あの円盤は消しましょう。その通りです。進入路の上にはぐれた光があると、パイロットはまさに高度を見誤るんです。染みの濃い縁が滑走路の両端を、赤いひびが接地の端を示してくれる。それで滑走路になります。ただ、もう一つだけ手がかりが要ります。地平線です。ろうそくと鉢が載っている、あのかすかな台の線を、画面の端から端まで、ほんのり光る程度に残してください。明るくしなくていい、消さないでほしいだけです。地平線があれば、上の暗闇はただの虚無じゃなくて空になる。詩人さんの静けさも、めまいじゃなく静けさのままでいられます。そうすれば安定して、着陸許可が出せます。",
+        "en": "Cut the disc, Poet, you're right; a stray light above the approach is exactly what makes pilots misjudge height. The stained rim gives me edges and the red crack gives me a threshold, that's a runway. But I need one more cue: a horizon. Keep the faint table line the candle and bowl stand on, running the full width, barely lit. Don't brighten it, just don't let it vanish. With a horizon, the darkness above becomes sky instead of a void, and the Poet's silence stays silence, not vertigo. Then I'm stable and cleared to land."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "採決",
+        "en": "Decision"
+      }
+    },
+    {
+      "turn": 15,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "皆さん、ありがとうございました。決定案をまとめます。残すもの：すれ違う三本のひびを持つ鉢、誤差三角形の中の残り火、ろうそくと煙、掌と葉、そして地平線として画面幅いっぱいのかすかな卓の線。変えるもの：弦、箱、管、欠片、吊られた円盤、ろうそくの周りの線を取り除く。ろうそくを少し暗くする。貫入を不均一にし、縁は濃く冷たい茶色に染め、下はほぼ無傷に。新しい三本のひびの縁をかすかに赤く光らせる。上の星から薄れていく光の列を降ろし、縁のすぐ上で数粒の釉の輝きに変わって、隙間を残して途切れるようにする。詩人さん、機長、鑑定士さん、この案で承認されますか、それとも修正がありますか。",
+        "en": "Thank you all. Here is my draft. Keep: the bowl with its three cracks that miss each other, the ember in the cocked hat, the candle and its smoke, the palm and leaf, and the faint full-width table line as a horizon. Change: strip the harp strings, boxes, tubing, chips, the hanging disc and the candle scribbles; dim the candle; make the crazing uneven, dense and cold-brown at the rim, nearly clean below; let the three fresh cracks glow faintly red at their edges; and add a fading line of starlight from the upper star that ends in a few glaze glints just above the rim, leaving a gap. Poet, Captain, Appraiser: accept or amend?"
+      }
+    },
+    {
+      "turn": 16,
+      "phase": "vote",
+      "speaker": "A",
+      "text": {
+        "ja": "賛成します。機長の地平線は正しい。切れには、それが横切る一本の線が要る。なければただの不在です。修正ではなく職人さんへのお願いを一つ。蝋燭を落としたあとも、残り火が画面で一番温かい点であること。ひびの縁の赤は残り火より淡くして、二つ目の火ではなく、残り火から滲み出しているように見せてください。",
+        "en": "I accept. The Captain's horizon is right; a cut needs a line to cut across, or it's just absence. One plea for the craftsman, not an amendment: the ember must remain the warmest point in the whole image once the candle is dimmed, and the red on the crack edges should be fainter than the ember itself, so it reads as seeping outward from it, not as a second fire."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 17,
+      "phase": "vote",
+      "speaker": "B",
+      "text": {
+        "ja": "賛成です。安定した進入になっています。地平線があって、縁が滑走路の両端、赤いひびが接地の端、そして残り火が接地点。詩人さんのお願いにも賛成です。残り火と同じくらい温かい光がもう一つあると、偽の接地点になってしまう。職人さんへの一言だけ、修正案ではありません。星の光の線は、ぶれずに一定の浅い角度で下ろしてください。そうすれば目はその線を信じて、隙間までずっと降りていけます。",
+        "en": "Accept. It's a stable approach: horizon, runway edges at the rim, threshold at the red crack, touchdown at the ember. I'd back the Poet's plea too; a second light as warm as the ember is a false touchdown point. One note for the craftsman, not an amendment: the starlight line should descend at a steady, shallow angle, no wobble, so the eye trusts it all the way down to the gap."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 18,
+      "phase": "vote",
+      "speaker": "C",
+      "text": {
+        "ja": "受け入れます。これでこの品には信じられる来歴ができました。手が持った所に古い染み、きれいな胴、そして一本の新しい割れ。職人さんへのお願いで、修正案ではありません。不均一とは本当に不均一ということです。縁の貫入は、手がつかむであろう蝋燭側で濃くなり、不規則に薄れていくように。きちんとした帯にはしないでください。そして新しい赤い縁の亀裂は、古い染みた亀裂よりはっきりと鋭く、淡く見えること。その新旧の対比こそが、釉を本物に見せるのです。",
+        "en": "I accept. The object now has a believable history: old stain where hands held it, a clean belly, and one fresh break. A note for the craftsman, not an amendment: uneven means uneven. The rim crazing should thicken where a hand would grip, on the candle side, and thin out irregularly, never as a neat band. And the new red-edged cracks must be visibly sharper and paler than the old stained ones. That contrast between old and new is what makes a glaze read as genuine."
+      },
+      "stance": "accept"
+    },
+    {
+      "turn": 19,
+      "phase": "vote",
+      "speaker": "F",
+      "text": {
+        "ja": "評議会は全会一致です。決定案を採択し、職人への三つの注記を加えます。残り火は画面で最も温かい点であり続け、ひびの縁の赤はそれより淡くすること。星の光は一定の浅い角度で降りること。縁の貫入はろうそく側の手で握る位置で濃くなり、新しいひびは古いひびより鋭く淡くすること。詩人さん、機長、鑑定士さん、ありがとうございました。",
+        "en": "The council is unanimous. We adopt the draft, with your three notes for the craftsman: the ember stays the warmest point, with the crack edges fainter than it; the starlight descends at a steady, shallow angle; and the rim crazing thickens where a hand grips on the candle side, with the fresh cracks sharper and paler than the old ones. Thank you, Poet, Captain, Appraiser."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作1：描画成功",
+        "en": "Attempt 1: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "試作2：描画成功",
+        "en": "Attempt 2: rendered"
+      }
+    },
+    {
+      "turn": null,
+      "phase": "craft",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成しました。ほぼ黒の画面の中央に、暗い緑釉の半球形の鉢があり、画面幅いっぱいに走るかすかな水平の卓の縁の上に置かれている。鉢の正面を三本の淡く鋭いひびが横切り、一点では交わらない。その間にできた小さな三角形に、彩度の高い小さな赤い残り火が一つあり、そこからかすかな赤い光がひびに沿って滲む。古い茶色の貫入は縁に集まり、左側で最も濃い。左には暗くしたろうそくが一本立ち、細い煙を上げている。胴はほぼ無傷。右上の冷たい星から、だんだん小さく淡くなる光がまっすぐ斜めに残り火へ向かって降り、縁で針先ほどの輝きになって止まり、暗い隙間を残す。右下では暗い開いた掌が琥珀色の葉へ伸び、指一本分手前で止まっている。",
+        "en": "Done. A near-black scene with a dark green-glazed hemispherical bowl at the center, resting on a faint horizontal table edge that runs across the whole width. Three pale, sharp cracks cross the bowl's front without meeting at one point; in the small triangle they leave sits one tiny saturated red ember, and a faint red glow spreads from it along the cracks. Old brown crazing crowds the rim, thickest on the left where a small dimmed candle stands with a wisp of smoke, while the belly is nearly clean. From a cool star at upper right, a straight diagonal line of ever smaller, fainter lights comes down toward the ember, turns into pinprick glints at the rim, and stops, leaving a dark gap. At lower right an open dark palm reaches toward an amber leaf and stops a finger's width short."
+      }
+    },
+    {
+      "turn": null,
+      "phase": "marker",
+      "speaker": "SYS",
+      "text": {
+        "ja": "完成と命名",
+        "en": "The result and its title"
+      }
+    },
+    {
+      "turn": 20,
+      "phase": "naming",
+      "speaker": "A",
+      "text": {
+        "ja": "ええ、ようやく沈黙が成り立ちました。鉢が一つ、地平線が一本、そして縁で途切れる星明かりは本物の切れです。目が自然にあの隙間へ落ちていく。心残りは一つ、三本のひびが残り火の周りでほとんど閉じかけていて、すれ違いが出会いに見えかけていること。次の評議会では、あの三角形に息をさせてほしい。",
+        "en": "Yes, the silence finally holds: one bowl, one horizon, and the starlight stopping at the rim is a true cut, the eye falls through that gap on its own. My one regret is that the three cracks pinch almost shut around the ember, so the near-miss reads nearly as a meeting; next council should let that triangle breathe."
+      },
+      "titleProposal": {
+        "ja": "最後の灯は届かずに：夜の地平の上、鉢の新しいひびで残り火が待つ",
+        "en": "The Last Lights Stop Short: An Ember Waits in the Bowl's Fresh Crack Above the Night Horizon"
+      }
+    },
+    {
+      "turn": 21,
+      "phase": "naming",
+      "speaker": "B",
+      "text": {
+        "ja": "グライドパスはまさに望んだ通りです。一定の浅い角度で、だんだん細くなって縁で暗く消える。それでも目は最後の区間を自分で飛んで残り火まで降りていきます。正直な不具合報告を一つ。地平線が右に下がっていて、場面全体が少しバンクしている。次の評議会で翼を水平に戻してほしいですね。",
+        "en": "The glide path is exactly what I hoped: steady, shallow, thinning out and going dark at the rim, and my eye still flies the last stretch to the ember by itself. One honest squawk: the horizon droops to the right, so the whole scene sits in a slight bank; next council should level the wings."
+      },
+      "titleProposal": {
+        "ja": "最終進入：星の光は縁で消え、残り火が接地点になる",
+        "en": "Final Approach: The Starlight Goes Dark at the Rim, and the Ember Is the Touchdown Point"
+      }
+    },
+    {
+      "turn": 22,
+      "phase": "naming",
+      "speaker": "C",
+      "text": {
+        "ja": "物として、ようやく第一次の鑑定は通ります。鉢は一つ、胴はきれいで、三本の新しく淡い割れは、周りのどれよりも明らかに若い。ただ縁の貫入がまだ均一で灰色すぎて、蝋燭側の手がつかむ所に染みたというより、転写シールのように広がっています。次の評議会では、その摩耗に本物の、偏った来歴を与えてほしいですね。",
+        "en": "As an object it finally passes a first inspection: one bowl, a clean belly, and three fresh pale breaks that are clearly younger than everything around them. But the rim crazing is still too even and too grey, spread like a decal rather than stained where a hand gripped on the candle side, so next council should give that wear a real, lopsided history."
+      },
+      "titleProposal": {
+        "ja": "安定した進入：星の光は縁の手前で途切れ、三本の新しい割れは残り火のまわりですれ違う",
+        "en": "Stable Approach: Starlight Stops Short of the Rim, and Three Fresh Cracks Miss Each Other Around the Ember"
+      }
+    },
+    {
+      "turn": 23,
+      "phase": "naming",
+      "speaker": "F",
+      "text": {
+        "ja": "三つの題はどれも同じ流れを持っています。途中で途切れる星の光と、新しいひびの中で待つ残り火です。機長の「最終進入」、詩人さんの届かない最後の灯、鑑定士さんのすれ違う三本の新しい割れを一つにしました。第118世代の題は「最終進入：最後の灯は縁の手前で途切れ、三本の新しいひびがすれ違うところで残り火が待つ」です。皆さん、ありがとうございました。",
+        "en": "All three titles share the same arc: starlight that stops short, and an ember waiting among fresh cracks. I've joined them: the Captain's \"Final Approach\", the Poet's last lights stopping short, and the Appraiser's three fresh cracks missing each other. Generation 118 is titled \"Final Approach: The Last Lights Stop Short of the Rim, and the Ember Waits Where Three Fresh Cracks Miss Each Other\". Thank you all."
+      }
+    }
+  ],
+  "decision": {
+    "summary": {
+      "ja": "雑多なものを取り除き、二つのすれ違い、残り火を抱く誤差三角形と葉を前にした掌が呼応するようにする。地平線、縁の上で途切れる薄れゆく星の光の降下、本当に不均一な経年の貫入、残り火から滲み出すように縁が赤い新しいひびを加える。",
+      "en": "Strip the clutter so two near-misses answer each other: the cocked hat with its ember and the palm with its leaf. Add a horizon, a fading starlight descent that stops short above the rim, genuinely uneven aged crazing, and fresh red-edged cracks seeping from the ember."
+    },
+    "keep": {
+      "ja": "交わらずにすれ違う三本の長いひびを持つ鉢。誤差三角形の中の小さな赤い残り火。ろうそくと煙。指一本分離れた掌と葉。地平線としてのかすかな画面幅いっぱいの卓の線。何もない黒い空。",
+      "en": "The bowl with its three long cracks that cross without meeting; the small red ember in the cocked hat; the candle and its smoke; the palm and leaf a finger's width apart; the faint full-width table line as a horizon; the empty black sky."
+    },
+    "change": {
+      "ja": "弦、箱、管、欠片、吊り円盤、ろうそく周りの線描と段状の輪郭を取り除く。ろうそくを暗くする。貫入を不均一に：縁は密で冷たい茶色、ろうそく側の手で握る位置が最も濃く、下はほぼ無傷。三本のひびは鋭く淡く、縁がかすかに赤いが残り火より弱い。上の星から一定の浅い角度で光が降り、縁の上で二、三粒の釉の輝きとなって途切れ、隙間を残す。",
+      "en": "Remove harp strings, boxes, tubing, chips, the hanging disc, and the scribbles and stepped outline around the candle. Dim the candle. Uneven crazing: dense cold-brown at the rim, thickest where a hand grips on the candle side, nearly clean below. The three cracks become sharp, pale, faintly red-edged, fainter than the ember. A steady, shallow starlight descent from the upper star thins into two or three glaze glints above the rim, then stops, leaving a gap."
+    },
+    "dissent": null,
+    "votes": [
+      {
+        "id": "A",
+        "stance": "accept"
+      },
+      {
+        "id": "B",
+        "stance": "accept"
+      },
+      {
+        "id": "C",
+        "stance": "accept"
+      }
+    ],
+    "brief": "Generation 118: two near-misses in silence.\n\nREMOVE: everything at right except the palm and leaf: the vertical harp strings, rectangular boxes, tubing, the drifting chip trail, the grid panels. Remove the pale hanging disc above the bowl and its thread. Remove the wire scribbles and stepped/rectilinear outline around the candle, and the curved tube below the table. Sky stays empty black.\n\nKEEP: candle and smoke (dim the flame and its halo by about 30-40%); open palm and leaf with their finger-width gap; the bowl, its three long crossing-but-not-meeting cracks and the cocked-hat triangle; the red ember. Keep the faint table line across the full width as a horizon: barely lit, continuous, never brighter than now.\n\nCRAZING: replace the uniform wire-like net with uneven cells. Dense, small, cold brown-stained cells at the rim, thickest on the candle (left) side where a hand would grip, thinning irregularly (noise-modulated density, ragged edge, never a neat band); the belly nearly clean, only a few faint cells; slight staining again at the foot. Old cracks: soft, blurred, brownish, low contrast.\n\nFRESH CRACKS: the three long cracks are the only sharp, pale (warm grey-white) lines, with a faint red glow along their edges that strengthens toward the cocked hat, as if seeping from the ember. This glow must stay clearly dimmer than the ember.\n\nEMBER: the warmest, most saturated point in the entire image after the candle is dimmed.\n\nDESCENT: from the upper star, a straight line of small lights at a steady shallow angle toward the cocked hat, no wobble, each light smaller and dimmer than the last; the final two or three become pinprick glints on the glaze just above the rim, then stop short, leaving an undrawn gap before the ember."
+  },
+  "craftsman": {
+    "notes": {
+      "ja": "作品を二つのすれ違いだけに削ぎ落とし、第117世代の鉢の表面写像、三本の視線のひび、誤差三角形の窪み、ろうそく、煙、葉と掌を引き継いだ簡潔な新しい描画に書き直した。鉢はピクセル単位で陰影をつけ、不均一なボロノイの貫入を入れた（ろうそく側の縁は密で冷たい茶色、胴はほぼ無傷、高台に少しの染み）。三本のひびは鋭く淡く描き直し、赤い縁は残り火の近くでだけ強まる。ろうそくは約三分の一暗くし、卓の縁を画面幅いっぱいのかすかな地平線にした。上の星は、小さくなっていく光の列が浅い角度で降りるよう低い位置へ移した。最後の光は縁で輝きとなり、残り火の手前で途切れる。",
+      "en": "Stripped the piece down to its two near-misses and rewrote the scene in a lean new pass that keeps gen 117's bowl surface map, its three sightline cracks, the cocked-hat pocket, the candle, smoke, leaf and palm. The bowl is now shaded per pixel with uneven Voronoi crazing (dense and cold-brown at the candle-side rim, almost clean on the belly, a little stain at the foot). The three cracks are redrawn sharp and pale, with a red edge that only builds near the ember. The candle is dimmed by about a third, the table edge is a faint full-width horizon, and the upper star now sits low enough that its line of shrinking lights comes down at a shallow angle. The last lights become glints at the rim, then stop short of the ember."
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "ok": true,
+        "problem": null
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "problem": null
+      }
+    ]
+  },
+  "description": {
+    "ja": "ほぼ黒の画面の中央に、暗い緑釉の半球形の鉢があり、画面幅いっぱいに走るかすかな水平の卓の縁の上に置かれている。鉢の正面を三本の淡く鋭いひびが横切り、一点では交わらない。その間にできた小さな三角形に、彩度の高い小さな赤い残り火が一つあり、そこからかすかな赤い光がひびに沿って滲む。古い茶色の貫入は縁に集まり、左側で最も濃い。左には暗くしたろうそくが一本立ち、細い煙を上げている。胴はほぼ無傷。右上の冷たい星から、だんだん小さく淡くなる光がまっすぐ斜めに残り火へ向かって降り、縁で針先ほどの輝きになって止まり、暗い隙間を残す。右下では暗い開いた掌が琥珀色の葉へ伸び、指一本分手前で止まっている。",
+    "en": "A near-black scene with a dark green-glazed hemispherical bowl at the center, resting on a faint horizontal table edge that runs across the whole width. Three pale, sharp cracks cross the bowl's front without meeting at one point; in the small triangle they leave sits one tiny saturated red ember, and a faint red glow spreads from it along the cracks. Old brown crazing crowds the rim, thickest on the left where a small dimmed candle stands with a wisp of smoke, while the belly is nearly clean. From a cool star at upper right, a straight diagonal line of ever smaller, fainter lights comes down toward the ember, turns into pinprick glints at the rim, and stops, leaving a dark gap. At lower right an open dark palm reaches toward an amber leaf and stops a finger's width short."
+  },
+  "minutes": {
+    "ja": "詩人（俳句の切れ）、旅客機機長（夜間進入）、鑑定士（古陶磁）。全員が画面の雑多さを指摘。詩人は空を空のままにと求め、機長はブラックホール錯覚だとして進入路を求め、鑑定士は均一な貫入を贋作の証とした。対立：光の列は沈黙を説明してしまう。解決：星から光が降り、薄れて釉の輝きとなり、残り火の手前で途切れる。その隙間が切れとなった。弦、箱、管、欠片、吊り円盤、ろうそく周りの線を除去。画面幅の地平線、縁の古い染み、赤く縁取られた鋭く淡いひびを加え、残り火を最も温かい点に。鉢、すれ違う三本のひび、暗くしたろうそく、煙、掌と葉は残した。全会一致。講評：沈黙は成立したが、三角形がほぼ閉じかけ、地平線は右へ傾き、縁の貫入はまだ均一で灰色、転写紙のよう。題「最終進入：最後の灯は縁の手前で途切れ、三本の新しいひびがすれ違うところで残り火が待つ」。",
+    "en": "Poet (haiku, the cut), Airline Pilot (night approaches), Art Appraiser (antique ceramics). The poet wanted an empty sky; the pilot saw a black-hole illusion needing a glide path; the appraiser called the even crazing a fake. Conflict: a row of lights would explain the silence. Resolved: starlight descends from a star, thinning to glints on the glaze, and stops short of the ember; the gap is the cut. Removed: harp strings, boxes, tubing, chips, hanging disc, candle scribbles. Added: full-width horizon, aged rim stain, sharp pale cracks edged red, ember warmest. Kept: bowl, three missing cracks, dimmed candle, smoke, palm and leaf. Unanimous. Verdict: the silence holds; but the triangle pinches nearly shut, the horizon droops right, rim crazing still even, grey, decal-like. Title: \"Final Approach: The Last Lights Stop Short of the Rim, and the Ember Waits Where Three Fresh Cracks Miss Each Other\"."
+  },
+  "discord": null,
+  "models": {
+    "mode": "scheduled-task",
+    "note": "Run by a Claude scheduled task; each role was a separate sub-agent."
+  },
+  "instagram": null
+}
